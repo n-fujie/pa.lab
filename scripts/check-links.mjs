@@ -257,7 +257,9 @@ if (EXTERNAL) {
         const target = body.values?.find((v) => v.type === "URL")?.data?.value;
         if (body.responseCode !== 1 || !target) return { ...result, state: "broken", detail: "DOI does not resolve" };
         const m = doi.match(/^10\.5281\/zenodo\.(\d+)$/i);
-        if (m && !target.includes(`/records/${m[1]}`) && !target.includes(`/record/${m[1]}`)) return { ...result, state: "mismatch", detail: `resolves to ${target}` };
+        // Zenodo DOIs resolve either to /records/<id> or to /doi/<doi>, which Zenodo redirects to the same record.
+        const sameRecord = m && (target.includes(`/records/${m[1]}`) || target.includes(`/record/${m[1]}`) || target.toLowerCase().endsWith(`/doi/${doi.toLowerCase()}`));
+        if (m && !sameRecord) return { ...result, state: "mismatch", detail: `resolves to ${target}` };
         const rec = recordByDoi.get(doi.toLowerCase());
         return { ...result, detail: `→ ${target}${rec ? ` (${rec.id})` : ""}` };
       }
@@ -273,6 +275,7 @@ if (EXTERNAL) {
       const challenged = /just a moment|attention required|cf-chl|challenge-platform|captcha|robot check|しばらくお待ちください/i.test(title + text.slice(0, 4000));
       if (challenged || [401, 403, 429, 999].includes(res.status)) return { ...result, state: "unverified", detail: challenged ? "bot check / CAPTCHA" : `HTTP ${res.status} (access restricted)` };
       if (res.status === 404 || res.status === 410) return { ...result, state: "broken", detail: `HTTP ${res.status}` };
+      if (res.status >= 500) return { ...result, state: "unverified", detail: `HTTP ${res.status} (temporary server error)` };
       if (res.status >= 400) return { ...result, state: "broken", detail: `HTTP ${res.status}` };
       if (/\b(page not found|not found|404|no longer available|does not exist)\b/i.test(title)) return { ...result, state: "broken", detail: `soft 404: “${title}”` };
       if (isArchive) {

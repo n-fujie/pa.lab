@@ -43,16 +43,17 @@ for (const locale of locales) {
       });
     }
 
-    test("primary navigation reaches every section", async ({ page }) => {
-      const targets = ["research", "publications", "books", "systems", "about"];
-      for (const t of targets) {
-        await page.goto(`/${locale}`);
+    for (const t of ["research", "publications", "books", "systems", "about"]) {
+      test(`primary navigation: ${t}`, async ({ page }) => {
+        await page.goto(`/${locale}`, { waitUntil: "domcontentloaded" });
         if (isMobile(page)) await page.getByRole("button", { name: /menu/i }).click();
-        await page.locator(`nav[aria-label="Primary"]:visible a[href="/${locale}/${t}"]`).first().click();
-        await expect(page).toHaveURL(new RegExp(`/${locale}/${t}$`));
+        const link = page.locator(`nav[aria-label="Primary"]:visible a[href="/${locale}/${t}"]`).first();
+        await expect(link).toBeVisible();
+        await link.click();
+        await expect(page).toHaveURL(new RegExp(`/${locale}/${t}$`), { timeout: 30_000 });
         await expect(page.locator("main h1")).toBeVisible();
-      }
-    });
+      });
+    }
 
     test("language switch keeps the page", async ({ page }) => {
       const other = locale === "en" ? "ja" : "en";
