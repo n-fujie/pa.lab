@@ -6,7 +6,7 @@ import { GroundingTag, SourceList, Tag } from "@/components/ui";
 import { nodeKindLabel, relationTypeLabel } from "@/lib/research/queries";
 import type { Locale } from "@/lib/i18n/config";
 import type { ResearchNode, ResearchRelation } from "@/types/research";
-import type { ExperimentalResult } from "@/types/experiment";
+import { evidenceClassLabel, type ExperimentalResult } from "@/types/experiment";
 import type { Publication } from "@/types/publication";
 
 export function NodeCard({ node, locale }: { node: ResearchNode; locale: Locale }) {
@@ -103,7 +103,7 @@ export function ExperimentCard({ e, locale }: { e: ExperimentalResult; locale: L
         <div><dt className="text-muted">Observation</dt><dd>{e.observationState}</dd></div>
         <div><dt className="text-muted">Public</dt><dd>{e.publiclyDeployed ? "yes" : "no — local only"}</dd></div>
       </dl>
-      <p className="mt-3"><Tag tone={o.tone}>{o.text}</Tag></p>
+      <p className="mt-3 flex flex-wrap gap-2"><Tag tone="blue">{evidenceClassLabel[e.evidenceClass]}</Tag><Tag tone={o.tone}>{o.text}</Tag></p>
       {e.question && <><h4 className="eyebrow mb-1 mt-4">Question</h4><p className="text-sm">{e.question}</p></>}
       {e.configuration && <><h4 className="eyebrow mb-1 mt-4">Configuration</h4><p className="text-sm">{e.configuration}</p></>}
       {e.resultSummary && <><h4 className="eyebrow mb-1 mt-4">Result</h4><p className="text-sm">{e.resultSummary}</p></>}

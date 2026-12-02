@@ -1,17 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  /* Black ground with neon accents. Variable names are kept from the original palette;
-     --institutional-blue is now the primary neon accent. Colour never carries meaning alone. */
-  --background: #040506;
-  --surface: rgba(11, 13, 16, 0.86);
-  --foreground: #eceef1;
-  --institutional-blue: #3ce8ff;
-  --deep-red: #ff4d7a;
-  --dark-brown: #d6a96e;
-  --border: #2a3038;
-  --muted: #9aa4ae;
-  --glow: 0 0 6px rgba(60, 232, 255, 0.55), 0 0 18px rgba(60, 232, 255, 0.25);
+  /* Restrained academic palette: black, white, dark navy. Variable names kept from the first version;
+     --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
+  --background: #07090d;
+  --surface: #0d1422;
+  --foreground: #f1f1ee;
+  --institutional-blue: #a9bfe3;
+  --deep-red: #e0868f;
+  --dark-brown: #cdb38f;
+  --border: #253043;
+  --muted: #a3abb8;
   color-scheme: dark;
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
@@ -39,16 +38,11 @@ html {
 }
 
 body {
-  background-color: var(--background);
-  /* Atmospheric artwork — not a research record. */
-  background-image: linear-gradient(180deg, rgba(4, 5, 6, 0.8) 0%, rgba(4, 5, 6, 0.9) 45%, rgba(4, 5, 6, 0.96) 100%), url("/images/bg-cables.jpg");
-  background-size: cover;
-  background-position: center top;
-  background-attachment: fixed;
+  background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
   font-size: 1rem;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 a {
@@ -59,12 +53,6 @@ a {
 }
 a:hover {
   text-decoration-thickness: 2px;
-  text-shadow: var(--glow);
-}
-
-.neon {
-  color: var(--foreground);
-  text-shadow: 0 0 10px rgba(60, 232, 255, 0.35);
 }
 
 input[type="checkbox"] {
@@ -72,7 +60,7 @@ input[type="checkbox"] {
 }
 
 ::selection {
-  background: rgba(60, 232, 255, 0.3);
+  background: rgba(169, 191, 227, 0.3);
 }
 
 :focus-visible {
@@ -121,7 +109,6 @@ input[type="checkbox"] {
 .panel {
   background: var(--surface);
   border: 1px solid var(--border);
-  backdrop-filter: blur(6px);
 }
 
 .tag {
@@ -158,12 +145,6 @@ input[type="checkbox"] {
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
-}
-
-@media (max-width: 767px) {
-  body {
-    background-attachment: scroll;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

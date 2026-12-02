@@ -7,6 +7,7 @@ import type { ExperimentalResult } from "@/types/experiment";
 export const experiments: ExperimentalResult[] = [
   {
     id: "exp-001",
+    evidenceClass: "computational-experiment",
     title: "EXP-001 · Post-Active Inference Benchmark",
     protocolId: "research/post_active_inference/PREREGISTRATION.md",
     implementationState: "tested",
@@ -53,6 +54,7 @@ export const experiments: ExperimentalResult[] = [
   },
   {
     id: "xzr-resolution-escalation",
+    evidenceClass: "simulation",
     title: "Representative run · xzr run resolution-escalation",
     protocolId: "docs/EXPERIMENTS.md",
     implementationState: "implemented",
@@ -76,6 +78,7 @@ export const experiments: ExperimentalResult[] = [
   },
   {
     id: "x14-1",
+    evidenceClass: "computational-experiment",
     title: "X14-1 · Xeno-14 pilot integration",
     protocolId: "docs/xeno14-x14-1-report.md",
     implementationState: "prototype",
@@ -98,6 +101,7 @@ export const experiments: ExperimentalResult[] = [
   },
   {
     id: "x14-1b",
+    evidenceClass: "computational-experiment",
     title: "X14-1b · Pre-registered redesign",
     protocolId: "docs/xeno14-x14-1b-protocol.md",
     implementationState: "prototype",
@@ -124,6 +128,7 @@ export const experiments: ExperimentalResult[] = [
   },
   {
     id: "aif-m1",
+    evidenceClass: "computational-experiment",
     title: "Active Inference module · Milestone 1 (planar Xeno-Body)",
     protocolId: null,
     implementationState: "prototype",
@@ -149,6 +154,7 @@ export const experiments: ExperimentalResult[] = [
   },
   {
     id: "xb-tro-records",
+    evidenceClass: "simulation",
     title: "XB-TRO experiment records",
     protocolId: null,
     implementationState: "prototype",
@@ -171,6 +177,7 @@ export const experiments: ExperimentalResult[] = [
   },
   {
     id: "autonomous-rd-phases",
+    evidenceClass: "computational-experiment",
     title: "Autonomous Research Systems · Phases 1–3",
     protocolId: null,
     implementationState: "tested",

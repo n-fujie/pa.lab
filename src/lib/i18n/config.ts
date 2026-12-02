@@ -11,9 +11,15 @@ export function isLocale(value: string): value is Locale {
  * the English original with an explicit notice instead of an unreviewed translation.
  */
 const en = {
-  siteName: "P/A INSTITUTE",
+  siteName: "p/A — Philosophical AI",
   skip: "Skip to content",
   nav: {
+    home: "Home",
+    books: "Books",
+    experiments: "Experiments",
+    systems: "Systems",
+    essays: "Essays",
+    about: "About",
     research: "Research",
     projects: "Projects",
     laboratory: "Laboratory",
@@ -46,9 +52,15 @@ const en = {
 type Dict = { [K in keyof typeof en]: (typeof en)[K] extends string ? string : { [P in keyof (typeof en)[K]]: string } };
 
 const ja: Dict = {
-  siteName: "P/A INSTITUTE",
+  siteName: "p/A — Philosophical AI",
   skip: "本文へ移動",
   nav: {
+    home: "ホーム",
+    books: "書籍",
+    experiments: "実験",
+    systems: "システム",
+    essays: "エッセイ",
+    about: "概要",
     research: "研究",
     projects: "プロジェクト",
     laboratory: "実験環境",

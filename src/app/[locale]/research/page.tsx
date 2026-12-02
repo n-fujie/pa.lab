@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { PageHeader, UntranslatedNotice } from "@/components/ui";
+import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
+import { programmes } from "@/data/programmes";
 import { sections } from "@/data/research/sections";
-import { nodesInSection } from "@/lib/research/queries";
+import { records } from "@/lib/catalog";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -12,41 +13,41 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function ResearchIndex({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
+  const en = locale === "ja" ? "en" : undefined;
   return (
     <>
       <PageHeader
         eyebrow="Research"
         title={locale === "ja" ? "研究" : "Research"}
         lead={
-          <p lang={locale === "ja" ? "en" : undefined}>
-            The following constitute distinct but interacting research programmes. They are not interchangeable concepts, nor stages of a single
-            developmental sequence. The areas below are navigation groupings for this site, not a disciplinary classification.
+          <p lang={en}>
+            Interconnected research programmes. They are not a closed philosophical system and not a mandatory developmental hierarchy. Xenoantiphilosophy
+            remains a distinct programme within Philosophical Research, not an umbrella over the others.
           </p>
         }
       >
         <UntranslatedNotice locale={locale} />
       </PageHeader>
-      <ul className="mt-10 grid gap-px border border-border bg-border md:grid-cols-3">
-        {sections.map((s) => {
-          const items = nodesInSection(s.id);
-          const recovered = items.filter((n) => !n.unrecovered);
+      <ol className="mt-10 border-t border-border" lang={en}>
+        {programmes.map((p, i) => {
+          const n = records.filter((r) => r.programmes.includes(p.id)).length;
           return (
-            <li key={s.id} className="flex flex-col bg-surface p-5">
-              <h2 className="serif text-xl">
-                <Link href={`/${locale}/research/${s.id}`} className="text-foreground">{locale === "ja" ? s.titleJa : s.title}</Link>
-              </h2>
-              <p className="mono mt-2 text-xs text-muted">
-                {recovered.length} recovered item{recovered.length === 1 ? "" : "s"}
-                {items.length > recovered.length && ` · ${items.length - recovered.length} not recovered`}
-              </p>
-              <ul className="list-dash mt-3 text-sm" lang={locale === "ja" ? "en" : undefined}>
-                {recovered.slice(0, 5).map((n) => <li key={n.id}>{n.title}</li>)}
-                {recovered.length === 0 && <li className="text-red">Source not recovered</li>}
-              </ul>
+            <li key={p.id} className="grid gap-2 border-b border-border py-6 md:grid-cols-[3rem_1fr_10rem]">
+              <span className="mono text-xs text-muted">{String(i + 1).padStart(2, "0")}</span>
+              <div>
+                <h2 className="serif text-2xl"><Link href={`/${locale}/research/programmes/${p.id}`} className="text-foreground">{p.title}</Link></h2>
+                <p className="mt-2 max-w-[80ch] text-sm text-muted">{p.scope.join(" · ")}</p>
+              </div>
+              <p className="mono text-xs text-muted md:text-right">{n} publications by title keyword</p>
             </li>
           );
         })}
-      </ul>
+      </ol>
+      <Section id="earlier-areas" title="Earlier research areas (archive)" note="The research areas from the first version of this site remain available with their recovered sources.">
+        <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
+          {sections.map((s) => <li key={s.id}><Link href={`/${locale}/research/${s.id}`}>{s.title}</Link></li>)}
+        </ul>
+      </Section>
     </>
   );
 }

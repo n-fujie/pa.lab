@@ -9,7 +9,7 @@ export function pageMetadata(locale: Locale, path: string, title: string, descri
     title,
     description,
     alternates: { canonical: `/${locale}${path}`, languages: { ...languages, "x-default": `/en${path}` } },
-    openGraph: { title, description, url: `/${locale}${path}`, siteName: "P/A Institute", type: "website" },
+    openGraph: { title, description, url: `/${locale}${path}`, siteName: "p/A — Philosophical AI", type: "website" },
     robots: site.urlConfigured ? undefined : { index: false, follow: false },
   };
 }

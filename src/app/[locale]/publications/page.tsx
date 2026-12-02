@@ -1,68 +1,83 @@
-import { PageHeader, Section, SourceList, UntranslatedNotice } from "@/components/ui";
-import { PublicationRow } from "@/components/research/blocks";
-import { publications } from "@/data/publications/publications";
+import { Suspense } from "react";
+import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
+import { PublicationSearch, type SearchRow } from "@/components/PublicationSearch";
+import { catalog, records } from "@/lib/catalog";
+import { programmes } from "@/data/programmes";
 import { fetchArchiveListing } from "@/lib/archive/client";
 import { site } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  return pageMetadata(locale, "/publications", "Publications");
+  return pageMetadata(locale, "/publications", "Publications", `Searchable database of ${records.length} publication records by Naoto Fujie.`);
 }
 
 export default async function Publications({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
   const archive = await fetchArchiveListing();
-  const preprints = publications.filter((p) => p.publicationType === "preprint");
-  const books = publications.filter((p) => p.publicationType === "book");
+  const rows: SearchRow[] = records.map((r) => ({
+    id: r.id,
+    t: r.title,
+    s: r.subtitle,
+    d: r.publicationDate,
+    p: r.programmes,
+    k: r.publicationType === "repository-deposit" ? "zenodo" : "philpapers",
+    doi: r.doi,
+    o: r.authorship === "orcid-claimed",
+  }));
+  const src = catalog.sources as { zenodo: { records: number }; orcid: { worksWithDoi: number }; authorSite: { philpapersAndPhilarchiveUrls: number } };
+  const unverified = catalog.suppliedIdCheck.filter((s) => !s.authorshipVerified);
 
   return (
     <>
       <PageHeader
         eyebrow="Publications"
         title={locale === "ja" ? "出版物" : "Publications"}
-        lead="Papers are released as preprints on PhilPapers. None of the items listed have been peer-reviewed or formally published in a journal or press volume unless otherwise stated. No DOI is recorded for any item."
+        lead={
+          <p>
+            {records.length} records from Zenodo, ORCID and the author&apos;s PhilPapers / PhilArchive list, deduplicated by DOI and title. A deposit on
+            Zenodo or PhilArchive is not peer-reviewed publication; no record here is marked as peer reviewed.
+          </p>
+        }
       >
         <UntranslatedNotice locale={locale} />
       </PageHeader>
 
-      <Section id="archive" title="P/A Archive (P/A Journal)" note="Read-only connection to the Archive's public API. The Archive remains the canonical record system; this site does not write to it.">
-        <div className="panel p-5 text-sm">
-          {archive.ok ? (
-            <>
-              <p><span className="mono text-2xl">{archive.total}</span> public records at last fetch ({archive.fetchedAt.slice(0, 16).replace("T", " ")} UTC).</p>
-              {archive.total === 0 ? (
-                <p className="mt-2 text-muted">No records have been published in the Archive yet. Preprints below are listed from the author&apos;s publications page.</p>
-              ) : (
-                <ul className="list-dash mt-3">
-                  {archive.records.map((r, i) => (
-                    <li key={String(r.id ?? i)}>{String(r.title ?? r.id ?? "Untitled record")}</li>
-                  ))}
-                </ul>
-              )}
-            </>
-          ) : (
-            <p className="text-muted">Archive listing unavailable: {archive.error}.</p>
-          )}
-          <p className="mt-3">
-            Identifier policy (from the Archive): persistent identification is provided by P/A Identifiers (PAID:YYYY:NNNNNN), which are not DOIs.{" "}
-            <a href={site.archiveUrl} rel="noopener">Open the Archive ↗</a>
-          </p>
-          <SourceList ids={["archive-api", "archive-home"]} locale={locale} />
-        </div>
+      <div className="mt-8">
+        <Suspense fallback={<p className="text-sm text-muted">Loading search…</p>}>
+          <PublicationSearch rows={rows} programmes={programmes.map((p) => ({ id: p.id, title: p.title }))} locale={locale} />
+        </Suspense>
+      </div>
+
+      <Section id="provenance" title="Sources and verification">
+        <dl className="mono grid gap-2 text-xs sm:grid-cols-2 lg:grid-cols-4">
+          <div><dt className="text-muted">Zenodo (creator “Naoto, Fujie”)</dt><dd className="text-xl">{src.zenodo.records}</dd></div>
+          <div><dt className="text-muted">ORCID works with DOI</dt><dd className="text-xl">{src.orcid.worksWithDoi}</dd></div>
+          <div><dt className="text-muted">PhilPapers / PhilArchive links (author&apos;s site)</dt><dd className="text-xl">{src.authorSite.philpapersAndPhilarchiveUrls}</dd></div>
+          <div><dt className="text-muted">Last synchronized</dt><dd>{catalog.generatedAt.slice(0, 10)}</dd></div>
+        </dl>
+        <ul className="list-dash mt-4 max-w-[80ch] text-sm text-muted">
+          <li>Authorship is established by the ORCID record where the work is claimed there, otherwise by the creator name on Zenodo, or by the author&apos;s own website for PhilPapers-only records.</li>
+          <li>Zenodo lists most of these deposits with the resource type “Dataset”; that type is shown as recorded and is not reinterpreted.</li>
+          <li>Programme assignment uses keywords in each title. It is an index aid, not the author&apos;s classification.</li>
+          <li>{catalog.duplicateTitles.length} pairs of distinct Zenodo records share an identical title. They are kept as separate records, not merged.</li>
+          <li>PhilPapers and PhilArchive refuse automated requests, so their record links could not be machine-checked; they are taken from the author&apos;s website.</li>
+          {unverified.map((s) => (
+            <li key={s.id}>
+              Zenodo record {s.id} (“{s.title.split(/\s{2,}/)[0]}”) lists the creator “{s.creators.join("; ")}”, not Naoto Fujie. It is excluded until authorship is confirmed.
+            </li>
+          ))}
+        </ul>
       </Section>
 
-      <Section id="preprints" title="Preprints (PhilPapers)">
-        <ul>{preprints.map((p) => <PublicationRow key={p.id} p={p} locale={locale} />)}</ul>
-        <p className="mt-3 text-sm"><a href={site.philpapers} rel="noopener noreferrer">Full listing: PhilPapers profile ↗</a></p>
-      </Section>
-
-      <Section id="books" title="Books (Amazon KDP)" note="Links are to Amazon product pages.">
-        <ul>{books.map((p) => <PublicationRow key={p.id} p={p} locale={locale} />)}</ul>
-        <SourceList ids={["ps-publications"]} locale={locale} />
+      <Section id="archive" title="P/A Archive">
+        <p className="text-sm text-muted">
+          {archive.ok ? `${archive.total} public records at last fetch.` : `Archive listing unavailable (${archive.error}).`}{" "}
+          <a href={site.archiveUrl} rel="noopener">Open the Archive ↗</a>
+        </p>
       </Section>
     </>
   );

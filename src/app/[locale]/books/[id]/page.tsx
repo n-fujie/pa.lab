@@ -1,0 +1,72 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
+import { JsonLd } from "@/components/catalog";
+import { bookById, books, records } from "@/lib/catalog";
+import { locales, type Locale } from "@/lib/i18n/config";
+import { pageMetadata } from "@/lib/metadata";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return locales.flatMap((locale) => books.map((b) => ({ locale, id: b.id })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string; id: string }> }) {
+  const { locale, id } = await params;
+  const b = bookById.get(id);
+  return pageMetadata(locale as Locale, `/books/${id}`, b?.title ?? "Book", b?.subtitle ?? undefined);
+}
+
+export default async function BookPage({ params }: { params: Promise<{ locale: string; id: string }> }) {
+  const { locale: raw, id } = await params;
+  const locale = raw as Locale;
+  const b = bookById.get(id);
+  if (!b) notFound();
+  const related = records.filter((r) => r.relatedBook === b.id);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    name: b.title,
+    alternativeHeadline: b.subtitle ?? undefined,
+    author: { "@type": "Person", name: "Naoto Fujie", identifier: "https://orcid.org/0009-0003-0435-181X" },
+    datePublished: b.date ?? b.year ?? undefined,
+    url: b.amazonUrl,
+    identifier: { "@type": "PropertyValue", propertyID: "ASIN", value: b.asin },
+  };
+  const rows: [string, React.ReactNode][] = [
+    ["Author", "Naoto Fujie"],
+    ["Published", b.date ?? b.year ?? "Not recorded"],
+    ["Publisher", b.publisher],
+    ["ASIN", b.asin],
+    ["Amazon", <a key="a" href={b.amazonUrl} rel="noopener noreferrer">{b.amazonUrl.replace("https://www.", "")}</a>],
+    ["ISBN", b.isbn ?? "Not recorded"],
+    ["Formats", b.formats?.join(", ") ?? "Not recorded"],
+    ["Title as recorded", b.titleVariants.join(" / ")],
+    ["Sources", b.sources.join("; ")],
+  ];
+  return (
+    <>
+      <JsonLd data={jsonLd} />
+      <PageHeader eyebrow="Book" title={b.title}>
+        {b.subtitle && <p className="serif mt-3 text-xl text-muted">{b.subtitle}</p>}
+        <UntranslatedNotice locale={locale} />
+      </PageHeader>
+      <Section title="Record">
+        <dl className="grid max-w-[860px] gap-y-2 text-sm sm:grid-cols-[200px_1fr]">
+          {rows.map(([k, v]) => (
+            <div key={k} className="contents">
+              <dt className="mono text-xs text-muted">{k}</dt>
+              <dd className="mb-2 break-words sm:mb-0">{v}</dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
+      {related.length > 0 && (
+        <Section title="Related deposits">
+          <ul className="list-dash text-sm">{related.map((r) => <li key={r.id}><Link href={`/${locale}/publications/${r.id}`}>{r.title}</Link> <span className="mono text-xs text-muted">{r.publicationDate}</span></li>)}</ul>
+        </Section>
+      )}
+    </>
+  );
+}

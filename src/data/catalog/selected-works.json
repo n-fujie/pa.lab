@@ -1,0 +1,218 @@
+{
+ "selectedWorks": [
+  {
+   "title": "Operational Nihilism",
+   "refs": [
+    {
+     "kind": "book",
+     "id": "operational-nihilism"
+    },
+    {
+     "kind": "pub",
+     "id": "zenodo-24734157"
+    }
+   ],
+   "matchBasis": "Exact title (book); Zenodo deposit with the same title and subtitle"
+  },
+  {
+   "title": "Operational-Shape Philosophy",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-23201560"
+    },
+    {
+     "kind": "book",
+     "id": "operational-shape-philosophy-a-general-theory-of-being-conce"
+    }
+   ],
+   "matchBasis": "Exact title"
+  },
+  {
+   "title": "Xenoscience",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24640445"
+    },
+    {
+     "kind": "book",
+     "id": "xenoscience-research-monograph-cumulative-representative-rev"
+    }
+   ],
+   "matchBasis": "Exact title"
+  },
+  {
+   "title": "Xenophysics",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24640250"
+    }
+   ],
+   "matchBasis": "Record title begins with “Xenophysics” followed by its subtitle"
+  },
+  {
+   "title": "Operatima & Operisma",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24531000"
+    }
+   ],
+   "matchBasis": "Both priority titles are published together as one work under this title"
+  },
+  {
+   "title": "Zero Truncation",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24687030"
+    }
+   ],
+   "matchBasis": "Title followed by subtitle"
+  },
+  {
+   "title": "The Absence of Laws",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24644737"
+    }
+   ],
+   "matchBasis": "Exact title"
+  },
+  {
+   "title": "The Operational Shapes of Intelligence and Subordination",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24652503"
+    }
+   ],
+   "matchBasis": "Title followed by subtitle"
+  },
+  {
+   "title": "The Disenchantment of Philosophy",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24657838"
+    }
+   ],
+   "matchBasis": "Title followed by subtitle"
+  },
+  {
+   "title": "The Price of Reversible and Irreversible Transhumanism",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24682933"
+    }
+   ],
+   "matchBasis": "Title followed by subtitle"
+  },
+  {
+   "title": "Marx Against Brassier",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24397982"
+    },
+    {
+     "kind": "book",
+     "id": "marx-against-brassier"
+    }
+   ],
+   "matchBasis": "Exact title"
+  },
+  {
+   "title": "Marx Returns to Neo-China in Nickland",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24412122"
+    },
+    {
+     "kind": "book",
+     "id": "marx-returns-to-neo-china-in-nickland"
+    }
+   ],
+   "matchBasis": "Published under the fuller title “… in Nickland”"
+  },
+  {
+   "title": "The Extinction Circuit",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24415863"
+    }
+   ],
+   "matchBasis": "Exact title"
+  },
+  {
+   "title": "Asian Transhumanism",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24422076"
+    }
+   ],
+   "matchBasis": "Exact title"
+  },
+  {
+   "title": "Alien Sensor Realism",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24718726"
+    }
+   ],
+   "matchBasis": "Title followed by subtitle"
+  },
+  {
+   "title": "If the Young Marx Lived in Contemporary AI Credit-Scoring Society II",
+   "refs": [
+    {
+     "kind": "book",
+     "id": "if-the-young-marx-lived-in-contemporary-ai-credit-scoring-so"
+    },
+    {
+     "kind": "pub",
+     "id": "zenodo-24672400"
+    }
+   ],
+   "matchBasis": "Exact title (book)"
+  }
+ ],
+ "researchInProgress": [
+  {
+   "title": "Operational Shapes",
+   "note": "No record with this exact title was found on Zenodo, ORCID, the author's PhilPapers list or Amazon. A distinct deposit, “Operational Shapes Across Life, AI, and Algorithms”, exists and is not assumed to be this work."
+  },
+  {
+   "title": "Operisma",
+   "note": "Not found as a standalone record; see “Operatima & Operisma”."
+  },
+  {
+   "title": "Subtractive Bodily Practice and Transhumanism",
+   "note": "No public record found."
+  },
+  {
+   "title": "Marx After Brassier",
+   "note": "No public record found."
+  },
+  {
+   "title": "Embodied SNN",
+   "note": "No record with this title found. “Embodied Spiking Intelligence” (PhilPapers) is a different title and is not assumed to be this work."
+  },
+  {
+   "title": "Historical Xenoscience",
+   "note": "No public record found."
+  },
+  {
+   "title": "The Production of the “We”",
+   "note": "No public record found."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-02",
+  "doiChecked": 728,
+  "doiResolved": 727,
+  "doiUnresolved": ["10.5281/zenodo.24112763"],
+  "selectedAndSuppliedTitleMatches": 27,
+  "amazonChecked": 13,
+  "amazonOk": 13,
+  "philpapersUncheckable": "PhilPapers and PhilArchive return HTTP 403 to automated requests; record URLs are taken from the author's website."
+}

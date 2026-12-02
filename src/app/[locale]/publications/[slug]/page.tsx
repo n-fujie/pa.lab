@@ -1,89 +1,122 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { PageHeader, Section, SourceList, UntranslatedNotice } from "@/components/ui";
-import { publicationById, publications } from "@/data/publications/publications";
-import { nodeById } from "@/data/research/nodes";
+import { notFound, permanentRedirect } from "next/navigation";
+import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
+import { JsonLd } from "@/components/catalog";
+import { authorshipLabel, bookById, citationName, fullTitle, recordById, records, typeLabel } from "@/lib/catalog";
+import { legacyPublicationTargets } from "@/lib/legacy";
+import { programmeById } from "@/data/programmes";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
+import { site } from "@/lib/site";
+import validation from "@/data/catalog/validation.json";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return locales.flatMap((locale) => publications.map((p) => ({ locale, slug: p.id })));
+  const slugs = [...records.map((r) => r.id), ...Object.keys(legacyPublicationTargets)];
+  return locales.flatMap((locale) => slugs.map((slug) => ({ locale, slug })));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }) {
-  const { locale: rawLocale, slug } = await params;
-  const locale = rawLocale as Locale;
-  const p = publicationById.get(slug);
-  return pageMetadata(locale, `/publications/${slug}`, p?.title ?? "Publication", p?.abstract ?? undefined);
+  const { locale, slug } = await params;
+  const r = recordById.get(slug);
+  if (!r) return {};
+  const base = pageMetadata(locale as Locale, `/publications/${slug}`, fullTitle(r), r.abstract?.slice(0, 300) ?? undefined);
+  // Highwire/Google Scholar citation tags, limited to verified fields.
+  const other: Record<string, string | string[]> = {
+    citation_title: fullTitle(r),
+    citation_author: r.authors.map(citationName),
+  };
+  if (r.publicationDate) other.citation_publication_date = r.publicationDate.replace(/-/g, "/");
+  if (r.doi) other.citation_doi = r.doi;
+  if (r.pdf) other.citation_pdf_url = r.pdf;
+  if (r.zenodoRecord) other.citation_publisher = "Zenodo";
+  return { ...base, other };
 }
 
 export default async function PublicationPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
-  const { locale: rawLocale, slug } = await params;
-  const locale = rawLocale as Locale;
-  const p = publicationById.get(slug);
-  if (!p) notFound();
+  const { locale: raw, slug } = await params;
+  const locale = raw as Locale;
+  const legacy = legacyPublicationTargets[slug];
+  if (legacy && !recordById.has(slug)) permanentRedirect(`/${locale}${legacy}`);
+  const r = recordById.get(slug);
+  if (!r) notFound();
+  const book = r.relatedBook ? bookById.get(r.relatedBook) : undefined;
+  const en = locale === "ja" ? "en" : undefined;
 
-  // Structured data limited to verified fields; no DOI, no full date, no peer-review claim.
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": p.publicationType === "book" ? "Book" : "ScholarlyArticle",
-    name: p.title,
-    author: p.authors.map((name) => ({ "@type": "Person", name })),
-    datePublished: p.publicationDate ?? undefined,
-    url: p.canonicalUrl ?? undefined,
-    publisher: p.venue,
+    "@type": "ScholarlyArticle",
+    headline: r.title,
+    name: fullTitle(r),
+    alternativeHeadline: r.subtitle ?? undefined,
+    author: [{ "@type": "Person", name: "Naoto Fujie", identifier: "https://orcid.org/0009-0003-0435-181X" }],
+    datePublished: r.publicationDate ?? undefined,
+    abstract: r.abstract ?? undefined,
+    identifier: r.doi ? { "@type": "PropertyValue", propertyID: "DOI", value: r.doi } : undefined,
+    sameAs: [r.doi ? `https://doi.org/${r.doi}` : null, r.zenodoRecord, r.philpapersRecord, r.philarchiveRecord].filter(Boolean),
+    publisher: r.zenodoRecord ? { "@type": "Organization", name: "Zenodo" } : undefined,
+    url: `${site.url}/en/publications/${r.id}`,
   };
 
-  const rows: [string, string][] = [
-    ["Authors", p.authors.join(", ")],
-    ["Year", p.publicationDate ?? "Not recorded"],
-    ["Type", p.publicationType],
-    ["Venue", p.venue],
-    ["Peer review", p.peerReviewed === false ? "Not peer reviewed" : "Not stated"],
-    ["DOI", p.doi ?? "None recorded"],
-    ["Version", p.version ?? "Not recorded"],
-    ["Corrections / retraction", p.correctionStatus ?? "None recorded"],
+  const rows: [string, React.ReactNode][] = [
+    ["Author", r.authors.join("; ")],
+    ["Publication date", r.publicationDate ?? "Not recorded"],
+    ["Publication type", typeLabel(r)],
+    ["Status", r.publicationStatus],
+    ["Peer review", r.peerReviewed === false ? "Not peer reviewed" : "Not stated"],
+    [
+      "DOI",
+      !r.doi ? "None" : validation.doiUnresolved.includes(r.doi) ? (
+        <span>{r.doi} <span className="text-muted">— shown on Zenodo but did not resolve at doi.org when checked on {validation.checkedAt}</span></span>
+      ) : (
+        <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
+      ),
+    ],
+    ["Zenodo record", r.zenodoRecord ? <a href={r.zenodoRecord} rel="noopener noreferrer">{r.zenodoRecord.replace("https://", "")}</a> : "None"],
+    ["PhilPapers record", r.philpapersRecord ? <a href={r.philpapersRecord} rel="noopener noreferrer">{r.philpapersRecord.replace("https://", "")}</a> : "None recorded"],
+    ["PhilArchive record", r.philarchiveRecord ? <a href={r.philarchiveRecord} rel="noopener noreferrer">{r.philarchiveRecord.replace("https://", "")}</a> : "None recorded"],
+    ["PDF", r.pdf ? <a href={r.pdf} rel="noopener noreferrer">Download PDF</a> : "None"],
+    ["Files", r.files.length ? r.files.map((f) => <a key={f.url} href={f.url} rel="noopener noreferrer" className="mr-3 block">{f.name}</a>) : "None"],
+    ["Associated dataset", r.associatedDataset ?? "None recorded"],
+    ["Associated source code", r.associatedSourceCode ?? "None recorded"],
+    ["Version relationship", r.versionRelationship ?? "None recorded"],
+    ["Related book", book ? <Link href={`/${locale}/books/${book.id}`}>{book.title}</Link> : "None recorded"],
+    ["Licence", r.license ?? "Not recorded"],
+    ["Authorship basis", authorshipLabel[r.authorship]],
   ];
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-      <PageHeader eyebrow="Publication" title={p.title}>
+      <JsonLd data={jsonLd} />
+      <PageHeader eyebrow="Publication" title={r.title}>
+        {r.subtitle && <p className="serif mt-3 text-xl text-muted" lang={en}>{r.subtitle}</p>}
+        <p className="mt-4 flex flex-wrap gap-x-4 text-sm">
+          {r.programmes.map((p) => <Link key={p} href={`/${locale}/research/programmes/${p}`}>{programmeById.get(p)?.title}</Link>)}
+        </p>
         <UntranslatedNotice locale={locale} />
       </PageHeader>
-      <div lang={locale === "ja" ? "en" : undefined}>
+      <div lang={en}>
+        {r.abstract && (
+          <Section title="Abstract" note={r.zenodoRecord ? "As deposited on Zenodo." : undefined}>
+            <p className="prose-block whitespace-pre-line">{r.abstract}</p>
+          </Section>
+        )}
         <Section title="Record">
-          <dl className="grid max-w-[720px] grid-cols-[180px_1fr] gap-y-2 text-sm">
+          <dl className="grid max-w-[860px] gap-y-2 text-sm sm:grid-cols-[200px_1fr]">
             {rows.map(([k, v]) => (
               <div key={k} className="contents">
-                <dt className="mono text-xs text-muted">{k}</dt>
-                <dd>{v}</dd>
+                <dt className="mono text-xs text-muted sm:pt-0.5">{k}</dt>
+                <dd className="mb-2 break-words sm:mb-0">{v}</dd>
               </div>
             ))}
           </dl>
-          {p.canonicalUrl && (
-            <p className="mt-6">
-              <a href={p.canonicalUrl} rel="noopener noreferrer" className="font-semibold">Canonical record ↗</a>
-            </p>
-          )}
         </Section>
-        {p.abstract && (
-          <Section title="Description" note="The author's listing description from the publications page — not the paper's abstract.">
-            <p className="prose-block">{p.abstract}</p>
-          </Section>
-        )}
-        {p.relatedProjects.length > 0 && (
-          <Section title="Related research">
-            <ul className="list-dash">
-              {p.relatedProjects.map((id) => (
-                <li key={id}><Link href={`/${locale}/projects/${id}`}>{nodeById.get(id)?.title}</Link></li>
-              ))}
-            </ul>
-          </Section>
-        )}
-        <SourceList ids={p.sources} locale={locale} />
+        <Section title="Cite">
+          <p className="text-sm">
+            <a href={`/cite/${r.id}?format=bibtex`}>BibTeX</a> · <a href={`/cite/${r.id}?format=ris`}>RIS</a>
+          </p>
+        </Section>
       </div>
     </>
   );

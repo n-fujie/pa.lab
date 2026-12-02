@@ -3,7 +3,8 @@ import { site } from "@/lib/site";
 import { locales } from "@/lib/i18n/config";
 import { sections } from "@/data/research/sections";
 import { labAreas } from "@/data/laboratory";
-import { publications } from "@/data/publications/publications";
+import { books, records } from "@/lib/catalog";
+import { programmes } from "@/data/programmes";
 import { projectNodes } from "@/lib/research/queries";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -16,7 +17,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/laboratory",
     ...labAreas.map((a) => `/laboratory/${a.id}`),
     "/publications",
-    ...publications.map((p) => `/publications/${p.id}`),
+    ...records.map((r) => `/publications/${r.id}`),
+    "/books",
+    ...books.map((b) => `/books/${b.id}`),
+    ...programmes.map((p) => `/research/programmes/${p.id}`),
+    "/experiments",
+    "/systems",
+    "/essays",
+    "/about",
     "/research-map",
     "/methods",
     "/research-history",
