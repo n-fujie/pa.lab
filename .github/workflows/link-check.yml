@@ -1,0 +1,64 @@
+name: Link check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 3 * * 1" # weekly, Monday 03:00 UTC: external destinations
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    name: Build, unit tests, internal links, browser tests
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Start production server
+        run: |
+          npx next start -p 3100 &
+          for i in $(seq 1 60); do curl -fs http://localhost:3100/en >/dev/null && break; sleep 2; done
+      - name: Internal link audit (every page, both locales)
+        run: node scripts/check-links.mjs --base http://localhost:3100 --report reports/link-audit.json
+      - run: npx playwright install --with-deps chromium webkit firefox
+      - name: Browser link tests (Chromium, Firefox, WebKit, iPhone/X in-app emulation, Android)
+        run: npx playwright test
+        env:
+          BASE_URL: http://localhost:3100
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-reports
+          path: reports/
+
+  external:
+    name: External destinations (production)
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Full audit of the live site (403/429/CAPTCHA reported as unverified, not as broken)
+        run: node scripts/check-links.mjs --base https://pa.platodesignlab.com --external --report reports/link-audit-external.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: external-link-report
+          path: reports/
