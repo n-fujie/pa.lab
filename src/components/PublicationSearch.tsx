@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useState } from "react";
 
 export type SearchRow = {
   id: string;
@@ -61,9 +60,13 @@ const ui = {
 
 export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRow[]; programmes: { id: string; title: string }[]; locale: string }) {
   const t = locale === "ja" ? ui.ja : ui.en;
-  const params = useSearchParams();
   const [q, setQ] = useState("");
-  const [programme, setProgramme] = useState(params.get("programme") ?? "");
+  const [programme, setProgramme] = useState("");
+  // Read ?programme= after hydration, so the full list is rendered on the server (crawlers and no-JS browsers get real links).
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search).get("programme");
+    if (p && programmes.some((x) => x.id === p)) setProgramme(p);
+  }, [programmes]);
   const [year, setYear] = useState("");
   const [kind, setKind] = useState("");
   const [sort, setSort] = useState<Sort>("newest");

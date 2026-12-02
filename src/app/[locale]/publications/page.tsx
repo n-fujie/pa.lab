@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { PublicationSearch, type SearchRow } from "@/components/PublicationSearch";
 import { catalog, publicationLinks, records } from "@/lib/catalog";
@@ -49,9 +48,7 @@ export default async function Publications({ params }: { params: Promise<{ local
       </PageHeader>
 
       <div className="mt-8">
-        <Suspense fallback={<p className="text-sm text-muted">Loading search…</p>}>
-          <PublicationSearch rows={rows} programmes={programmes.map((p) => ({ id: p.id, title: p.title }))} locale={locale} />
-        </Suspense>
+        <PublicationSearch rows={rows} programmes={programmes.map((p) => ({ id: p.id, title: p.title }))} locale={locale} />
       </div>
 
       <Section id="provenance" title="Sources and verification">
