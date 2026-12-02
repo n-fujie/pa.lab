@@ -9,7 +9,7 @@ export function pageMetadata(locale: Locale, path: string, title: string, descri
     title,
     description,
     alternates: { canonical: `/${locale}${path}`, languages: { ...languages, "x-default": `/en${path}` } },
-    openGraph: { title, description, url: `/${locale}${path}`, siteName: "P/A Institute", type: "website", locale: locale === "ja" ? "ja_JP" : "en_GB", images: [{ url: "/images/hero-brain-plate.webp", width: 2000, height: 668, alt: "Engraved plate of a sagittal section of the human brain with neuron figures" }] },
+    openGraph: { title, description, url: `/${locale}${path}`, siteName: "P/A Institute", type: "website", locale: locale === "ja" ? "ja_JP" : "en_GB" },
     robots: site.urlConfigured ? undefined : { index: false, follow: false },
   };
 }

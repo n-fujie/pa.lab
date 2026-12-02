@@ -54,19 +54,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <JsonLd data={org} />
-      <figure className="mt-6 border border-border md:mt-8">
-        {/* eslint-disable-next-line @next/next/no-img-element -- single static plate; served as optimised WebP */}
-        <img
-          src="/images/hero-brain-plate.webp"
-          width={2000}
-          height={668}
-          alt={ja ? "ヒトの脳の矢状断面を描いた銅版画風の図版。神経細胞の図と神経活動の波形が添えられている。" : "Engraved anatomical plate: a sagittal section of the human brain, with figures of neurons and a trace of neural activity."}
-          className="block h-auto w-full"
-          fetchPriority="high"
-        />
-      </figure>
 
-      <section className="border-b border-border pb-10 pt-8 md:pb-12 md:pt-10">
+      <section className="border-b border-border pb-10 pt-10 md:pb-12 md:pt-14">
         <p className="eyebrow mb-3">{ja ? identity.methodJa : identity.method}</p>
         <h1 className="serif text-[30px] leading-tight md:text-[36px]">P/A Institute</h1>
         <p className="serif mt-2 text-lg text-muted md:text-xl">{ja ? identity.taglineJa : identity.tagline}</p>
