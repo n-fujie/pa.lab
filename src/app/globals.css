@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  /* Restrained academic palette: white ground, black text, dark navy accent. Variable names kept from the first version;
+  /* Restrained academic palette: beige ground (from the P/A logo), black text, dark navy accent. Variable names kept from the first version;
      --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
-  --background: #ffffff;
-  --surface: #f6f6f3;
+  --background: #d1c5b5;
+  --surface: #dbd1c3;
   --foreground: #111111;
   --institutional-blue: #1f3a68;
-  --deep-red: #9b1c2c;
-  --dark-brown: #6b4f2a;
-  --border: #dcdcd6;
-  --muted: #5d636d;
+  --deep-red: #851826;
+  --dark-brown: #57401f;
+  --border: #b3a593;
+  --muted: #4a4540;
   color-scheme: light;
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
