@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: "Official platform for the philosophical, scientific, computational, technological, and publishing work of Naoto Fujie.",
 };
 
-export const viewport: Viewport = { themeColor: "#07090d", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#ffffff", width: "device-width", initialScale: 1 };
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

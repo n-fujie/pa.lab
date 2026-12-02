@@ -29,8 +29,8 @@ export function Header({ locale }: { locale: Locale }) {
       </a>
       <div className="wrap flex h-14 items-center justify-between gap-4">
         <Link href={`/${locale}`} className="flex items-center gap-3 text-foreground no-underline" aria-label="p/A — Philosophical AI, home">
-          {/* eslint-disable-next-line @next/next/no-img-element -- small static logo; screen blend removes its black ground */}
-          <img src="/images/pa-logo.png" alt="" width={400} height={168} className="h-5 w-auto mix-blend-screen" />
+          {/* eslint-disable-next-line @next/next/no-img-element -- small static logo with a transparent ground */}
+          <img src="/images/pa-logo.png" alt="" width={569} height={289} className="h-6 w-auto" />
           <span className="text-sm tracking-wide">Philosophical AI</span>
         </Link>
         <nav aria-label="Primary" className="hidden lg:block">
