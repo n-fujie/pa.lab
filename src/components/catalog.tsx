@@ -14,7 +14,10 @@ export function PubLinks({ r, locale, details = true }: { r: PubLike; locale: Lo
   return (
     <p className="mono mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs">
       {links.map((x) => (
-        <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label}</a>
+        <a key={x.label} href={x.url} rel="noopener noreferrer">
+          {x.label}
+          {!x.verified && <span className="text-muted"> ({locale === "ja" ? "未確認" : "unverified"})</span>}
+        </a>
       ))}
       {details && r.inCatalog !== false && (
         <Link href={`/${locale}/publications/${r.id}`}>{locale === "ja" ? "書誌情報" : "Record details"}</Link>

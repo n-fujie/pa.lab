@@ -12,7 +12,7 @@ export type SearchRow = {
   k: "zenodo" | "philpapers"; // record kind
   doi: string | null;
   o: boolean; // claimed on ORCID
-  l: [string, string][]; // external links [label, url], in display order; the first is the title link
+  l: [string, string, boolean][]; // external links [label, url, verified], in display order; the title opens the first verified one
 };
 
 type Sort = "newest" | "oldest" | "title";
@@ -36,6 +36,7 @@ const ui = {
     of: (a: number, b: number) => `${a} of ${b} records`,
     noDate: "Date not recorded",
     details: "Record details",
+    unverified: "unverified",
     more: (n: number) => `Show ${n} more`,
   },
   ja: {
@@ -54,6 +55,7 @@ const ui = {
     of: (a: number, b: number) => `${b} 件中 ${a} 件`,
     noDate: "日付記録なし",
     details: "書誌情報",
+    unverified: "未確認",
     more: (n: number) => `さらに ${n} 件表示`,
   },
 };
@@ -146,7 +148,7 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
       </p>
       <ul>
         {filtered.slice(0, shown).map((r) => {
-          const href = r.l[0]?.[1] ?? `/${locale}/publications/${r.id}`;
+          const href = r.l.find((x) => x[2])?.[1] ?? `/${locale}/publications/${r.id}`;
           return (
             <li key={r.id} className="border-b border-border py-3">
               <p className="mono text-xs text-muted">
@@ -163,8 +165,11 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
                 {r.s && <span className="text-sm text-muted"> — {r.s}</span>}
               </p>
               <p className="mono mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs">
-                {r.l.map(([label, url]) => (
-                  <a key={label} href={url} rel="noopener noreferrer">{label}</a>
+                {r.l.map(([label, url, verified]) => (
+                  <a key={label} href={url} rel="noopener noreferrer">
+                    {label}
+                    {!verified && <span className="text-muted"> ({t.unverified})</span>}
+                  </a>
                 ))}
                 <Link href={`/${locale}/publications/${r.id}`}>{t.details}</Link>
               </p>

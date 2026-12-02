@@ -8,5 +8,7 @@
   "selectedAndSuppliedTitleMatches": 27,
   "amazonChecked": 13,
   "amazonOk": 13,
-  "philpapersUncheckable": "PhilPapers and PhilArchive return HTTP 403 to automated requests; record URLs are taken from the author's website."
+  "philpapersUncheckable": "PhilPapers and PhilArchive return HTTP 403 to automated requests; record URLs are taken from the author's website.",
+  "archiveVerified": {},
+  "archiveVerifiedNote": "PhilPapers / PhilArchive record URLs whose page was opened and whose title matched the work. URLs not listed here are shown as unverified and are never used as the title link."
 }

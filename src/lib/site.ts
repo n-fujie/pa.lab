@@ -10,7 +10,7 @@ export const site = {
   philpapers: "https://philpapers.org/profile/240588",
   /** Social links supplied by the author. */
   social: [
-    { label: "X / @philailab", url: "https://x.com/philailab" },
+    { label: "X / @painstitute_org", url: "https://x.com/painstitute_org" },
     { label: "Patreon / xenoantiphilosophy", url: "https://www.patreon.com/cw/xenoantiphilosophy" },
   ],
 };

@@ -103,11 +103,36 @@ describe("publication links (P/A Institute, 2 December 2026)", () => {
     }
   });
 
-  it("gives every record a direct title link, PhilPapers first where one exists", () => {
+  it("links a title only to a verified destination", () => {
     for (const r of records) {
       const url = primaryUrl(r);
-      expect(url).toMatch(/^https:\/\//);
-      if (r.philpapersRecord) expect(url).toBe(r.philpapersRecord);
+      const links = publicationLinks(r);
+      if (url === null) {
+        expect(links.every((x) => !x.verified)).toBe(true);
+      } else {
+        expect(url).toMatch(/^https:\/\//);
+        expect(links.find((x) => x.url === url)?.verified).toBe(true);
+        expect(url).toBe(links.find((x) => x.verified)?.url);
+      }
+      // A Zenodo deposit always has a verified title link.
+      if (r.zenodoRecord) expect(url).not.toBeNull();
+    }
+  });
+
+  it("attaches each PhilPapers / PhilArchive URL to exactly one work", () => {
+    const owners = new Map<string, string[]>();
+    for (const r of records) for (const u of [r.philpapersRecord, r.philarchiveRecord]) if (u) owners.set(u, [...(owners.get(u) ?? []), r.id]);
+    for (const [, ids] of owners) expect(ids).toHaveLength(1);
+    expect(owners.size).toBe(Object.keys(ppSource).length);
+  });
+
+  it("does not send different works to the same title link", () => {
+    const seen = new Map<string, string>();
+    for (const r of records) {
+      const url = primaryUrl(r);
+      if (!url) continue;
+      expect(seen.get(url) ?? r.id).toBe(r.id);
+      seen.set(url, r.id);
     }
   });
 

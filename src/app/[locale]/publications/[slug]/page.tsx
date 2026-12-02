@@ -94,7 +94,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         {publicationLinks(r).length > 0 && (
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
             <span className="eyebrow self-center">{locale === "ja" ? "論文ページ" : "Open the work"}</span>
-            {publicationLinks(r).map((x) => <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label} ↗</a>)}
+            {publicationLinks(r).map((x) => <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label}{x.verified ? "" : locale === "ja" ? "（未確認）" : " (unverified)"} ↗</a>)}
           </p>
         )}
         <p className="mt-4 flex flex-wrap gap-x-4 text-sm">

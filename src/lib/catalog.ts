@@ -141,22 +141,33 @@ export function toRis(r: CatalogRecord) {
   return lines.filter(([, v]) => v !== null).map(([k, v]) => `${k}  - ${v}`).join("\r\n") + "\r\n";
 }
 
-export type PubLink = { label: "PhilPapers" | "PhilArchive" | "Zenodo" | "DOI"; url: string };
+export type PubLink = {
+  label: "PhilPapers" | "PhilArchive" | "Zenodo" | "DOI";
+  url: string;
+  /** True when the destination was checked: Zenodo record from the Zenodo API, DOI resolved at doi.org, PhilPapers/PhilArchive page opened and title matched. */
+  verified: boolean;
+};
 
-const unresolvedDois = new Set<string>((validationJson as { doiUnresolved: string[] }).doiUnresolved);
+type Validation = { doiUnresolved: string[]; archiveVerified: Record<string, { title: string; checkedAt: string }> };
+const validation = validationJson as unknown as Validation;
+const unresolvedDois = new Set<string>(validation.doiUnresolved);
+export const archiveVerified = validation.archiveVerified ?? {};
 
 /**
  * External pages for one work, in display order. Only stored URLs are used — nothing is derived from a title.
- * A DOI is linked only if it resolved at doi.org when last checked.
+ * A DOI is listed only if it resolved at doi.org when last checked.
  */
 export function publicationLinks(r: Pick<CatalogRecord, "philpapersRecord" | "philarchiveRecord" | "zenodoRecord" | "doi">): PubLink[] {
   const links: PubLink[] = [];
-  if (r.philpapersRecord) links.push({ label: "PhilPapers", url: r.philpapersRecord });
-  if (r.philarchiveRecord) links.push({ label: "PhilArchive", url: r.philarchiveRecord });
-  if (r.zenodoRecord) links.push({ label: "Zenodo", url: r.zenodoRecord });
-  if (r.doi && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}` });
+  if (r.philpapersRecord) links.push({ label: "PhilPapers", url: r.philpapersRecord, verified: Boolean(archiveVerified[r.philpapersRecord]) });
+  if (r.philarchiveRecord) links.push({ label: "PhilArchive", url: r.philarchiveRecord, verified: Boolean(archiveVerified[r.philarchiveRecord]) });
+  if (r.zenodoRecord) links.push({ label: "Zenodo", url: r.zenodoRecord, verified: true });
+  if (r.doi && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}`, verified: true });
   return links;
 }
 
-/** The page a title links to: PhilPapers, then PhilArchive, then the Zenodo record, then the DOI. */
-export const primaryUrl = (r: Parameters<typeof publicationLinks>[0]) => publicationLinks(r)[0]?.url ?? null;
+/**
+ * The page a title links to: the first verified destination in the order PhilPapers, PhilArchive, Zenodo, DOI.
+ * Returns null when no destination is verified; the title then opens the record page on this site, which lists the unverified links.
+ */
+export const primaryUrl = (r: Parameters<typeof publicationLinks>[0]) => publicationLinks(r).find((x) => x.verified)?.url ?? null;

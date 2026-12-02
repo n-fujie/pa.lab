@@ -26,7 +26,7 @@ export default async function Publications({ params }: { params: Promise<{ local
     k: r.publicationType === "repository-deposit" ? "zenodo" : "philpapers",
     doi: r.doi,
     o: r.authorship === "orcid-claimed",
-    l: publicationLinks(r).map((x) => [x.label, x.url] as [string, string]),
+    l: publicationLinks(r).map((x) => [x.label, x.url, x.verified] as [string, string, boolean]),
   }));
   const src = catalog.sources as { zenodo: { records: number }; orcid: { worksWithDoi: number }; authorSite: { philpapersAndPhilarchiveUrls: number } };
   const unverified = catalog.suppliedIdCheck.filter((s) => !s.authorshipVerified);
@@ -39,8 +39,8 @@ export default async function Publications({ params }: { params: Promise<{ local
         lead={
           <p>
             {locale === "ja"
-              ? `Zenodo・ORCID・著者のPhilPapers / PhilArchive一覧から集めた${records.length}件（DOIと題名で重複を除去）。題名をクリックすると各論文のページ（PhilPapers、PhilArchive、Zenodo、DOIの順で存在するもの）が開きます。ZenodoやPhilArchiveへの登録は査読付き出版ではありません。`
-              : `${records.length} records from Zenodo, ORCID and the author's PhilPapers / PhilArchive list, deduplicated by DOI and title. Each title opens the work's own page — PhilPapers where a record exists, otherwise PhilArchive, Zenodo or the DOI. A deposit on Zenodo or PhilArchive is not peer-reviewed publication; no record here is marked as peer reviewed.`}
+              ? `Zenodo・ORCID・著者のPhilPapers / PhilArchive一覧から集めた${records.length}件（DOIと題名で重複を除去）。題名をクリックすると、存在を確認できた各論文のページ（確認済みのPhilPapers／PhilArchive、なければZenodoまたはDOI）が開きます。ZenodoやPhilArchiveへの登録は査読付き出版ではありません。`
+              : `${records.length} records from Zenodo, ORCID and the author's PhilPapers / PhilArchive list, deduplicated by DOI and title. Each title opens the work's own page at a verified destination — a verified PhilPapers or PhilArchive record, otherwise the Zenodo record or DOI. A deposit on Zenodo or PhilArchive is not peer-reviewed publication; no record here is marked as peer reviewed.`}
           </p>
         }
       >
@@ -63,7 +63,12 @@ export default async function Publications({ params }: { params: Promise<{ local
           <li>Zenodo lists most of these deposits with the resource type “Dataset”; that type is shown as recorded and is not reinterpreted.</li>
           <li>Programme assignment uses keywords in each title. It is an index aid, not the author&apos;s classification.</li>
           <li>{catalog.duplicateTitles.length} pairs of distinct Zenodo records share an identical title. They are kept as separate records, not merged.</li>
-          <li>PhilPapers and PhilArchive links are the record URLs listed on the author&apos;s own website, attached to a work only where the listed title matches the work&apos;s title. PhilPapers and PhilArchive refuse automated requests, so the pages themselves could not be machine-checked. No PhilPapers or PhilArchive URL is constructed from a title.</li>
+          <li>
+            PhilPapers and PhilArchive links are the record URLs listed on the author&apos;s own website, attached to a work only where the listed title
+            matches the work&apos;s title; no URL is constructed from a title. PhilPapers and PhilArchive put a Cloudflare bot check in front of every page,
+            which some in-app browsers (for example X&apos;s) cannot pass, and which also prevents automated verification. Until a record page has been
+            opened and its title matched, its link is marked “unverified” and the title opens the Zenodo record instead.
+          </li>
           <li>A DOI is linked only if it resolved at doi.org when last checked.</li>
           {unverified.map((s) => (
             <li key={s.id}>
