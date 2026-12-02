@@ -6,12 +6,14 @@ import { VisualFigure } from "@/components/research/VisualFigure";
 import { deployments, simulatorViews } from "@/data/laboratory";
 import { nodeById } from "@/data/research/nodes";
 import { visuals } from "@/data/visuals";
+import { experiments } from "@/data/experiments/experiments";
+import { evidenceClassLabel } from "@/types/experiment";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  return pageMetadata(locale, "/systems", "Systems");
+  return pageMetadata(locale, "/systems", "Experimental Systems", "Experimental systems of P/A Institute: the Ziran System, simulators and runtime, identifier infrastructure, and experiment records classified by kind of evidence.");
 }
 
 const systemIds = ["ziran-system", "xz-simulator", "xz-runtime", "tii", "xb-tro", "zoitpcs", "autonomous-rd", "robotics"];
@@ -37,13 +39,25 @@ export default async function Systems({ params }: { params: Promise<{ locale: st
     <>
       <JsonLd data={code} />
       <PageHeader
-        eyebrow="Systems"
-        title={locale === "ja" ? "システム" : "Systems"}
-        lead="Research engineering: the Ziran System architecture, its simulators and runtime, identifier infrastructure, and related systems. Proposed capabilities and implemented capabilities are distinguished."
+        eyebrow={locale === "ja" ? "実験システム" : "Experimental Systems"}
+        title={locale === "ja" ? "実験システム" : "Experimental Systems"}
+        lead={locale === "ja"
+          ? "自然システムのアーキテクチャ、シミュレーターとランタイム、識別子基盤、関連システム、および実験記録。提案段階の機能と実装済みの機能、シミュレーションと実証結果を区別しています。"
+          : "The Ziran System architecture, its simulators and runtime, identifier infrastructure, related systems, and the experiment records. Proposed and implemented capabilities, and simulations and empirical results, are distinguished."}
       >
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <div lang={en}>
+        <Section title="Experiment records" note="Each record is classified by kind of evidence. A simulation or computational experiment is not an empirical result about the world.">
+          <ul className="list-dash text-sm">
+            {experiments.map((e) => (
+              <li key={e.id}>
+                <Link href={`/${locale}/experiments#${e.id}`}>{e.title}</Link> <span className="mono text-xs text-muted">{evidenceClassLabel[e.evidenceClass]} · {e.experimentalState}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm"><Link href={`/${locale}/experiments`}>Full experiment records, with negative and conditional results →</Link></p>
+        </Section>
         <Section title="Systems">
           <ul className="grid gap-4 md:grid-cols-2">
             {systemIds.map((id) => { const n = nodeById.get(id); return n ? <li key={id}><NodeCard node={n} locale={locale} /></li> : null; })}

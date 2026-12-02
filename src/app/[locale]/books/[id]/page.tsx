@@ -48,12 +48,12 @@ export default async function BookPage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <JsonLd data={jsonLd} />
-      <PageHeader eyebrow="Book" title={b.title}>
+      <PageHeader eyebrow={locale === "ja" ? "書籍" : "Book"} title={b.title}>
         {b.subtitle && <p className="serif mt-3 text-xl text-muted">{b.subtitle}</p>}
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <Section title="Record">
-        <dl className="grid max-w-[860px] gap-y-2 text-sm sm:grid-cols-[200px_1fr]">
+        <dl className="grid grid-cols-[minmax(0,1fr)] max-w-[860px] gap-y-2 text-sm sm:grid-cols-[200px_minmax(0,1fr)]">
           {rows.map(([k, v]) => (
             <div key={k} className="contents">
               <dt className="mono text-xs text-muted">{k}</dt>

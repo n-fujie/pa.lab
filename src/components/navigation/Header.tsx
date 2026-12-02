@@ -6,14 +6,11 @@ import { useState } from "react";
 import { getDictionary, locales, type Locale } from "@/lib/i18n/config";
 
 const items = [
-  ["", "home"],
-  ["research", "research"],
-  ["publications", "publications"],
-  ["books", "books"],
-  ["experiments", "experiments"],
-  ["systems", "systems"],
-  ["essays", "essays"],
-  ["about", "about"],
+  ["research", "research", []],
+  ["publications", "publications", []],
+  ["books", "books", []],
+  ["systems", "experimentalSystems", ["experiments", "laboratory"]],
+  ["about", "about", []],
 ] as const;
 
 export function Header({ locale }: { locale: Locale }) {
@@ -28,21 +25,21 @@ export function Header({ locale }: { locale: Locale }) {
         {t.skip}
       </a>
       <div className="wrap flex h-14 items-center justify-between gap-4">
-        <Link href={`/${locale}`} className="flex items-center gap-3 text-foreground no-underline" aria-label="p/A — Philosophical AI, home">
+        <Link href={`/${locale}`} className="flex items-center gap-3 text-foreground no-underline" aria-label="P/A Institute, home">
           {/* eslint-disable-next-line @next/next/no-img-element -- small static logo with a transparent ground */}
           <img src="/images/pa-logo.png" alt="" width={569} height={289} className="h-6 w-auto" />
-          <span className="text-sm tracking-wide">Philosophical AI</span>
+          <span className="serif text-base tracking-wide">Institute</span>
         </Link>
         <nav aria-label="Primary" className="hidden lg:block">
           <ul className="flex items-center gap-5">
-            {items.map(([href, key]) => {
-              const active = href === "" ? rest === "" : rest === `/${href}` || rest.startsWith(`/${href}/`);
+            {items.map(([href, key, also]) => {
+              const active = [href, ...also].some((h) => rest === `/${h}` || rest.startsWith(`/${h}/`));
               return (
                 <li key={href}>
                   <Link
-                    href={href ? `/${locale}/${href}` : `/${locale}`}
+                    href={`/${locale}/${href}`}
                     aria-current={active ? "page" : undefined}
-                    className={`text-[0.8rem] no-underline ${active ? "text-foreground underline" : "text-muted hover:text-foreground"}`}
+                    className={`text-sm no-underline ${active ? "text-foreground underline" : "text-muted hover:text-foreground"}`}
                   >
                     {t.nav[key]}
                   </Link>
@@ -61,7 +58,7 @@ export function Header({ locale }: { locale: Locale }) {
                     hrefLang={l}
                     lang={l}
                     aria-current={l === locale ? "true" : undefined}
-                    className={l === locale ? "font-bold text-foreground no-underline" : "text-muted"}
+                    className={`inline-flex min-h-11 min-w-8 items-center justify-center ${l === locale ? "font-bold text-foreground no-underline" : "text-muted"}`}
                   >
                     {l.toUpperCase()}
                   </Link>
@@ -71,7 +68,7 @@ export function Header({ locale }: { locale: Locale }) {
           </nav>
           <button
             type="button"
-            className="mono border border-border px-2 py-1 text-xs lg:hidden"
+            className="mono min-h-11 border border-border px-3 text-xs lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((v) => !v)}
@@ -85,7 +82,7 @@ export function Header({ locale }: { locale: Locale }) {
           <ul className="wrap py-3">
             {items.map(([href, key]) => (
               <li key={href}>
-                <Link href={href ? `/${locale}/${href}` : `/${locale}`} className="block py-2 text-foreground" onClick={() => setOpen(false)}>
+                <Link href={`/${locale}/${href}`} className="block py-3 text-foreground" onClick={() => setOpen(false)}>
                   {t.nav[key]}
                 </Link>
               </li>

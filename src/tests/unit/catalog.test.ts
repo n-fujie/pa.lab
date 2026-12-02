@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { books, catalog, recordById, records, researchInProgress, selectedWorks, bookById, toBibtex, toRis } from "@/lib/catalog";
+import ppSourceJson from "@/data/catalog/philpapers-source.json";
+import validationJson from "@/data/catalog/validation.json";
+import { books, catalog, recordById, records, researchInProgress, selectedWorks, bookById, toBibtex, toRis, primaryUrl, publicationLinks } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { publications as legacy } from "@/data/publications/publications";
 import { experiments } from "@/data/experiments/experiments";
-import { programmes } from "@/data/programmes";
+import { formerProgrammeIds, programmes } from "@/data/programmes";
 
 describe("publication catalog", () => {
   it("has unique ids", () => {
@@ -78,5 +80,52 @@ describe("citation export", () => {
     const r = records.find((x) => x.doi)!;
     expect(toBibtex(r)).toContain(`doi = {${r.doi!.replace(/_/g, "\\_")}}`);
     expect(toRis(r)).toContain(`DO  - ${r.doi}`);
+  });
+});
+
+describe("publication links (P/A Institute, 2 December 2026)", () => {
+  const ppSource = ppSourceJson as Record<string, string>;
+  const validation = validationJson as { doiUnresolved: string[] };
+
+  it("uses only stored URLs: every PhilPapers/PhilArchive link comes from the author's list", () => {
+    for (const r of records) {
+      for (const x of publicationLinks(r)) {
+        if (x.label === "PhilPapers" || x.label === "PhilArchive") expect(ppSource[x.url]).toBeTruthy();
+        if (x.label === "Zenodo") expect(x.url).toBe(r.zenodoRecord);
+        if (x.label === "DOI") expect(x.url).toBe(`https://doi.org/${r.doi}`);
+      }
+    }
+  });
+
+  it("never links a DOI that failed to resolve", () => {
+    for (const r of records) {
+      if (r.doi && validation.doiUnresolved.includes(r.doi)) expect(publicationLinks(r).some((x) => x.label === "DOI")).toBe(false);
+    }
+  });
+
+  it("gives every record a direct title link, PhilPapers first where one exists", () => {
+    for (const r of records) {
+      const url = primaryUrl(r);
+      expect(url).toMatch(/^https:\/\//);
+      if (r.philpapersRecord) expect(url).toBe(r.philpapersRecord);
+    }
+  });
+
+  it("attaches a PhilPapers link only where the listed title matches the record title", () => {
+    const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    for (const r of records) {
+      for (const url of [r.philpapersRecord, r.philarchiveRecord]) {
+        if (!url) continue;
+        const listed = norm(ppSource[url]);
+        const full = norm(`${r.title} ${r.subtitle ?? ""}`);
+        expect(full.startsWith(listed) || norm(r.title) === listed).toBe(true);
+      }
+    }
+  });
+
+  it("maps former programme ids to current programmes", () => {
+    const ids = new Set(programmes.map((p) => p.id));
+    for (const to of Object.values(formerProgrammeIds)) expect(ids.has(to)).toBe(true);
+    expect(programmes).toHaveLength(9);
   });
 });

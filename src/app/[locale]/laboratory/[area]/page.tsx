@@ -50,7 +50,7 @@ function Simulators({ locale }: { locale: Locale }) {
       <Section id="commands" title="Runtime experiments (xzr)">
         <ul className="space-y-3 text-sm">
           {xzrCommands.map((c) => (
-            <li key={c.cmd} className="grid gap-1 md:grid-cols-[280px_1fr]">
+            <li key={c.cmd} className="grid grid-cols-[minmax(0,1fr)] gap-1 md:grid-cols-[280px_minmax(0,1fr)]">
               <code className="mono text-xs">{c.cmd}</code>
               <span className="text-muted">tests {c.tests}</span>
             </li>
@@ -88,7 +88,7 @@ export default async function LabAreaPage({ params }: { params: Promise<{ locale
 
   return (
     <>
-      <PageHeader eyebrow="Laboratory" title={locale === "ja" ? a.titleJa : a.title}>
+      <PageHeader eyebrow={locale === "ja" ? "実験環境" : "Laboratory"} title={locale === "ja" ? a.titleJa : a.title}>
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <div lang={locale === "ja" ? "en" : undefined}>

@@ -17,7 +17,7 @@ export default async function ResearchHistory({ params }: { params: Promise<{ lo
   return (
     <>
       <PageHeader
-        eyebrow="Research history"
+        eyebrow={locale === "ja" ? "研究履歴" : "Research history"}
         title={locale === "ja" ? "研究履歴" : "Research History"}
         lead="Releases, experiments, submissions and revisions with a date stated in a recovered source. Each entry keeps its source. Undated developments are not placed on this timeline."
       >
@@ -34,9 +34,13 @@ export default async function ResearchHistory({ params }: { params: Promise<{ lo
               <h3 className="mt-1 font-semibold">{h.title}</h3>
               <p className="max-w-[72ch] text-sm">{h.detail}</p>
               <p className="mono mt-1 text-xs text-muted">
-                {h.relatedNodes.map((id) => (
-                  <Link key={id} href={`/${locale}/projects/${id}`} className="mr-3">{nodeById.get(id)?.title}</Link>
-                ))}
+                {h.relatedNodes.map((id) =>
+                  nodeById.get(id)?.kind === "external" ? (
+                    <span key={id} className="mr-3">{nodeById.get(id)?.title}</span>
+                  ) : (
+                    <Link key={id} href={`/${locale}/projects/${id}`} className="mr-3">{nodeById.get(id)?.title}</Link>
+                  ),
+                )}
                 {h.sources.map((s) => (
                   <a key={s} href={sourceById.get(s)?.url} rel="noopener noreferrer" className="mr-3">source ↗</a>
                 ))}

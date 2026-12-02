@@ -16,7 +16,7 @@ export default async function ResearchMapPage({ params }: { params: Promise<{ lo
   return (
     <>
       <PageHeader
-        eyebrow="Research Map"
+        eyebrow={locale === "ja" ? "研究マップ" : "Research Map"}
         title={locale === "ja" ? "研究マップ" : "Research Map"}
         lead={
           <>

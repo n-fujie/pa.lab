@@ -14,11 +14,14 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "p/A — Philosophical AI · Naoto Fujie", template: "%s — p/A Philosophical AI" },
-  description: "Official platform for the philosophical, scientific, computational, technological, and publishing work of Naoto Fujie.",
+  title: { default: "P/A Institute — Independent Research in Philosophy, Science, and Technology", template: "%s — P/A Institute" },
+  description: "P/A Institute investigates the emergence, transformation, retention, and extinction of operational shapes across physical, biological, computational, technological, institutional, and historical configurations.",
+  applicationName: "P/A Institute",
+  openGraph: { siteName: "P/A Institute", type: "website", images: [{ url: "/images/hero-brain-plate.webp", width: 2000, height: 668, alt: "Engraved plate of a sagittal section of the human brain with neuron figures" }] },
+  twitter: { card: "summary_large_image" },
 };
 
-export const viewport: Viewport = { themeColor: "#d1c5b5", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#e8dccb", width: "device-width", initialScale: 1 };
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

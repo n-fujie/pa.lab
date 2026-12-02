@@ -14,13 +14,13 @@ export default async function Books({ params }: { params: Promise<{ locale: stri
   return (
     <>
       <PageHeader
-        eyebrow="Books"
+        eyebrow={locale === "ja" ? "書籍" : "Books"}
         title={locale === "ja" ? "書籍" : "Books"}
-        lead="Book-length works published through Amazon KDP. Each entry links to its verified Amazon product page (ASIN). ISBNs and available formats are not recorded here unless verified."
+        lead={locale === "ja" ? "Amazon KDPで刊行された書籍。各書籍は確認済みのAmazon商品ページ（ASIN）にリンクしています。ISBNと販売形態は確認できたもの以外は記載していません。" : "Book-length works published through Amazon KDP. Each entry links to its verified Amazon product page (ASIN). ISBNs and available formats are not recorded here unless verified."}
       >
         <UntranslatedNotice locale={locale} />
       </PageHeader>
-      <Section title={`${books.length} books`}>
+      <Section title={locale === "ja" ? `${books.length}冊` : `${books.length} books`}>
         <ul>{books.map((b) => <BookItem key={b.id} b={b} locale={locale} />)}</ul>
       </Section>
     </>

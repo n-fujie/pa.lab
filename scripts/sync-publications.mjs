@@ -46,18 +46,18 @@ function splitTitle(raw) {
 
 const PROGRAMMES = [
   ["operational-shape-realism", ["operational shape", "operational-shape", "non-closure", "reality as a whole", "ontolog"]],
-  ["xenoscience", ["xenoscience", "automated physics", "alien sensor", "science", "scientific"]],
-  ["xenophysics", ["xenophysics", "total observation", "observation", "address domain"]],
-  ["operational-nihilism", ["nihilism", "nihilistic", "laozi", "laozian", "askesis", "bodily practice", "non-guaranteed", "subtractive"]],
-  ["embodied-intelligence", ["spiking", " snn", "neural", "embodied", "physical ai", "sensorimotor"]],
-  ["marxian-political-economy", ["marx", "capital", "credit-scoring", "credit scoring", "labour", "labor", "neo-china"]],
+  ["xenoscience", ["xenoscience", "automated physics", "alien sensor", "scientific autonomy", "autonomous science", "automated science", "discriminator"]],
+  ["total-observation-ziran", ["total observation", "ziran", "xenophysics", "address domain", "simulator", "runtime", "reproducib"]],
+  ["operational-nihilism", ["nihilism", "nihilistic", "laozi", "laozian", "laoist", "askesis", "bodily practice", "embodied practice", "non-guaranteed", "subtractive", "xenobody"]],
+  ["embodied-intelligence", ["spiking", " snn", "neural", "embodied intelligence", "physical ai", "sensorimotor"]],
+  ["alien-realism", [/\balien\b/]],
   ["transhumanism-posthumanism", ["transhuman", "posthuman", "augmentation", "reversible"]],
-  ["philosophical-research", ["hegel", "aristotle", "sellars", "brandom", "brassier", "nick land", "roden", "negarestani", "wolfendale", "simondon", "rouse", "o'shea", "yuk hui", "cybernetic", "inferential", "philosoph"]],
-  ["research-engineering", ["ziran", "simulator", "xenobody", "runtime", "reproducib"]],
+  ["marxian-political-economy", ["marx", "capital", "credit-scoring", "credit scoring", "labour", "labor", "neo-china", "political economy", "accumulation"]],
+  ["philosophy-of-science", ["philosophy of science", "science", "scientific", "naturalism", "pragmatism", "laws", "epistem", "sellars", "brandom", "rouse", "o'shea", "brassier", "negarestani", "wolfendale", "inferential", "cybernetic"]],
 ];
 const programmesFor = (text) => {
   const t = ` ${text.toLowerCase()} `;
-  return PROGRAMMES.filter(([, kws]) => kws.some((k) => t.includes(k))).map(([id]) => id);
+  return PROGRAMMES.filter(([, kws]) => kws.some((k) => (typeof k === "string" ? t.includes(k) : k.test(t)))).map(([id]) => id);
 };
 
 function fromZenodo(h, authorship) {

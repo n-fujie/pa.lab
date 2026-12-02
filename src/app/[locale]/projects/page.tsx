@@ -17,7 +17,7 @@ export default async function Projects({ params }: { params: Promise<{ locale: s
   return (
     <>
       <PageHeader
-        eyebrow="Projects"
+        eyebrow={locale === "ja" ? "プロジェクト" : "Projects"}
         title={locale === "ja" ? "プロジェクト" : "Projects"}
         lead="Every programme, system and concept recovered from primary sources, with its grounding state. Items named in the site directive but not recovered are listed with no content."
       >

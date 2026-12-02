@@ -34,7 +34,7 @@ export default async function ResearchSectionPage({ params }: { params: Promise<
 
   return (
     <>
-      <PageHeader eyebrow="Research area" title={locale === "ja" ? s.titleJa : s.title}>
+      <PageHeader eyebrow={locale === "ja" ? "研究区分" : "Research area"} title={locale === "ja" ? s.titleJa : s.title}>
         <p className="mt-4 flex items-start gap-3 text-sm text-muted">
           <GroundingTag state="editorial" locale={locale} />
           <span className="max-w-[72ch]" lang={locale === "ja" ? "en" : undefined}>{s.editorialNote}</span>

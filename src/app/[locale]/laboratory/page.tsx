@@ -22,7 +22,7 @@ export default async function Laboratory({ params }: { params: Promise<{ locale:
   return (
     <>
       <PageHeader
-        eyebrow="Laboratory"
+        eyebrow={locale === "ja" ? "実験環境" : "Laboratory"}
         title={locale === "ja" ? "実験環境" : "Laboratory"}
         lead="Computational systems and experiment records. All current experiments are computational; no physical apparatus record was recovered."
       >

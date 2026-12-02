@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  /* Restrained academic palette: beige ground (from the P/A logo), black text, dark navy accent. Variable names kept from the first version;
-     --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
-  --background: #d1c5b5;
-  --surface: #dbd1c3;
-  --foreground: #111111;
-  --institutional-blue: #1f3a68;
+  /* P/A Institute palette (author's specification, 2 December 2026): aged-paper beige, ink black, blue-grey accent.
+     Variable names kept from the first version; --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
+  --background: #e8dccb;
+  --surface: #efe6d9;
+  --foreground: #24211d;
+  --institutional-blue: #39576b;
   --deep-red: #851826;
   --dark-brown: #57401f;
-  --border: #b3a593;
-  --muted: #4a4540;
+  --border: #c4b6a3;
+  --muted: #59534b;
   color-scheme: light;
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
@@ -42,17 +42,21 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
   font-size: 1rem;
-  line-height: 1.65;
+  line-height: 1.7;
+  overflow-x: hidden;
 }
 
-a {
-  color: var(--institutional-blue);
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-  text-decoration-thickness: 1px;
-}
-a:hover {
-  text-decoration-thickness: 2px;
+/* In the base layer so that utility classes (no-underline, text colours) can override it. */
+@layer base {
+  a {
+    color: var(--institutional-blue);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
 }
 
 input[type="checkbox"] {
@@ -60,7 +64,7 @@ input[type="checkbox"] {
 }
 
 ::selection {
-  background: rgba(31, 58, 104, 0.15);
+  background: rgba(57, 87, 107, 0.18);
 }
 
 :focus-visible {
@@ -72,12 +76,26 @@ input[type="checkbox"] {
   width: 100%;
   max-width: 1200px;
   margin-inline: auto;
-  padding-inline: 16px;
+  padding-inline: 20px;
 }
-@media (min-width: 768px) {
+@media (min-width: 640px) {
+  .wrap {
+    padding-inline: 24px;
+  }
+}
+@media (min-width: 1024px) {
   .wrap {
     padding-inline: 32px;
   }
+}
+@media (max-width: 639px) {
+  body {
+    font-size: 0.9375rem;
+  }
+}
+/* Long titles, DOIs and URLs must wrap rather than widen the page. */
+main {
+  overflow-wrap: anywhere;
 }
 
 .eyebrow {
@@ -121,7 +139,7 @@ input[type="checkbox"] {
   line-height: 1.3;
   padding: 0.2em 0.5em;
   border: 1px solid currentColor;
-  white-space: nowrap;
+  max-width: 100%;
 }
 
 .list-dash li {
@@ -152,4 +170,9 @@ input[type="checkbox"] {
     transition: none !important;
     animation: none !important;
   }
+}
+
+/* Grid items may shrink below their content width, so long titles and file names wrap instead of widening the page. */
+.grid > * {
+  min-width: 0;
 }

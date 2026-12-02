@@ -33,7 +33,7 @@ export default async function Institute({ params }: { params: Promise<{ locale: 
 
   return (
     <>
-      <PageHeader eyebrow="Institute" title={locale === "ja" ? "研究所について" : "P/A Institute"}>
+      <PageHeader eyebrow={locale === "ja" ? "研究所" : "Institute"} title={locale === "ja" ? "研究所について" : "P/A Institute"}>
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <div lang={locale === "ja" ? "en" : undefined}>

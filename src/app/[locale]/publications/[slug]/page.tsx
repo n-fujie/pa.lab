@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
-import { authorshipLabel, bookById, citationName, fullTitle, recordById, records, typeLabel } from "@/lib/catalog";
+import { authorshipLabel, bookById, citationName, fullTitle, recordById, records, typeLabel, publicationLinks } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
 import { locales, type Locale } from "@/lib/i18n/config";
@@ -89,8 +89,14 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
   return (
     <>
       <JsonLd data={jsonLd} />
-      <PageHeader eyebrow="Publication" title={r.title}>
-        {r.subtitle && <p className="serif mt-3 text-xl text-muted" lang={en}>{r.subtitle}</p>}
+      <PageHeader eyebrow={locale === "ja" ? "論文" : "Publication"} title={r.title}>
+        {r.subtitle && <p className="serif mt-3 text-lg text-muted md:text-xl" lang={en}>{r.subtitle}</p>}
+        {publicationLinks(r).length > 0 && (
+          <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
+            <span className="eyebrow self-center">{locale === "ja" ? "論文ページ" : "Open the work"}</span>
+            {publicationLinks(r).map((x) => <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label} ↗</a>)}
+          </p>
+        )}
         <p className="mt-4 flex flex-wrap gap-x-4 text-sm">
           {r.programmes.map((p) => <Link key={p} href={`/${locale}/research/programmes/${p}`}>{programmeById.get(p)?.title}</Link>)}
         </p>
@@ -103,7 +109,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
           </Section>
         )}
         <Section title="Record">
-          <dl className="grid max-w-[860px] gap-y-2 text-sm sm:grid-cols-[200px_1fr]">
+          <dl className="grid grid-cols-[minmax(0,1fr)] max-w-[860px] gap-y-2 text-sm sm:grid-cols-[200px_minmax(0,1fr)]">
             {rows.map(([k, v]) => (
               <div key={k} className="contents">
                 <dt className="mono text-xs text-muted sm:pt-0.5">{k}</dt>

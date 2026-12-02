@@ -11,13 +11,14 @@ export function isLocale(value: string): value is Locale {
  * the English original with an explicit notice instead of an unreviewed translation.
  */
 const en = {
-  siteName: "p/A — Philosophical AI",
+  siteName: "P/A Institute",
   skip: "Skip to content",
   nav: {
     home: "Home",
     books: "Books",
     experiments: "Experiments",
     systems: "Systems",
+    experimentalSystems: "Experimental Systems",
     essays: "Essays",
     about: "About",
     research: "Research",
@@ -44,7 +45,7 @@ const en = {
   publications: "Publications",
   repository: "Repository",
   status: "Status",
-  footerNote: "Independent research. Claims, implementations, and computational results are distinguished on every page.",
+  footerNote: "Philosophical hypotheses, research plans, simulations, implemented systems and empirical results are distinguished on every page.",
   personalSite: "Personal research website",
   archive: "P/A Archive",
 } as const;
@@ -52,13 +53,14 @@ const en = {
 type Dict = { [K in keyof typeof en]: (typeof en)[K] extends string ? string : { [P in keyof (typeof en)[K]]: string } };
 
 const ja: Dict = {
-  siteName: "p/A — Philosophical AI",
+  siteName: "P/A Institute",
   skip: "本文へ移動",
   nav: {
     home: "ホーム",
     books: "書籍",
     experiments: "実験",
     systems: "システム",
+    experimentalSystems: "実験システム",
     essays: "エッセイ",
     about: "概要",
     research: "研究",
@@ -72,7 +74,7 @@ const ja: Dict = {
     contact: "連絡先",
   },
   language: "言語",
-  untranslated: "このページの研究本文は日本語に翻訳されていません。英語原文を表示しています。",
+  untranslated: "研究本文と論文題名は英語原文で表示しています（未翻訳）。",
   sources: "出典",
   retrieved: "取得日",
   notClaimed: "主張しないこと",
@@ -85,7 +87,7 @@ const ja: Dict = {
   publications: "出版物",
   repository: "リポジトリ",
   status: "状態",
-  footerNote: "独立研究活動。各ページで主張・実装・計算結果を区別しています。",
+  footerNote: "各ページで、哲学的仮説・研究計画・シミュレーション・実装済みシステム・実証結果を区別しています。",
   personalSite: "個人研究サイト",
   archive: "P/A Archive",
 };

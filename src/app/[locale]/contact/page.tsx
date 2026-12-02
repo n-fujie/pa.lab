@@ -13,7 +13,7 @@ export default async function Contact({ params }: { params: Promise<{ locale: st
   const critique = `mailto:${site.contactEmail}?subject=${encodeURIComponent("Research Criticism / Correction")}`;
   return (
     <>
-      <PageHeader eyebrow="Contact" title={locale === "ja" ? "連絡先" : "Contact"}>
+      <PageHeader eyebrow={locale === "ja" ? "連絡先" : "Contact"} title={locale === "ja" ? "連絡先" : "Contact"}>
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <div lang={locale === "ja" ? "en" : undefined}>

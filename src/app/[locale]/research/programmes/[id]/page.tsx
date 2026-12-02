@@ -1,64 +1,182 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
-import { PubItem } from "@/components/catalog";
-import { programmeById, programmes } from "@/data/programmes";
+import { BookItem, PubItem } from "@/components/catalog";
+import { formerProgrammeIds, programmeById, programmes } from "@/data/programmes";
 import { nodeById } from "@/data/research/nodes";
-import { records, type ProgrammeId } from "@/lib/catalog";
+import { experiments } from "@/data/experiments/experiments";
+import { evidenceClassLabel, type ExperimentalResult } from "@/types/experiment";
+import { bookById, records, type ProgrammeId } from "@/lib/catalog";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return locales.flatMap((locale) => programmes.map((p) => ({ locale, id: p.id })));
+  const ids = [...programmes.map((p) => p.id), ...Object.keys(formerProgrammeIds)];
+  return locales.flatMap((locale) => ids.map((id) => ({ locale, id })));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; id: string }> }) {
   const { locale, id } = await params;
   const p = programmeById.get(id as ProgrammeId);
-  return pageMetadata(locale as Locale, `/research/programmes/${id}`, p?.title ?? "Research", p?.scope.join(", "));
+  return pageMetadata(locale as Locale, `/research/programmes/${id}`, p?.title ?? "Research", p ? `${p.title} — research programme of P/A Institute.` : undefined);
+}
+
+const outcomeLabel: Record<ExperimentalResult["hypothesisOutcome"], string> = {
+  supported: "Hypothesis supported",
+  "not-supported": "Hypothesis not supported",
+  conditional: "Conditional",
+  stop: "STOP",
+  "negative-engineering": "Negative engineering result",
+  "none-stated": "No outcome stated",
+};
+
+function ExperimentList({ items, locale }: { items: ExperimentalResult[]; locale: Locale }) {
+  return (
+    <ul className="list-dash text-sm">
+      {items.map((e) => (
+        <li key={e.id}>
+          <Link href={`/${locale}/experiments#${e.id}`}>{e.title}</Link>{" "}
+          <span className="mono text-xs text-muted">
+            {evidenceClassLabel[e.evidenceClass]} · {e.experimentalState} · {outcomeLabel[e.hypothesisOutcome]}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Empty({ children }: { children: React.ReactNode }) {
+  return <p className="text-sm text-muted">{children}</p>;
 }
 
 export default async function ProgrammePage({ params }: { params: Promise<{ locale: string; id: string }> }) {
   const { locale: raw, id } = await params;
   const locale = raw as Locale;
+  if (formerProgrammeIds[id]) permanentRedirect(`/${locale}/research/programmes/${formerProgrammeIds[id]}`);
   const p = programmeById.get(id as ProgrammeId);
   if (!p) notFound();
-  const pubs = records.filter((r) => r.programmes.includes(p.id));
   const en = locale === "ja" ? "en" : undefined;
+
+  const pubs = records
+    .filter((r) => r.programmes.includes(p.id))
+    .sort((a, b) => (b.publicationDate ?? "").localeCompare(a.publicationDate ?? ""));
+  const bookIds = [...new Set(pubs.map((r) => r.relatedBook).filter(Boolean) as string[])];
+  const relatedBooks = bookIds.map((b) => bookById.get(b)).filter((b) => b !== undefined);
+
+  const nodes = p.relatedNodes.map((n) => nodeById.get(n)).filter((n) => n !== undefined);
+  const theory = nodes.filter((n) => (n.kind === "programme" || n.kind === "concept" || n.kind === "earlier") && !n.unrecovered);
+  const external = nodes.filter((n) => n.kind === "external");
+  const systems = nodes.filter((n) => n.kind === "system" && !n.unrecovered);
+  const unrecovered = nodes.filter((n) => n.unrecovered);
+
+  const linked = experiments.filter((e) => e.relatedNodes.some((n) => p.relatedNodes.includes(n)));
+  const simulations = linked.filter((e) => e.evidenceClass === "simulation");
+  const computational = linked.filter((e) => e.evidenceClass === "computational-experiment" || e.evidenceClass === "formal-model");
+  const empirical = linked.filter((e) => e.evidenceClass === "physical-experiment" || e.evidenceClass === "secondary-data-analysis");
+  const planned = linked.filter((e) => e.evidenceClass === "proposed-experiment" || e.experimentalState === "planned" || e.experimentalState === "not-conducted");
 
   return (
     <>
-      <PageHeader eyebrow="Research programme" title={p.title}>
+      <PageHeader eyebrow={locale === "ja" ? "研究領域" : "Research programme"} title={p.title}>
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <div lang={en}>
         <Section title="Scope">
-          <ul className="list-dash prose-block">{p.scope.map((s) => <li key={s}>{s}</li>)}</ul>
-          <p className="mt-3 text-xs text-muted">Scope as stated by the author (site brief, 1 December 2026).</p>
+          {p.scope.length > 0 ? (
+            <>
+              <ul className="list-dash prose-block">{p.scope.map((s) => <li key={s}>{s}</li>)}</ul>
+              <p className="mt-3 text-xs text-muted">Scope as stated by the author ({p.scopeSource}).</p>
+            </>
+          ) : (
+            <Empty>No scope statement has been supplied for this programme yet. Its publications are listed below; nothing further is described until the author supplies a statement.</Empty>
+          )}
         </Section>
         {p.distinctions && (
           <Section title="Distinctions">
             <ul className="list-dash prose-block">{p.distinctions.map((s) => <li key={s}>{s}</li>)}</ul>
           </Section>
         )}
-        {p.relatedNodes.length > 0 && (
-          <Section title="Related research records">
-            <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
-              {p.relatedNodes.map((n) => {
-                const node = nodeById.get(n);
-                if (!node) return null;
-                return <li key={n}>{node.kind === "external" ? node.title : <Link href={`/${locale}/projects/${n}`}>{node.title}</Link>}</li>;
-              })}
-            </ul>
+
+        <Section
+          id="evidence"
+          title="Kinds of work in this programme"
+          note="Philosophical hypotheses, research plans, simulations, computational experiments, implemented systems and empirical results are listed separately. A simulation or computational result is not an empirical result about the world, and a philosophical hypothesis is not confirmed by being implemented."
+        >
+          <div className="grid gap-8 md:grid-cols-2">
+            <div>
+              <h3 className="mb-2 font-semibold">Philosophical hypotheses and theory</h3>
+              {theory.length || external.length ? (
+                <ul className="list-dash text-sm">
+                  {theory.map((n) => (
+                    <li key={n.id}>
+                      <Link href={`/${locale}/projects/${n.id}`}>{n.title}</Link>
+                      {n.status ? <span className="text-muted"> — {n.status}</span> : null}
+                    </li>
+                  ))}
+                  {external.map((n) => <li key={n.id} className="text-muted">Engages: {n.title}</li>)}
+                </ul>
+              ) : (
+                <Empty>No theory record is linked to this programme yet; see its publications.</Empty>
+              )}
+            </div>
+            <div>
+              <h3 className="mb-2 font-semibold">Research plans</h3>
+              {planned.length || unrecovered.length ? (
+                <>
+                  {planned.length > 0 && <ExperimentList items={planned} locale={locale} />}
+                  {unrecovered.length > 0 && (
+                    <ul className="list-dash mt-2 text-sm">
+                      {unrecovered.map((n) => <li key={n.id}>{n.title} <span className="text-muted">— named; no public source recovered</span></li>)}
+                    </ul>
+                  )}
+                </>
+              ) : (
+                <Empty>No planned or proposed experiment is recorded.</Empty>
+              )}
+            </div>
+            <div>
+              <h3 className="mb-2 font-semibold">Simulations</h3>
+              {simulations.length ? <ExperimentList items={simulations} locale={locale} /> : <Empty>No simulation record is linked.</Empty>}
+            </div>
+            <div>
+              <h3 className="mb-2 font-semibold">Computational experiments</h3>
+              {computational.length ? <ExperimentList items={computational} locale={locale} /> : <Empty>No computational experiment is linked.</Empty>}
+            </div>
+            <div>
+              <h3 className="mb-2 font-semibold">Implemented systems</h3>
+              {systems.length ? (
+                <ul className="list-dash text-sm">
+                  {systems.map((n) => (
+                    <li key={n.id}>
+                      <Link href={`/${locale}/projects/${n.id}`}>{n.title}</Link>
+                      {n.status ? <span className="text-muted"> — {n.status}</span> : null}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <Empty>No implemented system is linked.</Empty>
+              )}
+            </div>
+            <div>
+              <h3 className="mb-2 font-semibold">Empirical results</h3>
+              {empirical.length ? <ExperimentList items={empirical} locale={locale} /> : <Empty>No physical experiment or empirical data analysis is recorded for this programme.</Empty>}
+            </div>
+          </div>
+        </Section>
+
+        {relatedBooks.length > 0 && (
+          <Section title={`Books (${relatedBooks.length})`} note="Books whose title matches a publication in this programme.">
+            <ul>{relatedBooks.map((b) => <BookItem key={b.id} b={b} locale={locale} />)}</ul>
           </Section>
         )}
+
         <Section
           title={`Publications (${pubs.length})`}
-          note="Assigned by keywords in each title — an index aid, not a classification made by the author. A work may belong to several programmes."
+          note="Philosophical and research texts deposited by the author; not peer reviewed. Assigned to programmes by keywords in each title — an index aid, not the author's classification. A work may belong to several programmes. Each title opens the work's own page."
         >
-          <ul>{pubs.slice(0, 30).map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul>
+          {pubs.length ? <ul>{pubs.slice(0, 30).map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul> : <Empty>No publication title matches this programme.</Empty>}
           {pubs.length > 30 && (
             <p className="mt-4 text-sm"><Link href={`/${locale}/publications?programme=${p.id}`}>All {pubs.length} publications in this programme →</Link></p>
           )}

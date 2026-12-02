@@ -13,7 +13,7 @@ export default async function Methods({ params }: { params: Promise<{ locale: st
   return (
     <>
       <PageHeader
-        eyebrow="Methods and research integrity"
+        eyebrow={locale === "ja" ? "方法と研究倫理" : "Methods and research integrity"}
         title={locale === "ja" ? "方法" : "Methods"}
         lead="Methodological principles stated by the author or implemented in the published software. Research claims, implemented capabilities, computational approximations and empirical results are distinguished. Protocols that have not been carried out are not presented as standard procedure."
       >

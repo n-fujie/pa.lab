@@ -1,17 +1,18 @@
 import catalogJson from "@/data/catalog/publications.json";
 import booksJson from "@/data/catalog/books.json";
 import selectedJson from "@/data/catalog/selected-works.json";
+import validationJson from "@/data/catalog/validation.json";
 
 export type ProgrammeId =
   | "operational-shape-realism"
   | "xenoscience"
-  | "xenophysics"
+  | "total-observation-ziran"
   | "operational-nihilism"
   | "embodied-intelligence"
-  | "marxian-political-economy"
+  | "alien-realism"
   | "transhumanism-posthumanism"
-  | "philosophical-research"
-  | "research-engineering";
+  | "marxian-political-economy"
+  | "philosophy-of-science";
 
 export type CatalogFile = { name: string; size: number | null; url: string };
 
@@ -139,3 +140,23 @@ export function toRis(r: CatalogRecord) {
   ];
   return lines.filter(([, v]) => v !== null).map(([k, v]) => `${k}  - ${v}`).join("\r\n") + "\r\n";
 }
+
+export type PubLink = { label: "PhilPapers" | "PhilArchive" | "Zenodo" | "DOI"; url: string };
+
+const unresolvedDois = new Set<string>((validationJson as { doiUnresolved: string[] }).doiUnresolved);
+
+/**
+ * External pages for one work, in display order. Only stored URLs are used — nothing is derived from a title.
+ * A DOI is linked only if it resolved at doi.org when last checked.
+ */
+export function publicationLinks(r: Pick<CatalogRecord, "philpapersRecord" | "philarchiveRecord" | "zenodoRecord" | "doi">): PubLink[] {
+  const links: PubLink[] = [];
+  if (r.philpapersRecord) links.push({ label: "PhilPapers", url: r.philpapersRecord });
+  if (r.philarchiveRecord) links.push({ label: "PhilArchive", url: r.philarchiveRecord });
+  if (r.zenodoRecord) links.push({ label: "Zenodo", url: r.zenodoRecord });
+  if (r.doi && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}` });
+  return links;
+}
+
+/** The page a title links to: PhilPapers, then PhilArchive, then the Zenodo record, then the DOI. */
+export const primaryUrl = (r: Parameters<typeof publicationLinks>[0]) => publicationLinks(r)[0]?.url ?? null;

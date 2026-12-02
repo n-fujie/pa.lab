@@ -16,7 +16,7 @@ export default async function Experiments({ params }: { params: Promise<{ locale
   return (
     <>
       <PageHeader
-        eyebrow="Experiments"
+        eyebrow={locale === "ja" ? "実験" : "Experiments"}
         title={locale === "ja" ? "実験" : "Experiments"}
         lead="Experimental and computational research records. Each record states its kind of evidence separately from its implementation state, observation state, and outcome. Theoretical objectives are never shown as completed implementations."
       >

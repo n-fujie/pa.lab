@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { PublicationSearch, type SearchRow } from "@/components/PublicationSearch";
-import { catalog, records } from "@/lib/catalog";
+import { catalog, publicationLinks, records } from "@/lib/catalog";
 import { programmes } from "@/data/programmes";
 import { fetchArchiveListing } from "@/lib/archive/client";
 import { site } from "@/lib/site";
@@ -12,7 +12,7 @@ export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  return pageMetadata(locale, "/publications", "Publications", `Searchable database of ${records.length} publication records by Naoto Fujie.`);
+  return pageMetadata(locale, "/publications", "Publications", `Searchable database of ${records.length} publication records of P/A Institute (author: Naoto Fujie), with direct links to PhilPapers, PhilArchive, Zenodo and DOI.`);
 }
 
 export default async function Publications({ params }: { params: Promise<{ locale: string }> }) {
@@ -27,6 +27,7 @@ export default async function Publications({ params }: { params: Promise<{ local
     k: r.publicationType === "repository-deposit" ? "zenodo" : "philpapers",
     doi: r.doi,
     o: r.authorship === "orcid-claimed",
+    l: publicationLinks(r).map((x) => [x.label, x.url] as [string, string]),
   }));
   const src = catalog.sources as { zenodo: { records: number }; orcid: { worksWithDoi: number }; authorSite: { philpapersAndPhilarchiveUrls: number } };
   const unverified = catalog.suppliedIdCheck.filter((s) => !s.authorshipVerified);
@@ -34,12 +35,13 @@ export default async function Publications({ params }: { params: Promise<{ local
   return (
     <>
       <PageHeader
-        eyebrow="Publications"
+        eyebrow={locale === "ja" ? "出版物" : "Publications"}
         title={locale === "ja" ? "出版物" : "Publications"}
         lead={
           <p>
-            {records.length} records from Zenodo, ORCID and the author&apos;s PhilPapers / PhilArchive list, deduplicated by DOI and title. A deposit on
-            Zenodo or PhilArchive is not peer-reviewed publication; no record here is marked as peer reviewed.
+            {locale === "ja"
+              ? `Zenodo・ORCID・著者のPhilPapers / PhilArchive一覧から集めた${records.length}件（DOIと題名で重複を除去）。題名をクリックすると各論文のページ（PhilPapers、PhilArchive、Zenodo、DOIの順で存在するもの）が開きます。ZenodoやPhilArchiveへの登録は査読付き出版ではありません。`
+              : `${records.length} records from Zenodo, ORCID and the author's PhilPapers / PhilArchive list, deduplicated by DOI and title. Each title opens the work's own page — PhilPapers where a record exists, otherwise PhilArchive, Zenodo or the DOI. A deposit on Zenodo or PhilArchive is not peer-reviewed publication; no record here is marked as peer reviewed.`}
           </p>
         }
       >
@@ -64,7 +66,8 @@ export default async function Publications({ params }: { params: Promise<{ local
           <li>Zenodo lists most of these deposits with the resource type “Dataset”; that type is shown as recorded and is not reinterpreted.</li>
           <li>Programme assignment uses keywords in each title. It is an index aid, not the author&apos;s classification.</li>
           <li>{catalog.duplicateTitles.length} pairs of distinct Zenodo records share an identical title. They are kept as separate records, not merged.</li>
-          <li>PhilPapers and PhilArchive refuse automated requests, so their record links could not be machine-checked; they are taken from the author&apos;s website.</li>
+          <li>PhilPapers and PhilArchive links are the record URLs listed on the author&apos;s own website, attached to a work only where the listed title matches the work&apos;s title. PhilPapers and PhilArchive refuse automated requests, so the pages themselves could not be machine-checked. No PhilPapers or PhilArchive URL is constructed from a title.</li>
+          <li>A DOI is linked only if it resolved at doi.org when last checked.</li>
           {unverified.map((s) => (
             <li key={s.id}>
               Zenodo record {s.id} (“{s.title.split(/\s{2,}/)[0]}”) lists the creator “{s.creators.join("; ")}”, not Naoto Fujie. It is excluded until authorship is confirmed.

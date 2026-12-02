@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getDictionary, type Locale } from "@/lib/i18n/config";
 import { site } from "@/lib/site";
+import { identity } from "@/data/programmes";
 
 export function Footer({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
@@ -9,14 +10,19 @@ export function Footer({ locale }: { locale: Locale }) {
     <footer className="mt-24 border-t border-border">
       <div className="wrap grid gap-8 py-10 text-sm md:grid-cols-4">
         <div className="md:col-span-2">
-          <p className="mb-2 font-semibold">p/A — Philosophical AI</p>
-          <p className="max-w-[48ch] text-muted">Naoto Fujie · Philosopher, Independent Researcher, and Developer</p>
+          <p className="serif mb-1 text-lg">P/A Institute</p>
+          <p className="max-w-[48ch] text-muted">{locale === "ja" ? identity.taglineJa : identity.tagline}</p>
+          <p className="mt-2 max-w-[48ch] text-muted">
+            {locale === "ja" ? identity.founderRoleJa : identity.founderRole}: <span lang="en">{identity.person}</span>
+          </p>
           <p className="mt-3 max-w-[48ch] text-xs text-muted">{t.footerNote}</p>
         </div>
         <nav aria-label="Archive">
-          <p className="eyebrow mb-2">Archive</p>
+          <p className="eyebrow mb-2">{locale === "ja" ? "アーカイブ" : "Archive"}</p>
           <ul className="space-y-1">
             <li><Link href={l("/research-map")}>{t.nav.researchMap}</Link></li>
+            <li><Link href={l("/experiments")}>{t.nav.experiments}</Link></li>
+            <li><Link href={l("/essays")}>{t.nav.essays}</Link></li>
             <li><Link href={l("/projects")}>{t.nav.projects}</Link></li>
             <li><Link href={l("/laboratory")}>{t.nav.laboratory}</Link></li>
             <li><Link href={l("/methods")}>{t.nav.methods}</Link></li>

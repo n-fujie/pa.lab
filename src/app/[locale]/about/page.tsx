@@ -14,31 +14,45 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function About({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
   const l = (p: string) => `/${locale}${p}`;
-  const person = {
+  const ja = locale === "ja";
+  const org = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: identity.person,
-    jobTitle: identity.role,
-    sameAs: [site.orcid, site.philpapers, site.github, ...site.social.map((s) => s.url)],
-    identifier: { "@type": "PropertyValue", propertyID: "ORCID", value: "0009-0003-0435-181X" },
+    "@type": "ResearchOrganization",
+    name: identity.name,
+    description: identity.description.join(" "),
+    founder: {
+      "@type": "Person",
+      name: identity.person,
+      jobTitle: identity.role,
+      sameAs: [site.orcid, site.philpapers, site.github, ...site.social.map((s) => s.url)],
+      identifier: { "@type": "PropertyValue", propertyID: "ORCID", value: "0009-0003-0435-181X" },
+    },
   };
   return (
     <>
-      <JsonLd data={person} />
-      <PageHeader eyebrow="About" title={identity.name}>
-        <p className="mt-3 text-lg">{identity.person} · <span className="text-muted">{identity.role}</span></p>
-        <p className="eyebrow mt-3">{identity.method}</p>
-        <UntranslatedNotice locale={locale} />
+      <JsonLd data={org} />
+      <PageHeader eyebrow={ja ? "概要" : "About"} title={identity.name} lead={<p>{ja ? identity.taglineJa : identity.tagline}</p>}>
+        <p className="eyebrow mt-4">{ja ? identity.methodJa : identity.method}</p>
       </PageHeader>
-      <div lang={locale === "ja" ? "en" : undefined}>
-        <Section title="Platform">
-          <div className="prose-block space-y-3">{identity.description.map((p) => <p key={p}>{p}</p>)}</div>
-        </Section>
+      <Section title={ja ? "研究所" : "The Institute"}>
+        <div className="prose-block space-y-3">{(ja ? identity.descriptionJa : identity.description).map((p) => <p key={p}>{p}</p>)}</div>
+      </Section>
+      <Section title={ja ? "創設者" : "Founder"}>
+        <p className="text-lg" lang="en">{identity.person}</p>
+        <p className="text-muted">{ja ? identity.founderRoleJa : identity.founderRole}</p>
+        <p className="text-sm text-muted" lang="en">{identity.role}</p>
+      </Section>
+      <UntranslatedNotice locale={locale} />
+      <div lang={ja ? "en" : undefined}>
         <Section title="Institutional note">
           <p className="prose-block">
-            Naoto Fujie operates as an independent researcher. There is no current institutional affiliation with a university or academic department. The
-            research is self-directed and self-funded. Institutional affiliations, academic degrees, appointments, or awards are not claimed beyond what is
-            verifiable.
+            P/A Institute is an independent research institute founded by Naoto Fujie. It is not a university, a university department, or a
+            degree-granting body, and it has no institutional affiliation with a university. The research is self-directed and self-funded. Institutional
+            affiliations, academic degrees, appointments, or awards are not claimed beyond what is verifiable.
+          </p>
+          <p className="prose-block mt-3 text-sm text-muted">
+            This site was previously published as “{identity.formerName}”. Earlier pages and links remain available at their original addresses or redirect to
+            their current location.
           </p>
           <p className="mt-3 text-sm"><Link href={l("/institute")}>Verification status and site separation →</Link></p>
         </Section>

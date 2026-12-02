@@ -1,6 +1,6 @@
 import { records, type CatalogRecord } from "@/lib/catalog";
 
-export type RecentItem = Pick<CatalogRecord, "id" | "title" | "subtitle" | "publicationDate" | "doi" | "zenodoRecord" | "philpapersRecord"> & { inCatalog: boolean };
+export type RecentItem = Pick<CatalogRecord, "id" | "title" | "subtitle" | "publicationDate" | "doi" | "zenodoRecord" | "philpapersRecord" | "philarchiveRecord"> & { inCatalog: boolean };
 
 const splitTitle = (raw: string) => {
   const parts = raw.trim().split(/\s{2,}/);
@@ -14,7 +14,7 @@ const splitTitle = (raw: string) => {
 export async function recentPublications(limit = 8): Promise<{ items: RecentItem[]; live: boolean }> {
   const snapshot: RecentItem[] = records
     .filter((r) => r.publicationDate)
-    .map((r) => ({ id: r.id, title: r.title, subtitle: r.subtitle, publicationDate: r.publicationDate, doi: r.doi, zenodoRecord: r.zenodoRecord, philpapersRecord: r.philpapersRecord, inCatalog: true }));
+    .map((r) => ({ id: r.id, title: r.title, subtitle: r.subtitle, publicationDate: r.publicationDate, doi: r.doi, zenodoRecord: r.zenodoRecord, philpapersRecord: r.philpapersRecord, philarchiveRecord: r.philarchiveRecord, inCatalog: true }));
   try {
     const q = encodeURIComponent('creators.name:"Naoto, Fujie"');
     const res = await fetch(`https://zenodo.org/api/records?q=${q}&size=25&sort=newest`, {
@@ -29,7 +29,7 @@ export async function recentPublications(limit = 8): Promise<{ items: RecentItem
       .map((h) => {
         const id = `zenodo-${h.id}`;
         const known = snapshot.find((s) => s.id === id);
-        return known ?? { id, ...splitTitle(h.metadata.title), publicationDate: h.metadata.publication_date ?? null, doi: h.doi ?? null, zenodoRecord: `https://zenodo.org/records/${h.id}`, philpapersRecord: null, inCatalog: false };
+        return known ?? { id, ...splitTitle(h.metadata.title), publicationDate: h.metadata.publication_date ?? null, doi: null /* not yet checked at doi.org; the Zenodo record is linked instead */, zenodoRecord: `https://zenodo.org/records/${h.id}`, philpapersRecord: null, philarchiveRecord: null, inCatalog: false };
       });
     const merged = new Map([...snapshot, ...live].map((x) => [x.id, x]));
     return { items: sortByDate([...merged.values()]).slice(0, limit), live: true };
