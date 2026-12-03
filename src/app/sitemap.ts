@@ -6,6 +6,7 @@ import { labAreas } from "@/data/laboratory";
 import { books, records } from "@/lib/catalog";
 import { programmes } from "@/data/programmes";
 import { projectNodes } from "@/lib/research/queries";
+import { policies } from "@/data/policies";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -30,6 +31,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/research-history",
     "/institute",
     "/contact",
+    "/policies",
+    ...policies.map((p) => `/policies/${p.id}`),
   ];
   return paths.map((p) => ({
     url: `${site.url}/en${p}`,

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
+import { PhilPapersCopy } from "@/components/PhilPapersCopy";
 import { authorshipLabel, bookById, citationName, fullTitle, recordById, records, typeLabel, publicationLinks } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
@@ -120,8 +121,21 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         </Section>
         <Section title="Cite">
           <p className="text-sm">
-            <a href={`/cite/${r.id}?format=bibtex`}>BibTeX</a> · <a href={`/cite/${r.id}?format=ris`}>RIS</a>
+            <a href={`/cite/${r.id}?format=bibtex`}>BibTeX</a> · <a href={`/cite/${r.id}?format=ris`}>RIS</a> · <a href="/feed.xml">RSS</a>
           </p>
+          <div className="mt-4">
+            <PhilPapersCopy
+              fields={{
+                title: fullTitle(r),
+                authors: r.authors.map(citationName).join("; "),
+                abstract: r.abstract,
+                doiUrl: r.doi ? `https://doi.org/${r.doi}` : null,
+                pdfUrl: r.pdf,
+                publicationDate: r.publicationDate,
+                landingPage: `${site.url}/en/publications/${r.id}`,
+              }}
+            />
+          </div>
         </Section>
       </div>
     </>
