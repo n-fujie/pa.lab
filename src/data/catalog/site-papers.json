@@ -1,5 +1,496 @@
 {
   "schema": "pa-site-papers/1",
   "paidStart": 2001,
-  "papers": []
+  "papers": [
+    {
+      "id": "paid-2026-002001",
+      "paid": "PAID:2026:002001",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:24.590Z",
+          "title": "A Critique of the Simulation Hypothesis",
+          "subtitle": "Historical-Interval Transformations of Gaisho and Pattern Analysis of the Operational Shapes of Belief — A 150,000-Record Comparative Observation Program",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "Before the simulation hypothesis explains reality, reality itself generates the simulation hypothesis as a historical and cultural Gaisho. This paper reverses the conventional direction of explanation by treating the hypothesis not as an ontologically privileged account of Reality as a Whole but as an explanandum arising within it. Drawing on Kant's distinction between thinking and cognition, Sellars' critique of the Myth of the Given, Brassier's nonidentity of concepts and objects, and my earlier work on operationalshape realism, GAISHO and Xenoantiphilosophy, I distinguish the occurrence of thought, its cultural and technical conditions, its inferential justification, and the constitution of its putative object. I argue that the modern simulation hypothesis is historically constituted even if its content happens to be true. Its historical constitution is not by itself a refutation, but neither conceptual coherence, phenomenal vividness nor conditional observer-counting establishes its cosmological privilege. I then develop a comparison between selected ancient cosmologies and contemporary simulation discourse, distinguishing the historical transformation of Gaisho from the recurrence, reconfiguration or expiration of the operational shapes of belief. The hypothesis that a change in cultural representation can coexist with continuity in the organization of belief is examined through selected textual cases and a prospective program targeting 150,000 source-linked observation records. The program prioritizes capture, recording, extraction and comparison over a predetermined mathematical formalization. Its results are not presupposed. It tests particular continuity and difference claims without making the philosophical distinction between a historically formed representation and reality dependent on empirical resemblance to ancient religion. The paper concludes that neither belief in simulation nor its categorical denial is a necessary passage point for the observation and non-teleological exploration of reality. A separate executed multiscale study maps 80,000 addressed windows from seven archived image products and 30,000 further windows from three source-linked numerical relation fields, covering all eleven candidate MSOI reference assignments at 10,000 primary mappings each. An additional 30,000 reordered-field controls test representation dependence. MS0, MS1 and MS7 still lack eligible source photographs or original acquisition image sequences. None of the 110,000 primary representation records constitutes an independent belief observation or completion of the separate 150,000-record program. A separate eightrecord documentary comparison and an executed union-of-addresses analysis delimit the evidential bridge between this mapping study and the prospective historical research; neither is a completed measurement of belief mechanisms.",
+          "keywords": [
+            "simulation hypothesis",
+            "Gaisho",
+            "operational-shape realism",
+            "Ray Brassier",
+            "Wilfrid Sellars",
+            "Gnosticism",
+            "belief",
+            "historical intervals",
+            "total observation",
+            "Xenoscience"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002001/v1.pdf",
+          "sha256": "9e78f514eb1fb29bda7dc3abf2a2c7a2588c7f3584b34b4387475a5a55ae3ed0",
+          "bytes": 3266690,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002002",
+      "paid": "PAID:2026:002002",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:24.668Z",
+          "title": "Recourse After Approval",
+          "subtitle": "Individual and Collective Algorithmic Recourse, Opportunity Preservation, Guarantee Capacity, Rule Amendment, and the Political Economy of Delivered Access",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "A favorable score is neither a lease nor a means of sustaining access to housing. This study compares algorithmic recourse and the Credit Score Communism System (CSCS) across approval, timely allocation, funded commitment, possession and continuity. Two paired synthetic panels evaluate 12 policies across 32 scenarios and 16 seeds (6,144 records), and 11 arms across 32 scenarios, eight institutional profiles and eight seeds (22,528 records). Guarantees alone increase approvals while reducing move-ins. Under joint institutional friction the full package adds 19.47 move-ins per 640 referrals; adding temporal advice raises this to 25.08, but increases combined modeled operator and applicant action expenditure. Removing guarantees improves access in 92 of 256 paired conditions. Scarce-stock sponsor exit loses 14.86 placements on average. A 1,280-condition day-ordered allocation sensitivity test preserves the main contrasts. Identical staffed contracts give identical outcomes by construction. Aggregate gains coexist with losses among people unreachable for casework and, in some conditions, with negative 90-day net retention. These are conditional mechanisms, not field effects or comparative performance against native algorithms. The three scored baselines are independently written references; native checkout remains unavailable. Negative and zero outcomes are retained.",
+          "keywords": [
+            "algorithmic recourse",
+            "CSCS",
+            "housing access",
+            "counterfactual explanations",
+            "collective guarantees",
+            "temporal invalidation",
+            "displacement",
+            "institutional intervention",
+            "operational subtraction"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002002/v1.pdf",
+          "sha256": "76966751f0cfbb86f059968012fba33760f166351c2d24a46c5a778e9d241fad",
+          "bytes": 399174,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002003",
+      "paid": "PAID:2026:002003",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:24.725Z",
+          "title": "The Non-Equivalence of Cartesian and Neurobiophysical Subtraction",
+          "subtitle": "Algebraic Elimination, the Persistence of Operational Shapes, Mind Itself, and Alien Sensor Realism",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "A shape of operation that survives Cartesian radical doubt need not survive an intervention on its neurobiophysical enabling conditions. Even joint survival of these two forms of subtraction does not establish irreducibility under heterogeneous observational discriminators or confer the status of a first principle of reality as a whole. This article develops that non-entailment without denying the performative certainty of the Cartesian cogito or confusing it with Descartes's later argument for real distinction. It compares epistemic withholding, geometrical analysis, algebraic elimination, material perturbation, and discriminator revision, taking Reza Negarestani's pedagogical reconstruction of Cartesian meditation through reverse geometrical analysis as a point of departure rather than as an independently verified textual attribution. Typed operations and finite countermodels separate retained warrant, projected solution sets, causal persistence, and observational retention. A further construction establishes the possibility, not the empirical actuality, of order dependence in embodied implementations of subtractive practices. Meditation neuroscience and causal perturbation studies motivate a prospective, ethically bounded comparison of judgment suspension, focused attention, open monitoring, and integrated slow martial repetition. The article distinguishes persistence, compensation, generation, cessation, and unobservability; supplies criteria for local operational equivalence and conditions for restricting or withdrawing its claims; and connects the argument to Operational Nihilism, Operational Shape Realism, and Alien Sensor Realism. A comparison with phenomenological reduction and neurophenomenology distinguishes the conditions of givenness from the conditions of an actual reflective practice. A second-order protocol tests subtraction competence rather than recorded answers; a calibrated sequence design distinguishes elapsed-time effects from departures from an independent-effects model. Established interventionist, mechanistic, and multiple-realizability accounts provide explicit comparators. The conclusion is neither that mind has been eliminated nor that an irreducible substrate has been discovered, but that the residue of a subtraction cannot determine its own ontological rank.",
+          "keywords": [
+            "Cartesian doubt",
+            "algebraic elimination",
+            "neurobiophysical subtraction",
+            "operational shape realism",
+            "mind",
+            "causal intervention",
+            "meditation",
+            "Alien Sensor Realism",
+            "Xenoscience"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002003/v1.pdf",
+          "sha256": "ca560d802f57406f411bd8aca9c18d31d3847d08155b44b2f7ce971f4ef4fe72",
+          "bytes": 268744,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002004",
+      "paid": "PAID:2026:002004",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:24.785Z",
+          "title": "Critique of Qabbala 101",
+          "subtitle": "The Non-Equivalence of Independence from Human Meaning and Independence from Human Forms of Discrimination, the Subtractive Examination of Numerical Operational Shapes, Nonhuman Exteriority, and Testing Alien Sensor Realism",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "Nick Land's Qabbala 101 treats numerical practices as possible instruments for detecting coherent signal exterior to conventional human exchange. Its significance lies not in a simple affirmation of mathematical Platonism but in an attempt to encounter impersonal numerical activity without subordinating it to human meanings. This paper accepts the reality of meaning-independent operations while questioning the inference from semantic independence to independence from human forms of discrimination. Conversely, the employment of historically human discriminators does not render the operational shapes they disclose unreal. A close reading of the introduction and all three numbered sections of Qabbala 101 is extended through Land's later Qabbalistic Oddments and Note on Diagonal Method, and through his proposal of radix-independent tic xenotation. Exact reconstructions of the English number-name complement pattern, alphabetic numerical assignment and decimal attraction basins distinguish formal truth, historical contingency, and evidence of a signal source. The five equal length sums in English are reproduced; the probability of their occurrence is 1/243 under Land's specified independent uniform length model but 2/105 under an alternative null conditioned on the observed length multiset. A cross-language comparison and a reverse alphabet assignment establish specific dependencies, while exhaustive finite-state enumeration preserves the decimal dynamics and identifies different dynamics under changes of radix. A reconstruction of the two flow layers of the CCRU Numogram and its 45 pair addresses distinguishes arithmetic connectivity from the mythology attached to it; enumeration of all 945 perfect matchings on ten zones and ablation of the flow layers reveal further conditional invariants. For radix-free tic xenotation, removing the enclosure operation collapses 63 distinct encodings of integers 2–64 into only six distinguishable flat outputs. A finite comparison of two injective prime-exponent encodings additionally separates invariant decoded relations from code-sensitive arithmetic predicates. These are completed formal comparisons, not observations of alien agency. A counterfactual human deprived of all acquired knowledge and an idealized recording apparatus separate experiential occurrence from attribution to a fundamental nonhuman process. Alien Sensor Realism supplies a prospective research framework in which sensor architecture, inherited categories, semantic mediation, and material efficacy can be independently varied. The argument neither excludes numerical exteriority nor posits an alternative ultimate substrate. It specifies the conditions under which a numerical operational shape warrants realist commitment, and under which the claim to fundamental exteriority must remain suspended.",
+          "keywords": [
+            "Nick Land",
+            "qabbalism",
+            "numerical exteriority",
+            "operational shape realism",
+            "Alien Sensor Realism",
+            "discriminatory independence",
+            "subtractive verification",
+            "numerical cognition",
+            "Xenoscience"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002004/v1.pdf",
+          "sha256": "c00a54d7ecafa467e2f24eb121e533904e4fe978ce11cec929ca7b08519fc737",
+          "bytes": 519643,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002005",
+      "paid": "PAID:2026:002005",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:24.849Z",
+          "title": "日本 AI ロボティクス産業の実装循環を検証する【R14】",
+          "subtitle": "世界比較・地域別売上の非同一性・実機と行政評価の接続・条件付き政策提案",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "日本の課題は「ロボットを製造できないこと」ではない。既存の製造・精密機械・制御技術を、非定型作業向けAI、安価なシステムインテグレーション（SI）、実際の導入需要、商用運用、モデル改善、再利用可能な技術へ結ぶ過程を、限定された条件ごとに確かめることである。IFR による 2025 年の国内新規設置 36,219 台と製造業ロボット密度 452 台という数値は、導入能力の厚みと同時に新規需要の減速を示す。ただし、密度・フロー・民間 AI 投資は別の統計であり、単一順位に統合できない。[S7][S10][S17]終了済みの NEDO 事業では要素技術 18 件、SI 費用 50%削減の実証等が報告されたが、費用削減値の一部は計算に基づく。2026 年 3 月の終了時評価概要（案）は成果を評価しつつ、実証前提と指標、早期のエンドユーザー参加、事業間承継の改善を勧告した。これは「全面的な商用化失敗」の判定ではない。[S1][S2]AIRoA は研究環境で大規模データを収集・精製し、約 5,000 時間のデータと継続事前学習モデル等を公開した。2026 年 11 月には別系統の AIRoA-0 も公開した。ただし商用施設の運用ログが再学習を介して費用と稼働率を改善し、量産に至るまでの国費事業横断の因果連鎖は、今回の公表資料だけでは未立証である。[S3][S4][S12]本稿は、日本・米国・中国・韓国・ドイツ・英国の世界比較、NEDO の既存追跡・成果 FUS・公開成果検索、P09009／HAL の事業前販売・安全技術・認証、AIRoA-0 の公開と独立再現の限界、ファナック・安川電機の地域別収益区分の非同一性、全観測・Five-S・資本・労働の分析、および否定的結果を保持する。R14 では、実機導入の因果効果の推定対象と比較・停止条件、行政の既存記録間の連結を検証する最小の識別契約を具体化した。資料総数は 60 件、表は 35 点である。新たな企業非公開データ、独立の実機実験、行政への送信・回答、政策効果の因果立証はいずれも取得・実施していない。[S20][S21][S27][S30][S32][S34][S59]",
+          "keywords": [],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002005/v1.pdf",
+          "sha256": "6965354b3b64c9c618daef5c542eb5ddedb5264d60bde5a31b143eab9d7b2c3c",
+          "bytes": 1358584,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002006",
+      "paid": "PAID:2026:002006",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:24.918Z",
+          "title": "Minimal Operational Shape Extraction",
+          "subtitle": "Common Operational Shapes Across Heterogeneous Theories: Category Theory, AI Conceptual Engineering, Theoretical Relational Biophysics, Non-Equilibrium Physics, Microbial Philosophy, and Neuromorphic Engineering",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "This paper develops an eleven-stage method for extracting minimal operational shapes across heterogeneous theories, extending a comparative atlas of religious bodily practices. Thirty source-bounded records from six domains yield thirteen candidate families and eleven worked comparisons. Formal, material and observational operations have different warrants; minimality is tested by subtraction, restoration and substitution. A constructed deletion audit enumerates 192 conditions. An offline analysis of three checksumverified archived measurement transcriptions compares 222,000 within-record window pairs: count projections merge unequal histories, whereas reversible addressed-change encoding preserves them. Among 3,276 active cross-medium pairs of tactile and monitor windows, seven satisfy exact positive-affine equality; none of those same pairs survives time reversal. A typed ledger assigns 129 source-family-role relations and tests 8,192 label subsets. No proper subset of six observation positions preserves the seven matching addresses. Whole-block holdout reveals failed transfer of training minima; 36 start-offset contracts yield 123 matches in 90,804 eligible pairs. Source-reported numerical contrasts distinguish calibrated bacterial membrane potential, device threshold hysteresis and between-device variation, capacitive waveform substitution, and AI energy-accounting reversal. A separate supplementary ledger records reported results, interpretations and data routes without altering the fixed corpus. Five derived visualizations, negative controls and prior Xenophysics mapping failures constrain the method. The paper critically examines six research domains, including independent bacterial bioenergetic readouts and physical neuromorphic devices, and specifies an eleven-address atlas and five reconstruction protocols. The contribution is a bounded, evidence-sensitive procedure for discovering transferable dependencies without granting any disciplinary vocabulary universal priority. The executed tests concern finite constructions, archived records and arithmetic on published measurement summaries, not new physical experiments; cross-platform material minimality and reconstruction remain open.",
+          "keywords": [
+            "operational shape",
+            "heterogeneous theories",
+            "category theory",
+            "conceptual engineering",
+            "nonequilibrium physics",
+            "microbial electrophysiology",
+            "neuromorphic engineering",
+            "minimality",
+            "Xenoscience",
+            "Xenophysics"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002006/v1.pdf",
+          "sha256": "c0d97eaacbf9500b7201bae9bc6689c0b630c579554b7b7e988ec023d270e055",
+          "bytes": 1590075,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002007",
+      "paid": "PAID:2026:002007",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:25.020Z",
+          "title": "Multiscale Operational Shape Realism",
+          "subtitle": "Cross-Scale Observation, Operational Equivalence, and the Reconstitution of Inquiry",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "Multiscale Operational Shape Realism examines actual operations across physical, biological, computational, conceptual and institutional observation settings. Equivalence under one discrimination and intervention contract does not entail equivalence under another; difference at one scale does not exclude a shared subshape elsewhere. Scale is a revisable specification of address, resolution, temporal interval, medium and access, not an ontological rank. The book develops a cross-scale equivalence profile, non-redundancy tests, observationcoupled acquisition and a research architecture without mandatory disciplinary routing. Executed software studies compare validated terminal outcomes, execution traces, OS-accounted resources and lossless record formats. The arithmetic CPU-time ratio is 0.674 without tracing and 1.413 with line tracing. A numerical motion–thermal benchmark matches terminal displacement and integrated dissipation but yields unequal temperature fields; an independent finite-volume implementation retains a maximum local difference of approximately 0.070175 K. Reference-bound integrity tests separate valid records from unsupported acquisition claims. Archived stereo photographs, microscopy and retinal images show that shared source addresses or aggregate intensities do not preserve local extracted shapes. Selected EEG Eye State records (210 rows, one session) distinguish ocular annotation boundaries from electrical-record changes: constant-label calibrated detectors miss all three transitions, and label-trained thresholds recover at most two exact boundaries with false alarms. Published reading comparisons are secondary analyses rather than observations of philosophical thought. Across two economic example tables (10,991 addresses), 85 revised and 23 newly available cells require distinct replay operations. Acoustic comparisons preserve whole-block Fourier magnitude under reversal but not sample order; at 0.5 s, level-only balanced accuracy is 0.967 and joint level-plus-spectrum accuracy is 0.950. On an archived estimated movement grid, a block replacement changes one selected norm by 3.059% and direction by 104.140°. A synthetic timing counterexample preserves trigger agreement despite an 8 ms between-trigger error. The evidence remains heterogeneous: actual executions, archived recordings, secondary numerical records, computed fields and simulations do not establish common physical mechanisms. The contribution is a corrigible method for locating, testing and preserving cross-scale differences, not a proof of universal operational identity or the absence of physical laws. Concurrent physical observation of philosophical and scientific inquiry remains an open research task. The speculative part examines the possible extraction and material re-realization of operational shapes historically designated reason or intelligence, their recombination into heterogeneous capacities, and the possible reconstitution of philosophical and scientific inquiry by new observation systems. It treats these configurations as theory-fiction, with separate prospective comparative and withdrawal tests, not as empirical accomplishments. The book thus joins an evidence-bounded research method to an open conjecture about the formation of intelligence and the possibility that materially reconstructed capacities revise the apparatus, boundaries and criteria of inquiry, including the concepts of this book.",
+          "keywords": [
+            "Operational Shape Realism",
+            "Multiscale Observation",
+            "Operational Equivalence",
+            "Interventional Identification",
+            "Disciplinary Differentiation",
+            "Total Observation",
+            "Xenoscience",
+            "Theory-Fiction",
+            "Heterogeneous Intelligence"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002007/v1.pdf",
+          "sha256": "75835f93e759d8f4e6545481c705fb4a70f8950f0e0063a89bf18e5f4526a4b4",
+          "bytes": 10489630,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002008",
+      "paid": "PAID:2026:002008",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:25.088Z",
+          "title": "Nick Land as Dead Infrastructure",
+          "subtitle": "The Historical Lifespan of Philosophical Engines, Mathematical Theology Without Bodily Practice, the Invalidation of Capitalist Telos, and the Classification of Philosophers’ Operational Shapes",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "A philosophical apparatus may continue to circulate after losing the generative function that made it historically important. This paper examines Nick Land’s accelerationism as a candidate for such a diagnosis, indexed to particular functions rather than to its author as a whole. It reconstructs the productive work of early Landian thought, distinguishes that work from the later privileging of capital as the medium of machinic intelligence, and assesses the epistemic status of its numerical, occult, and theological operations. The Hegelian dialectic supplies a comparative case: a historically consequential engine of thought need not remain an obligatory architecture of future inquiry. The argument is neither a biographical indictment nor a repudiation of mathematical or fictional experimentation. It distinguishes circulation, conceptual production, empirical responsiveness, practical intervention, and institutional power. Selected primary materials, including Land’s 2014 account of teleoplexy and public statements in 2025–2026, warrant retirement of its claim to privileged explanatory authority, while leaving a longitudinal loss of generative capacity incompletely established. Non-necessity, substitution, loss of previously demonstrated capacity, and obstructive persistence are distinct verdicts. Retirement of an unwarranted claim to privileged authority is justified here; comprehensive historical loss of capacity is not established. In particular, Land’s explicit acknowledgment of alternative technological trajectories must be preserved as counterevidence to total closure. The paper argues that abolishing Landian capitalist operational shapes does not abolish the atelic character of technological transformation. It develops an operational classification of philosophical work, identifies a generative-engine-to-dead-infrastructure pattern, and proposes a defeasible protocol for extracting, retaining, testing, and retiring its components. The protocol is reflexive: Operational-Shape Realism and Operational Nihilism are subject to the same conditions of invalidation as the philosophies they examine.",
+          "keywords": [
+            "Nick Land",
+            "accelerationism",
+            "dead infrastructure",
+            "Operational-Shape Realism",
+            "Operational Nihilism",
+            "teleoplexy",
+            "mathematical theology",
+            "atelic technological transformation",
+            "embodied practice",
+            "political economy"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002008/v1.pdf",
+          "sha256": "4a02c4064ce122e40e4fdda7ebecd17ea76ea338a85d502e62d8402d1b6f1cb3",
+          "bytes": 316744,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002009",
+      "paid": "PAID:2026:002009",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:25.146Z",
+          "title": "Subtractive Bodily Practice and Transhumanism",
+          "subtitle": "Bogna Konior and Operational Nihilism",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "This study develops subtractive bodily practice as a non-teleological form of transhumanist inquiry. Its point of departure is neither the optimization of an abstract human organism nor the claim that a present human can engineer a fully specified posthuman successor. It asks a more difficult question: under what conditions can withdrawing, relaxing, redistributing, or rendering dispensable a previously necessary bodily, conceptual, institutional, or technical relation create new possibilities of action? The argument begins with Bogna M. Konior's critique of nature/technology exclusions in alien aesthetics, her analysis of the mediation of political catastrophe, and her reading of Stanisław Lem's existential technologies. These are different interventions rather than three expressions of a single law of subtraction. David Roden's subtractive-catastrophic xenophilia supplies a further limit: an unpresentable successor cannot be guaranteed by describing the current body in futuristic terms. Against a single generic image of enhancement, the paper develops seven distinct subtractive operations, places the human body's differences before any universal performance ideal, and compares source-bound operational proposals drawn from Zach Blas, Erin Manning, Vinciane Despret, Peter Sloterdijk, Édouard Glissant, Nietzsche, Negarestani, Fuller, and Snelson. Operational Nihilism's XENO-14 provides the concrete bodily site of this investigation. Continuous whole-body sensing (cut 6) and tensegrity-like continuous whole-body coupling (cut 9) are distinguished from each other and from universal claims about biomechanics; dantian-point recruitment, axial continuity, constrained shortest transition, zero-run-up, life-wide distribution, and bounded nonrequirement of commands retain their separate objects. A twenty-four-hour practice horizon means an attempt to distribute and re-enter usable organization across ordinary life, not uninterrupted contraction, surveillance, wakefulness, or proven superior performance. The paper reconstructs several concrete but explicitly unexecuted cases, differentiates transhumanist enhancement from speculative posthuman disconnection, and relates subtractive practice to the independent state-images of Operational Nihilism and Operisma without absorbing either. Its central proposal is that a subtraction may open a future only when it modifies a real dependency while leaving the material, ethical, and political conditions of continuation open to reconsideration. No imaginary alien, philosophical ideal, or reduction in effort establishes in advance what a body will become. The revised argument distinguishes a subtraction from a deprivation imposed on someone else. Against both enhancement-as-ranking and withdrawal-as-purity, it examines a serious family of counterarguments: Xenofeminism's affirmative construction of technically mediated freedoms; disability studies' critique of compulsory normalcy; and crip technoscience's insistence that collective supports, access infrastructures, and disabled expertise can be conditions of freedom. An environmental barrier can disappear without an organ being improved; a learned instruction can become unnecessary while a wheelchair, partner, captioning system, or maintenance service remains indispensable. The paper consequently separates subtraction of a dominating standard from subtraction of a material support. Its philosophical contribution is a relational account of future-opening that preserves bodily difference, effective access, and the authority to decline a proposed transformation. A further distinction governs epistemic subtraction: not knowing what a successor will be is a limit of present description, whereas withdrawing the illegitimate authority of a supposedly exhaustive future image is an actual revisable operation. The study uses source-specific contrasts and constructed counterexamples to separate local release from transferred burdens, voluntary variation from imposed deprivation, and ordinary bodily learning from historical posthuman disconnection. It does not assume that every subtraction produces freedom or that every technological addition creates a more human future.",
+          "keywords": [
+            "subtractive bodily practice",
+            "transhumanism",
+            "Bogna M. Konior",
+            "Operational Nihilism",
+            "xenophilia",
+            "body diversity",
+            "alien aesthetics",
+            "embodied practice",
+            "tensegrity",
+            "whole-body sensing",
+            "future-opening",
+            "non-teleology"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002009/v1.pdf",
+          "sha256": "9280fd8e325de6a198f6be22564939b060b1592af332c793047cc9ddd4c0366f",
+          "bytes": 347911,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002010",
+      "paid": "PAID:2026:002010",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:25.204Z",
+          "title": "The Production of the “We”",
+          "subtitle": "The Replication, Division, and Integration of Subjects, the Artificial Reconstitution of Species-Being, and the Political Economy of Collective Self-Determination",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "Who determines the unit in which the collective subject of self-government is counted? Where candidate agents can be copied, partitioned, integrated or differently registered, the constitution of a constituency becomes entangled with the production and maintenance of its members. Drawing on Marx, Brassier and Operational Shape Realism, I distinguish technical configurations, functional agency, moral standing, legal identity and decision weight. The contribution is an analysis of the conditional circuit connecting subject-forming resources, individuation, recognition, allocation and renewed formation. In 486 baseline scenarios, 58 of 243 registration-weighted cases end with unequal shares; none do under fixed-principal weighting. Blocking all new registration finance raises the final A share in 18 cases and lowers it in 30. A shadow equal-reference allowance reproduces all 243 baseline share trajectories, but does not remove the actual balance constraint. In 2,241 matched comparisons with separate, nontransferable registration and general-purpose accounts, equalizing actual registration grants changes between 4 and 149 trajectories per parameter stratum. The intervention changes the distribution of funding, while holding the registration decision rule fixed. In 504 matched scarcity cases, a cap of eight alters no six-round share trajectory but alters 31 twelveround trajectories; it is not an unconditional solution. Comparisons of twelve stipulated branch profiles and twenty-four fusion endpoints separate inherited decision weight, new entitlement, effective command and surviving claims. These exact-arithmetic results identify rule-dependent possibilities, not observed digital persons or empirical political effects. Protecting affected beings and resisting the conversion of control over production into political authority require distinct, revisable arrangements.",
+          "keywords": [
+            "Marx",
+            "Ray Brassier",
+            "species-being",
+            "individuation",
+            "AI governance",
+            "political economy",
+            "Operational Shape Realism",
+            "collective self-determination",
+            "social reproduction"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002010/v1.pdf",
+          "sha256": "3c0d01db83483f77e0517bf3182abaf3ba14babe9d2ec15bd3a1cd92385edb21",
+          "bytes": 462196,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002011",
+      "paid": "PAID:2026:002011",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:25.265Z",
+          "title": "The Xenotic Hegel Threshold",
+          "subtitle": "The Acceleration and Dehumanization of Dialectical Operational Shapes, the Destruction of Human Dignity, and the Death Point of Hegelian Philosophy",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "This article introduces the Xenotic Hegel Threshold as a non-endorsing theory-fiction concerning the migration of locally warranted dialectical operational shapes into configurations capable of reconstituting their operating conditions independently of human execution and effective human governance. A non-presuppositional procedure distinguishes independently warranted operational relations from retrospective dialectical redescription and tests the incremental contribution of the latter against explicit rivals. Complete transfer requires a warranted history of displacement from a formerly human-dependent arrangement and is not established by the exclusion of an affected population while other humans retain control. The complete threshold requires qualified reconstruction, transfer history, execution independence, governance displacement, a causally supported violation of dignity-supporting conditions, loss of effective intervention, and recursive impairment of recovery distinguished from a single loss. Acceleration, temporal breach, and structural unavailability are evaluated independently; an accelerated complete threshold does not require a measurable timing breach. The death point of Hegelian philosophy concerns the failure of a philosophical guarantee of freedom, not a refutation of every Hegelian position. The article examines Hegel’s world-history thesis and compares Marx, Land, Malabou, Negarestani, Roden, and contemporary Hegelian AI research. Complete Animism, Zero Truncation, and the non-closure of Reality as a Whole are distinguished through the nonequivalence of recognition, observation, authority, and intervention. A finite diagnostic matrix and independent timing contrasts establish logical non-implications; prospective Ziran System studies specify comparative, preventive, and withdrawal conditions. No realized threshold, empirical deployment, or historical inevitability is asserted. Human dignity is not conditional on performance. This inquiry neither advocates its violation nor recommends realization of the threshold.",
+          "keywords": [
+            "Xenotic Hegel Threshold",
+            "dialectical operational shapes",
+            "theory-fiction",
+            "human dignity",
+            "acceleration",
+            "effective intervention",
+            "Complete Animism",
+            "Zero Truncation",
+            "Reality as a Whole",
+            "Ziran System"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002011/v1.pdf",
+          "sha256": "960e260dca9d99c0cb2c97981bbb794317bd12f0d980c762d982a2bd4e120dc3",
+          "bytes": 315919,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002012",
+      "paid": "PAID:2026:002012",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:25.323Z",
+          "title": "Transcendental Clues II",
+          "subtitle": "Absolute Knowledge Deprivation, Near-Death and Xenoerotic Experiences, Institutional Operational Shapes, and the Political Economy of Knowledge Production",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "If a human being had acquired no knowledge whatsoever, would the experiences occurring in that body nevertheless provide clues to Reality as a Whole? The first volume of Transcendental Clues distinguishes an occurrence from knowledge of that occurrence and proposes, as a limit assumption, its faithful recording for an external observer. This article extends that distinction in two directions: toward experiences associated with dying and the transformation of desire, and toward the institutions that can acquire, classify, appropriate and act upon records of those experiences. Near-death experiences and DMT-associated phenomena are examined against clinical research; xenoerotic experience is introduced as a theoretical and comparative problem, not an established experimental category. The absence of prior instruction, the absence of a classificatory repertoire, independence from human biological organization, and independence from socially maintained institutions are shown to be different hypotheses. The article develops a bounded method of subtractive verification that distinguishes the generation, maintenance, transformation and cessation of operational shapes from their retrospective classification. It then examines the asymmetry between an experiencing body, a knowing observer, an institutional decision-maker and an appropriator of epistemic products. A material account of institutional operations connects epistemic injustice, inferential scorekeeping, neural data governance, AI-mediated allocation and Marxian political economy. The strict thought experiment is not an admissible human experiment. The proposed empirical program excludes developmental deprivation, induced medical crises and coercive transformation; it relies instead on ethically authorized records, independently specified evidence and auditable institutional interventions. Knowledge production is evaluated not only by its capacity to establish warranted claims, but also by the conditions under which persons can refuse, contest and transform its operation. The four domains of immanent transcendental clues are carried into the institutional analysis without conflating phenomenal, material, access-related and wider real claims. A politicaleconomic ledger and a multidimensional exit profile specify the distinct distributions of productive means, benefits, authority and residual losses.",
+          "keywords": [
+            "absolute knowledge deprivation",
+            "near-death experiences",
+            "xenoerotics",
+            "operational shape realism",
+            "epistemic intervention",
+            "neural data",
+            "institutional power",
+            "Marx",
+            "alien sensor realism",
+            "AI-mediated allocation"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002012/v1.pdf",
+          "sha256": "a49a4254ddb70ec3b8f8ba8c444904145f06c3eb2ea0f95aeabff6efe72ccd69",
+          "bytes": 329738,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002013",
+      "paid": "PAID:2026:002013",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-04T05:48:25.403Z",
+          "title": "Xeno-Computer",
+          "subtitle": "Beyond Laruelle’s Transcendental Computer: Philosophy and Language-Games as Operational Shapes through Spiking Neural Networks and Subtractive Engineering",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "All philosophy is methodology; all language-games are methodology. These propositions initiate a revisable comparative programme, not a universal law. Xeno-Computer distinguishes description, transmission, execution, environmental consequences and residual configuration. Synthetic benchmarks include replicated memory (14,400 trials), learned retention (81,920 sequence evaluations), proposal and challenge (384,000 receiver evaluations and 15,360 environmental replays), a memoryless control, independently timed interventions, cross-network state mapping and a mixed-schedule learning cohort (89,088 additional evaluations, followed by 2,048 direct-rule replay evaluations). In the original sparsecue protocol, RNN and SNN accuracy is 82.06% and 58.09%. A memoryless majority baseline accounts for much of the no-cue performance. In a separate mixed-schedule cohort, RNN and SNN accuracy reaches 87.39% and 59.96%. A calibrated SNN-to-RNN state map yields 79.98% suffix accuracy, versus 69.56% from zero state and 66.19% with a mismatched source. The opposite direction is weak. Direct rule-history mapping into the RNN achieves 82.07%, so a source SNN is not required for this task. These findings identify bounded dependencies and failures of transfer, not the realization of non-philosophy, normative agency or a privileged neural substrate. The explicit representation of a methodology can disappear without all its effects disappearing.",
+          "keywords": [
+            "non-philosophy",
+            "language-games",
+            "operational shapes",
+            "spiking neural networks",
+            "methodological non-privilege",
+            "subtraction",
+            "normative interaction"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-04",
+          "pdf": "/papers/paid-2026-002013/v1.pdf",
+          "sha256": "590cffcb84601fe6097f1d37fa844194d0b0779565314bc6e308470f5154217d",
+          "bytes": 6139659,
+          "note": null
+        }
+      ]
+    }
+  ]
 }
