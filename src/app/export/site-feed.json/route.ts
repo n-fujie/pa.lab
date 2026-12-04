@@ -1,0 +1,157 @@
+import { recordById, recordUrl, type CatalogRecord } from "@/lib/catalog";
+import { servedPdfPath } from "@/lib/pdf-store";
+import { versionPdfPath } from "@/lib/site-papers";
+import { site } from "@/lib/site";
+import ledgerJson from "@/data/catalog/ledger.json";
+import homepageJson from "../../../../data-sources/homepage-papers-2026-12-05.json";
+
+/**
+ * Every work, as the personal homepage (www.platodesignlab.com) shows it. This file is the homepage's only
+ * source of papers: the homepage keeps no list of its own, so a paper registered here appears there too.
+ * Files are always the copies held in P/A storage (served from this site); old repository DOIs are not
+ * included, because the homepage never links to the removed deposits.
+ */
+export const dynamic = "force-static";
+
+type LedgerFile = {
+  name: string;
+  format: string;
+  bytes: number | null;
+  state: string;
+  url: string | null;
+  origin: string;
+  version: string | null;
+};
+type LedgerWork = {
+  id: string;
+  title: string;
+  subtitle: string | null;
+  firstDate: string | null;
+  latestDate: string | null;
+  status: string;
+  records: { id: string; paid: string | null }[];
+  philpapers: { service: string; url: string; match: string }[];
+  homepage: { slug: string }[];
+  files: LedgerFile[];
+};
+type HomepageEntry = {
+  slug: string;
+  title: string;
+  year?: string;
+  category?: string;
+  abstract?: string;
+  keywords?: string[];
+  status?: string;
+};
+
+const ledger = ledgerJson as unknown as { works: LedgerWork[] };
+const homepage = new Map(
+  (homepageJson as HomepageEntry[]).map((h) => [h.slug, h]),
+);
+
+/** Files of every version of the work, newest version first; each file stays tied to its own version. */
+function filesOf(w: LedgerWork) {
+  const pdfs: { url: string; bytes: number | null; label: string }[] = [];
+  const originals: {
+    url: string;
+    format: string;
+    name: string;
+    bytes: number | null;
+  }[] = [];
+  const many = w.records.length > 1;
+  for (const rec of [...w.records].reverse()) {
+    const r = recordById.get(rec.id);
+    if (r) add(r, many ? ` · ${r.publicationDate ?? "undated"} version` : "");
+  }
+  function add(r: CatalogRecord, suffix: string) {
+    if (r.sitePaper) {
+      const v = r.sitePaper.versions.at(-1)!;
+      pdfs.push({
+        url: `${site.url}${versionPdfPath(r.id, v.version)}`,
+        bytes: v.bytes,
+        label: `PDF v${v.version}`,
+      });
+    }
+    if (r?.hostedPdfs)
+      for (const f of r.hostedPdfs)
+        pdfs.push({
+          url: `${site.url}${servedPdfPath(r.id, f.name)}`,
+          bytes: f.bytes,
+          label:
+            (f.source === "homepage" ? "PDF (homepage edition)" : "PDF") +
+            suffix,
+        });
+    if (r?.originalFiles)
+      for (const f of r.originalFiles)
+        originals.push({
+          url: `${site.url}${servedPdfPath(r.id, f.name)}`,
+          format: f.format,
+          name: f.originalName,
+          bytes: f.bytes,
+        });
+  }
+  // A PDF that so far exists only on the homepage itself (kept there; not yet in P/A storage).
+  if (!pdfs.length)
+    for (const f of w.files)
+      if (f.state === "homepage-only" && f.url)
+        pdfs.push({ url: f.url, bytes: f.bytes, label: "PDF" });
+  return { pdfs, originals };
+}
+
+export function GET() {
+  const used = new Set<string>();
+  const works = ledger.works.map((w) => {
+    const latest = w.records.at(-1);
+    const r = latest ? recordById.get(latest.id) : undefined;
+    const h = w.homepage.map((x) => homepage.get(x.slug)).find(Boolean);
+    let slug =
+      w.homepage[0]?.slug ??
+      (latest?.paid
+        ? latest.paid.replace(/^PAID:(\d{4}):(\d+)$/, "paid-$1-$2")
+        : (latest?.id ?? w.id).toLowerCase());
+    while (used.has(slug)) slug = `${slug}-2`;
+    used.add(slug);
+    const { pdfs, originals } = filesOf(w);
+    return {
+      slug,
+      paid: latest?.paid ?? null,
+      title: w.title,
+      subtitle: w.subtitle,
+      authors: (r?.authors ?? ["Naoto Fujie"]).map((a) =>
+        /fujie/i.test(a) ? "Naoto Fujie" : a,
+      ),
+      date: w.latestDate,
+      year: (w.latestDate ?? h?.year ?? "").slice(0, 4) || null,
+      category: h?.category ?? null,
+      abstract: r?.abstract || h?.abstract || null,
+      keywords: r?.sitePaper?.keywords ?? h?.keywords ?? [],
+      license: r?.license ?? null,
+      status: r?.sitePaper
+        ? "Preprint"
+        : r
+          ? "Repository deposit"
+          : (h?.status ?? "Listed on PhilPapers"),
+      page: r ? recordUrl(r) : null,
+      fullText: pdfs.length
+        ? "pdf"
+        : originals.length
+          ? "original-file"
+          : "unavailable",
+      pdfs,
+      originals,
+      philpapers:
+        w.philpapers
+          .filter((p) => p.service === "philpapers")
+          .map((p) => p.url)[0] ?? null,
+    };
+  });
+  return Response.json(
+    {
+      schema: "pa-site-feed/1",
+      source: `${site.url}/export/site-feed.json`,
+      count: works.length,
+      works,
+    },
+    { headers: { "cache-control": "public, max-age=600" } },
+  );
+}

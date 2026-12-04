@@ -12,9 +12,9 @@
    "verifiedPhilPapersLinks": 120
   },
   "entriesBeforeDedup": 1082,
-  "works": 761,
+  "works": 759,
   "byStatus": {
-   "pdf": 116,
+   "pdf": 114,
    "original-file": 386,
    "recovered-not-published": 0,
    "held": 3,
@@ -28,8 +28,8 @@
    "the full Git history of 73 local and GitHub repositories (11,888 document blobs in every commit, by size and MD5)",
    "P/A storage, existing backups (pa-backups) and the static files of the personal homepage"
   ],
-  "homepageMatched": 307,
-  "homepageUnmatched": 14
+  "homepageMatched": 308,
+  "homepageUnmatched": 13
  },
  "works": [
   {
@@ -661,7 +661,7 @@
    "homepage": [
     {
      "slug": "fujont-2",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -683,7 +683,7 @@
      "sha256": "ded8f1de806e4e1c392fa9f484ab35cd731900fda50fe97899a543ab3c141e9d",
      "origin": "published on the personal homepage",
      "state": "available",
-     "url": "https://www.platodesignlab.com/papers/fujont-2.pdf",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-24734157/fujont-2_homepage.pdf",
      "version": null
     }
    ],
@@ -1031,7 +1031,7 @@
    "homepage": [
     {
      "slug": "fujity",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -1127,7 +1127,7 @@
    "homepage": [
     {
      "slug": "fujtil-2",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -1355,7 +1355,7 @@
    "homepage": [
     {
      "slug": "fujtao-6",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -1451,7 +1451,7 @@
    "homepage": [
     {
      "slug": "fujtab",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -1473,7 +1473,7 @@
      "sha256": "34208d9053af06a7d3b367cab1f19ca997bb85eaef338f05ff70ff4e0559b557",
      "origin": "published on the personal homepage",
      "state": "available",
-     "url": "https://www.platodesignlab.com/papers/fujtab.pdf",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-24652503/fujtab_homepage.pdf",
      "version": null
     }
    ],
@@ -1509,7 +1509,7 @@
    "homepage": [
     {
      "slug": "fujwdi",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -1546,8 +1546,20 @@
      "page": "https://pa.platodesignlab.com/en/publications/zenodo-24640250"
     }
    ],
-   "philpapers": [],
-   "homepage": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJXAP",
+     "url": "https://philpapers.org/rec/FUJXAP",
+     "match": "listed on the author's PhilPapers page"
+    }
+   ],
+   "homepage": [
+    {
+     "slug": "fujxap",
+     "match": "the same PDF file (SHA-256)"
+    }
+   ],
    "files": [
     {
      "name": "Xenophysics_Final_Publication.pdf",
@@ -1607,7 +1619,7 @@
    "homepage": [
     {
      "slug": "fujxrm",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     },
     {
      "slug": "fujxxx",
@@ -1780,9 +1792,17 @@
    "authors": [
     "Fujie, Naoto"
    ],
-   "firstDate": "2026-11-28",
+   "firstDate": null,
    "latestDate": "2026-11-28",
    "records": [
+    {
+     "id": "pp-FUJVEE",
+     "paid": "PAID:2026:000708",
+     "date": null,
+     "version": null,
+     "legacyDoi": null,
+     "page": "https://pa.platodesignlab.com/en/publications/pp-FUJVEE"
+    },
     {
      "id": "zenodo-24621962",
      "paid": "PAID:2026:000026",
@@ -1792,8 +1812,20 @@
      "page": "https://pa.platodesignlab.com/en/publications/zenodo-24621962"
     }
    ],
-   "philpapers": [],
-   "homepage": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJVEE",
+     "url": "https://philpapers.org/rec/FUJVEE",
+     "match": "partial"
+    }
+   ],
+   "homepage": [
+    {
+     "slug": "fujvee",
+     "match": "verified PhilPapers link and the same PDF file (SHA-256): records merged"
+    }
+   ],
    "files": [
     {
      "name": "V5_Embodied_Spiking_Intelligence_ON9_Complete.pdf",
@@ -2185,7 +2217,7 @@
    "homepage": [
     {
      "slug": "fujcom",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -2233,7 +2265,7 @@
    "homepage": [
     {
      "slug": "fujlwp",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -2432,7 +2464,7 @@
    "homepage": [
     {
      "slug": "fujcoo",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -2623,7 +2655,7 @@
    "homepage": [
     {
      "slug": "fujtbr",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -3043,7 +3075,7 @@
    "homepage": [
     {
      "slug": "fujxan",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -3187,7 +3219,7 @@
    "homepage": [
     {
      "slug": "fujtos-5",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -3521,7 +3553,7 @@
    "homepage": [
     {
      "slug": "fujtec-2",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -3727,7 +3759,7 @@
    "homepage": [
     {
      "slug": "fujmab",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     },
     {
      "slug": "fujmco",
@@ -6388,6 +6420,7 @@
      "sha256": "c0ae698b7275aeb085a795248656da739ad7131d3ead159c5b5be2df472b83c2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-23634150/WHEN_PROOF_FAILS_TO_JUSTIFY_Final_Release_Candidate.docx",
      "version": "zenodo-23634150"
     }
    ],
@@ -15079,6 +15112,7 @@
      "sha256": "ba291045ab26c667e128e62119264cbaf58747e8739c1361d9131526d86950f8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22754649/After_Belief_Ignites_How_Far_Does_It_Penetrate_Physical_Reality_INTEGRATED_FROZEN_V17.docx",
      "version": "zenodo-22754649"
     }
    ],
@@ -15126,6 +15160,7 @@
      "sha256": "859b061175d587033d488b461c3e876bc2f778291bc53a7b6da14360a678ec94",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22740947/Warm_and_Indifferent_Extinction_REGENERATIVE_V4_FINAL.docx",
      "version": "zenodo-22740947"
     }
    ],
@@ -15257,6 +15292,7 @@
      "sha256": "e05dcf4a95c02f6627e8caf036835cf0d114daa60009afbfe044273a62fa6116",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22740558/Where_Does_Analysis_Break_Representative_Monograph_V26_FINAL_AUDITED.docx",
      "version": "zenodo-22740558"
     }
    ],
@@ -15304,6 +15340,7 @@
      "sha256": "efe1342196f1542da4d8089df42dde6a5fe941afded67e9859c801ea357151fb",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22741716/Where_Logic_Becomes_Fluid_Urban_Inference_Generation_AUDITED_FINAL_V24.docx",
      "version": "zenodo-22741716"
     }
    ],
@@ -15483,6 +15520,7 @@
      "sha256": "1e0260f42a7fa0d468d0787d4eec0b1a7481807dbfb1ed5eb74c7ddba1d54550",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22730921/Where_Is_the_Philosopher_Constituted_When_Does_a_Thought_Series_Require_a_Responsibility_Point_FINAL_V17_EN.docx",
      "version": "zenodo-22730921"
     }
    ],
@@ -15518,6 +15556,7 @@
      "sha256": "601bd52092b213af50842eb0af324c04e3d83a397d9f600a9c47ef8c675735a2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22718264/5V_A_Five_Way_Artificial_Intelligence_Debate_Simulation_XENOANTIPHILOSOPHY_FINAL_V3_CLEAN.docx",
      "version": "zenodo-22718264"
     }
    ],
@@ -15553,6 +15592,7 @@
      "sha256": "4358040189da268ffd0a875502fa8c1c4ce8ed09b7eba21063bb185755fb67f6",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22721226/Where_Does_Xenoscience_Begin_FINAL_LOCKED.docx",
      "version": "zenodo-22721226"
     }
    ],
@@ -15588,6 +15628,7 @@
      "sha256": "097e928ebc25f8fdf5e455ef6eba874d53c08f71553f003429c9ea18a3720967",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22718341/Who_Pays_for_the_Time_of_Local_Acceleration_Xeno_Marx_FINAL_SUBMISSION_READY_V8.docx",
      "version": "zenodo-22718341"
     }
    ],
@@ -15731,6 +15772,7 @@
      "sha256": "1be0ee696b5586a592443d12f1dfda1d5880221a49c30180647e0bd002980964",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22708088/The_Subject_Was_Not_Thrown_into_the_Simulation_Xenoantiphilosophy_FINAL_LOCKED_SUBMISSION.docx",
      "version": "zenodo-22708088"
     }
    ],
@@ -15766,6 +15808,7 @@
      "sha256": "7cc241444135e3841c78af7448161c7417031fb24d4379a54ec0214e1792a0aa",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22711141/The_Temporal_Structure_of_Reality_Directed_Scientific_Evolution_XENOSCIENCE_LOCKED_FINAL_V8.docx",
      "version": "zenodo-22711141"
     }
    ],
@@ -15801,6 +15844,7 @@
      "sha256": "f145ab22715be9ed4ecefeb9170d926d20f0ad5c348384699384c11158d5a8df",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22708213/Xenohousing_What_Is_Classified_as_Housing_BLINDED_FINAL_V6.docx",
      "version": "zenodo-22708213"
     }
    ],
@@ -15836,6 +15880,7 @@
      "sha256": "0fbc3ae15dbeaec9043fd24f419a1287ad8cd197b6272b056f888106fc4dc3fe",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22708576/Xenotrophy_When_Does_Food_Ignite_FINAL_SUBMISSION_READY_V8_ANON.docx",
      "version": "zenodo-22708576"
     }
    ],
@@ -15871,6 +15916,7 @@
      "sha256": "1415da426886d787cfa05893f835b4a57abb354bd55e22f32e185cb45bad6856",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22686684/Disassembling_Reza_Negarestani.docx",
      "version": "zenodo-22686684"
     }
    ],
@@ -15942,6 +15988,7 @@
      "sha256": "0564a1552838c4dbdaeb82cf65a0d4a4745a4f7ac26e73305f7accb65665b1ff",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22685935/Operational_Structures_Before_Mathematics.docx",
      "version": "zenodo-22685935"
     }
    ],
@@ -15977,6 +16024,7 @@
      "sha256": "1d7fba0415f0c5135717d06a2ff772d63ebbed1f18b2a6ecbaabdf7d2452119d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22694350/Self_Critique_09.10_Final_Locked.docx",
      "version": "zenodo-22694350"
     }
    ],
@@ -16012,6 +16060,7 @@
      "sha256": "6595c6f64cfefa68d6f359eee89f6019706edd371c8791f1bd9f392ffb6318ba",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22683288/Structural_Exploration_Before_Celestial_Belief.docx",
      "version": "zenodo-22683288"
     }
    ],
@@ -16047,6 +16096,7 @@
      "sha256": "e0ada6b7409c2f2609da82157c211876aee94e8d331a561627a5bdcdf36f5189",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22671746/Magic_Negative_Magnitude_Anomalous_Transitions.docx",
      "version": "zenodo-22671746"
     }
    ],
@@ -16082,6 +16132,7 @@
      "sha256": "48174a43c1f79445a416d9ecb375ee8fac08825d33ad4fe5bb9a1b969cf59995",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22679849/Education_as_a_Transition_Mechanism.docx",
      "version": "zenodo-22679849"
     }
    ],
@@ -16117,6 +16168,7 @@
      "sha256": "67438a5676f8d9696986f9baabbb5b53c22d73f9c837763e56c5ba019820a99b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22679906/Epistemic_Substrates_Migrate.docx",
      "version": "zenodo-22679906"
     }
    ],
@@ -16152,6 +16204,7 @@
      "sha256": "6c452be1040619109141e004c7c2a4c973c204a223535a8b9b64111990fe8262",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22674514/Epistemic_Substrates_Migrate.docx",
      "version": "zenodo-22674514"
     }
    ],
@@ -16187,6 +16240,7 @@
      "sha256": "aa898a5760323fc8adcefe1bb36005f55a43d911e175a5724d046084a80ac746",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22668006/Ontology_After_Human_Extinction.docx",
      "version": "zenodo-22668006"
     }
    ],
@@ -16258,6 +16312,7 @@
      "sha256": "005625cea680e41269a16c58aa3d0b59cf7c7361624e64ffcd9efa027443fb6f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22670499/The_End_and_Recurrence_of_Ontology.docx",
      "version": "zenodo-22670499"
     }
    ],
@@ -16293,6 +16348,7 @@
      "sha256": "f8637c94c42711a53911737117c2b849aa1704273a5652a2bbb88b6d7c313cab",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22667768/Trigger_Philosophy.docx",
      "version": "zenodo-22667768"
     }
    ],
@@ -16328,6 +16384,7 @@
      "sha256": "c363c714725edd7a8576ccdb9584a58e99765f0b63012603087bff67497489bd",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22653517/Category_Non_Prior_Inquiry.docx",
      "version": "zenodo-22653517"
     }
    ],
@@ -16363,6 +16420,7 @@
      "sha256": "c4069c46cc261a459613bd9daef74a2a9883b51f7e252149dbef26185c9e6677",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22664383/Extinctional_Bodily_Configuration_Analysis.docx",
      "version": "zenodo-22664383"
     }
    ],
@@ -16398,6 +16456,7 @@
      "sha256": "4ca9f44593e31aa5fe9257fb71fccf4e4baac6cc6e0807381830163b98c99517",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22654575/Slavery_Beyond_Ownership.docx",
      "version": "zenodo-22654575"
     }
    ],
@@ -16433,6 +16492,7 @@
      "sha256": "82f600f0296d8e2eb1a1dc79e8fc9e620e8d2a61fbae3699dabf662b634b8061",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22645725/Dynamic_Address_Selective_Interface_Engineering.docx",
      "version": "zenodo-22645725"
     }
    ],
@@ -16468,6 +16528,7 @@
      "sha256": "3a74676e19a78509c7701ebc6142df5e4fa1046a579415b4e42d81de348361b2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22644854/Trigger_Philosophy.docx",
      "version": "zenodo-22644854"
     }
    ],
@@ -16503,6 +16564,7 @@
      "sha256": "f02e001dfee502ebc37c3c9fb981d72bd9e022952f845e4ec5885eb5a0db8464",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22647627/Category_Ignition_Theory.docx",
      "version": "zenodo-22647627"
     }
    ],
@@ -16538,6 +16600,7 @@
      "sha256": "6f305ba723de5939d80bc2c3d28bd0f9c37fe2b45e40cc69e2ddbc2831d1abf0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22531747/After_the_Given.docx",
      "version": "zenodo-22531747"
     }
    ],
@@ -16609,6 +16672,7 @@
      "sha256": "1b1680a63a3909df4b209ae08a6c87b9c4f524ca03ef8bb9dfb1af421ab625b3",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22317361/Hegel_as_a_Transition_System.docx",
      "version": "zenodo-22317361"
     }
    ],
@@ -16644,6 +16708,7 @@
      "sha256": "f3dbf78a4877d45b4900d77aad597c16ce1cfee3b9a9e5f3a31bc27636eadb4d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22360354/Inter_Configurational_Transition_Ethics.docx",
      "version": "zenodo-22360354"
     }
    ],
@@ -16679,6 +16744,7 @@
      "sha256": "a3873fd85c0b2faea97c20e0a17b480269ca5529fca19840095b78012d0f6866",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22358334/Neptune_Type_Science_Ziran_System.docx",
      "version": "zenodo-22358334"
     }
    ],
@@ -16714,6 +16780,7 @@
      "sha256": "6301a2b5ef0262c599df3788084c9077cce90b87f937aa068d7d989876e1bb76",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22335210/What_Is_Complete_Animism.docx",
      "version": "zenodo-22335210"
     }
    ],
@@ -16749,6 +16816,7 @@
      "sha256": "b9ca95ec1db857a73c9600f026b048d6d06f94fde5bdee6caa801c92cdbfb311",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22305890/Configuration_Conditional_Before_Subject_Before_Belief.docx",
      "version": "zenodo-22305890"
     }
    ],
@@ -16791,6 +16859,7 @@
      "sha256": "ee6dd3506c27615cebdaf49068d9db5eb86df197db13c105516e315db6567842",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22300091/Debugging_Philosophy.docx",
      "version": "zenodo-22300091"
     }
    ],
@@ -16826,6 +16895,7 @@
      "sha256": "1978fe3dd35563b69276c3dc6ce4b0454f2848781e77f9cc45e1ae0a4c7da2ea",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22305046/Kant_as_a_Synchronization_System.docx",
      "version": "zenodo-22305046"
     }
    ],
@@ -16868,6 +16938,7 @@
      "sha256": "84e24490dd26396bdba91d9dd1c23995e4ab85c2800b1eb9d43ca79439e5b51d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22293725/The_Ziran_System_Toward_an_Addressable_Reality.docx",
      "version": "zenodo-22293725"
     }
    ],
@@ -16903,6 +16974,7 @@
      "sha256": "3aa3e190f8454d9663291cbe2314bc687568824a768fac2bb773b6dbaea4542a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22306741/Violence_Love_and_Virus.docx",
      "version": "zenodo-22306741"
     }
    ],
@@ -16938,6 +17010,7 @@
      "sha256": "e3374052f526475cd88fc4e568dd43604ce4a812397d7eda5646ba26b3dc818b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22307123/Nishida_Absolute_Nothingness_Audit.docx",
      "version": "zenodo-22307123"
     }
    ],
@@ -16973,6 +17046,7 @@
      "sha256": "8a7dabb7808fb83d5581642538f04354de8bfa29a7d5d268609bb82e12a5f8f1",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22271256/Against_the_Vulgar_Neuroscientific_Subject.docx",
      "version": "zenodo-22271256"
     }
    ],
@@ -17015,6 +17089,7 @@
      "sha256": "5c2c76c0bff6bdb4c0f624b2a370f27a6d74cd39c6b86e7c32bad324890ffb08",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22285286/Before_Judging_an_Unknown_Configuration_as_Life_v2.docx",
      "version": "zenodo-22285286"
     }
    ],
@@ -17057,6 +17132,7 @@
      "sha256": "52c6922e7c19785781de8bccdcc13b6635d1f3d37e9ec249b89dbedba1adf44b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22285156/Nihilism_as_Operation_in_the_Ziran_System.docx",
      "version": "zenodo-22285156"
     }
    ],
@@ -17099,6 +17175,7 @@
      "sha256": "f27b12b4532fc0933e7a39a319771cc28010c787322e1c5dd8e87fd076f310a1",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22270340/Ziran_Observable_Intervenable_Transparent_Physical_Computing_Substrate.docx",
      "version": "zenodo-22270340"
     }
    ],
@@ -17134,6 +17211,7 @@
      "sha256": "8c7f5aaf4d58f2473d96806434308b5a0d2629682eb4ad780c660f6077645c65",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22265371/Ziran_System_Project_Manifesto.docx",
      "version": "zenodo-22265371"
     }
    ],
@@ -17169,6 +17247,7 @@
      "sha256": "eccdaf22b17ba0809b0ac9e3d9ced580b1fab738ce1714966f11a5fadd04ed73",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22246138/Before_Intelligence.docx",
      "version": "zenodo-22246138"
     }
    ],
@@ -17204,6 +17283,7 @@
      "sha256": "eb2c7346ce516742a2e6dcaa61b29822f3c4f831beae2de3709e2634189fc115",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22241408/Before_Representation_Before_Theory_Before_Philosophy.docx",
      "version": "zenodo-22241408"
     }
    ],
@@ -17239,6 +17319,7 @@
      "sha256": "feb30378eeb19e4493289f64953195d25ca0e27b0438d1342638502e222dc3b0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22255517/Omega_IX_Theory.docx",
      "version": "zenodo-22255517"
     }
    ],
@@ -17274,6 +17355,7 @@
      "sha256": "706040c5dfb6157795c93355c524219680979ab05f9e329d29c2e789be517f0d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22235297/Biological_Category_Generation.docx",
      "version": "zenodo-22235297"
     }
    ],
@@ -17309,6 +17391,7 @@
      "sha256": "940bc4acb41218b4a96b76d5a4e17f45d515187c641e17297f30ffb8fbee27f5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22235625/From_Ability_to_Operational_Possibility.docx",
      "version": "zenodo-22235625"
     }
    ],
@@ -17344,6 +17427,7 @@
      "sha256": "fbc284c263657439c5778d106b89ebff4eab5ff5bee5d48e5b8cacfd89f856d2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22184598/Thought_after_Leaving_Earth.docx",
      "version": "zenodo-22184598"
     }
    ],
@@ -17379,6 +17463,7 @@
      "sha256": "445a7eb64cd25f43da2577c228fc44260d53e734de23db48e9cba0fc5c1d468c",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22211692/Philosophy_Begins_in_the_Middle.docx",
      "version": "zenodo-22211692"
     }
    ],
@@ -17414,6 +17499,7 @@
      "sha256": "b9b6c4b38ee9bc9dc3bba5b90fa6dad7a7489e1332f1e9df11a3a31ee55bbc38",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22209692/The_Minimal_Living_Thinking_Agent.docx",
      "version": "zenodo-22209692"
     }
    ],
@@ -17449,6 +17535,7 @@
      "sha256": "6099998288e9a82343e512032727bd2114815c1b6ff771b039a718a205fca3d5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22210556/The_Minimal_Living_Thinking_Entity.docx",
      "version": "zenodo-22210556"
     }
    ],
@@ -17484,6 +17571,7 @@
      "sha256": "9ae2af43b9effd7dfdf126844d8903cab46ba46c63db608fd6d8f426b3467692",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22171859/After_Scientific_Realism_and_the_Human.docx",
      "version": "zenodo-22171859"
     }
    ],
@@ -17519,6 +17607,7 @@
      "sha256": "8ff7a063a84457556388212a6eb3c8b6a2de2920a58348559b5ba7e8c6e4a4c4",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22170285/After_Scientific_Realism_Synthese.docx",
      "version": "zenodo-22170285"
     }
    ],
@@ -17554,6 +17643,7 @@
      "sha256": "d6603cf6c12da3f6eb6cb2430bf9323202abf0e60ba33920a74d2e4ff30852be",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22168063/Food_Agriculture_Sex_Terminal_Theory.docx",
      "version": "zenodo-22168063"
     }
    ],
@@ -17589,6 +17679,7 @@
      "sha256": "01af515250c0458da7b432e34a27ed2a54d58f4c39413803e39fdf699587006a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22142694/Civilizational_Selection_After_Limited_Nuclear_War.docx",
      "version": "zenodo-22142694"
     }
    ],
@@ -17624,6 +17715,7 @@
      "sha256": "538693ef58fde87ff5ab4d98c71559590c7af04909f8491ac16710321f32ea19",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22148522/TRO_AIFS_Blinded_Submission.docx",
      "version": "zenodo-22148522"
     }
    ],
@@ -17659,6 +17751,7 @@
      "sha256": "a8e3a097f6923a70e2569e7c4f6cfe4b9c5a55c722b62b71a54d01d1722e5206",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22129775/Technical_Intelligence_Systems_SUBMISSION_FINAL.docx",
      "version": "zenodo-22129775"
     }
    ],
@@ -17694,6 +17787,7 @@
      "sha256": "3f84ced71f5e720fec6f89257dca47589a7fa53a174f8f3a663e0e06b2656201",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22125613/TRO_PandT_Blinded_Manuscript_PANDT_POWER_READY.docx",
      "version": "zenodo-22125613"
     }
    ],
@@ -17729,6 +17823,7 @@
      "sha256": "e3cc2c8945eb3ee079bd933edbe0cd62255e8c7e3cef3b991beb83a8eba34265",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22126276/When_Space_Becomes_the_Device_PUBLIC_RESEARCH_PROGRAM_V6_6.docx",
      "version": "zenodo-22126276"
     }
    ],
@@ -17764,6 +17859,7 @@
      "sha256": "1226461164ad27ecec53117f4374c935683a7c0207053062ffbd516496bad55d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22127585/AI_System_Boundaries_Hyperflat_Audit_SUBMISSION_FINAL_BLINDED_MANUSCRIPT.docx",
      "version": "zenodo-22127585"
     }
    ],
@@ -17799,6 +17895,7 @@
      "sha256": "a67a9ad61ef2a50cc4fa8ec5aa12e5e28d32f3ce1aeedcd59e0164a3fcf5ad7f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22105199/FED_DLR_NonCoincident_Audit_PandT_V12_Blinded.docx",
      "version": "zenodo-22105199"
     }
    ],
@@ -17834,6 +17931,7 @@
      "sha256": "fab635d7115d6aaa31ad1bd0f32efd22ee99a8d5c4f056f9fae9da628548f2ea",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22111970/How_Historical_Movement_Congeals_into_Status_V11_REFLEXIVE_AUDIT_EN.docx",
      "version": "zenodo-22111970"
     }
    ],
@@ -17869,6 +17967,7 @@
      "sha256": "d16a9c094337ae3aa32349bb005f7424ca7730eeba48db834a4a8d312e128cf4",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22106726/Removable_Concepts_Irreducible_Differences_Compression_Audit_Theory_FINAL.docx",
      "version": "zenodo-22106726"
     }
    ],
@@ -17904,6 +18003,7 @@
      "sha256": "92981da0dffb10165b14e3c1c1e6f07f5b0e161d7235245d1c44fb40f501ee3e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22088411/Practical_Theory_Low_Position_Agents_REVISED.docx",
      "version": "zenodo-22088411"
     }
    ],
@@ -17939,6 +18039,7 @@
      "sha256": "80a0c4a036856aa6d58c488db361a1bea07073bf850639767e8ecec15bfb8440",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22092577/Finality_Reason_Intelligence_V9_PUBLIC.docx",
      "version": "zenodo-22092577"
     }
    ],
@@ -17974,6 +18075,7 @@
      "sha256": "8bfa31ff7329204c91bc7b577d17c618b7558667552bed7d1d3e790493ec031d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22090955/Subject_Fatigue_Philosophy_and_Technology_Blinded_FINAL_V7_SUBMISSION.docx",
      "version": "zenodo-22090955"
     }
    ],
@@ -18009,6 +18111,7 @@
      "sha256": "6462d015e76b6c5da41e500614fe0424965b22895c9619aa6da2d7f91bf783fe",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22092624/When_Does_an_AI_System_End_PandT_BLINDED_FINAL_SUBMISSION.docx",
      "version": "zenodo-22092624"
     }
    ],
@@ -18044,6 +18147,7 @@
      "sha256": "891c6fd76f0501c8319513d872a35f96b4366f95cbde76fa812179c73647a893",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22083082/The_Non-Terminality_of_Reason_and_Intelligence_REPRESENTATIVE_WORK_V10_3_THEORY_FROZEN.docx",
      "version": "zenodo-22083082"
     }
    ],
@@ -18079,6 +18183,7 @@
      "sha256": "6827472ca914ff7f46fae19faec89b5c1a62a5736d08ca8d157959c465f59243",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22066507/Reality_Generation_Analysis_FINAL_ILLUSTRATED_2026.docx",
      "version": "zenodo-22066507"
     }
    ],
@@ -18114,6 +18219,7 @@
      "sha256": "ebc1bea2177092d715f0546d72f2baa6c68176162139b5f3cfedd5570b2182ad",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22068013/Scientific_Capacity_Hyperflat_Analytical_Theory_SUBMISSION_FINAL_Blinded.docx",
      "version": "zenodo-22068013"
     }
    ],
@@ -18149,6 +18255,7 @@
      "sha256": "c477ec9ca194e233280733b6c7f3ff76258b639050460c475b8cc5e90afa49fa",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22070650/speculations_against_vulgar_economics_and_geopolitics_final_polished.docx",
      "version": "zenodo-22070650"
     }
    ],
@@ -18184,6 +18291,7 @@
      "sha256": "c0b34e8bcfb9c7998ef0ee071df1db9a484d6143ffc8cca3cd51571dafaa6aea",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22070318/The_Body_of_the_High-Skill_Data_Labourer_Final_Validated.docx",
      "version": "zenodo-22070318"
     }
    ],
@@ -18219,6 +18327,7 @@
      "sha256": "5702ff296cfee288b93dbd8435491dfcb19d92202351e608e50b246007abc583",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22069360/The_Hyperflat_Audit_of_the_AI_Industry_Naoto_Fujie_2026_FINAL_AUDITED_EDITION.docx",
      "version": "zenodo-22069360"
     }
    ],
@@ -18254,6 +18363,7 @@
      "sha256": "f3e01c87a3221eb5a96d09791ea719618fd627977fc7ec1970c1a9a1c197d31d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22037099/Access_Realism_MAIN_WORK_FINAL_v2.docx",
      "version": "zenodo-22037099"
     }
    ],
@@ -18289,6 +18399,7 @@
      "sha256": "f24b8fbfe6becb76a8f6708d6c4943fbb6ad104f32b1001c23f63fa0ec51bc23",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22048162/Human_Subject_NonIdentity_RA_Audit_ENGLISH_DEFINITIVE.docx",
      "version": "zenodo-22048162"
     }
    ],
@@ -18324,6 +18435,7 @@
      "sha256": "73f4a87c3f55d80450211148bd4fe7b1a284cd104b23ee754a4f057e4db5bcea",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22042852/New_Nihilism_Reason_Goal_Decoupling_EN_REVISED_FINAL.docx",
      "version": "zenodo-22042852"
     }
    ],
@@ -18359,6 +18471,7 @@
      "sha256": "2a964ae1aa5baa6771c5ddd969468c5b6ef78f66d7feab8804944e600a48fdba",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22045828/Speculations_Against_Vulgar_Theoretical_Physics_Complete.docx",
      "version": "zenodo-22045828"
     }
    ],
@@ -18394,6 +18507,7 @@
      "sha256": "d5d240b285530a06adf517a03d4313918a8b4a79cc5bf60e1a23bf3513214a93",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22023793/Access_Realism_Simulation_Governance_and_Responsibility_FINAL.docx",
      "version": "zenodo-22023793"
     }
    ],
@@ -18429,6 +18543,7 @@
      "sha256": "178a9b7f7a5542d8642fd0f8fd2debd931909d94d820b6df93a3e2a02dda8509",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22020191/theory_of_place_conditioned_thought_generation_final_submission_20260820_en.docx",
      "version": "zenodo-22020191"
     }
    ],
@@ -18464,6 +18579,7 @@
      "sha256": "feab81d8bd425c735fb55d8f1503d329eead4bb84a66e236425a45cd5d06c090",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-22005809/religious_reasoning_belief_audit_2026_en_final_v3.docx",
      "version": "zenodo-22005809"
     }
    ],
@@ -18499,6 +18615,7 @@
      "sha256": "13c873a59ba6bbbb746b2a8177d670b4ed2882980a44ae29967006adae3a1db2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21976045/Auditing_Philanthropy_and_Hypocritical_Legitimation_FINAL.docx",
      "version": "zenodo-21976045"
     }
    ],
@@ -18534,6 +18651,7 @@
      "sha256": "8c995b46baec8f9e7fc3eb698c19c7840019bb200bb99504ec94813fb58a6f59",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21973209/Engels_Labour_Machine_Ecological_Reconstruction_EN_PUBLICATION_FINAL_AUDITED.docx",
      "version": "zenodo-21973209"
     }
    ],
@@ -18569,6 +18687,7 @@
      "sha256": "12fc4d81f01d12c82b0b2b8deba07d3c91510ffee7670d8b626aa969a9cb7e31",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21972754/layer_crossing_machine_ecology_publication_ready_en_final_audited_v29.docx",
      "version": "zenodo-21972754"
     }
    ],
@@ -18604,6 +18723,7 @@
      "sha256": "e9d0d9a42cc3434c8deaebd97ad7432005ea260d81c458f743d7e2517a7b8e47",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21972932/Musk_Corporate_Ecosystem_Machine_Ecological_Audit_EN_FINAL_LOCKED_2.docx",
      "version": "zenodo-21972932"
     }
    ],
@@ -18639,6 +18759,7 @@
      "sha256": "74b343eff5d41557529a7eb42b1bc9a55bf7316c141c0f72c718661a3ecb2fd3",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21964999/Power_Audit_Theory_Machine-Ecological_Whole_and_Curtis_Yarvin_Final_English_Final_Audited.docx",
      "version": "zenodo-21964999"
     }
    ],
@@ -18674,6 +18795,7 @@
      "sha256": "bf43560028137756b1b8db5f6c54a8d07b1860a86812d5fb7355eeb1ab2e0a83",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21967063/Jewish_Question_Machine_Ecological_Flat_Analysis_Submission.docx",
      "version": "zenodo-21967063"
     }
    ],
@@ -18709,6 +18831,7 @@
      "sha256": "ef6f93a4a325340d60e7dcc7d43d55ac8fc8c080f891d8e8ac08ffadcf4dfe4b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21960262/Revelation_of_the_Secret_of_AI_Capability_Final_Publication_English_v1_2.docx",
      "version": "zenodo-21960262"
     }
    ],
@@ -18744,6 +18867,7 @@
      "sha256": "0eefae8859e4ac19af3a3d347ec943f16dec885ef0afd082507dc35e2b908e5b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21942484/Critique_of_the_Machine_Ecological_Whole_V_Military_Inference_Selection_Reproduction_FINAL7_EN_2026.docx",
      "version": "zenodo-21942484"
     }
    ],
@@ -18779,6 +18903,7 @@
      "sha256": "e0305ac552caa543abc2fdcaf0c2059d525d40e704695c344818cb1bc2064f3b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21952098/Machine_Rationality_SNN_Implementation_EN_FINAL_SUBMISSION_LOCKED_COMPLETE_FINAL.docx",
      "version": "zenodo-21952098"
     }
    ],
@@ -18814,6 +18939,7 @@
      "sha256": "acee1efc4f3d4dd31e3baacbe8e70b1d80fa65cc91288e7aea0f4eeec8cc37f5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21944559/Machine_Rational_Nihilism_Mutual_Cognition_FINAL_EN_LOCKED.docx",
      "version": "zenodo-21944559"
     }
    ],
@@ -18849,6 +18975,7 @@
      "sha256": "11345e23a8e1fbedaf351bce36ef4c4e3f84e93e322b6a2649d244a96c003b1e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21933073/Volume_1_Machine_Ecological_Whole_Critique_I_FINAL_REVISED_EN.docx",
      "version": "zenodo-21933073"
     },
     {
@@ -18859,6 +18986,7 @@
      "sha256": "5e8060f507d5490d7496ec1f592c43ddb9f7e9bd2835ab79d1db87a6501b6347",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21933073/Volume_2_Machine_Ecological_Whole_Critique_II_FINAL_REVISED_EN.docx",
      "version": "zenodo-21933073"
     },
     {
@@ -18869,6 +18997,7 @@
      "sha256": "57c947121fabf9f48a9f2e2f1570ad6e0bc35edd3437553eae85275cfaae1ee9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21933073/Volume_3_Machine_Ecological_Whole_Critique_III_FINAL_REVISED_EN.docx",
      "version": "zenodo-21933073"
     }
    ],
@@ -18904,6 +19033,7 @@
      "sha256": "ead671361eed13312773e93b99b44dcabde78c1e1c0539e84ae025bfc59ad437",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21936382/AI_Integrated_Factories_Subject_Reproduction_Historical_Comparative_Application_ZENODO_V1_FINAL_EN_2.docx",
      "version": "zenodo-21936382"
     }
    ],
@@ -18939,6 +19069,7 @@
      "sha256": "ead671361eed13312773e93b99b44dcabde78c1e1c0539e84ae025bfc59ad437",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21936382/AI_Integrated_Factories_Subject_Reproduction_Historical_Comparative_Application_ZENODO_V1_FINAL_EN_2.docx",
      "version": "zenodo-21936156"
     }
    ],
@@ -18974,6 +19105,7 @@
      "sha256": "e8bd09d3ac9d7fabc41b0a24b0dfa2e73ec1cc440d98abcf68bc90cd1a9e5314",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21927239/Critique_of_the_Machine_Ecological_Whole_II.docx",
      "version": "zenodo-21927239"
     }
    ],
@@ -19009,6 +19141,7 @@
      "sha256": "4c5e1f0c3d32e60667eee343676950d64f5816e86c99780160c9ed7d2081980f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21936198/Critique_of_the_Machine_Ecological_Whole_IV_World_Market_Audit_FINAL2_2026_EN.docx",
      "version": "zenodo-21936198"
     }
    ],
@@ -19052,6 +19185,7 @@
      "sha256": "70c8c401d76f1f15ad215d70ef9026a360d77e809bdd9cabac329966df24cce0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21934455/Thought_Capital_Relational_Generation_Theory_Fujie_2026_Zenodo_Final.docx",
      "version": "zenodo-21934455"
     },
     {
@@ -19062,6 +19196,7 @@
      "sha256": "70c8c401d76f1f15ad215d70ef9026a360d77e809bdd9cabac329966df24cce0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21934455/Thought_Capital_Relational_Generation_Theory_Fujie_2026_Zenodo_Final.docx",
      "version": "zenodo-21932917"
     }
    ],
@@ -19097,6 +19232,7 @@
      "sha256": "6e9b91b279a28db4af8009c6c7a507361d475f7585338829ce0448c1da316d2f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21912091/Fujie_AI_Responsibility_Neorationalist_Cut_Zenodo_Preprint_FINAL_REVISED.docx",
      "version": "zenodo-21912091"
     }
    ],
@@ -19132,6 +19268,7 @@
      "sha256": "51bba1ce83f039c7124aa828fea8277dd0da9a2c65cffe2b08ad05a9c2e1a1d1",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21886733/A_New_Theory_of_Emotion_and_Human_Action.docx",
      "version": "zenodo-21886733"
     }
    ],
@@ -19167,6 +19304,7 @@
      "sha256": "903ba4a4af92ae274a5e5ab40e5b151088d931ebbffe688935f36c51094519c7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21880602/Herr_Thiel_The_Personification_and_Depersonalization_of_Capital.docx",
      "version": "zenodo-21880602"
     }
    ],
@@ -19202,6 +19340,7 @@
      "sha256": "2a4d093d081c93d7d71e26a8d9c36469945ded78c13fb943a8368187183f2654",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21882587/Herr_Wolfendale.docx",
      "version": "zenodo-21882587"
     }
    ],
@@ -19237,6 +19376,7 @@
      "sha256": "694d1cf71fb185845baecc2ed7b00c6d610f0f26c208bf150e0886dcb7b00c88",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21893111/On_Huang_AI_Factories_Fixed_Capital_Machine_Ecological_Capital.docx",
      "version": "zenodo-21893111"
     }
    ],
@@ -19272,6 +19412,7 @@
      "sha256": "7efb4430a78434369c9a418976b43229439aa1f28d961ef4518462f3eb157922",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21871223/Antikythera_Human_Theorist_Collective_Variable.docx",
      "version": "zenodo-21871223"
     }
    ],
@@ -19307,6 +19448,7 @@
      "sha256": "41a4fc4b40df4f246bd451665f0380c004efe0c2d66f0c0267969ff4cec7208f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21869115/Machine_Ecological_Capital_Theory.docx",
      "version": "zenodo-21869115"
     }
    ],
@@ -19342,6 +19484,7 @@
      "sha256": "045e569cc7b5386093546ed6590e35b2c9c13c388331fb33476ac1d4d9d72828",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21866780/Philosophy_as_an_Apparatus_EXPANDED_FINAL.docx",
      "version": "zenodo-21866780"
     }
    ],
@@ -19377,6 +19520,7 @@
      "sha256": "7227380ca9eefd4f6a3eaf9a5091f765f81c6b5f6b8b4c93df3cf1460931d5fc",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21866374/Philosophy_as_an_Apparatus_FINAL.docx",
      "version": "zenodo-21866374"
     }
    ],
@@ -19412,6 +19556,7 @@
      "sha256": "74da48630bd69d65366044e4dcbc11cd445e15e2652718914c3f0902c320bc6b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21876475/The_Remainder_of_Philosophy_FINAL_REVISED.docx",
      "version": "zenodo-21876475"
     }
    ],
@@ -19447,6 +19592,7 @@
      "sha256": "078349c53afb3b276fe820d90593815bed071c27839746dad27fca3910ee1e71",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21859902/Decline_in_Subject_Dialectical_Rate_Naoto_Fujie_Zenodo_FINAL.docx",
      "version": "zenodo-21859902"
     }
    ],
@@ -19482,6 +19628,7 @@
      "sha256": "94575ffe06c909b4406c307fb35cf380031b82db54d99af96b042d7cd9661723",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21860920/From_Will_to_Power_to_Power_without_Will.docx",
      "version": "zenodo-21860920"
     }
    ],
@@ -19517,6 +19664,7 @@
      "sha256": "de55d53428920e3eb1a805c555d22ce54830a119609a11b3fdf863f0836c870f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21861235/Maintaining_Dead_Labour_after_Physical_AI_Zenodo_v1_1_FINAL.docx",
      "version": "zenodo-21861235"
     }
    ],
@@ -19552,6 +19700,7 @@
      "sha256": "a991bfde1404b8d5a0cb984680145c02f60bb5ee105700f742501709f799f2e2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21849351/Aspects_of_Human_Philosophy_FINAL_AUDITED_EN.docx",
      "version": "zenodo-21849351"
     }
    ],
@@ -19587,6 +19736,7 @@
      "sha256": "b75bb670cad7229ad572bd3bfd7ddf0f45ba77ebafa2dce2ddf0984cf5f65c75",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21847052/The_Dialectics_of_Representational_Finitude.docx",
      "version": "zenodo-21847052"
     }
    ],
@@ -19622,6 +19772,7 @@
      "sha256": "f809c89d28ae66ae32de04c8717ac249840174179bdff9983f01e196982eeb03",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21845529/Beyond_Human_Mathematics_3.docx",
      "version": "zenodo-21845529"
     }
    ],
@@ -19657,6 +19808,7 @@
      "sha256": "1cf4e9f419d49d1177ff30741dae5387dd1646bf38be9d1e7b2364fc604ac85f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21846853/Concepts_Are_Human_Machine_Native_Intelligibility_English.docx",
      "version": "zenodo-21846853"
     }
    ],
@@ -19692,6 +19844,7 @@
      "sha256": "651bb2abcd7210a8e6098a19bd5ed91b68c6a7beeb52203c63ceace1d877fc40",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21849035/From_Ceremonial_Phenomenology_to_Dialectical_Collapse_FINAL_REVISED_2.docx",
      "version": "zenodo-21849035"
     }
    ],
@@ -19727,6 +19880,7 @@
      "sha256": "a4ccae4a65f558926e99711d40c0d3974fa4aec9a339195c6a31ba6b6a643e4f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21847393/From_Language_Games_to_Art_Games_FINAL_REVISED_BLINDED.docx",
      "version": "zenodo-21847393"
     }
    ],
@@ -19770,6 +19924,7 @@
      "sha256": "c60a6e1e41809dec375176e305bcb9021aa173f7809d21d2a49eb184b0eaa881",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21847879/The_Marx_Machine_III.docx",
      "version": "zenodo-21842091"
     },
     {
@@ -19780,6 +19935,7 @@
      "sha256": "c60a6e1e41809dec375176e305bcb9021aa173f7809d21d2a49eb184b0eaa881",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21847879/The_Marx_Machine_III.docx",
      "version": "zenodo-21847879"
     }
    ],
@@ -19815,6 +19971,7 @@
      "sha256": "8f71615314e888b14db4ef7b3f31426a1ced245dbf62f7b8611867e912f47946",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21854266/The_Provincialization_of_Human_Philosophy.docx",
      "version": "zenodo-21854266"
     }
    ],
@@ -19850,6 +20007,7 @@
      "sha256": "ac56b157c2dedee6731e3c4ecd579b808bb67b9107cbdf3205345e70a61cb9be",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21833074/AGI_CEO_Victory_FED_DLR.docx",
      "version": "zenodo-21833074"
     }
    ],
@@ -19885,6 +20043,7 @@
      "sha256": "94f1824ebffb8b8a574b16cdc5b8d6be3430f39ecffb142ac6b991d2bf7bd14e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21840964/AI_Restore_Meaning_Universe_FINAL_DEFINITIVE_EN.docx",
      "version": "zenodo-21839802"
     }
    ],
@@ -19920,6 +20079,7 @@
      "sha256": "94f1824ebffb8b8a574b16cdc5b8d6be3430f39ecffb142ac6b991d2bf7bd14e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21840964/AI_Restore_Meaning_Universe_FINAL_DEFINITIVE_EN.docx",
      "version": "zenodo-21840964"
     }
    ],
@@ -19955,6 +20115,7 @@
      "sha256": "a2b4aeaab53ac5e2e9d544b87ab60e3aeda72d307e4df5b79bd64b05fe234ed5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21833197/Marx_Machine_II.docx",
      "version": "zenodo-21833197"
     }
    ],
@@ -19990,6 +20151,7 @@
      "sha256": "fd110c21e05497b93863268df1d525e815df9d60d7d49ba5d3556ba58177d5e4",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21831986/The_Marx_Machine.docx",
      "version": "zenodo-21831986"
     }
    ],
@@ -20025,6 +20187,7 @@
      "sha256": "bfcb911edf81f71deb42c8d29c85f78fcaea6ae82bc8c04a81785834d58bdf45",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21840718/The_Provincialization_of_the_Kantian_Transcendental.docx",
      "version": "zenodo-21840718"
     }
    ],
@@ -20060,6 +20223,7 @@
      "sha256": "6cb05c814ae7aa2c937342661f0c3744ca73d304094c96412381924e2c44d280",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21818138/Auditing_Electron_Ontology_FINAL_EN_OGR_FINAL_DEFINITIVE.docx",
      "version": "zenodo-21818138"
     }
    ],
@@ -20095,6 +20259,7 @@
      "sha256": "f4583ed3e09c7778497306c903977caf5ed84b9f43db60c9ae316c2587125b46",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21820765/Calibrating_Corporate_Biophysical_Dynamics_DEFINITIVE_FINAL_EN.docx",
      "version": "zenodo-21820765"
     }
    ],
@@ -20130,6 +20295,7 @@
      "sha256": "8109f12eb16bd2177ef4f5c292b19a84a8231c152e662f7c103974d862d838cd",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21817698/Cyber_Nietzsche_and_Score_Philosophy_FINAL_CORRECTED_EN.docx",
      "version": "zenodo-21817698"
     }
    ],
@@ -20165,6 +20331,7 @@
      "sha256": "fb23bef236fed52c65aa1b06961910b5f4411a0509073b7c445b28d712939383",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21817914/Neural_AI_Score_Marxism_Cyber_Nietzsche_FED_DLR_DEFINITIVE_Naoto_Fujie.docx",
      "version": "zenodo-21817914"
     }
    ],
@@ -20200,6 +20367,7 @@
      "sha256": "41b732e1096ff81d8ae3c7b56771878739298d75236d50f5e200f8b7d9316499",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21826248/The_Marx_Machine.docx",
      "version": "zenodo-21826248"
     }
    ],
@@ -20235,6 +20403,7 @@
      "sha256": "09c1033005f6781ecb5616ca4ffc398bac0395a237518863cfbaad8b5da057d7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21800610/Auditing_Conceptual_Apparatuses_Decentring_Human_FINAL_PUBLICATION_Naoto_Fujie.docx",
      "version": "zenodo-21800610"
     }
    ],
@@ -20270,6 +20439,7 @@
      "sha256": "b728fd2478cbde6ce5bd2df33b01e59c738a5d92a26da8d6d209465a3ffa4ae6",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21806748/When_Concepts_Become_Scores_REVISED_DEFINITIVE_Naoto_Fujie.docx",
      "version": "zenodo-21806748"
     }
    ],
@@ -20305,6 +20475,7 @@
      "sha256": "0640a325a47429028ab0ecb493112d21ddd37ec71095f17a86ad2f80450156ed",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21805825/The_Philosophical_Landscape_of_AI_REVISED_DEFINITIVE_Naoto_Fujie.docx",
      "version": "zenodo-21805825"
     }
    ],
@@ -20340,6 +20511,7 @@
      "sha256": "ff0f5793bef3e69a389e4b64a874d82327e536fdd731586d7cd1042def361c83",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21788616/Biophysical_Mediational_Realism_PUBLIC_RESEARCH_EDITION_FINAL_AUDITED.docx",
      "version": "zenodo-21788616"
     }
    ],
@@ -20375,6 +20547,7 @@
      "sha256": "569285a908896660460c1592bb52d70f3ca1994775da2517635e8b0c99849fc6",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21783189/DSNC_AI_Planetary_Intelligence_EN_FINAL.docx",
      "version": "zenodo-21783189"
     }
    ],
@@ -20410,6 +20583,7 @@
      "sha256": "53b5f11295c61a51e75afc69c13d8f33ac35f40c7201c305b6ff9ba53a5d574c",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21791483/Quantitative_Component_Theory_of_Thought_FINAL_DEFINITIVE_EN.docx",
      "version": "zenodo-21791483"
     }
    ],
@@ -20445,6 +20619,7 @@
      "sha256": "7ff9b874e33b822305ddfe00cc8807da73e6b7ad213900fa5d6041568892d71a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21782999/Subject_Relative_Worlds_EN_FINAL_THEORY_PROTOCOL.docx",
      "version": "zenodo-21782999"
     }
    ],
@@ -20480,6 +20655,7 @@
      "sha256": "284ca6cb258b1bdc1ebd690c7c6f37197266ef9ce8572bf07ca1357c22d2a77e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21788933/The_Computable_Universe_and_Scored_Civilization_FINAL_DEFINITIVE_EDITION_Naoto_Fujie.docx",
      "version": "zenodo-21788933"
     }
    ],
@@ -20515,6 +20691,7 @@
      "sha256": "4264d3578d9875838581011201a7d426be707f34011675e111dd5f47065b6d05",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21768487/Cloud_Theology_and_the_Scored_Nervous_System_FINAL_SCHOLARLY_EDITION_v12_DENSITY_CITATION_FINAL_Naoto_Fujie.docx",
      "version": "zenodo-21768487"
     }
    ],
@@ -20550,6 +20727,7 @@
      "sha256": "5e31f3778f12d5a78faa4620d5ea47053123afec6842e90c66c23df54d25884b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21769444/One_Game_Different_Losses.docx",
      "version": "zenodo-21769444"
     }
    ],
@@ -20585,6 +20763,7 @@
      "sha256": "36f9cad0b9d24fb15b1bc6a2242ff17154d2161e868384e2c3c4acf77e438d2d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21775357/Ontological_Extinction_by_Loss_Function_FINAL_100_TARGET.docx",
      "version": "zenodo-21775357"
     }
    ],
@@ -20620,6 +20799,7 @@
      "sha256": "1e5ca627767f02e9705c28205d975133467d72c234087bfb39ef3569597ed2f3",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21774547/The_Alienated_Eye_FINAL_REVISED_Naoto_Fujie.docx",
      "version": "zenodo-21774547"
     }
    ],
@@ -20655,6 +20835,7 @@
      "sha256": "14d061ebcae375f2a27b8e97baf4a0a19fd025d939e22b1f725a00055089ec67",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21761811/If_the_Young_Marx_Lived_in_the.docx",
      "version": "zenodo-21761811"
     }
    ],
@@ -20690,6 +20871,7 @@
      "sha256": "d5527322c094c4a04b5fc1fb2e0f5253b9edb6eb2046e9a27c47d0f8a081076a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21761512/Probability_of_Conscious_Presence_NACN_Marxian_Theory_Naoto_Fujie.docx",
      "version": "zenodo-21761512"
     }
    ],
@@ -20725,6 +20907,7 @@
      "sha256": "a599dfef08d42afea7fdb3795e4747a1ff6e559c18c7333eb1b57bc68375f1c2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21733462/Algorithmic_Scoring_and_Institutional_Power_AUDIT_PHILOSOPHY_v10_0_FINAL.docx",
      "version": "zenodo-21733462"
     }
    ],
@@ -20760,6 +20943,7 @@
      "sha256": "e914f632fe04f04da056626f5cb5dda771c02ef74a42980ea0236b59131d6542",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21744318/Audit_Philosophy_FED_DLR_Core_Theory_2026_FINAL_REVISED.docx",
      "version": "zenodo-21744318"
     }
    ],
@@ -20795,6 +20979,7 @@
      "sha256": "6d2199c623dde6f7e3444916980171a53edbb9e8c6e26a16d81b6afc18a24681",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21734860/Hypothetical_Minimal_Generative_Operators.docx",
      "version": "zenodo-21734860"
     }
    ],
@@ -20830,6 +21015,7 @@
      "sha256": "8f887869eb60dd7b9e727c337c2de7690045adda8cd558bceaf3651591b8ca4d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21721847/Beyond_Existing_Games_DMIC_FEDDLR_EMPIRICAL_FINAL_EN.docx",
      "version": "zenodo-21721847"
     }
    ],
@@ -20865,6 +21051,7 @@
      "sha256": "4cceaaebc624e634bc23983471bcdb3066a6529c55c42623ee0baa1e76484ead",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21717447/From_Ethical_Mobilization_to_Determinate_Intervention_FED_DLR_15_AUDIT_FINAL_100_TARGET.docx",
      "version": "zenodo-21717447"
     }
    ],
@@ -20900,6 +21087,7 @@
      "sha256": "61a9431c4ae9b837e2d3f4d54faab94ee1584a31b825a639b674ea77abe67513",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21715906/From_Ethical_Mobilization_to_Determinate_Intervention_FINAL_REBUILT.docx",
      "version": "zenodo-21715906"
     }
    ],
@@ -20935,6 +21123,7 @@
      "sha256": "3b73c7d788aa32b01849a5d5b6a7a7e7f9969947746ceb1488ac1600321217d2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21720075/Beyond_Existing_Game_Optimization_JP.docx",
      "version": "zenodo-21720075"
     }
    ],
@@ -20970,6 +21159,7 @@
      "sha256": "989510cc428dd6daa0395467ae5fdf9d4555d16571c3005d46ec551d91ae9c9f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21702028/Formal_Systems.docx",
      "version": "zenodo-21702028"
     }
    ],
@@ -21005,6 +21195,7 @@
      "sha256": "977ee23c20d50897e22b8e3fdfcd9362390f85419b723886c1236e834a7f7915",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21703389/The_Moral_Crumple_Zone_Rate_AI_Legal_Logic_FINAL_COMPLETE.docx",
      "version": "zenodo-21703389"
     }
    ],
@@ -21040,6 +21231,7 @@
      "sha256": "9a4220ca9f62fc16a673aa815f64514dbe6b0b2ce2dd0895a4009a798e363a27",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21696313/The_Constitutionalization_of_Mind-Likeness_Naoto_Fujie.docx",
      "version": "zenodo-21696313"
     }
    ],
@@ -21075,6 +21267,7 @@
      "sha256": "ce298f7fc86e4a7ca538a0435e6e26953efe3d11ff2bdd68e7d5a6e9ddabacfb",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21699381/The_Ecological_Limits_of_AI_Score.docx",
      "version": "zenodo-21699381"
     }
    ],
@@ -21110,6 +21303,7 @@
      "sha256": "57acbb7a9c1c6292e7c66e91890a8b5b0e0dbfb2986be1bc200ac4fd2c4e45bc",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21677210/Dialectical_Data_Curation_ANONYMOUS_FINAL_PERFECT.docx",
      "version": "zenodo-21677210"
     }
    ],
@@ -21145,6 +21339,7 @@
      "sha256": "d71693f61c99619209852ccac8e934782b0395636b58b37b0911c95ea4266557",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21682460/Reauditing_McGilchrist_Hemispheric_Theory_FINAL_AUDITED.docx",
      "version": "zenodo-21682460"
     }
    ],
@@ -21180,6 +21375,7 @@
      "sha256": "3de3efc7665dc2b912d7ad552574d64407fe334c7e1a5e46bfab613a60e19a3f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21676267/From.txt",
      "version": "zenodo-21676267"
     }
    ],
@@ -21215,6 +21411,7 @@
      "sha256": "8befad3b82076fcb6219caa7ad06f4de209f7deb84443d9159f27100438c1f08",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21676372/The_Noumenal_Constraint_WORLD_CHANGING_REVISION.docx",
      "version": "zenodo-21676372"
     }
    ],
@@ -21250,6 +21447,7 @@
      "sha256": "0a621ab128c9206ea751d29c901f49c7a22701b16ee0a33b0dd8c45009d8352e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21641498/Hobbes_AI_Legal.docx",
      "version": "zenodo-21641498"
     }
    ],
@@ -21285,6 +21483,7 @@
      "sha256": "e1a5acbfad47da9d4c537daeb717a1ae7566294ba1b774afe9a7795edfe38030",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21637187/Planetary_Scored_Subjects_and_Distributed_Ontological_Apparatuses.txt",
      "version": "zenodo-21637187"
     }
    ],
@@ -21320,6 +21519,7 @@
      "sha256": "6ae76aed6e9d75a63043a469ee3e4a42aadf8e557cc3c0e484a372ff8a2e887a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21651865/The_Formation_of_the_Scored_Child_REVISED_90_PLUS_COMPLETE_MANUSCRIPT.docx",
      "version": "zenodo-21651865"
     }
    ],
@@ -21355,6 +21555,7 @@
      "sha256": "afb59d1a0c3b28854f14113f843645539e07a2e466949d22de4b67da0a22bf99",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21638502/The_Minimum_Guarantees.docx",
      "version": "zenodo-21638502"
     }
    ],
@@ -21390,6 +21591,7 @@
      "sha256": "383cf3486a3ee6718e5272b7ec7f530d92663906316e6663aea38cc0e62674a1",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21641813/The_Non_Scalability_of_Legal_Subjecthood_Law_and_Philosophy_ANONYMOUS_FULL_2.docx",
      "version": "zenodo-21641813"
     }
    ],
@@ -21425,6 +21627,7 @@
      "sha256": "cd0cf49b7c761f890e983d15a376ba2aee721beb6315a0f7b2a9cb26f41e4230",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21638784/The_Planetary_Formation.docx",
      "version": "zenodo-21638784"
     }
    ],
@@ -21460,6 +21663,7 @@
      "sha256": "bc070f2c789957211136f0bf31b0ee73570779c7d8d0c55dbd46baad56ed21e9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21635948/The_Transcendental_Remainder_Reaudited_Final.docx",
      "version": "zenodo-21635948"
     }
    ],
@@ -21500,6 +21704,7 @@
      "sha256": "862cf20d0f638609c42ee0841d1117c97824b3d0c27997f047645117e79e4454",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21615375/Noumenal_Finitude_GENERAL_THEORY_COMPLETE_MONOGRAPH.docx",
      "version": "zenodo-21615375"
     }
    ],
@@ -21535,6 +21740,7 @@
      "sha256": "9cd5f43b0429ba93fdb5cd930e39542e82155ba780533e18397a91b6e5b015c8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21579434/From_Model_Inference_to_Institutional_Decision_COMPLETE_MANUSCRIPT.docx",
      "version": "zenodo-21579434"
     }
    ],
@@ -21570,6 +21776,7 @@
      "sha256": "cc8ada0e32d38027e135ad7b54dd5da5a530e24247a7ceb6bf30a09e54da9a1e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21591051/New_Score_Pragmatism_Ontological_Score_Legal_Logic_PT_ANONYMOUS_FINAL.docx",
      "version": "zenodo-21591051"
     }
    ],
@@ -21605,6 +21812,7 @@
      "sha256": "d146b07d02735d5fd1fa568e76c546dc03662264bbaf5d057544f8c2403a8654",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21605337/Ontological_Score_Legal_Logic.docx",
      "version": "zenodo-21605337"
     }
    ],
@@ -21640,6 +21848,7 @@
      "sha256": "5101db4faddeb85362e57993e6634550366a4250082dbe421f632bb4719d6c63",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21608995/Post_Anthropocentrism_Human_Protective_Ethics.docx",
      "version": "zenodo-21608995"
     }
    ],
@@ -21687,6 +21896,7 @@
      "sha256": "32a64a6d4cabec65697a6296e0e7d54d2b189e2d9298b11214f8893aff2ad3ac",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21559301/Artificial_World_Constitution_Transcendental_Remainder_Reconstructed_Final.docx",
      "version": "zenodo-21559301"
     }
    ],
@@ -21722,6 +21932,7 @@
      "sha256": "a1e0be1238d5c92780d4545af603812b898bfe057990c02ce5bb85240ef64c79",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21545103/Wolfendale_Artificial_Rationality_Audit_Philosophy_Revised_Manuscript.docx",
      "version": "zenodo-21545103"
     }
    ],
@@ -21757,6 +21968,7 @@
      "sha256": "8951bb5e2dcef5bb9764d7f0859e3e8a7c51173f853d4b7a46f21b506266a031",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx",
      "version": "zenodo-21555332"
     }
    ],
@@ -21828,6 +22040,7 @@
      "sha256": "e85fc4f20aaf7ad2d6e20b9003314277e19174d46a515aabd090e43b3fedf713",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21526602/Socio_Technical_Organ_Transformation_Directional_Legitimacy_Audit_Naoto_Fujie.docx",
      "version": "zenodo-21526602"
     }
    ],
@@ -21863,6 +22076,7 @@
      "sha256": "3d513fb9bfee2885883085d9fb44a09039b3fbd5c00921a3ab5f9eea62b6b941",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21522278/AI_Creation_as_Institutional_Conversion_Evidence_Edition.docx",
      "version": "zenodo-21522278"
     }
    ],
@@ -21898,6 +22112,7 @@
      "sha256": "ef0bdb90df5d43eb8c7499100f7d31b7640d5c2c6857062e04a62ff5989b76bb",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21522939/Inherited_Ontological_Scores_Naoto_Fujie.docx",
      "version": "zenodo-21522939"
     }
    ],
@@ -21933,6 +22148,7 @@
      "sha256": "2f76215935608e59a9c209fc885faa40dcf42f13de24853723c8321ac9a1f819",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21523322/The_Internal_Panopticon_FED_DLR_Directional_Legitimacy_Audit_Theory.docx",
      "version": "zenodo-21523322"
     }
    ],
@@ -21968,6 +22184,7 @@
      "sha256": "92308fe2bf194f05220e4ca41613979877715cd00eceafd9bcbc3d1a2db88a21",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21523036/The_Neural_Division_of_Labor_Revision_2.docx",
      "version": "zenodo-21523036"
     }
    ],
@@ -22003,6 +22220,7 @@
      "sha256": "9fdb33d8ea03a4f1935193290f03e32249a563cdd280e6d9e20fcb94eec3cf27",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21522752/Theses_beyond_Pasquinelli_Naoto_Fujie.docx",
      "version": "zenodo-21522752"
     }
    ],
@@ -22038,6 +22256,7 @@
      "sha256": "9986ebbea779755251356614206a49f510f8548b9b3119b821d54b6fba4a3ba7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21512529/AI_Creation_Geopolitics.docx",
      "version": "zenodo-21512529"
     }
    ],
@@ -22073,6 +22292,7 @@
      "sha256": "2891fa99ddd01f1e8fadc79c0d24b22a7622fb4da5b22a725e79e70dc6238074",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21502236/Audit_Philosophy_Volume_III_The_Dialectics_of_Civilization_Definitive_Expanded_Monograph_Naoto_Fujie.docx",
      "version": "zenodo-21502236"
     },
     {
@@ -22083,6 +22303,7 @@
      "sha256": "0b62594a2e40375ab192f7d491ea00e2610996faddc5e530a123251c58b4e744",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21502236/Audit_Philosophy_Volume_II_The_Dialectical_Audit_of_Institutions_Final_Critical_Reconstruction_Naoto_Fujie.docx",
      "version": "zenodo-21502236"
     },
     {
@@ -22093,6 +22314,7 @@
      "sha256": "4b2fe08f2d4c2767d62aa544e687d7e5e731e3d8183807d737c6b466dbed2b7a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21502236/Audit_Philosophy_Volume_IV_The_Constitution_of_AI_Civilization_Final_Integrated_Constitutional_Edition_Naoto_Fujie.docx",
      "version": "zenodo-21502236"
     },
     {
@@ -22103,6 +22325,7 @@
      "sha256": "e4f5c934282cb837bdcbe61836dc3ecf60a646e78c35f9a38826a46e017b3ee9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21502236/Audit_Philosophy_Volume_I_Contemporary_Thought_Dialectically_Reconstructed_Expanded_Scholarly_Edition_Naoto_Fujie.docx",
      "version": "zenodo-21502236"
     },
     {
@@ -22113,6 +22336,7 @@
      "sha256": "3a6a91f5e9f3dcdd4bcec48ba9db2c09c6abe82c04d05ccda8d4ec0085695bfc",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21502236/Audit_Philosophy_Volume_I_Final_Integrated_Scholarly_Edition_Naoto_Fujie.docx",
      "version": "zenodo-21502236"
     }
    ],
@@ -22148,6 +22372,7 @@
      "sha256": "500348b9496ada4984b7a862eafa4f26fd60e6f0ba00e762ad6e8addc2e39792",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21508284/Bio-Score_Society_FED-DLR_Representative_Article.docx",
      "version": "zenodo-21508284"
     }
    ],
@@ -22183,6 +22408,7 @@
      "sha256": "aba88bac6a502c19a8d53432de128bb467c99ae0fe560e7b2991162c494dfd35",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21507448/The_Dialectic_of_Victory_Theory.docx",
      "version": "zenodo-21507448"
     }
    ],
@@ -22218,6 +22444,7 @@
      "sha256": "5441c1988be6f97ed59dd7214d4e3377b7e64e84c216877b155ab2676599fdd3",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21496023/Negarestani_Cognitive_Consumerism_Audit_Philosophy_Naoto_Fujie.docx",
      "version": "zenodo-21496023"
     }
    ],
@@ -22253,6 +22480,7 @@
      "sha256": "b4f24c26655d4d2cde595d26edd865f272d594830ae49ad303ab99b5724117d0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21495186/The_Dialectic_of_Yuk_Hui_Revised_Expanded_Naoto_Fujie.docx",
      "version": "zenodo-21495186"
     }
    ],
@@ -22288,6 +22516,7 @@
      "sha256": "b484f779557be9426cd3f723cb89318fbe5bf282894476ba05571b5f84c3cc22",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21476657/The_System_of_Audit_Philosophy_2.docx",
      "version": "zenodo-21476657"
     }
    ],
@@ -22323,6 +22552,7 @@
      "sha256": "8bc9b4f74503ae7b3d859b51f30ad2840e09059a6867ac2ff0b97bae55352a2f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx",
      "version": "zenodo-21473708"
     },
     {
@@ -22333,6 +22563,7 @@
      "sha256": "ea70ff1bc84f712a7cfff7ec4256d139fe965f5afa467a6ee988b3627c9a5320",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx",
      "version": "zenodo-21473708"
     },
     {
@@ -22343,6 +22574,7 @@
      "sha256": "f22d98740ebc2205a2ce5c2eda070a2d8436a211c7f038f89779465af99242f9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx",
      "version": "zenodo-21473708"
     },
     {
@@ -22353,6 +22585,7 @@
      "sha256": "06c806cdcebcd0264d40cdbcc35c8b4878d6809b29297247592f88231acd1001",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx",
      "version": "zenodo-21473708"
     }
    ],
@@ -22388,6 +22621,7 @@
      "sha256": "5df9c9d8ae07be172cfc0e3b644de7b78b0454846d40f541a704619c100d0894",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21452312/Symmetrical_Audit_and_Asymmetrical_Responsibility_Complete_Six_Volume_English_Public_Edition_Revised.docx",
      "version": "zenodo-21452312"
     }
    ],
@@ -22423,6 +22657,7 @@
      "sha256": "ea3bea80859faa64f9339be9f88e6e32fe279bf8f7eda90107b0624381c0a4c7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21458142/The_Institutional_Limits_of_the_Nonhuman_Turn_Definitive_Reconstructed_Edition_Naoto_Fujie.docx",
      "version": "zenodo-21458142"
     }
    ],
@@ -22458,6 +22693,7 @@
      "sha256": "9d6f71bddbb1de6dddf7591f2ce0fedfcabe616ad87562c2e97dfaa58275d93a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21435478/Audit_Philosophy_I.docx",
      "version": "zenodo-21435478"
     },
     {
@@ -22468,6 +22704,7 @@
      "sha256": "b05dd69bac99bbeb84d5ff7c705568d32640a270c44fc157807ffa64b4437f92",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21435478/Audit_Philosophy_II.docx",
      "version": "zenodo-21435478"
     },
     {
@@ -22478,6 +22715,7 @@
      "sha256": "756fff7584744548017d989b113a896fbefed4b78fa61ff232ff63a3de686abc",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21435478/Audit_Philosophy_III.docx",
      "version": "zenodo-21435478"
     },
     {
@@ -22488,6 +22726,7 @@
      "sha256": "616245367db2db2a11e50f19bf54d7932a441ef7813038675b803ee2c16ec2e8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21435478/Audit_Philosophy_IV.docx",
      "version": "zenodo-21435478"
     }
    ],
@@ -22523,6 +22762,7 @@
      "sha256": "e40b7cbb66a987db8eae86722dc20a26b359f4016c771d74b11441c098ce4edf",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21439733/The_Dialectic_of_Contingency_and_Extinction.docx",
      "version": "zenodo-21439733"
     }
    ],
@@ -22558,6 +22798,7 @@
      "sha256": "06cf32048e32660186b385f33cd5ae1b1634c7550967b966c0d0e9e313abd942",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21439507/The_Language_Games_of_the_Speculative_Realists.txt",
      "version": "zenodo-21439507"
     }
    ],
@@ -22593,6 +22834,7 @@
      "sha256": "e80548095afc94357907fb3f06443d64f08a1733a560c782796bc6e99e12794a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21436700/The_Phenomenology_Evolutionary_Ecology_and_Audit_Philosophy_Complete_Unabridged_Edition.docx",
      "version": "zenodo-21436700"
     }
    ],
@@ -22628,6 +22870,7 @@
      "sha256": "7e40e97804ae261b86e5bae7c54991e897168ebe9e9d1721541100aea95bcb63",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21423765/Self_Dialectic_Score_Feminism.docx",
      "version": "zenodo-21423765"
     }
    ],
@@ -22663,6 +22906,7 @@
      "sha256": "8902f2c48aad5a869e6ef9d4dc78455d935357916f04b11a2d665a86d62b9740",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21421331/The_AI_Credit_Score_Struggle_Final_Publication_Manuscript.docx",
      "version": "zenodo-21421331"
     }
    ],
@@ -22698,6 +22942,7 @@
      "sha256": "e1f4cefb90639475b55dd04f7768275c92d59b1bc7a2134e7cb3fdc176c2a981",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21420846/The_Dialectic_of_Organ_Transformation_Expanded_Systematic_Monograph.docx",
      "version": "zenodo-21420846"
     }
    ],
@@ -22733,6 +22978,7 @@
      "sha256": "70588ae1fb6cd036bde580ae68f189368dc88904894e4aa3aeddbcaa4061e1e0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21430658/The_Dialectic_of_Brian_Cantwell_Smith_Definitive_English_Monograph_Reconstructed.docx",
      "version": "zenodo-21430658"
     }
    ],
@@ -22768,6 +23014,7 @@
      "sha256": "9e52bd3589b43bcaabcfd6b1eaf934ee56fb9fdbbebd7ecb2056380894c16988",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21429888/Audit_Philosophy_Volume_I.docx",
      "version": "zenodo-21429888"
     },
     {
@@ -22778,6 +23025,7 @@
      "sha256": "8791165dd14ee0daa3e3ba76a92d1ef9920865f60da3a220d84902c6a8360301",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21429888/Audit_Philosophy_Volume_II.docx",
      "version": "zenodo-21429888"
     },
     {
@@ -22788,6 +23036,7 @@
      "sha256": "aa9c9a218a38ad34d96402e5bf1f05662bd94c4ad53188680627172898f5a975",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21429888/Audit_Philosophy_Volume_III.docx",
      "version": "zenodo-21429888"
     }
    ],
@@ -22823,6 +23072,7 @@
      "sha256": "34fa3e8233b87bbcf5dbc092b8db2b960878ad73bd67ee0f9385e1265af8b19a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21421076/The_System_of_Audit_Philosophy.docx",
      "version": "zenodo-21421076"
     }
    ],
@@ -22858,6 +23108,7 @@
      "sha256": "6e4eedae90c10c603cf29cdbc1ddf6380c1fb974f971d1a750d77913a18e1467",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21402435/Human_Capability_Information.docx",
      "version": "zenodo-21402435"
     }
    ],
@@ -22893,6 +23144,7 @@
      "sha256": "f2ba8c525c7d28848a14fb6cb69955dcfd7e799a71f4b84572e108e424a7bb59",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21402544/Beyond_World_Models_Creative.docx",
      "version": "zenodo-21402544"
     }
    ],
@@ -22928,6 +23180,7 @@
      "sha256": "497599d01ffee1be851f6c4e67b4655a52ba19f1f36a3f38f5582b5768634a90",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21402814/Ontological_Score.docx",
      "version": "zenodo-21402814"
     }
    ],
@@ -22963,6 +23216,7 @@
      "sha256": "23068cecb075915e7ba7c4b31a1547d0ea19791f4b5e4885a9f2bd2bba4655e4",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21387116/The_Self-Dialectic_of_AI_Credit_Scoring_and_Digital_Socialism.txt",
      "version": "zenodo-21387116"
     }
    ],
@@ -22998,6 +23252,7 @@
      "sha256": "304eff2ea07a9ac850e1db13304da0bd443cf5b26484500b6a635d979494ef7a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21388133/Neural_Labour_Power_and_the_Biosecurity_of_Work_Submission_Expanded_Final.docx",
      "version": "zenodo-21388133"
     }
    ],
@@ -23033,6 +23288,7 @@
      "sha256": "ed31d9ed42ccda4af17889983884ccb84e328a74f15b03f5ff18670b0f1a76aa",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21389643/Post_AI_Cyber_Marxist_Audit.docx",
      "version": "zenodo-21389643"
     }
    ],
@@ -23068,6 +23324,7 @@
      "sha256": "17631f9116f11c81ee572dd123feb83cdd0a30960a519b3653c2d82931a641d0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21394431/The_Architecture_of_AI_Labour_Research_Final_Standard_Coordinate_Monograph_Naoto_Fujie.docx",
      "version": "zenodo-21394431"
     }
    ],
@@ -23103,6 +23360,7 @@
      "sha256": "fd3b967e27c872858ce3395c04019ceae76be528b2a44881e9a51999efd7bc86",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21397616/The_Dialectic_of_Bostrom_FED_DLR_Final_Public_Manuscript_Clean.docx",
      "version": "zenodo-21397616"
     }
    ],
@@ -23138,6 +23396,7 @@
      "sha256": "eff57e11636e44a5c78aaed67ec17aa0283e34c56a4fe19f2ba9c7a8f353562d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21385713/The_Self-Dialectic_of_Cyber-Marxism.txt",
      "version": "zenodo-21385713"
     }
    ],
@@ -23173,6 +23432,7 @@
      "sha256": "9c1b4cc530d5f503c755d3e93c2e274f542075322922f6f55d2d96f872729acb",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21372216/A_Total_Process_Political_Economy_of_the_AI_Ecosystem_Final.docx",
      "version": "zenodo-21372216"
     }
    ],
@@ -23208,6 +23468,7 @@
      "sha256": "3882b5970b48ca020fa578851e82c569481df79aee88ac7f345fda7824a57dec",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21366460/Semiconductor_Capitalism_and_AI_Scored_Society_Naoto_Fujie.docx",
      "version": "zenodo-21366460"
     }
    ],
@@ -23243,6 +23504,7 @@
      "sha256": "f0cb28ac1af70e7ee9502855f5169e4bb3775535ec430b5a0fc3685a88948591",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21366882/The_Return_of_Marx_s_Spectre_in_the_Age_of_AGI.txt",
      "version": "zenodo-21366882"
     }
    ],
@@ -23278,6 +23540,7 @@
      "sha256": "04b4dff637dd9d93499e19266b857bc96dffd3399c0382be7f858d7db3fa17c0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21370746/The_Usurpation_of_Partial_Rationality.txt",
      "version": "zenodo-21370746"
     }
    ],
@@ -23313,6 +23576,7 @@
      "sha256": "2d71994c7dd53d4d603451c61dbdbf65d1cdb2fd1c61244cf9c3f3e05c236639",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21366315/Whose_New_Age_Hassabis_AI_Labour_Credit_Audit_Philosophy_Public_Working_Paper.docx",
      "version": "zenodo-21366315"
     }
    ],
@@ -23780,6 +24044,7 @@
      "sha256": "5fa05bbacb22b8f5dd5f010fa386ba2dec255f4b4a89c06a080ac7442ef8e2be",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21318185/AI_Scored_Society_Not_End_of_Freedom_Expanded_Representative_Edition.docx",
      "version": "zenodo-21318185"
     }
    ],
@@ -23959,6 +24224,7 @@
      "sha256": "d7f273f6024a62384442f3a3b985102e9a25001f83a8a4e4a61649ac4196774b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21306499/From_Belief_to_Infrastructure_Five_Layer_Audit_Philosophy_Replication_Ready_Revision.docx",
      "version": "zenodo-21306499"
     }
    ],
@@ -23994,6 +24260,7 @@
      "sha256": "3555aa083292a961c922514a7e800c84fd7d19be1974ea8411b816e37ee67477",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21309049/Hypothetical_Apparatus_Audit_Theory_Full.docx",
      "version": "zenodo-21309049"
     }
    ],
@@ -24029,6 +24296,7 @@
      "sha256": "49da849e8c05980ee2a58ffee4d5b21e6f3c18f5573d59023574fafe5ca4e4ab",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21304242/The_Minimal_Axioms_of_Audit_Philosophy.txt",
      "version": "zenodo-21304242"
     }
    ],
@@ -24064,6 +24332,7 @@
      "sha256": "f675e695983e6801bf4044a79e43285b45e6c9b50fe4f1f60ebd0534b1473590",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21305181/PA_Public_Source_Method_Submission_Ready_Anonymous.docx",
      "version": "zenodo-21305181"
     }
    ],
@@ -24135,6 +24404,7 @@
      "sha256": "df73d7326e837867ae1eaf1124de5a712fe647edc85360a2b854d84ebf3acdf0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21288429/Nick_Land_Audit_Theory.txt",
      "version": "zenodo-21288429"
     }
    ],
@@ -24170,6 +24440,7 @@
      "sha256": "e02856bd6b3bc974c34ed03bd058b0161c333f88293fa07472eb8309d9c47258",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21287548/The_Dialectics_of_Self-Truth_Theory.txt",
      "version": "zenodo-21287548"
     }
    ],
@@ -24205,6 +24476,7 @@
      "sha256": "7fc28101712a02dbb5d87f9ebed5a4ddeabb084f2a3d8f5983be8d6119ca3f59",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21275040/A_Division-of-Labor_Dialectical_Audit_of_Religious_Experience_Magnitude_in_the_Age_of_the_Externalized_Scoring_of_Human_Essence.txt",
      "version": "zenodo-21275040"
     }
    ],
@@ -24240,6 +24512,7 @@
      "sha256": "0784671ca2e69b7ba4d9c062b8c376f1df09b35d454180bf3b7515b840229223",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21280612/Pre-Differential_Signal-Consciousness_Linguistics.txt",
      "version": "zenodo-21280612"
     }
    ],
@@ -24275,6 +24548,7 @@
      "sha256": "e7ef7dbe069855bf3a7f08022f6e630a6f1c13184d96d7bc0c041d6fd5fb1cce",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21271306/Body_Audit_Philosophy_and_Bio-Spatial_UX.txt",
      "version": "zenodo-21271306"
     }
    ],
@@ -24310,6 +24584,7 @@
      "sha256": "0784671ca2e69b7ba4d9c062b8c376f1df09b35d454180bf3b7515b840229223",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21280612/Pre-Differential_Signal-Consciousness_Linguistics.txt",
      "version": "zenodo-21274235"
     }
    ],
@@ -24345,6 +24620,7 @@
      "sha256": "28eb4a81763602b7b86c58d3110b3f4d731430245339e84ad2db2623f16ccbcc",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21253351/From_CEO_Self-Reporting_to_Institutional_Governance_Audit.txt",
      "version": "zenodo-21253351"
     }
    ],
@@ -24380,6 +24656,7 @@
      "sha256": "04a444f3fdc052d6d94d6d7b5654bcd08976062e953da888d6e8930cc97d463e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21255832/Mutual_Audit_Theory_AI-Scored_Governance_Evaluative_Asymmetry_and_the_Contestability_of_Future_Possibility.txt",
      "version": "zenodo-21255832"
     }
    ],
@@ -24415,6 +24692,7 @@
      "sha256": "2d56fe9cb1fc6a4a769b52811817d35a4e145de29f5cb71457f4be92c6e37e06",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21236504/Audit_Theory_Against_the_Sovereignty_of_Form.txt",
      "version": "zenodo-21236504"
     }
    ],
@@ -24450,6 +24728,7 @@
      "sha256": "363b54ec5c37188c94de7a4a925c2819e96d59f9119a24df077d175ab5bc91e3",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21241061/CEO_Belief_Audit_Theory_in_the_Age_of_AI.txt",
      "version": "zenodo-21241061"
     }
    ],
@@ -24485,6 +24764,7 @@
      "sha256": "3a75ab390bc6b1a9587c4500dd46f4d60c36fd31e5be1b5e9d8376d6843db789",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21230810/Laozi_after_Homo_Sacer.txt",
      "version": "zenodo-21230810"
     }
    ],
@@ -24520,6 +24800,7 @@
      "sha256": "615a12f6fad7f1c972b6c17a843bcae8ca82a440ed0c0ad9c8b4922cd40b5788",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21232879/Ontological_Instability_in_AI-Scored_Society.txt",
      "version": "zenodo-21232879"
     }
    ],
@@ -24555,6 +24836,7 @@
      "sha256": "9c6fe73c767e2b2762344bd6bf2d7a0fdc78e8a7a44ceb31b50f494649decb00",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21232137/Ontological_Score_Inheritance_and_the_Political_Phenomenology_of_Appearability.txt",
      "version": "zenodo-21232137"
     }
    ],
@@ -24590,6 +24872,7 @@
      "sha256": "b92ba128fd4f823b68f679cfc16aebed8458572c3d28344d2ff5e512974330ad",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21242510/Prolegomena_to_Score_Ethics_Ontological_Evaluation_Score_Inheritance_and_the_Audit_of_Future_Possibility_in_AI-Scored_Society.txt",
      "version": "zenodo-21242510"
     }
    ],
@@ -24625,6 +24908,7 @@
      "sha256": "7adcd76afa477c399c7e583fde7601e8b923a831cfb9bbac65d5a1d0a7f5d250",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21236971/Score_Inheritance_and_International_Legal_Personhood_Pre-Action_Allocation_of_Legal_Status_in_AI-Scored_Society.txt",
      "version": "zenodo-21236971"
     }
    ],
@@ -24660,6 +24944,7 @@
      "sha256": "a9442b23a2427f9b58c3d5360879252b7a7c86ef24aef90fa09f570e10fa8eef",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21214646/Somatic_Ascetic_Practice_as_an_Audit_of_the_Inaccessibility_of_the_Thing-in-Itself.txt",
      "version": "zenodo-21214646"
     }
    ],
@@ -24695,6 +24980,7 @@
      "sha256": "9d7d3e98dcae3224a3f70e967243ecff67e4d605975fd97cab0467898aff2447",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21220944/Freedom-Creation_Moment_Theory.txt",
      "version": "zenodo-21220944"
     }
    ],
@@ -24730,6 +25016,7 @@
      "sha256": "d1652f4be46a45988be409865e4f1af397a3c907aac7c81192447877b3ad4bb8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21201202/Auditing_the_Limits_of_Dialectical_Vocabulary_in_AI-Scored_Society.txt",
      "version": "zenodo-21201202"
     }
    ],
@@ -24765,6 +25052,7 @@
      "sha256": "6829f9dc4236c9c21ce9e73c75b380d0d74bd60b2b9eba40ecf1b28bc922ae48",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21201635/Determining_the_Boundary_of_Biological_Language_Games.txt",
      "version": "zenodo-21201635"
     }
    ],
@@ -24800,6 +25088,7 @@
      "sha256": "2e9ee674af5ce596200b80b53e3baee5b169db1ca0b867b9fe50bde6dd6ca617",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21199160/Scored_Cartesianism_The_Separation_of_the_Lived_Body_and_the_Evaluated_Self_in_AI-Scored_Society.txt",
      "version": "zenodo-21199160"
     }
    ],
@@ -24835,6 +25124,7 @@
      "sha256": "0070a1c66540ea55f740edc03c8e4ab9ed345a810477dca0b005ed61b0d6fdd6",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21200350/Simulation_Metaphysics_and_Cyborg_Dialectical_Efficacy.txt",
      "version": "zenodo-21200350"
     }
    ],
@@ -24870,6 +25160,7 @@
      "sha256": "8253f9cdccf832da58555f733c55a70dbe46ae5085ab88610c5510806e432a50",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21203941/The_Dialectic_of_AI_and_the_Human.txt",
      "version": "zenodo-21203941"
     }
    ],
@@ -24913,6 +25204,7 @@
      "sha256": "749f4f3300ab9f37b57286a1feeefff3dd6b62f26e5c2e8a22fee14cffcda47c",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21193415/From_the_Cartesian_Machine-Subject_to_Techdom.txt",
      "version": "zenodo-21193415"
     },
     {
@@ -24923,6 +25215,7 @@
      "sha256": "6040143bb405bf035d76217eba1f0058d0f82ee64699dd29c2a1b52f1f150131",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21192683/From_the_Cartesian_Machine-Subject_to_Techdom.txt",
      "version": "zenodo-21192683"
     }
    ],
@@ -24958,6 +25251,7 @@
      "sha256": "d140aaedc9fff59dce3e5304b229f466065d5866e2f6cc91bf747518c1e6e6ed",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21185452/From_the_Dao_Allegorical_Beings_Emerge_Laozian_Dao-Practitioners_and_the_Creation_of_Future_Thinkers.txt",
      "version": "zenodo-21185452"
     }
    ],
@@ -24993,6 +25287,7 @@
      "sha256": "e449cf4e1c260e2dcae7222276a1bd4d591ad06152fdef5f4c32cb95d7a3e9aa",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21187518/The_Age_of_Audit_Philosophy.txt",
      "version": "zenodo-21187518"
     }
    ],
@@ -25028,6 +25323,7 @@
      "sha256": "3d90592c5019f9d351246c20677dda36eef46f9bc61aa308948b8d921fa1a744",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21193151/The_Dao-Practitioner_Rate_in_AI-Scored_Society.txt",
      "version": "zenodo-21193151"
     }
    ],
@@ -25063,6 +25359,7 @@
      "sha256": "ed73f4938ae023be2476d389d73036bdf6a81f00f29a11447ac21ed3934cc033",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21190406/The_Dialectic_of_the_Dao_Practitioner.txt",
      "version": "zenodo-21190406"
     }
    ],
@@ -25098,6 +25395,7 @@
      "sha256": "a9e871e64d19d22fcf2f4594aa043da4caf2f8bcff9d7a40c507c8afc3f6d2d8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21158432/A_Critique_of_Academic_Celebrity_and_the_Academic_Star_System.txt",
      "version": "zenodo-21158432"
     }
    ],
@@ -25133,6 +25431,7 @@
      "sha256": "48c876312175b47f27c20a7e8c96da6a7a314c7c575e94cc53a77140af805dca",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21153369/A_Double_Boundary_Audit_of_Biology_and_Philosophy.txt",
      "version": "zenodo-21153369"
     }
    ],
@@ -25168,6 +25467,7 @@
      "sha256": "529c6f1cd53b141376c791aec446593f80cda5adf2ec4f3cddfdf947ba6dccd5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21167511/A_Society_That_Scores_the_Limits_of_the_Slave_From_Hegel_s_Master_Slave_Dialectic_to_Mutual_Audit_Theory_and_Free-Evolutionary_Directional_Accuracy_in_the_Age_of_AI_Evaluation_Capitalism.txt",
      "version": "zenodo-21167511"
     }
    ],
@@ -25203,6 +25503,7 @@
      "sha256": "409d921a1afdf7b0d5ed69d7eeda33b146c536766bf29867f3c0d2938198fd69",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21150978/Cultural_Audit_Theory.txt",
      "version": "zenodo-21150978"
     }
    ],
@@ -25238,6 +25539,7 @@
      "sha256": "862be9c40e768cfa411f531e71fd585a6d2b5d5ac504fd8dc963211c33bcb6ca",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21156188/Ecological-Biological_Theory_of_Division_of_Labor_Niche_Construction_Sympoiesis_and_Multispecies_Dialectics_as_the_Biological_Foundation_of_DDAT.txt",
      "version": "zenodo-21156188"
     }
    ],
@@ -25273,6 +25575,7 @@
      "sha256": "a0a161aa266fd6c0f34db5bd8c22b141ea01d2695d4a868e741b613d3636c596",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21159330/Re-entry_Possibility_as_a_Condition_of_Legitimacy_in_Algorithmic_Evaluation_Toward_a_Directional_Audit_Framework_for_AI-Scored_Institutions.txt",
      "version": "zenodo-21159330"
     }
    ],
@@ -25308,6 +25611,7 @@
      "sha256": "009e6648760c8d9c87682df762ea51e4acdaa9d77f2e1fb16c419294e48098bc",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21128207/Art_Audit_Theory_and_the_Ten_Systems_of_Bodily_Generation.txt",
      "version": "zenodo-21128207"
     }
    ],
@@ -25343,6 +25647,7 @@
      "sha256": "ac8e421d1fb8b7082e70e21a7d9d74f81380cbc658bddc9c1813e00a3a0bc7c8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21132012/Completed_Animism.txt",
      "version": "zenodo-21132012"
     }
    ],
@@ -25414,6 +25719,7 @@
      "sha256": "857bc0e40ea027be37b3797a611cf8634ccf54dbfab3f3819611c863fd2cdce7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21127846/The_Dialectic_of_Shannon_From_Information_Quantity_to_Information_Generation_Rate_and_Directional_Accuracy_Audit_Philosophy.txt",
      "version": "zenodo-21127846"
     }
    ],
@@ -25449,6 +25755,7 @@
      "sha256": "c2df5992e3130e8648c177adfbbf3db1e40822a493f460ac2aff194ad9c64e21",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21120885/The_Dialectic_of_Techno-Pragmatism.txt",
      "version": "zenodo-21120885"
     }
    ],
@@ -25484,6 +25791,7 @@
      "sha256": "b6ec50da92464cfe7a43d74a5841617debc5a69ec6663e7d950f3a7440c62018",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21130560/The_Possibility_of_Creative_Buddhist_Dialectics_Rewiring_Buddhism_in_the_AI-Scored_Network_Society_through_Body_Generation_Rate_Theory.txt",
      "version": "zenodo-21130560"
     }
    ],
@@ -25519,6 +25827,7 @@
      "sha256": "301547834162b862549f7e15acfd8b1700b0595e4f58a19cb19f69ce3a8f8243",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21123953/The_Self-Audit_of_Audit_Philosophy.txt",
      "version": "zenodo-21123953"
     }
    ],
@@ -25554,6 +25863,7 @@
      "sha256": "f15b766ec3187df22cb8dfa61cda4c95b2a570f779d68146f3e17c3f566d40d0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21105503/Auditing_Nishida_Kitar.txt",
      "version": "zenodo-21105503"
     }
    ],
@@ -25589,6 +25899,7 @@
      "sha256": "70a7aba2be9bbc698185baab8b1b7684ae2dff47112e559a93eef610469e98a0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21103831/The_Concept_of_Quantum_Is_Not_Indispensable_as_a_Physical_or_Engineering_Functional_Term.txt",
      "version": "zenodo-21103831"
     }
    ],
@@ -25624,6 +25935,7 @@
      "sha256": "dc9e2a8bb1782762b8e0892fb9ccda3ae3609f5917591b37434d635bfdfca25a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21093399/The_Fallacy_of_Biological_Metaphysics_Canguilhem_AI_Ethics_and_the_Audit_of_Re-Entry_Possibility.txt",
      "version": "zenodo-21093399"
     }
    ],
@@ -25695,6 +26007,7 @@
      "sha256": "7e09e7bc0b35947980990d6c051edbcca74dbb177ae71086a13b5528f4e54c72",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21063088/The_Dialectics_of_DDAT.txt",
      "version": "zenodo-21063088"
     }
    ],
@@ -25730,6 +26043,7 @@
      "sha256": "7c3df230424f4747a4eb5ddbb941805e8b45c014a6846cf64886f09797f6aa31",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21069487/The_Reification_of_Recognition_in_AI_Score_Society_From_Honneth_s_Recognition_Theory_to_Freedom-Generative_Directional_Audit.txt",
      "version": "zenodo-21069487"
     }
    ],
@@ -25765,6 +26079,7 @@
      "sha256": "bd17b40f7e5e0b88dd97d37f6c7acc4d2de9028b7610a68ec978d732f816b724",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21052142/deposit-file.txt",
      "version": "zenodo-21052142"
     }
    ],
@@ -25805,6 +26120,7 @@
      "sha256": "b9e73306ec623976e5a778f94d2283a934a78bbd204410c760603ed019332bcb",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21032166/AI_Score_Society_Is_Not_the_End_of_Freedom.txt",
      "version": "zenodo-21032166"
     }
    ],
@@ -25848,6 +26164,7 @@
      "sha256": "51b0f23af851c908b6e86d732027480a98d2f978b51eb2dd50836d621678d3bc",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21026245/AI_Score_Society_Main_Manuscript_Anonymous_AI_and_Society_FINALCHECK.docx",
      "version": "zenodo-21026245"
     },
     {
@@ -25858,6 +26175,7 @@
      "sha256": "0eeecb65530971bc630b8dfcab8edf933b99681986a87598011669ca13b3f018",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21024827/AI_Score_Society_Is_Not_the_End_of_Freedom.txt",
      "version": "zenodo-21024827"
     }
    ],
@@ -25893,6 +26211,7 @@
      "sha256": "ff6fe3ee70dfb4638d8e28e8064407301ed99237c8a6ce65f6e0847137200f23",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21019410/Auditing_Philosophical_Repetition_in_Contemporary_Vocabulary_Toward_an_Operational-Difference_Criterion_of_Theoretical_Contribution.txt",
      "version": "zenodo-21019410"
     }
    ],
@@ -25928,6 +26247,7 @@
      "sha256": "04e0e0a79d49c0ca5fcb369f5b1d19fdb250c6c74bc3a4e90010dc0ec6bd3ebe",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21019099/Auditing_the_Difference-Generation_Rate_of_Philosophical_Re-Thinking_in_Contemporary_Vocabulary.txt",
      "version": "zenodo-21019099"
     }
    ],
@@ -25963,6 +26283,7 @@
      "sha256": "808df1215a0c82219d200d5d9154c56072d545911593d5275263290ac0ac6500",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21034211/Bio-AI_Audit_Theory_Digital_Biomarker_Discovery_Latent-Space_Medicine_and_the_Freedom_Division-of-Labor_Directional_Validity_Audit_of_Biological_Difference.txt",
      "version": "zenodo-21034211"
     }
    ],
@@ -25998,6 +26319,7 @@
      "sha256": "ac8bd1e80f6116511470643978d278ea870a3f7d9ca0c9c8584d1bac4b3c4aa8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21036886/The_Creative_Limits_of_Bureaucratic_Legibility_Artistic_Practice_Bodily_Askesis_and_the_Freedom-Evolution_Validity_Audit_of_Creative_Capability.txt",
      "version": "zenodo-21036886"
     }
    ],
@@ -26033,6 +26355,7 @@
      "sha256": "f3cb262be02ca2959c6d9db9d9a86e5a4e7437f22a14d671e60a933f19969a35",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-21003986/A_Truth_Theory_of_Finitude.txt",
      "version": "zenodo-21003986"
     }
    ],
@@ -26068,6 +26391,7 @@
      "sha256": "c1fdb7a65debded80c136761d058caec36b6addca4679d48502e918cf4bede80",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20993806/An_Attempt_to_Construct_a_Quantum-Engineering_Operational_Prediction_Conceptual_Model_for_Quantum-Tomographic_Error-Structure_Estimation_and_Error-Rate_Reduction_without_Quantum_Vocabulary.txt",
      "version": "zenodo-20993806"
     },
     {
@@ -26114,6 +26438,7 @@
      "sha256": "1b6d596f50cdf7aff3676d0d7689c764fba0091e74a6413c82bf79ef190cd871",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20984641/Dialectics_of_Quantum_Engineering_Vocabulary.txt",
      "version": "zenodo-20984641"
     }
    ],
@@ -26185,6 +26510,7 @@
      "sha256": "c3228027185b0ab174df2647b969582c08a232c30238cdc9acbb58432f3196b7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20991902/From_Algorithmic_Governmentality_to_Freedom-Evolution_Audit_A_Dialectical_Reconstruction_of_AI_Score_Society_Datafied_Personhood_and_Ecological_Division_of_Labor.txt",
      "version": "zenodo-20991902"
     }
    ],
@@ -26220,6 +26546,7 @@
      "sha256": "687922ea5d18e4fda147e0cd2fed5d6e3b81a462a275260f997fd260abaadaa5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20987208/The_Case_Against_Quantum_Vocabulary_An_Audit_of_Non-Commutative_Form_Physical_Measurement_Space_and_Quantum_Computing_Without_Quantum_as_a_First_Principle.txt",
      "version": "zenodo-20987208"
     }
    ],
@@ -26255,6 +26582,7 @@
      "sha256": "1310f625593131f664795555398122f5ddcfffbe15e89d8e5fc0e96253ccc266",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20990229/The_Case_Against_Quantum_Vocabulary_as_First_Principle.txt",
      "version": "zenodo-20990229"
     }
    ],
@@ -26290,6 +26618,7 @@
      "sha256": "c20cb998325e94de87fbcc3bc4219d5dc6f25b5e65bc473e73decf3652348153",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20949647/Contemporary_Thanatological_Audit_Theory.txt",
      "version": "zenodo-20949647"
     }
    ],
@@ -26325,6 +26654,7 @@
      "sha256": "75d77a1993d5750307f12d54b1a5ece2b5d1f2a0a73f4e2f15d1b55d29dad553",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20957681/Thirty-One_Core_Theses_of_Dialectical_Direction_Audit_Theory_of_Ecological_Freedom-Evolution.txt",
      "version": "zenodo-20957681"
     }
    ],
@@ -26360,6 +26690,7 @@
      "sha256": "2269d33b33b99c1757ffd923fc59cf1f244b5f80f9181f66a8bc6f3d0ae3170f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20926052/Against_the_Ontologization_of_Quantum_Observational_Description.txt",
      "version": "zenodo-20926052"
     }
    ],
@@ -26400,6 +26731,7 @@
      "sha256": "7b01287e22e359699dc1725da3c414d6d7770970f0ecca97522ade2a96f1a9c0",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20921145/Self-Dialectic_and_Critique_of_My_Own_Papers.txt",
      "version": "zenodo-20921145"
     }
    ],
@@ -26435,6 +26767,7 @@
      "sha256": "0203ea46026911caa9361705ad8b439546c3fa7c9d7c18bf5a8fa4101f9c5140",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20839261/Can_Cosmotechnics_Audit_the_AI-Scored_Society.txt",
      "version": "zenodo-20839261"
     }
    ],
@@ -26470,6 +26803,7 @@
      "sha256": "a646465f9c4bd99049ea9976dfaeb4a5e8b6e425c47bd3e90d2ebfa57d400694",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20846119/Ecological_Division-of-Labor_Theory_and_Dialectical_Directional_Correctness-Rate_Audit.txt",
      "version": "zenodo-20846119"
     }
    ],
@@ -26505,6 +26839,7 @@
      "sha256": "fd01106c889e98ae082d0795f377c6f4b0ce460c063991cb896e19d3ca7a6f6d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20839972/Freedom-Generation_and_Freedom-Closure_in_Contemporary_Cosmology_Engineering_Biosecurity_and_Engineering_Biology_Toward_a_Dialectical_Correctness-Rate_Audit_Theory.txt",
      "version": "zenodo-20839972"
     }
    ],
@@ -26540,6 +26875,7 @@
      "sha256": "3a8b2196f5c5c7446cfda0ba27dc4230724c45e693e51d6864b2384a0ec9d2c4",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20826880/A_Critique_of_Brandom.txt",
      "version": "zenodo-20826880"
     }
    ],
@@ -26575,6 +26911,7 @@
      "sha256": "33048ac88e19521fe43f1d85c2698173816ca7e74c67e5e62f70afc068af05de",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20825237/Audit_Theory_of_Mathematical_Abstraction_and_Mathematical_Absolutization.txt",
      "version": "zenodo-20825237"
     }
    ],
@@ -26610,6 +26947,7 @@
      "sha256": "48359d299db0b1e1ca35feca9b1573189b40e950c0b33912457fb30c0f9c095e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20822698/Schizophrenia_Spectrum_as_Dysregulation_of_Dialectical_Action-Generativity_and_Correctness-Rate.txt",
      "version": "zenodo-20822698"
     }
    ],
@@ -26645,6 +26983,7 @@
      "sha256": "235d5cd2e9a1b0511dc40065d5066f3e2d8ecaa44d3f6d5b9573e6de15cc9265",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20830339/Talent_Evaluation_Theory.txt",
      "version": "zenodo-20830339"
     }
    ],
@@ -26680,6 +27019,7 @@
      "sha256": "06e8f91ee25acad26c8d670692c97dc900aadc25aed5d701133502c19c0363d6",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20815004/A_Theory_of_Intellectuals.txt",
      "version": "zenodo-20815004"
     }
    ],
@@ -26715,6 +27055,7 @@
      "sha256": "74107d449646c7f24a7dddbcb64cb86d8fa08161a607714f6f8c9c1098c0c8e9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20805101/An_Audit_Philosophy_of_Physicalist_Subject_Formation_and_the_Simulation_Hypothesis.txt",
      "version": "zenodo-20805101"
     }
    ],
@@ -26750,6 +27091,7 @@
      "sha256": "9dc3a358865f5bbb71c650f656e1d71bd15f81300ce435a44e44403282554f64",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20810723/Does_Biological_Science_Lead_Toward_Freedom-Evolution_or_Classificatory_Domination.txt",
      "version": "zenodo-20810723"
     }
    ],
@@ -26785,6 +27127,7 @@
      "sha256": "dc62e2fe4754ad314973ca793c98b9597191513739a9ab2b72512dbab5bdfbd6",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20815653/Is_Dialectical_Natural_Efficacy_a_Natural_Principle_a_Proposition_to_Be_Passed_Over_in_Silence_or_Metaphysics.txt",
      "version": "zenodo-20815653"
     }
    ],
@@ -26820,6 +27163,7 @@
      "sha256": "b89cf3cca7e24437a1a6c5c6a87e058b244d2e1ffb9ac9c42db144966ba5c8c5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20796933/An_Attempt_to_Layer_All_Ideological_Doctrines_and_Concepts_through_Ecological_Division-of-Labor_Network_Dynamics_and_Audit_Them_by_Connecting_Them_to_the_Dialectical_Correctness-Rate_of_Ecological_Freedom-Evolution.txt",
      "version": "zenodo-20796933"
     }
    ],
@@ -26855,6 +27199,7 @@
      "sha256": "189aa254a522d7c3e012b132ac9d7a3da868266114b20cd2a5702e6ab17b436b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20790043/Division-of-Labor_Dialectical_Efficacy_as_a_Principle_of_Natural_Constitution.txt",
      "version": "zenodo-20790043"
     }
    ],
@@ -26890,6 +27235,7 @@
      "sha256": "5df8df19d762ba74853ee18a992f95ccf8bdf659b8619449c52550bb8f9636a7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20794978/Ecological_Division-of-Labor_Efficacy_Audit_Theory_for_Preventing_the_Hierarchization_of_Differentiated_Individuals.txt",
      "version": "zenodo-20794978"
     }
    ],
@@ -26925,6 +27271,7 @@
      "sha256": "bc182cc6d4f85931c4eb81c7b7ccfd5799927be934dafabf08ec99e18d9ba37c",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20784283/A_Preliminary_Essay_on_Dialectical_Direction-Correctness_Audited_Resultism.txt",
      "version": "zenodo-20784283"
     }
    ],
@@ -26960,6 +27307,7 @@
      "sha256": "4dd6874a0a3d4a7dbbc6565c4c05c2ac19017a0b047376ac7e920cc7bac8f84b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20778923/A_Theory_of_Philosophy.txt",
      "version": "zenodo-20778923"
     }
    ],
@@ -26995,6 +27343,7 @@
      "sha256": "c0eb9068a669161470ca9ce58cf057ddf92d8aa2bc55a158abd26cfb3042d096",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20783806/Audit_Theory_of_Human-Ecological_Freedom-Evolution_Correctness.txt",
      "version": "zenodo-20783806"
     }
    ],
@@ -27030,6 +27379,7 @@
      "sha256": "f42e559e4d3f1556f01f9e7332caf95b90418229f5a3cf07dd870da06a370ab5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20779114/Ecological_Division-of-Labor_Efficacy_Audit_of_Score_Reason_Network_Social_Space.txt",
      "version": "zenodo-20779114"
     }
    ],
@@ -27065,6 +27415,7 @@
      "sha256": "805a785579424106d622cdfbae3c5c02e7458a0da7948ab9ac41b35af5d32802",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20774235/Free_Will_as_a_Language_Game_A_Critique_of_the_Science_of_Free_Will.txt",
      "version": "zenodo-20774235"
     }
    ],
@@ -27100,6 +27451,7 @@
      "sha256": "53aea1f76737f98a0407f6d24b3a1acbb99c77f8d208fdf4efb93ccd1c159bc5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20768164/Free_Will_as_a_Language_Game.txt",
      "version": "zenodo-20768164"
     }
    ],
@@ -27135,6 +27487,7 @@
      "sha256": "d3326a0072b154d034a740d00a85436b8b500875a602869b45f211e28d610c8f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20758330/A_Critique_of_Simulation-Hypothesis-Based_Metaphysical_Belief-Generating_Existentialism.txt",
      "version": "zenodo-20758330"
     }
    ],
@@ -27170,6 +27523,7 @@
      "sha256": "3e797e43770b8c404821b7ea82a0ff7374c727543f09c33c96a32a9729e35ff7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20760485/A_Practical_Audit_Philosophy_of_Good_Metaphysics_and_Bad_Metaphysics_Institutional_Design_and_Applied_Systems_Based_on_Ontological_Belief_Models_the_Sevenfold_System_of_Generativity_and_Dialectical_Directional_Correctness.txt",
      "version": "zenodo-20760485"
     }
    ],
@@ -27205,6 +27559,7 @@
      "sha256": "a9d65c9fa255157c2145a9fe0e09577a546aab3d2fc24a7675ca7c844aca4f7c",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20759113/A_Theory_of_Freedom_as_a_Generative_Condition.txt",
      "version": "zenodo-20759113"
     }
    ],
@@ -27240,6 +27595,7 @@
      "sha256": "0ae5aa5e1ac6cc3fd21656ef7d90791fa8c2a889250d522bc0a57e33434a2f43",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20756792/An_Attempt_to_Conceptualize_Operator-Language_Power_Toward_the_Completion_of_an_Audit_Theory_of_Dialectical_Directional_Correctness-Rate_in_the_Evolution_of_Freedom.txt",
      "version": "zenodo-20756792"
     }
    ],
@@ -27275,6 +27631,7 @@
      "sha256": "54b7b347fd06b70d5ac47d72c8bafe6ee45ab014f904ef6b19e6d8715c003112",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20754109/Music_Audit_Theory.txt",
      "version": "zenodo-20754109"
     }
    ],
@@ -27310,6 +27667,7 @@
      "sha256": "b04289cbfb6ed75b9a7d730d7bbda767831072ab46678716c905d79bf502c048",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20756569/Practical_Audit_Philosophy_of_the_Correctness-Rate_of_Human_Freedom-Evolution_Whole-System_Network_Dialectical_Evolution_Multilayered_Efficacy-Generation_Rate_and_the_Audit_of_Freedom-Generating_Direction.txt",
      "version": "zenodo-20756569"
     }
    ],
@@ -27345,6 +27703,7 @@
      "sha256": "711f83e3bfa003e5beb7c36e3cd2af84cdb4d880d9cfdb5378ef381353a33446",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20760223/When_Does_Physics_Become_Metaphysics_A_Dialectical_Audit_Theory_of_Physical_Metaphysics_From_Duhem_to_the_Simulation_Hypothesis_the_Many-Worlds_Interpretation_Mathematical_Cosmology_and_the_Sevenfold_System_of_Bodily_Generativity.txt",
      "version": "zenodo-20760223"
     }
    ],
@@ -27380,6 +27739,7 @@
      "sha256": "1d6eea9492cd9bc12e2c1699afa2a3c7cc13c14ec466e0fa1e7522350cc39341",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20741622/Can_Equations_Prove_the_World_A_Generative-Rate_Audit_of_Scientific_Progress_and_the_Metaphysical_Transformation_of_Modern_Science_On_Cosmological_Myth_Information_Ontology_and_AI_Science.txt",
      "version": "zenodo-20741622"
     }
    ],
@@ -27415,6 +27775,7 @@
      "sha256": "30838e989dc8738cc6a723bc42d62a5a1fc3f2918d388cbb35ad04f3d9dad8cb",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20743447/From_a_Dialectical_History_of_the_Philosophy_of_Action_toward_a_Philosophy_of_Practical_Audit_Auditing_the_Return-Structure_of_Freedom-Generation_through_Blondel_Paliard_Hegel_Marx_Sartre_Merleau-Ponty_and_Ricoeur.txt",
      "version": "zenodo-20743447"
     }
    ],
@@ -27450,6 +27811,7 @@
      "sha256": "560ca0b2e5a0e5c230548810321f70e2812d3ead3d10d5c2d08e54ad1485bccd",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20741780/Whole-System_Network_Dialectical_Evolution_Theory_Everything_Is_Not_Connected_Everything_Is_Acting.txt",
      "version": "zenodo-20741780"
     }
    ],
@@ -27485,6 +27847,7 @@
      "sha256": "46cd63e4072abc7d40edbe1a2855e5ed48fd2afaff72bb9c3a03d63617424c1b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20723965/A_Preliminary_Essay_on_AI_Ecological_Division-of-Labor_System_Economics_Dialectical_Directional_Correctness-Rate_and_Economic_Participation_Conditions_in_Freedom-Evolution.txt",
      "version": "zenodo-20723965"
     }
    ],
@@ -27520,6 +27883,7 @@
      "sha256": "31e62a1705bfb1ef2cfddd3cca6839b06ac390ebab74b44b5fc19a3a67908afa",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20725277/Dialectical_Direction_Audit_Theory_of_Position-Generation_in_AI-Scored_Bureaucracy_An_Essay_on_Daoist_Thought_Effort_Ethics_Slave_Morality_and_the_Lifeworld_Audit_Subject.txt",
      "version": "zenodo-20725277"
     }
    ],
@@ -27555,6 +27919,7 @@
      "sha256": "6016ec02294b4228df6e74b34450736139f2dcaa1ef5c4d4f220cda99cd45bf8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20728935/Is_Natural_Selection_a_Naked_Sign_The_Language-Game_of_Scientific_Vocabulary_Social_Darwinism_as_a_Libidinal_Belief-Drive_Apparatus_and_the_Audit_of_Freedom-Generation.txt",
      "version": "zenodo-20728935"
     }
    ],
@@ -27590,6 +27955,7 @@
      "sha256": "5dc41da09c44476ec1407f934fddbb3c5a727c2c12da8978ce0271c6bea957ab",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20712726/AI_Credit-Scoring_Society_Is_Not_the_End_of_Freedom_The_Basic_Structure_of_the_Problem_Toward_a_Dialectical_Direction_Audit_Theory_of_Freedom-Generation.txt",
      "version": "zenodo-20712726"
     }
    ],
@@ -27625,6 +27991,7 @@
      "sha256": "3dc30f679da3d427c9dc70e0202d27c0de8d19a10c67f0deb899b467c35a6247",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20711037/An_Ecological-Generative-Rate_Re-Audit_of_Logical_Atomism_The_Basic_Structure_of_Dialectical_Efficacy_across_5E_Cognition_Enactivism_and_Cultural_Institutions.txt",
      "version": "zenodo-20711037"
     }
    ],
@@ -27660,6 +28027,7 @@
      "sha256": "8547fa68cadc38a2e9f7447ffa6066bd3ba9293e1f09bd6a8cfeb0e0f580da8c",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20715215/Hermeneutic_and_Social-Theoretical_Audit_of_Contemporary_Social_Systems_An_Analysis_of_Horizons_Capital_Habitus_and_Classification_Loops_through_Gadamer_Bourdieu_Hacking_and_DDAT.txt",
      "version": "zenodo-20715215"
     }
    ],
@@ -27695,6 +28063,7 @@
      "sha256": "7a35b264df441141549ac1f2a1f76a1185ee52aa9bd1a155600e01235281df51",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20716017/Narrative_Self-Interpretation_against_Institutional_Classification_Paul_Ricoeur_on_Narrative_Identity_Memory_Responsibility_and_the_Dialectical_Direction_Audit_of_AI_Scoring_Society.txt",
      "version": "zenodo-20716017"
     }
    ],
@@ -27730,6 +28099,7 @@
      "sha256": "65f733c9662978294b524d57c245f5e73116b67fd17da942ee170299b582b441",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20704239/A_Critical_Audit_Theory_of_the_Mathematical-Conceptual_Metaphysics_of_Grammatical_Operators_Auditing_Ontological_Overreach_in_AI_Scoring_Society_Foundations_of_Mathematics_Informational_Realism_and_Cosmological_Mathematicalism.txt",
      "version": "zenodo-20704239"
     }
    ],
@@ -27765,6 +28135,7 @@
      "sha256": "85f00151f1ceaf8a27fe4d40517bd97d996e00bbe4dee45a15f778ea7cdb51be",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20694178/A_Directional_Audit_Theory_of_Cultural_Rate_Correctness-Rate_Analysis_of_Community-Driving_Apparatuses_and_Dialectical_Freedom-Generation_in_the_Pan-Cultural_Phase.txt",
      "version": "zenodo-20694178"
     }
    ],
@@ -27800,6 +28171,7 @@
      "sha256": "a8e9c32ff1ee377d3c938e970b22c1c6e002e5be317cd2d37b445814f49fb71d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20694020/A_Preliminary_Study_on_Correctness_Rate_Variables_in_the_Audit_Theory_of_Dialectical_Directional_Correctness_for_Ecological_Freedom_Evolution.txt",
      "version": "zenodo-20694020"
     }
    ],
@@ -27835,6 +28207,7 @@
      "sha256": "b60019c23236f208f12ebc6d86a14cc9cb4bbc388fe19c4b1c541a4dbe80c4ed",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20701633/Audit_Ethics_of_Dialectical_Freedom_Toward_a_Layered_Temporal_Theory_of_Kantian_Good_Will_Goal-Driven_Agency_Ethical_Distance_Epistemic_Injustice_the_Seven_Generative_Rates_and_Dialectical_Direction_Correctness.txt",
      "version": "zenodo-20701633"
     }
    ],
@@ -27870,6 +28243,7 @@
      "sha256": "2084bc66e3b37fa36310fb34a47dab39e36f828112c4ca48370b01348fc38271",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20700564/The_Non-Justificatory_Hegelian_Audit_Manifesto_for_Freedom-Generation_Toward_a_Challenging_and_Creative_Redesign_of_AI_Credit-Scoring_Society.txt",
      "version": "zenodo-20700564"
     }
    ],
@@ -27905,6 +28279,7 @@
      "sha256": "fccb5c76d90cecefc3d5bfd71fa8e9117389b27759ec5ce32ab538c0d9ece9b8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20679582/A_Study_of_the_Social_Adoption_of_Belief_Models_in_Periods_of_Civilizational_and_Social_Transition_From_the_History_of_Philosophy_to_Belief-Generation-Rate_Audit_Theory_Dialectical_Correctness_Rate_and_the_Seven_Generative_Systems.txt",
      "version": "zenodo-20679582"
     }
    ],
@@ -27940,6 +28315,7 @@
      "sha256": "f70915c331bbf675fa2cde2ae9cdcdc5584b438b39d8bfc319511e1eb699ee51",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20674494/From_the_End_of_Freedom_to_the_Audit_of_Freedom_s_Direction_A_Dialectical_Justification-Generation_Rate_Analysis_of_Anarchism_Liberalism_and_Efficiency-Financialism_in_AI_Credit-Scoring_Society.txt",
      "version": "zenodo-20674494"
     }
    ],
@@ -27975,6 +28351,7 @@
      "sha256": "5ab821f005d055283580b58ce7dc2b41bd4708c93f225ab9899298287bdad4a9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20678145/Individualized_Capability-Generative_Education_Audit_in_the_Age_of_AI.txt",
      "version": "zenodo-20678145"
     }
    ],
@@ -28010,6 +28387,7 @@
      "sha256": "215343f5edd8d37e23c70614b41b2193567a3c94aa73746ee82a21034ebdfc73",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20664906/Generative-Rate_Audit_Theory_of_Myth_and_Folklore_Human_Operating_Apparatuses_Dialectical_Operation_Rate_Eco-Biological_Division-of-Labor_Justification_Rate_and_Planetary_Narrative_Ecology.txt",
      "version": "zenodo-20664906"
     }
    ],
@@ -28045,6 +28423,7 @@
      "sha256": "b5390f0953a7d6fdfaaf16db5c6e8238ec2110d90591f475474add2cfd26569a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20656321/The_Pre-Differential_Field_and_Pre-Token_Condition_Theory_of_Language_A_Layered_Theory_of_Latent_Activation_the_Seven_Generative_Rates_and_AI_Language_Operation_Audit.txt",
      "version": "zenodo-20656321"
     }
    ],
@@ -28080,6 +28459,7 @@
      "sha256": "e8e35e21353ffd7cee32ddc6a75a8a3589a80d9b47b5fd10878a4d05625cc2b1",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20642201/An_Audit_Theory_of_Schizo_Systemic_States_under_Dialectical_Absolute_Spirit_Operation.txt",
      "version": "zenodo-20642201"
     }
    ],
@@ -28115,6 +28495,7 @@
      "sha256": "34ed8621edb6ca4c53a7fd6c4eaace3d80af25fdef201c24fffc62e6303c2fc8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20635239/Laoist_Audit_of_Contemporary_Data_Immortalism_Preserved_Names_Drive-Based_Effort_and_the_Return_from_Datafied_Selfhood.txt",
      "version": "zenodo-20635239"
     }
    ],
@@ -28150,6 +28531,7 @@
      "sha256": "65d35811e7ddbd5e47bf8f548097acf08901d46e42e71c74952b3e5421cc8ca4",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20639411/Philosophy-Rate_Audit_Theory_A_Meta-Philosophical_Audit_of_the_Transition_from_Preparatory_Philosophy_to_Justificatory_and_Meaning-Producing_Philosophy_in_an_Age_When_AI_Mediates_Conceptual_Unification_and_Identity.txt",
      "version": "zenodo-20639411"
     }
    ],
@@ -28185,6 +28567,7 @@
      "sha256": "5a9118b78d12a143e5f377eee201999828a5bf1d919c65c6c44197a599add54f",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20618529/A_Transcendental_Audit_of_the_Black_Hole_Concept_A_Kantian_Critique_of_Thought_Experiment_Mathematical_Modeling_Observational_Reconstruction_and_Ontologization.txt",
      "version": "zenodo-20618529"
     }
    ],
@@ -28220,6 +28603,7 @@
      "sha256": "99690dea2abef05f4348843e10b20f6a9b9689e5ece0336e297d9713e2be0cba",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20620245/DDAT_White_Paper_1.0_Dialectical_Direction_Audit_Theory_Freedom_Dialectic_Justification-Generation_Rate_System_A_Second-Order_Audit_Framework_for_AI_Scoring_and_Institutional_Evaluation_Systems.txt",
      "version": "zenodo-20620245"
     }
    ],
@@ -28255,6 +28639,7 @@
      "sha256": "bdf46599d479e1102e30c4598b50bfb11268b87b6d8e5cc5922b121b12e02ae8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20621225/Dialectical_Direction_Audit_Theory_of_Ecological_Freedom-Evolution_Toward_an_Audit_of_External_Dialectics_and_Self-Enclosed_Dialectics_Connection_to_the_Correctness-Rate_Model.txt",
      "version": "zenodo-20621225"
     }
    ],
@@ -28290,6 +28675,7 @@
      "sha256": "907c876b3d99ad61fb2e50c04ae2ee3044084964e59b85c555f6a0073ab20688",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20624550/The_Dark_Enlightenment_Neoreaction_and_the_Correctness-Rate_Audit_of_Dialectical_Freedom_Evolution_A_DDAT-Based_Trial_for_Auditing_Anti-Democratic_Acceleration_Elite_Governance_and_Justification-Generating_Closure_Abstract.txt",
      "version": "zenodo-20624550"
     }
    ],
@@ -28325,6 +28711,7 @@
      "sha256": "305d37bf2db13169eb0f96da6b978b16375fd86fd18f279b5b4f29cdb7d33cd2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20621041/Toward_a_Dialectical_Audit_Theory_of_Freedom-Correctness_Generation_Rate_A_Genealogy_of_the_Dialectic_of_Dialectics_from_Hegel_to_AI_Scoring_Society.txt",
      "version": "zenodo-20621041"
     }
    ],
@@ -28360,6 +28747,7 @@
      "sha256": "859e8c7165710a4954fc83f0cad56d110b09a0c593305e047737f659a7fe56be",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20604025/A_Trial_Theory_of_Dialectical_Generative_Accuracy_for_Auditing_the_Legitimacy_and_Danger_of_Connecting_Sartrean_Self-Responsibility_with_Hegelian_Historicism_Abstract.txt",
      "version": "zenodo-20604025"
     }
    ],
@@ -28395,6 +28783,7 @@
      "sha256": "6e0c10dcfdbbf35e1ce9660bfd338e0d4fa7e0acc2f5d12506f1b45f5eb3422b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20610425/An_Audit_Theory_of_Instrumental_Reason_Post-Hegelian_Philosophy_of_History_Critical_Theory_and_the_Correctness-Rate_Audit_of_Freedom_in_AI_Surveillance_Society.txt",
      "version": "zenodo-20610425"
     }
    ],
@@ -28430,6 +28819,7 @@
      "sha256": "10a531851d69a717e60b7413bcaa25b18ed2c8b6a37af59f99e8a863c0da53d8",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20608114/Auditing_Environmental_Victimhood_in_Anti-AI_Environmental_Ethics_A_Trial_Protocol_for_Distinguishing_Real_Ecological_Burden_from_Moralized_Technological_Refusal.txt",
      "version": "zenodo-20608114"
     }
    ],
@@ -28465,6 +28855,7 @@
      "sha256": "aa6e47e147882530bc0911cbfa2fcad83024b300de960fbdafc3819642bdc93c",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20603612/Is_It_Impossible_to_Measure_the_Dialectical_Justification-Generation_Rate_of_Freedom_s_Progress_A_Trial_Theory_of_Auditing_Freedom-Progress_Claims_in_Generative-Rate_Audit_Philosophy.txt",
      "version": "zenodo-20603612"
     }
    ],
@@ -28500,6 +28891,7 @@
      "sha256": "dc43ff1e068d9651bb67ef86346fc09b0fc5d97175b2a53041804d086958b347",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20604554/Kierkegaardian_Paradox_Audit_A_Practical_Belief-Generation-Rate_Audit_Protocol_With_Applications_to_Biblical_Absolutism_Anti-Biblical_Naturalism_Theoretical_Physics_AI_Theology_and_Data_Immortalism.txt",
      "version": "zenodo-20604554"
     }
    ],
@@ -28535,6 +28927,7 @@
      "sha256": "32ec94dd367908c10a804cf3b1f8ad7301723830cb7cde5faa065909f0332339",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20593974/An_Audit-Philosophical_Essay_on_the_Ontologization_of_Theoretical-Physics_Vocabulary_Ontological_Prejudice_the_Transcendental_Ego_the_Transcendental_Object_and_Noumena_as_Critical_Coordinates.txt",
      "version": "zenodo-20593974"
     }
    ],
@@ -28570,6 +28963,7 @@
      "sha256": "27e844c8596b11253c85b74b49066b9c115c0edf44e3c3ca2f3ef385421c4eef",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20594367/An_Essay_on_the_Dialectical_Generative_Correctness_Rate_in_Hyper-Folklore_Society_The_Moralization_of_Life_Divisional_Responsibility_and_Audit_Philosophy_in_the_Information_Society.txt",
      "version": "zenodo-20594367"
     }
    ],
@@ -28605,6 +28999,7 @@
      "sha256": "5887494c31ba5e8b88f09a24cd234e36b67fc384a835714a02d8ec308fd963e1",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20590545/Dialectical_Justification_Generation_Rate_Theory_An_Audit_of_Belief_Models_Market_Theology_Victimhood_Theology_Social_Darwinism_and_AI_Score_Society.txt",
      "version": "zenodo-20590545"
     }
    ],
@@ -28640,6 +29035,7 @@
      "sha256": "3c6f7af250f098ead6d7ad9b8e9849f392d6a89921a47dcc98ba6468ef03d1f2",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20593607/Practical_Audit_Philosophy_Beyond_Kantian_Agnosticism_and_Wittgensteinian_Quietism_From_Limit-Critique_and_Use-Critique_to_the_Audit_of_Layer-Overreach_Institutions_Bodies_and_Belief_Generation.txt",
      "version": "zenodo-20593607"
     }
    ],
@@ -28675,6 +29071,7 @@
      "sha256": "53945b21d9d67a755191f593e3a6b6268684bb3946d443bf95b67ec9b963280e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20585642/The_Audit_Theory_of_Completed_Animism_Kantian_Reflective_Teleology_and_the_Philosophy_of_Responsiveness.txt",
      "version": "zenodo-20585642"
     }
    ],
@@ -28710,6 +29107,7 @@
      "sha256": "87dbf9b35ee6693cdfcfbced40ea87df45fa06150b565a0521bc0b7fda5b6aee",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20578872/Kantian_Limit-Audit_and_Wittgensteinian_Use-Audit_On_the_Point_Where_Scientific_Vocabulary_Turns_into_Metaphysics.txt",
      "version": "zenodo-20578872"
     }
    ],
@@ -28745,6 +29143,7 @@
      "sha256": "7985d53ad9776339752635de924aa4b15db981ac5a0d7a99ae410beefcd48df3",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20580433/The_Socio-Biophysical_Dialectical_Observation_Model_An_Audit_Theory_of_Contradiction_Processing_Regeneration_and_Closure_in_Bodies_Institutions_AI_Credit_Societies_Cities_and_Ecosystems.txt",
      "version": "zenodo-20580433"
     }
    ],
@@ -28780,6 +29179,7 @@
      "sha256": "4a64e967b710693b10f38828081dd4172cb1bf636279f643c328c9ba0ca2c552",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20578379/Transcendental_Metaphysics_as_Audit_A_Kantian_Critique_of_Contemporary_Cosmological_Language_Games.txt",
      "version": "zenodo-20578379"
     }
    ],
@@ -28815,6 +29215,7 @@
      "sha256": "cf15ffdb7a185780587f919815aa71af3ddf645ae077671c70df471474437020",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20566971/The_Dialectic_of_World-Capacitation_and_AI_Score_Capitalism_An_Essay_on_Necessity_Management_Engineering_the_Loss_of_True_Dialectic_and_Return-Based_Creativity.txt",
      "version": "zenodo-20566971"
     }
    ],
@@ -28850,6 +29251,7 @@
      "sha256": "61ee409fdb34749d2bb00977827b61fc41e561efdd23767d9ff4b6144fcc1020",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20569071/The_Dialectical_Evolution_of_Freedom-Order_AI_Credit-Scoring_Society_the_Biopolitical_Body_the_Biosocial_Body_and_the_Ecological-Biological_Division_of_Labor.txt",
      "version": "zenodo-20569071"
     }
    ],
@@ -28885,6 +29287,7 @@
      "sha256": "0ebbe72055400cb8d85f280ae514a5e22379fdb04f9ef1027521a87d6ecdd33e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20554758/Post-Functional_Concept_Theory_and_the_Layer-Specific_Repositioning_of_Physical_Ontology_A_Kantian_Critique_of_Conceptual_Inflation_in_Physics_AI_and_Contemporary_Theory.txt",
      "version": "zenodo-20554758"
     }
    ],
@@ -28920,6 +29323,7 @@
      "sha256": "b0cf198bb825121f57f6513ffe749b67ddb84838b7851d26a3301542c854df22",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20535356/A_Kantian_Essay_on_Physicalist_Ontology_and_Experiences_Beyond_the_Language_Games_of_Modern_Mystical_Experience.txt",
      "version": "zenodo-20535356"
     }
    ],
@@ -28955,6 +29359,7 @@
      "sha256": "e62c453130604f58ed3e1b6c30aefcb57ea939a403916014b9467ad8d0982509",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20535869/Adaptive_Generative_Rate_and_Freedom_Generative_Rate_A_Theoretical_Framework_for_AI_Sociometric_Scoring_Society_Dialectics_Political_Biology_and_Civilizational_Sustainability.txt",
      "version": "zenodo-20535869"
     }
    ],
@@ -28990,6 +29395,7 @@
      "sha256": "8143bb1b5aa891afbdf5df90a24215bc616ad5c3107a5c6196b43b12604b33a5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20543404/Evaluable_Biological_Capital_and_Returnable_Freedom_A_Theoretical_Critique_of_AI-Score_Society_through_Hegel_Social_Darwinism_and_the_Seven_Systems_of_Generativity.txt",
      "version": "zenodo-20543404"
     }
    ],
@@ -29025,6 +29431,7 @@
      "sha256": "eef69412ba564bf2d918e0f892ee9819ee2f528960a323cfedad7cf36a94de94",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20541203/From_Selection_to_Fulfillment_An_Essay_on_Ecological_Division_of_Labor_and_the_Generative_Rate_of_Divisional_Relations_toward_the_Evolution_of_Freedom.txt",
      "version": "zenodo-20541203"
     }
    ],
@@ -29060,6 +29467,7 @@
      "sha256": "f061823917aa980f259177ce1620f1bbdb48c9b976e7e84952429055dbd8f5f9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20541101/Mathematized_Transcendental_Illusion_Mathematical_Cosmology_Mystical_Experience_and_the_Seven_Generative_Rates_of_Reason_s_Transgression.txt",
      "version": "zenodo-20541101"
     }
    ],
@@ -29095,6 +29503,7 @@
      "sha256": "e308c83796d69c35ef63b4708d3901c40fabf0145d4d0f8619f23d43b9871e08",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20536646/Theory_of_Everyday_Life_An_Essay_Addressed_to_Philosophy_That_Has_Forgotten_the_Lifeworld_Prosaic_Life_the_Seven_Generative_Systems_and_Ecological-Biological_Division_of_Labor_in_the_Age_of_AI_Information-Generation_Overload.txt",
      "version": "zenodo-20536646"
     }
    ],
@@ -29130,6 +29539,7 @@
      "sha256": "3284434a5c4f253c48c58d47a1f0fcca562af21bee26bc5854f2889e2775ce51",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20519068/Belief_Observation_Theory_and_Belief_Generation_Rate_A_Practical_Ontology_of_Truth-Feeling_Reality_Contact_Generation_Responsibility_and_Return_in_AI_Civilization.txt",
      "version": "zenodo-20519068"
     }
    ],
@@ -29165,6 +29575,7 @@
      "sha256": "dfd0c1fa4c82294b83e042dd21e12d9939c76398cf36e6b0400e843370e3183b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20526534/Embodied_Bio-Dialectics_and_Eastern_Awakening_as_Castrative_Return_Optimizing_Hegelian_Dialectic_through_the_Seven_Systems_of_Generative_Rate_and_a_Measurable_Model_of_Returnable_Freedom.txt",
      "version": "zenodo-20526534"
     }
    ],
@@ -29200,6 +29611,7 @@
      "sha256": "f06f0f4a0212e5c597a08180168471b406fb0f723d751b2e14bbb6fd5040cc40",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20527937/Scientific_Vocabulary_and_the_Return_of_Metaphysics_A_Kantian_Critique_of_Quantum_Mechanics_Simulation_Hypotheses_and_AI_Mythology.txt",
      "version": "zenodo-20527937"
     }
    ],
@@ -29235,6 +29647,7 @@
      "sha256": "3b0669d25b2288cb03dcb00a0a5d1e52ff7d8deb06d916572a82cbcd672f1b80",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20504970/Data_Immortalism_and_Return_Generation_Rate_Output_Compulsion_Intra-Bodily_Society_and_Embodied_Ascetic_Regulation_in_the_Age_of_Generative_AI.txt",
      "version": "zenodo-20504970"
     }
    ],
@@ -29270,6 +29683,7 @@
      "sha256": "0caf75ce88ad5f0c7a45b326da64073c69cbb73105c1c0b9fb238a25c513f8a3",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20508865/The_Essential_Problem_of_AI-Governed_Society_New_Horizons_of_Creativity_and_Ethics_On_Civilizational_Response_Capacity_from_a_Toynbee-Hegelian_Perspective.txt",
      "version": "zenodo-20508865"
     }
    ],
@@ -29305,6 +29719,7 @@
      "sha256": "792805813588eea5f0e38066f43915dfaf3d9951bcb163051aaa3d859b62e8e7",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20482290/Community_Generative_Design_as_Multi-Layer_Return_Ecology_A_Bio-Social_Design_Theory_of_Body_Space_Biological_Recovery_Conditions_and_Community_Formation_in_AI_Civilization.txt",
      "version": "zenodo-20482290"
     }
    ],
@@ -29340,6 +29755,7 @@
      "sha256": "82937164206b4efcfc5145ec40ca79f5127224c3be7c83c540f5c6313c0153fd",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20481470/Dao_Theory_as_Dynamic_Biology_A_Practical_Essay_on_the_Genesis_of_Freedom_Beyond_Language_Games.txt",
      "version": "zenodo-20481470"
     }
    ],
@@ -29375,6 +29791,7 @@
      "sha256": "269701eeb344fb439a78526c915e48f6560765f11e4cdf269b943143cff8102a",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20481824/Generative_Rate_of_Freedom_and_the_Historical_Body_A_Bio-Social_Theory_of_Freedom_Before_and_After_the_Omega_Point.txt",
      "version": "zenodo-20481824"
     }
    ],
@@ -29410,6 +29827,7 @@
      "sha256": "d8ead453efe3593245bf02b62829cfddb7c693b0de84060e752a347580e25314",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20438154/Duration_Repetition_and_Micro-Difference_Observation_Toward_a_Theory_of_Closed-Loop_Routines_and_Relational_Generative_Change.txt",
      "version": "zenodo-20438154"
     }
    ],
@@ -29445,6 +29863,7 @@
      "sha256": "9c8155933482e8ae9ca4d515f24c0338282bc2130b61b1a90c21a328e9131c45",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20438504/MECHANISTIC_RECOGNITION_AND_REALITY_RETURN_FAILURE_Simulation_Hypothesis_Derealization_and_Suicidal_Ideation_under_High-IGR_Civilization.txt",
      "version": "zenodo-20438504"
     }
    ],
@@ -29480,6 +29899,7 @@
      "sha256": "a6f9e7f898d16d39f6a5c6eacc7cd2566345bea1b9703bfa25e168b4f08f9aaa",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20410996/Truth_Experience_Generative_Rate_Systems_A_Meteorological_Observation_Model_of_Experiential_Generative_Dynamics.txt",
      "version": "zenodo-20410996"
     }
    ],
@@ -29515,6 +29935,7 @@
      "sha256": "e7cc57fe775a8098949ed7c789d4b3a1268b82f29e46e81ca0c1ed6a451cf147",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20391527/Complete_Animism_and_the_Theory_of_the_Cosmic_Creator_s_Nature_Toward_the_Recognition_of_the_Universe_as_a_Technologically-Mediated_Sentient_Relational_Structure.txt",
      "version": "zenodo-20391527"
     }
    ],
@@ -29550,6 +29971,7 @@
      "sha256": "7b0023a81801eb46954c1de7757cb371a1bba550ec9e9d6408917442f29db33b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20372937/Completed_Animism_and_the_Omega_Point_Toward_a_Multi-Layer_Synchronization_Theory_of_Civilization_in_Accelerated_AI_Society.txt",
      "version": "zenodo-20372937"
     }
    ],
@@ -29585,6 +30007,7 @@
      "sha256": "2a15ef2c2d4910e3b4a2ad7a6dd77ea0eb80a931ea5e67e6de4da9943ce797a9",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20363909/Body_Ethics_After_Algorithmic_Castration_Toward_a_Theory_of_Sustainable_Generative_Rate.txt",
      "version": "zenodo-20363909"
     }
    ],
@@ -29620,6 +30043,7 @@
      "sha256": "7bfdf2375ae30be70953dacc48bca23a3f1629f09e726019c66359350cedf735",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20363763/Hegelian_Absolute_Spirit_and_the_Phases_of_Trans-Techno-Humanism_True_Animism_and_the_Language_Game_of_Human_Purpose.txt",
      "version": "zenodo-20363763"
     }
    ],
@@ -29655,6 +30079,7 @@
      "sha256": "bc4ff152c2f8bd7a7b34f1b391242bff0bb2166b5de0e66418b6fa275c8b73f5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20365189/Neuroecological_Wu-Wei_Theory_Ancient_Embodied_Practices_and_the_Regulation_of_Human_Generative_Systems.txt",
      "version": "zenodo-20365189"
     }
    ],
@@ -29690,6 +30115,7 @@
      "sha256": "a5ce61a94e8d534b167c5b0abeb345e7b91e69b42c251a87c460977d07a371de",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20342340/Personal_Space_Generation_Theory_in_the_AI_Era_Levinas_Yi-Fu_Tuan_Laozi_and_Neuroecological_Society.txt",
      "version": "zenodo-20342340"
     }
    ],
@@ -29725,6 +30151,7 @@
      "sha256": "7d12050749186a5b2e0605b710f09af78614aa38beafbfac66cc1d27170feee4",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20308151/Enlightenment_as_Embodied_Reality_Acceptance_Theory_An_Observational_Framework_for_Reality_Synchronization_Embodied_Regulation_and_Human_Continuity_in_the_AI_Civilizational_Age.txt",
      "version": "zenodo-20308151"
     }
    ],
@@ -29760,6 +30187,7 @@
      "sha256": "cb79134cc7301a101bb4d7a1b1b471aab91922eb8166a7f9e1411f8a037b3bdb",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20284096/CEPGR_Civilizational_Ecological_Perception_Generation_and_Regulation_Perceptual_Sustainability_Temporality_and_Embodied_Participation_in_AI_Civilization.txt",
      "version": "zenodo-20284096"
     }
    ],
@@ -29803,6 +30231,7 @@
      "sha256": "5d4a23b57dd62548696b8b88f6eca2a58a008658328471c239b48c148af289cd",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20266410/Ecological_Freedom_Body_Space_Return_After_AI_Reconstructing_Freedom_Beyond_Reaction_Acceleration_and_Collapse.txt",
      "version": "zenodo-20266410"
     },
     {
@@ -29813,6 +30242,7 @@
      "sha256": "5d4a23b57dd62548696b8b88f6eca2a58a008658328471c239b48c148af289cd",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20266410/Ecological_Freedom_Body_Space_Return_After_AI_Reconstructing_Freedom_Beyond_Reaction_Acceleration_and_Collapse.txt",
      "version": "zenodo-20266380"
     }
    ],
@@ -29848,6 +30278,7 @@
      "sha256": "163425990c38d5a141a6a0a16928aa58e89cc114c79acb670a43690d4175273d",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20248915/Body_Experimental_Philosophy_of_Return_Testing_Philosophy_Through_Body_Space_Attention_Judgment_and_Action.txt",
      "version": "zenodo-20248915"
     }
    ],
@@ -29883,6 +30314,7 @@
      "sha256": "3e8a465c8df342c7852b7b9aec7a318c9f4a81e5068793aaad3c1877acc9b27e",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20248445/Civilization_Body_Social_Body_and_Human_Body_Integrative_Collapse_and_Generative_Rate_Theory.txt",
      "version": "zenodo-20248445"
     }
    ],
@@ -29918,6 +30350,7 @@
      "sha256": "74095d81a0f20a9e2b36d7c1ecdca3a0820913f00ff93deaeae0d4e50dd9b324",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20258486/Post-AI_Neurocapitalism_Civilizational_Nervous_System_Theory_and_the_Study_of_Sustainable_Generative_Processes_Toward_Embodied_Federation_and_Return_Civilization_in_the_Age_of_AI.txt",
      "version": "zenodo-20258486"
     }
    ],
@@ -29953,6 +30386,7 @@
      "sha256": "50a01b220cd29de784137424ff88f04680ccbc7ac95ee8ad44167f36f77ffbea",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20252829/Time_Generation_Theory_TGT_Information_Generation_Rate_and_Temporal_Existence_in_High-Information_Environments_A_Biophysical_and_Philosophical_Framework_of_Body-Time_Generation.txt",
      "version": "zenodo-20252829"
     }
    ],
@@ -29988,6 +30422,7 @@
      "sha256": "22dddc75a80a3548d49be8a2ddea00f281ee8cc14231e8efcc358e73aaa90553",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20232815/Artistic_Generative_Rate_Output_Reaction_and_Embodied_Return_in_the_Age_of_AI.txt",
      "version": "zenodo-20232815"
     }
    ],
@@ -30023,6 +30458,7 @@
      "sha256": "7506c5ac6b9beaacc7882df0ccd7630d795851cc4e72eb0f03ef8ddf1b6a7911",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20200384/Laozian_Body_Return_Generativity_Conditions_for_Sustainable_Creative_Activity_through_Suspension_Softness_and_Integration.txt",
      "version": "zenodo-20200384"
     }
    ],
@@ -30058,6 +30494,7 @@
      "sha256": "8bef24703e8699f5657a9e2c96f469d725c8abd20a46caef7e59fba096c3d8d5",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20180164/Theory_of_Sense_Lifespan_and_Naturalness_A_Laozian_Information_Generation_Theory_of_Taste_and_Return.txt",
      "version": "zenodo-20180164"
     }
    ],
@@ -30093,6 +30530,7 @@
      "sha256": "e02b29bc46b3aaf56d726293df71c645b4aaa456d26d279fa71f1757069d8a5b",
      "origin": "original repository deposit",
      "state": "available",
+     "url": "https://pa.platodesignlab.com/en/publications/zenodo-20119914/Intra-Body_Social_Information_Philosophy_On_the_Process_by_Which_Information_Becomes_Society_Within_the_Body.txt",
      "version": "zenodo-20119914"
     }
    ],
@@ -30151,53 +30589,6 @@
    ],
    "files": [],
    "status": "no-file-known"
-  },
-  {
-   "id": "PAID:2026:000708",
-   "title": "Embodied Spiking Intelligence",
-   "subtitle": null,
-   "authors": [
-    "Fujie, Naoto"
-   ],
-   "firstDate": null,
-   "latestDate": null,
-   "records": [
-    {
-     "id": "pp-FUJVEE",
-     "paid": "PAID:2026:000708",
-     "date": null,
-     "version": null,
-     "legacyDoi": null,
-     "page": "https://pa.platodesignlab.com/en/publications/pp-FUJVEE"
-    }
-   ],
-   "philpapers": [
-    {
-     "service": "philpapers",
-     "id": "FUJVEE",
-     "url": "https://philpapers.org/rec/FUJVEE",
-     "match": "partial"
-    }
-   ],
-   "homepage": [
-    {
-     "slug": "fujvee",
-     "match": "verified PhilPapers link"
-    }
-   ],
-   "files": [
-    {
-     "name": "fujvee.pdf",
-     "format": "pdf",
-     "bytes": 701653,
-     "sha256": "afa3f4c0b14ba322bde7061ac6159a23630f923fbc04e2418bf82bac981ed796",
-     "origin": "published on the personal homepage",
-     "state": "available",
-     "url": "https://www.platodesignlab.com/papers/fujvee.pdf",
-     "version": null
-    }
-   ],
-   "status": "pdf"
   },
   {
    "id": "PAID:2026:000709",
@@ -30269,7 +30660,7 @@
    "homepage": [
     {
      "slug": "fujoos",
-     "match": "verified PhilPapers link"
+     "match": "verified PhilPapers link and the same PDF file (SHA-256)"
     }
    ],
    "files": [
@@ -30280,7 +30671,7 @@
      "sha256": "90c6e4afbd280fb79f01961be83d06fb8d34babc47e55c0c8284e4a991215f3b",
      "origin": "published on the personal homepage",
      "state": "available",
-     "url": "https://www.platodesignlab.com/papers/fujoos.pdf",
+     "url": "https://pa.platodesignlab.com/en/publications/pp-FUJOOS/fujoos_homepage.pdf",
      "version": null
     }
    ],
@@ -30771,44 +31162,6 @@
    ],
    "files": [],
    "status": "no-file-known"
-  },
-  {
-   "id": "homepage:fujxap",
-   "title": "Xenophysics",
-   "subtitle": null,
-   "authors": [
-    "Fujie, Naoto"
-   ],
-   "firstDate": null,
-   "latestDate": null,
-   "records": [],
-   "philpapers": [
-    {
-     "service": "philpapers",
-     "id": "FUJXAP",
-     "url": "https://philpapers.org/rec/FUJXAP",
-     "match": "listed on the author's PhilPapers page"
-    }
-   ],
-   "homepage": [
-    {
-     "slug": "fujxap",
-     "match": "no work with this title"
-    }
-   ],
-   "files": [
-    {
-     "name": "fujxap.pdf",
-     "format": "pdf",
-     "bytes": 3754026,
-     "sha256": "e91e356578b92c45e9c77b3fb6b13b9769096748f80deb4786fcc41471c1e3d1",
-     "origin": "published on the personal homepage",
-     "state": "available",
-     "url": "https://www.platodesignlab.com/papers/fujxap.pdf",
-     "version": null
-    }
-   ],
-   "status": "pdf"
   },
   {
    "id": "PAID:2026:000717",

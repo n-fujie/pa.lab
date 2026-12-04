@@ -77,7 +77,7 @@ export function buildLedger() {
       const state = s || o ? "available" : f.state === "verified" ? "recovered" : "lost";
       return {
         name: f.key, format: fmt, bytes: f.size, md5: f.md5, sha256: f.sha256 ?? null, origin: "original repository deposit",
-        state, url: s ? `https://pa.platodesignlab.com/en/publications/${r.id}/${s.name}` : o ? o.url : null,
+        state, url: s ? `https://pa.platodesignlab.com/en/publications/${s.id}/${s.name}` : o ? `https://pa.platodesignlab.com/en/publications/${o.id}/${o.name}` : null,
       };
     });
     versions.push({ key: r.id, recordId: r.id, paid: paids[r.id]?.paid ?? null, title: r.title, subtitle: r.subtitle ?? null, date: r.publicationDate, version: null, legacyDoi: r.doi ?? null, files });
@@ -88,7 +88,7 @@ export function buildLedger() {
   const keyOf = (v) => norm(`${v.title} ${v.subtitle ?? ""}`);
   for (const v of versions) {
     const k = v.key.startsWith("site:") ? v.key : keyOf(v);
-    if (!works.has(k)) works.set(k, { versions: [], homepage: [], philpapers: [], titleKeys: new Set() });
+    if (!works.has(k)) works.set(k, { key: k, versions: [], homepage: [], philpapers: [], titleKeys: new Set() });
     const w = works.get(k);
     w.versions.push(v);
     w.titleKeys.add(keyOf(v));
@@ -100,12 +100,30 @@ export function buildLedger() {
   for (const w of works.values()) for (const t of w.titleKeys) byTitle.set(t, [...new Set([...(byTitle.get(t) ?? []), w])]);
   for (const w of works.values()) for (const v of w.versions) for (const l of ppOf.get(v.recordId) ?? []) if (!w.philpapers.some((x) => x.id === l.id)) w.philpapers.push(l);
 
-  // 3. Homepage entries (the author's PhilPapers list): verified PhilPapers link, else one unambiguous title with agreeing year.
+  // 3. Homepage entries (the author's PhilPapers list): the same PDF file (SHA-256), a verified PhilPapers link,
+  //    the same DOI, else one unambiguous title with agreeing year.
+  const homePdfByName = new Map(homePdfs.map((f) => [`papers/${f.name}`, f]));
+  const storedPdfBySha = new Map(store.files.map((f) => [f.sha256, f]));
+  /** Two works proved identical (same file): keep one. */
+  const merge = (into, from) => {
+    if (into === from) return into;
+    into.versions.push(...from.versions);
+    into.homepage.push(...from.homepage);
+    for (const p of from.philpapers) if (!into.philpapers.some((x) => x.id === p.id)) into.philpapers.push(p);
+    for (const t of from.titleKeys) into.titleKeys.add(t);
+    for (const v of from.versions) workByRecord.set(v.recordId, into);
+    for (const [t, ws] of byTitle) byTitle.set(t, [...new Set(ws.map((x) => (x === from ? into : x)))]);
+    works.delete(from.key);
+    return into;
+  };
   const homeOnly = [];
   for (const h of home) {
     const pp = (h.philpapersHref ?? "").split("/").pop().toUpperCase() || null;
+    const hp = h.pdf && homePdfByName.get(h.pdf);
+    const sameFile = hp && storedPdfBySha.get(hp.sha256) ? workByRecord.get(storedPdfBySha.get(hp.sha256).id) : null;
     let w = pp && workOfPP.get(pp) ? workByRecord.get(workOfPP.get(pp)) : null;
     let method = w ? "verified PhilPapers link" : null;
+    if (sameFile) [w, method] = [w ? merge(w, sameFile) : sameFile, w && w !== sameFile ? "verified PhilPapers link and the same PDF file (SHA-256): records merged" : w ? "verified PhilPapers link and the same PDF file (SHA-256)" : "the same PDF file (SHA-256)"];
     const byDoi = h.doi && catalog.find((r) => r.doi && r.doi.toLowerCase() === h.doi.toLowerCase());
     if (!w && byDoi) [w, method] = [workByRecord.get(byDoi.id), "same DOI"];
     if (!w) {
@@ -121,9 +139,12 @@ export function buildLedger() {
   }
 
   // 4. PDFs published only on the homepage (by checksum).
-  const homePdfBySha = new Map(homePdfs.map((f) => [f.sha256, f]));
-  const homePdfByName = new Map(homePdfs.map((f) => [`papers/${f.name}`, f]));
 
+  /** A homepage PDF held in P/A storage is served from there; otherwise it exists only on the homepage. */
+  const where = (hp) => {
+    const s = storedPdfBySha.get(hp.sha256);
+    return s ? { state: "available", url: `https://pa.platodesignlab.com/en/publications/${s.id}/${s.name}` } : { state: "homepage-only", url: `https://www.platodesignlab.com/papers/${hp.name}` };
+  };
   // 5. Status of each work.
   const out = [];
   const statusOf = (files) =>
@@ -139,7 +160,7 @@ export function buildLedger() {
     for (const h of w.homepage) {
       const hp = h.homepagePdf && homePdfByName.get(h.homepagePdf);
       if (hp && !files.some((f) => f.sha256 === hp.sha256))
-        files.push({ name: hp.name, format: "pdf", bytes: hp.bytes, sha256: hp.sha256, origin: "published on the personal homepage", state: storeBySha.has(hp.sha256) ? "available" : "homepage-only", url: `https://www.platodesignlab.com/papers/${hp.name}`, version: null });
+        files.push({ name: hp.name, format: "pdf", bytes: hp.bytes, sha256: hp.sha256, origin: "published on the personal homepage", ...where(hp), version: null });
     }
     out.push({
       id: latest.paid ?? latest.recordId, title: latest.title, subtitle: latest.subtitle, authors: ["Fujie, Naoto"],
@@ -155,7 +176,7 @@ export function buildLedger() {
       id: `homepage:${h.slug}`, title: h.title, subtitle: null, authors: ["Fujie, Naoto"], firstDate: null, latestDate: null, records: [],
       philpapers: h.philpapersId ? [{ service: "philpapers", id: h.philpapersId, url: `https://philpapers.org/rec/${h.philpapersId}`, match: "listed on the author's PhilPapers page" }] : [],
       homepage: [{ slug: h.slug, match: h.match }],
-      files: hp ? [{ name: hp.name, format: "pdf", bytes: hp.bytes, sha256: hp.sha256, origin: "published on the personal homepage", state: storeBySha.has(hp.sha256) ? "available" : "homepage-only", url: `https://www.platodesignlab.com/papers/${hp.name}`, version: null }] : [],
+      files: hp ? [{ name: hp.name, format: "pdf", bytes: hp.bytes, sha256: hp.sha256, origin: "published on the personal homepage", ...where(hp), version: null }] : [],
       status: hp ? "pdf" : "no-file-known",
     });
   }
