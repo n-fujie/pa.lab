@@ -83,15 +83,36 @@ export function parseExport(text, name) {
   return out;
 }
 
-/** exact | partial | mismatch for one stored link and one export entry. */
+/** Remove formatting noise of PhilPapers titles: a leading version tag ("V5 — ") and a literal "Subtitle:". */
+const clean = (s) => (s ?? "").replace(/^\s*v\d+\s*[—–-]+\s*/i, "").replace(/\bsubtitle:\s*/gi, " ");
+const compact = (s) => s.replace(/ /g, "");
+/** Edit distance, stopping early once it exceeds max. */
+function within(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return false;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (Math.min(...cur) > max) return false;
+    prev = cur;
+  }
+  return prev[b.length] <= max;
+}
+
+/**
+ * exact | partial | mismatch for one stored link and one export entry.
+ * exact:   same title, ignoring case, punctuation, spacing, a version tag and a literal "Subtitle:".
+ * partial: one title is the start of the other, or a spelling variant of at most 2 characters in a title of 40+ characters.
+ */
 export function compare(work, entry) {
-  const a = norm(entry.title);
+  const a = norm(clean(entry.title));
   const full = norm(`${work.title} ${work.subtitle ?? ""}`);
   const main = norm(work.title);
   const authorOk = !entry.authors.length || entry.authors.some((x) => /fujie/i.test(x));
   if (!authorOk) return "mismatch";
-  if (a === full || a === main) return "exact";
+  if ([full, main].some((t) => compact(t) === compact(a))) return "exact";
   if (a.length >= 12 && (full.startsWith(a) || a.startsWith(main))) return "partial";
+  if (a.length >= 40 && [full, main].some((t) => within(compact(t), compact(a), 2))) return "partial";
   return "mismatch";
 }
 

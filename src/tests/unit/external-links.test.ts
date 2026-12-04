@@ -22,6 +22,13 @@ describe("PhilPapers link verification", () => {
     expect(compare(work, { title: "Something Else Entirely", authors: [] })).toBe("mismatch");
     expect(compare(work, { title: "Operational Nihilism", authors: ["Someone Else"] })).toBe("mismatch");
   });
+  it("ignores formatting noise but not a different subtitle", () => {
+    expect(compare(work, { title: "OperationalNihilism The Non-GuaranteedLife", authors: [] })).toBe("exact");
+    expect(compare(work, { title: "Operational Nihilism Subtitle: The Non-Guaranteed Life", authors: [] })).toBe("exact");
+    expect(compare(work, { title: "V5 — Operational Nihilism: The Non-Guaranteed Life", authors: [] })).toBe("exact");
+    expect(compare(work, { title: "Operational Nihilsm: The Non-Guaranteed Life", authors: [] })).toBe("partial");
+    expect(compare(work, { title: "Operational Realism: The Non-Guaranteed Life", authors: [] })).toBe("mismatch");
+  });
   it("shows a PhilPapers / PhilArchive link only when verified", () => {
     const shown = new Set(["exact", "partial", "corrected"]);
     for (const r of records)
