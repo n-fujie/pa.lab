@@ -139,6 +139,17 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <a href={versionPdfPath(r.id, sp.versions[sp.versions.length - 1].version, ja ? "ja" : "en")}>PDF v{sp.versions[sp.versions.length - 1].version}</a>
       ) : r.pdf ? (
         <a href={r.pdf} rel="noopener noreferrer">Download PDF</a>
+      ) : r.renderedPdfs?.length ? (
+        <span key="rpdf">
+          {r.renderedPdfs.map((f) => (
+            <span key={f.name} className="block">
+              <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} target="_blank" rel="noopener">{ja ? "PDFで読む" : "Read as PDF"}</a>{" "}
+              <span className="text-muted">· {(f.bytes / 1048576).toFixed(1)} MB</span>{" "}
+              <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} download className="text-xs">{ja ? "ダウンロード" : "Download"}</a>
+            </span>
+          ))}
+          <span className="block text-xs text-muted">{ja ? "この作品はPDFではなくDOCX・TXTで登録されました。閲覧用に、原本ファイルの本文をそのままPDFに組版したものです（内容の変更なし）。原本ファイルは下記。" : "This work was deposited as DOCX or TXT, not as PDF. This PDF is the text of the original file laid out for reading, without changes to its content. The original file is below."}</span>
+        </span>
       ) : r.originalFiles?.length ? (
         ja ? "PDFはありません。原本ファイル（下記）を公開しています。" : "No PDF. The original deposited file is available below."
       ) : (

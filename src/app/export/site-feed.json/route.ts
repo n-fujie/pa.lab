@@ -58,6 +58,8 @@ function filesOf(w: LedgerWork) {
     name: string;
     bytes: number | null;
   }[] = [];
+  /** PDFs laid out from a DOCX/TXT original for reading (content unchanged); never the deposited PDF. */
+  const renderings: { url: string; bytes: number | null; from: string }[] = [];
   const many = w.records.length > 1;
   for (const rec of [...w.records].reverse()) {
     const r = recordById.get(rec.id);
@@ -89,13 +91,20 @@ function filesOf(w: LedgerWork) {
           name: f.originalName,
           bytes: f.bytes,
         });
+    if (r?.renderedPdfs)
+      for (const f of r.renderedPdfs)
+        renderings.push({
+          url: `${site.url}${servedPdfPath(r.id, f.name)}`,
+          bytes: f.bytes,
+          from: f.source.replace(/^.*\.(\w+)$/, "$1"),
+        });
   }
   // A PDF that so far exists only on the homepage itself (kept there; not yet in P/A storage).
   if (!pdfs.length)
     for (const f of w.files)
       if (f.state === "homepage-only" && f.url)
         pdfs.push({ url: f.url, bytes: f.bytes, label: "PDF" });
-  return { pdfs, originals };
+  return { pdfs, originals, renderings };
 }
 
 export function GET() {
@@ -111,7 +120,7 @@ export function GET() {
         : (latest?.id ?? w.id).toLowerCase());
     while (used.has(slug)) slug = `${slug}-2`;
     used.add(slug);
-    const { pdfs, originals } = filesOf(w);
+    const { pdfs, originals, renderings } = filesOf(w);
     return {
       slug,
       /** Other homepage URLs of the same work (entries merged into it); the homepage redirects them here. */
@@ -140,6 +149,7 @@ export function GET() {
           ? "original-file"
           : "unavailable",
       pdfs,
+      renderings,
       originals,
       philpapers:
         w.philpapers

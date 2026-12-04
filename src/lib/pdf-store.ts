@@ -8,6 +8,7 @@
  */
 import store from "@/data/catalog/pdf-store.json";
 import originals from "@/data/catalog/original-files.json";
+import rendered from "@/data/catalog/rendered-pdfs.json";
 
 export type StoredPdf = {
   id: string;
@@ -36,3 +37,13 @@ for (const f of pdfStore.files) if (f.source !== "site-paper") depositedPdfs.set
 for (const fs of depositedPdfs.values()) fs.sort((a, b) => Number(a.source === "homepage") - Number(b.source === "homepage") || b.bytes - a.bytes);
 
 export const servedPdfPath = (id: string, name: string, locale: "en" | "ja" = "en") => `/${locale}/publications/${id}/${name}`;
+
+/**
+ * Reading PDFs made from a DOCX/TXT original (src/data/catalog/rendered-pdfs.json): the deposited text laid out
+ * as a PDF so it can be read in any browser. Content is the original's; only the layout is new. The original
+ * file stays published unchanged next to it, and the rendering is always labelled as such.
+ */
+export type RenderedPdf = { id: string; name: string; source: string; method: string; blobPath: string; bytes: number; sha256: string; coverage: number };
+export const renderedStore = rendered as { schema: string; provider: string; baseUrl: string; files: RenderedPdf[] };
+export const renderedPdfs = new Map<string, RenderedPdf[]>();
+for (const f of renderedStore.files) renderedPdfs.set(f.id, [...(renderedPdfs.get(f.id) ?? []), f]);

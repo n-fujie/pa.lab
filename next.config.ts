@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import pdfStore from "./src/data/catalog/pdf-store.json";
 import originalStore from "./src/data/catalog/original-files.json";
+import renderedStore from "./src/data/catalog/rendered-pdfs.json";
 
 const isDev = process.env.NODE_ENV !== "production";
 
@@ -41,6 +42,9 @@ const nextConfig: NextConfig = {
       { source: "/:path((?!(?:en|ja)/publications/[^/]+/[^/]+\\.pdf$|papers/[^/]+/[^/]+\\.pdf$).*)", headers: securityHeaders },
       { source: "/:locale(en|ja)/publications/:id/:file([^/]+\\.pdf)", headers: pdfHeaders },
       { source: "/papers/:id/:file([^/]+\\.pdf)", headers: pdfHeaders },
+      // ?download=1 saves the PDF instead of opening it, as it does for PDFs held in object storage.
+      { source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", has: [{ type: "query" as const, key: "download" }], headers: [{ key: "Content-Disposition", value: "attachment" }] },
+      { source: "/papers/:id/:file(v\\d+\\.pdf)", has: [{ type: "query" as const, key: "download" }], headers: [{ key: "Content-Disposition", value: "attachment" }] },
     ];
   },
   // PDFs of papers published on this site are also served inside the paper's own
@@ -55,7 +59,9 @@ const nextConfig: NextConfig = {
       .map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${pdfStore.baseUrl}/${f.blobPath}` }));
     // Original deposited files that are not PDFs (DOCX, TXT), served unchanged.
     const originals = originalStore.files.map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${originalStore.baseUrl}/${f.blobPath}` }));
-    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }, ...deposited, ...originals];
+    // Reading PDFs laid out from those originals (labelled as such on every page that links them).
+    const rendered = renderedStore.files.map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${renderedStore.baseUrl}/${f.blobPath}` }));
+    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }, ...deposited, ...originals, ...rendered];
   },
   async redirects() {
     return [{ source: "/", destination: "/en", permanent: false }];
