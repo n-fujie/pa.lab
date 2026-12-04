@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { PhilPapersCopy } from "@/components/PhilPapersCopy";
-import { authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks } from "@/lib/catalog";
+import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
 import { locales, type Locale } from "@/lib/i18n/config";
@@ -86,7 +86,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       r.paid ? { "@type": "PropertyValue", propertyID: "PAID", value: r.paid } : null,
       r.doi ? { "@type": "PropertyValue", propertyID: "DOI", value: r.doi } : null,
     ].filter(Boolean),
-    sameAs: [r.doi ? `https://doi.org/${r.doi}` : null, r.philpapersRecord, r.philarchiveRecord].filter(Boolean),
+    sameAs: [r.doi ? `https://doi.org/${r.doi}` : null, verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
     publisher: r.sitePaper ? { "@type": "Organization", name: "P/A Institute", url: site.url } : undefined,
     keywords: r.sitePaper?.keywords.length ? r.sitePaper.keywords.join(", ") : undefined,
     license: r.license ?? undefined,
@@ -117,8 +117,10 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       ),
     ],
     ["DOI registration", sp ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "Not registered" : validation.doiUnresolved.includes(r.doi) ? "Registered elsewhere, not resolving" : linkCheck.doi.depositRemoved.includes(r.id) ? `Registered (DataCite, at the original repository deposit). The repository has since removed the deposit; the DOI leads to its removal notice (checked ${linkCheck.checkedAt}). The work and its record are kept here.` : `Registered (DataCite, at the original repository deposit); resolves to the deposit (checked ${linkCheck.checkedAt})`],
-    ["PhilPapers record", r.philpapersRecord ? <a href={r.philpapersRecord} rel="noopener noreferrer">{r.philpapersRecord.replace("https://", "")}</a> : "None recorded"],
-    ["PhilArchive record", r.philarchiveRecord ? <a href={r.philarchiveRecord} rel="noopener noreferrer">{r.philarchiveRecord.replace("https://", "")}</a> : "None recorded"],
+    ...(["philpapers", "philarchive"] as const).flatMap((svc) => {
+      const url = verifiedExternal(r.id, svc);
+      return url ? ([[svc === "philpapers" ? "PhilPapers record" : "PhilArchive record", <a key={svc} href={url} rel="noopener noreferrer">{url.replace("https://", "")}</a>]] as [string, React.ReactNode][]) : [];
+    }),
     [
       "PDF",
       r.hostedPdfs?.length ? (
@@ -158,7 +160,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         {publicationLinks(r).length > 0 && (
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
             <span className="eyebrow self-center">{locale === "ja" ? "論文ページ" : "Open the work"}</span>
-            {publicationLinks(r).map((x) => <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label}{x.verified ? "" : locale === "ja" ? "（未確認）" : " (unverified)"} ↗</a>)}
+            {publicationLinks(r).map((x) => <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label} ↗</a>)}
           </p>
         )}
         <p className="mt-4 flex flex-wrap gap-x-4 text-sm">

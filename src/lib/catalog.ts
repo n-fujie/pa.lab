@@ -3,6 +3,7 @@ import booksJson from "@/data/catalog/books.json";
 import selectedJson from "@/data/catalog/selected-works.json";
 import validationJson from "@/data/catalog/validation.json";
 import paidRegistryJson from "@/data/catalog/paid-registry.json";
+import externalLinksJson from "@/data/catalog/external-links.json";
 import { currentVersion, publicDoi, sitePapers, versionPdfPath, type DoiStatus, type SitePaper } from "@/lib/site-papers";
 import { site } from "@/lib/site";
 import { depositedPdfs, servedPdfPath } from "@/lib/pdf-store";
@@ -226,14 +227,27 @@ const validation = validationJson as unknown as Validation;
 const unresolvedDois = new Set<string>(validation.doiUnresolved);
 export const archiveVerified = validation.archiveVerified ?? {};
 
+/** Verification state of PhilPapers / PhilArchive links (internal data; see scripts/verify-links.mjs). */
+export type ExternalLink = { workId: string; service: "philpapers" | "philarchive"; url: string; originalUrl: string; remoteId: string; status: string; remoteTitle: string | null; checkedAt: string | null; source: string | null };
+export const externalLinks = (externalLinksJson as unknown as { links: Record<string, ExternalLink> }).links;
+const SHOWN_STATUS = new Set(["exact", "partial", "corrected"]);
+/** The verified URL of a work's PhilPapers / PhilArchive record, or null (unverified links are not shown). */
+export const verifiedExternal = (id: string, svc: "philpapers" | "philarchive") => {
+  const l = externalLinks[`${id}|${svc}`];
+  return l && SHOWN_STATUS.has(l.status) ? l.url : null;
+};
+
 /**
  * External pages for one work, in display order. Only stored URLs are used — nothing is derived from a title.
  * A DOI is listed only if it resolved at doi.org when last checked.
  */
-export function publicationLinks(r: Pick<CatalogRecord, "philpapersRecord" | "philarchiveRecord" | "zenodoRecord" | "doi">): PubLink[] {
+export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord" | "philarchiveRecord" | "zenodoRecord" | "doi">): PubLink[] {
   const links: PubLink[] = [];
-  if (r.philpapersRecord) links.push({ label: "PhilPapers", url: r.philpapersRecord, verified: Boolean(archiveVerified[r.philpapersRecord]) });
-  if (r.philarchiveRecord) links.push({ label: "PhilArchive", url: r.philarchiveRecord, verified: Boolean(archiveVerified[r.philarchiveRecord]) });
+  // PhilPapers / PhilArchive are auxiliary channels: listed only once verified, never as "unverified".
+  const pp = verifiedExternal(r.id, "philpapers");
+  const pa = verifiedExternal(r.id, "philarchive");
+  if (pp) links.push({ label: "PhilPapers", url: pp, verified: true });
+  if (pa) links.push({ label: "PhilArchive", url: pa, verified: true });
   if (r.doi && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}`, verified: true });
   return links;
 }

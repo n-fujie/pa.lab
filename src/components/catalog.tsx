@@ -16,7 +16,6 @@ export function PubLinks({ r, locale, details = true }: { r: PubLike; locale: Lo
       {links.map((x) => (
         <a key={x.label} href={x.url} rel="noopener noreferrer">
           {x.label}
-          {!x.verified && <span className="text-muted"> ({locale === "ja" ? "未確認" : "unverified"})</span>}
         </a>
       ))}
       {details && r.inCatalog !== false && (

@@ -67,10 +67,8 @@ export default async function Publications({ params }: { params: Promise<{ local
           <li>Programme assignment uses keywords in each title. It is an index aid, not the author&apos;s classification.</li>
           <li>{catalog.duplicateTitles.length} pairs of distinct Zenodo records share an identical title. They are kept as separate records, not merged.</li>
           <li>
-            PhilPapers and PhilArchive links are the record URLs listed on the author&apos;s own website, attached to a work only where the listed title
-            matches the work&apos;s title; no URL is constructed from a title. PhilPapers and PhilArchive put a Cloudflare bot check in front of every page,
-            which some in-app browsers (for example X&apos;s) cannot pass, and which also prevents automated verification. Until a record page has been
-            opened and its title matched, its link is marked “unverified”.
+            Each work&apos;s page on this site is its primary publication. PhilPapers and PhilArchive are secondary channels: their links are
+            shown only after the record was matched to the work (title, author, record ID).
           </li>
           <li>A DOI is linked only if it resolved at doi.org when last checked.</li>
           {unverified.map((s) => (

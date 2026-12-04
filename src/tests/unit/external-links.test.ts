@@ -1,0 +1,33 @@
+import { describe, expect, it } from "vitest";
+// @ts-expect-error plain ESM script without types
+import { compare, parseExport, remoteId } from "../../../scripts/verify-links.mjs";
+import { externalLinks, publicationLinks, records } from "@/lib/catalog";
+
+const work = { title: "Operational Nihilism", subtitle: "The Non-Guaranteed Life" };
+
+describe("PhilPapers link verification", () => {
+  it("reads BibTeX, RIS and saved HTML exports", () => {
+    const bib = parseExport("@article{FUJONT-2,\n  author = {Fujie, Naoto},\n  title = {Operational Nihilism: The Non-Guaranteed Life},\n  url = {https://philpapers.org/rec/FUJONT-2}\n}\n", "x.bib");
+    expect(bib).toEqual([{ id: "FUJONT-2", title: "Operational Nihilism: The Non-Guaranteed Life", authors: ["Fujie, Naoto"] }]);
+    const ris = parseExport("TY  - JOUR\nAU  - Fujie, Naoto\nTI  - Operational Nihilism\nUR  - https://philpapers.org/rec/FUJONT-2\nER  - \n", "x.ris");
+    expect(ris[0]).toMatchObject({ id: "FUJONT-2", title: "Operational Nihilism" });
+    const html = parseExport('<a href="/rec/FUJONT-2">Operational <b>Nihilism</b></a><a href="/rec/FUJONT-2">again</a>', "x.html");
+    expect(html).toEqual([{ id: "FUJONT-2", title: "Operational Nihilism", authors: [] }]);
+    expect(remoteId("https://philpapers.org/rec/FUJONT-2/")).toBe("FUJONT-2");
+  });
+  it("distinguishes exact, partial and mismatch; another author is a mismatch", () => {
+    expect(compare(work, { title: "Operational Nihilism: The Non-Guaranteed Life", authors: ["Naoto Fujie"] })).toBe("exact");
+    expect(compare(work, { title: "OPERATIONAL NIHILISM", authors: [] })).toBe("exact");
+    expect(compare(work, { title: "Operational Nihilism. The Non-Guaranteed Life and more", authors: [] })).toBe("partial");
+    expect(compare(work, { title: "Something Else Entirely", authors: [] })).toBe("mismatch");
+    expect(compare(work, { title: "Operational Nihilism", authors: ["Someone Else"] })).toBe("mismatch");
+  });
+  it("shows a PhilPapers / PhilArchive link only when verified", () => {
+    const shown = new Set(["exact", "partial", "corrected"]);
+    for (const r of records)
+      for (const x of publicationLinks(r).filter((l) => l.label !== "DOI")) {
+        const l = externalLinks[`${r.id}|${x.label.toLowerCase()}`];
+        expect(l && shown.has(l.status) && l.url === x.url).toBe(true);
+      }
+  });
+});

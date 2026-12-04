@@ -37,7 +37,6 @@ const ui = {
     of: (a: number, b: number) => `${a} of ${b} records`,
     noDate: "Date not recorded",
     details: "Record details",
-    unverified: "unverified",
     more: (n: number) => `Show ${n} more`,
   },
   ja: {
@@ -57,7 +56,6 @@ const ui = {
     of: (a: number, b: number) => `${b} 件中 ${a} 件`,
     noDate: "日付記録なし",
     details: "書誌情報",
-    unverified: "未確認",
     more: (n: number) => `さらに ${n} 件表示`,
   },
 };
@@ -168,10 +166,9 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
                 {r.s && <span className="text-sm text-muted"> — {r.s}</span>}
               </p>
               <p className="mono mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs">
-                {r.l.map(([label, url, verified]) => (
+                {r.l.map(([label, url]) => (
                   <a key={label} href={url} rel="noopener noreferrer">
                     {label}
-                    {!verified && <span className="text-muted"> ({t.unverified})</span>}
                   </a>
                 ))}
                 <Link href={`/${locale}/publications/${r.id}`}>{t.details}</Link>
