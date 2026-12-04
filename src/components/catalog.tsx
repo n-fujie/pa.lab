@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { primaryUrl, publicationLinks, type Book, type CatalogRecord } from "@/lib/catalog";
+import { publicationLinks, type Book, type CatalogRecord } from "@/lib/catalog";
 import type { Locale } from "@/lib/i18n/config";
 
 export function JsonLd({ data }: { data: unknown }) {
@@ -26,9 +26,9 @@ export function PubLinks({ r, locale, details = true }: { r: PubLike; locale: Lo
   );
 }
 
-/** One line in a publication list. The title links directly to the work's own page (PhilPapers, PhilArchive or DOI), or else its record page on this site. */
+/** One line in a publication list. The title opens the work's page on this site; DOI and PhilPapers links are listed under it. */
 export function PubItem({ r, locale, note }: { r: PubLike; locale: Locale; note?: string }) {
-  const href = primaryUrl(r) ?? `/${locale}/publications/${r.id}`;
+  const href = `/${locale}/publications/${r.id}`;
   const external = href.startsWith("http");
   return (
     <li className="border-b border-border py-4">

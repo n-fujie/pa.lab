@@ -39,8 +39,8 @@ export default async function Publications({ params }: { params: Promise<{ local
         lead={
           <p>
             {locale === "ja"
-              ? `Zenodo・ORCID・著者のPhilPapers / PhilArchive一覧から集めた${records.length}件（DOIと題名で重複を除去）。題名をクリックすると、存在を確認できた各論文のページ（確認済みのPhilPapers／PhilArchive、なければDOI、それもなければ本サイトの記録ページ）が開きます。ZenodoやPhilArchiveへの登録は査読付き出版ではありません。`
-              : `${records.length} records from Zenodo, ORCID and the author's PhilPapers / PhilArchive list, deduplicated by DOI and title. Each title opens the work's own page at a verified destination — a verified PhilPapers or PhilArchive record, otherwise the DOI, otherwise this site's record page. A deposit on Zenodo or PhilArchive is not peer-reviewed publication; no record here is marked as peer reviewed.`}
+              ? `Zenodo・ORCID・著者のPhilPapers / PhilArchive一覧から集めた${records.length}件（DOIと題名で重複を除去）。題名をクリックすると本サイトの論文ページが開きます。リポジトリやPhilArchiveへの登録は査読付き出版ではありません。`
+              : `${records.length} records from Zenodo, ORCID and the author's PhilPapers / PhilArchive list, deduplicated by DOI and title. Each title opens the work's page on this site. A repository or PhilArchive deposit is not peer-reviewed publication; no record here is marked as peer reviewed.`}
           </p>
         }
       >
@@ -70,7 +70,7 @@ export default async function Publications({ params }: { params: Promise<{ local
             PhilPapers and PhilArchive links are the record URLs listed on the author&apos;s own website, attached to a work only where the listed title
             matches the work&apos;s title; no URL is constructed from a title. PhilPapers and PhilArchive put a Cloudflare bot check in front of every page,
             which some in-app browsers (for example X&apos;s) cannot pass, and which also prevents automated verification. Until a record page has been
-            opened and its title matched, its link is marked “unverified” and the title opens the DOI or this site&apos;s record page instead.
+            opened and its title matched, its link is marked “unverified”.
           </li>
           <li>A DOI is linked only if it resolved at doi.org when last checked.</li>
           {unverified.map((s) => (

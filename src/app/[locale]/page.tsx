@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowLink, Section } from "@/components/ui";
 import { BookItem, JsonLd, PubItem, PubLinks } from "@/components/catalog";
-import { bookById, books, primaryUrl, records, recordById, researchInProgress, selectedWorks } from "@/lib/catalog";
+import { bookById, books, records, recordById, researchInProgress, selectedWorks } from "@/lib/catalog";
 import { recentPublications } from "@/lib/recent";
 import { identity, programmes } from "@/data/programmes";
 import { experiments } from "@/data/experiments/experiments";
@@ -89,7 +89,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             const book = w.refs.find((x) => x.kind === "book");
             const r = pub ? recordById.get(pub.id) : undefined;
             const b = book ? bookById.get(book.id) : undefined;
-            const href = r ? primaryUrl(r) ?? l(`/publications/${r.id}`) : b ? l(`/books/${b.id}`) : null;
+            const href = r ? l(`/publications/${r.id}`) : b ? l(`/books/${b.id}`) : null;
             return (
               <li key={w.title} className="border-b border-border py-4">
                 <h3 className="serif text-lg leading-snug">

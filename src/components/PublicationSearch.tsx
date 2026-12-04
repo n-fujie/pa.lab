@@ -30,7 +30,7 @@ const ui = {
     newest: "Newest first",
     oldest: "Oldest first",
     title: "Title A–Z",
-    zenodo: "Zenodo deposit",
+    zenodo: "Repository deposit (DOI)",
     site: "Preprint on this site",
     philpapers: "PhilPapers / PhilArchive only",
     orcid: "Only works claimed on the author's ORCID record",
@@ -50,7 +50,7 @@ const ui = {
     newest: "新しい順",
     oldest: "古い順",
     title: "題名順",
-    zenodo: "Zenodo 登録",
+    zenodo: "リポジトリ登録（DOIあり）",
     site: "本サイト公開（プレプリント）",
     philpapers: "PhilPapers / PhilArchive のみ",
     orcid: "著者の ORCID に登録された論文のみ",
@@ -151,11 +151,11 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
       </p>
       <ul>
         {filtered.slice(0, shown).map((r) => {
-          const href = r.l.find((x) => x[2])?.[1] ?? `/${locale}/publications/${r.id}`;
+          const href = `/${locale}/publications/${r.id}`;
           return (
             <li key={r.id} className="border-b border-border py-3">
               <p className="mono text-xs text-muted">
-                {r.d ?? t.noDate} · {r.k === "site" ? t.site : r.k === "zenodo" ? "Zenodo" : "PhilPapers"}
+                {r.d ?? t.noDate} · {r.k === "site" ? t.site : r.k === "zenodo" ? t.zenodo : "PhilPapers"}
                 {r.doi ? ` · ${r.doi}` : ""}
                 {r.o ? " · ORCID" : ""}
               </p>

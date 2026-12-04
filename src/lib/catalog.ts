@@ -121,7 +121,13 @@ const isZenodoUrl = (u: string | null) => Boolean(u && /^https?:\/\/([a-z0-9-]+\
 
 /** The site does not link to Zenodo: record pages, PDFs and files hosted there are not shown. DOIs are kept. */
 export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
-  return { ...r, zenodoRecord: null, pdf: isZenodoUrl(r.pdf) ? null : r.pdf, files: r.files.filter((f) => !isZenodoUrl(f.url)) };
+  return {
+    ...r,
+    zenodoRecord: null,
+    pdf: isZenodoUrl(r.pdf) ? null : r.pdf,
+    files: r.files.filter((f) => !isZenodoUrl(f.url)),
+    publicationStatus: r.publicationStatus.replace(/^Deposited on Zenodo/, "Repository deposit"),
+  };
 }
 
 /** Site papers first (newest first), then the synchronized catalog. */
@@ -143,12 +149,12 @@ export const typeLabel = (r: CatalogRecord) =>
   r.publicationType === "site-preprint"
     ? "Preprint published on P/A Institute"
     : r.publicationType === "repository-deposit"
-    ? `Zenodo deposit${r.repositoryResourceType ? ` (resource type: ${r.repositoryResourceType})` : ""}`
+    ? `Repository deposit${r.repositoryResourceType ? ` (resource type: ${r.repositoryResourceType})` : ""}`
     : "PhilPapers / PhilArchive record";
 
 export const authorshipLabel: Record<CatalogRecord["authorship"], string> = {
   "orcid-claimed": "Claimed on the author's ORCID record",
-  "zenodo-creator-name": "Creator name on Zenodo matches the author",
+  "zenodo-creator-name": "Creator name in the repository record matches the author",
   "author-site": "Listed on the author's own website",
 };
 
