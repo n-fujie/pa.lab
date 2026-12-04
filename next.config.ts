@@ -31,7 +31,17 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   outputFileTracingRoot: __dirname,
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    // PDFs may be shown in a frame by this site and by the author's homepage. A path gets exactly one rule:
+    // on Vercel a later rule does not replace a header set by an earlier one.
+    const pdfHeaders = [
+      ...securityHeaders.filter((h) => h.key !== "Content-Security-Policy" && h.key !== "X-Frame-Options"),
+      { key: "Content-Security-Policy", value: "frame-ancestors 'self' https://www.platodesignlab.com https://platodesignlab.com" },
+    ];
+    return [
+      { source: "/:path((?!(?:en|ja)/publications/[^/]+/[^/]+\\.pdf$|papers/[^/]+/[^/]+\\.pdf$).*)", headers: securityHeaders },
+      { source: "/:locale(en|ja)/publications/:id/:file([^/]+\\.pdf)", headers: pdfHeaders },
+      { source: "/papers/:id/:file([^/]+\\.pdf)", headers: pdfHeaders },
+    ];
   },
   // PDFs of papers published on this site are also served inside the paper's own
   // directory (/<locale>/publications/<id>/v<n>.pdf), as Google Scholar requires
