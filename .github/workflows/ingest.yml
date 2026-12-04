@@ -33,4 +33,6 @@ jobs:
           git add -A src/data public/papers sources inbox
           git diff --cached --quiet || git commit -m "Publish papers from inbox" && git push
       - if: steps.ingest.outcome == 'failure'
-        run: { echo "Some inbox folders were not published; see the ingest step."; exit 1; }
+        run: |
+          echo "Some inbox folders were not published; see the ingest step."
+          exit 1

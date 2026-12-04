@@ -10,6 +10,7 @@ import { locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import validation from "@/data/catalog/validation.json";
+import linkCheck from "@/data/catalog/link-verification.json";
 import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card-meta";
 import { DOI_STATUS_LABEL, versionPdfPath } from "@/lib/site-papers";
 import { servedPdfPath } from "@/lib/pdf-store";
@@ -115,7 +116,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
       ),
     ],
-    ["DOI registration", sp ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "Not registered" : validation.doiUnresolved.includes(r.doi) ? "Registered elsewhere, not resolving" : "Registered (DataCite, at the original repository deposit)"],
+    ["DOI registration", sp ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "Not registered" : validation.doiUnresolved.includes(r.doi) ? "Registered elsewhere, not resolving" : linkCheck.doi.depositRemoved.includes(r.id) ? `Registered (DataCite, at the original repository deposit). The repository has since removed the deposit; the DOI leads to its removal notice (checked ${linkCheck.checkedAt}). The work and its record are kept here.` : `Registered (DataCite, at the original repository deposit); resolves to the deposit (checked ${linkCheck.checkedAt})`],
     ["PhilPapers record", r.philpapersRecord ? <a href={r.philpapersRecord} rel="noopener noreferrer">{r.philpapersRecord.replace("https://", "")}</a> : "None recorded"],
     ["PhilArchive record", r.philarchiveRecord ? <a href={r.philarchiveRecord} rel="noopener noreferrer">{r.philarchiveRecord.replace("https://", "")}</a> : "None recorded"],
     [
