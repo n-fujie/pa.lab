@@ -11,6 +11,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import validation from "@/data/catalog/validation.json";
 import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card-meta";
+import { DOI_STATUS_LABEL } from "@/lib/site-papers";
 
 export const dynamicParams = false;
 
@@ -33,6 +34,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   if (r.doi) other.citation_doi = r.doi;
   if (r.pdf) other.citation_pdf_url = r.pdf;
   if (r.zenodoRecord) other.citation_publisher = "Zenodo";
+  if (r.sitePaper) {
+    other.citation_publisher = "P/A Institute";
+    if (r.sitePaper.keywords.length) other.citation_keywords = r.sitePaper.keywords.join("; ");
+  }
   // Per-publication share card (Open Graph / X), readable without JavaScript.
   const image = { url: cardPath(r.id), width: CARD_WIDTH, height: CARD_HEIGHT, alt: fullTitle(r) };
   const description = `${reviewText(r)}. ${r.abstract ?? ""}`.trim().slice(0, 300);
@@ -70,15 +75,19 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     url: `${site.url}/en/publications/${r.id}`,
   };
 
+  const sp = r.sitePaper;
+  const ja = locale === "ja";
   const rows: [string, React.ReactNode][] = [
+    ...(sp ? ([["Identifier", <span key="paid" className="mono">{sp.paid}</span>]] as [string, React.ReactNode][]) : []),
     ["Author", r.authors.join("; ")],
     ["Publication date", r.publicationDate ?? "Not recorded"],
     ["Publication type", typeLabel(r)],
     ["Status", r.publicationStatus],
-    ["Peer review", r.peerReviewed === false ? "Not peer reviewed" : "Not stated"],
+    ["Peer review", sp ? (ja ? "プレプリント・未査読 (Preprint, not peer reviewed)" : "Preprint — not peer reviewed") : r.peerReviewed === false ? "Not peer reviewed" : "Not stated"],
+    ...(sp ? ([["Keywords", sp.keywords.length ? sp.keywords.join("; ") : "None"]] as [string, React.ReactNode][]) : []),
     [
       "DOI",
-      !r.doi ? "None" : validation.doiUnresolved.includes(r.doi) ? (
+      sp && !r.doi ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "None" : validation.doiUnresolved.includes(r.doi) ? (
         <span>{r.doi} <span className="text-muted">— shown on Zenodo but did not resolve at doi.org when checked on {validation.checkedAt}</span></span>
       ) : (
         <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
@@ -115,7 +124,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       </PageHeader>
       <div lang={en}>
         {r.abstract && (
-          <Section title="Abstract" note={r.zenodoRecord ? "As deposited on Zenodo." : undefined}>
+          <Section title="Abstract" note={r.zenodoRecord ? "As deposited on Zenodo." : sp ? (ja ? "プレプリント・未査読。" : "Preprint, not peer reviewed.") : undefined}>
             <p className="prose-block whitespace-pre-line">{r.abstract}</p>
           </Section>
         )}
@@ -129,6 +138,24 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
             ))}
           </dl>
         </Section>
+        {sp && (
+          <Section title={ja ? "版" : "Versions"} note={ja ? "公開した各版のPDFと書誌情報を保存しています。URLは版やDOIの追加で変わりません。" : "Every published version is kept with its PDF and bibliographic data. The page URL does not change when a version or a DOI is added."}>
+            <ol className="space-y-3 text-sm">
+              {[...sp.versions].reverse().map((v) => (
+                <li key={v.version} className="border-b border-border pb-3">
+                  <p className="mono text-xs text-muted">
+                    v{v.version} · {v.publishedAt.slice(0, 10)} · {v.license} · sha256 {v.sha256.slice(0, 12)}…
+                  </p>
+                  <p>
+                    {v.title}{v.subtitle ? `: ${v.subtitle}` : ""} — {v.authors.join("; ")} ·{" "}
+                    <a href={v.pdf} rel="noopener">PDF</a>
+                  </p>
+                  {v.note && <p className="text-muted">{v.note}</p>}
+                </li>
+              ))}
+            </ol>
+          </Section>
+        )}
         <Section title="Cite">
           <p className="text-sm">
             <a href={`/cite/${r.id}?format=bibtex`}>BibTeX</a> · <a href={`/cite/${r.id}?format=ris`}>RIS</a> · <a href="/feed.xml">RSS</a>

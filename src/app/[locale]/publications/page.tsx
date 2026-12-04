@@ -23,7 +23,7 @@ export default async function Publications({ params }: { params: Promise<{ local
     s: r.subtitle,
     d: r.publicationDate,
     p: r.programmes,
-    k: r.publicationType === "repository-deposit" ? "zenodo" : "philpapers",
+    k: r.publicationType === "site-preprint" ? "site" : r.publicationType === "repository-deposit" ? "zenodo" : "philpapers",
     doi: r.doi,
     o: r.authorship === "orcid-claimed",
     l: publicationLinks(r).map((x) => [x.label, x.url, x.verified] as [string, string, boolean]),

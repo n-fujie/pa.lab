@@ -9,7 +9,7 @@ export type SearchRow = {
   s: string | null; // subtitle
   d: string | null; // date
   p: string[]; // programmes
-  k: "zenodo" | "philpapers"; // record kind
+  k: "zenodo" | "philpapers" | "site"; // record kind
   doi: string | null;
   o: boolean; // claimed on ORCID
   l: [string, string, boolean][]; // external links [label, url, verified], in display order; the title opens the first verified one
@@ -31,6 +31,7 @@ const ui = {
     oldest: "Oldest first",
     title: "Title A–Z",
     zenodo: "Zenodo deposit",
+    site: "Preprint on this site",
     philpapers: "PhilPapers / PhilArchive only",
     orcid: "Only works claimed on the author's ORCID record",
     of: (a: number, b: number) => `${a} of ${b} records`,
@@ -50,6 +51,7 @@ const ui = {
     oldest: "古い順",
     title: "題名順",
     zenodo: "Zenodo 登録",
+    site: "本サイト公開（プレプリント）",
     philpapers: "PhilPapers / PhilArchive のみ",
     orcid: "著者の ORCID に登録された論文のみ",
     of: (a: number, b: number) => `${b} 件中 ${a} 件`,
@@ -126,6 +128,7 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
           <span className="eyebrow mb-1 block">{t.record}</span>
           <select value={kind} onChange={(e) => { setKind(e.target.value); reset(); }} className={field}>
             <option value="">{t.all}</option>
+            <option value="site">{t.site}</option>
             <option value="zenodo">{t.zenodo}</option>
             <option value="philpapers">{t.philpapers}</option>
           </select>
@@ -152,7 +155,7 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
           return (
             <li key={r.id} className="border-b border-border py-3">
               <p className="mono text-xs text-muted">
-                {r.d ?? t.noDate} · {r.k === "zenodo" ? "Zenodo" : "PhilPapers"}
+                {r.d ?? t.noDate} · {r.k === "site" ? t.site : r.k === "zenodo" ? "Zenodo" : "PhilPapers"}
                 {r.doi ? ` · ${r.doi}` : ""}
                 {r.o ? " · ORCID" : ""}
               </p>

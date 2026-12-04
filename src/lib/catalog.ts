@@ -2,6 +2,8 @@ import catalogJson from "@/data/catalog/publications.json";
 import booksJson from "@/data/catalog/books.json";
 import selectedJson from "@/data/catalog/selected-works.json";
 import validationJson from "@/data/catalog/validation.json";
+import { currentVersion, publicDoi, sitePapers, type DoiStatus, type SitePaper } from "@/lib/site-papers";
+import { site } from "@/lib/site";
 
 export type ProgrammeId =
   | "operational-shape-realism"
@@ -26,7 +28,7 @@ export type CatalogRecord = {
   programmes: ProgrammeId[];
   programmeBasis: "title-keywords";
   abstract: string | null;
-  publicationType: "repository-deposit" | "philpapers-record";
+  publicationType: "repository-deposit" | "philpapers-record" | "site-preprint";
   repositoryResourceType: string | null;
   publicationStatus: string;
   peerReviewed: false | null;
@@ -44,6 +46,8 @@ export type CatalogRecord = {
   license: string | null;
   authorship: "orcid-claimed" | "zenodo-creator-name" | "author-site";
   sources: string[];
+  /** Present only for papers published on this site (see lib/site-papers.ts). */
+  sitePaper?: { paid: string; keywords: string[]; doiStatus: DoiStatus; versions: SitePaper["versions"] };
 };
 
 export type Book = {
@@ -73,7 +77,45 @@ type Catalog = {
 };
 
 export const catalog = catalogJson as unknown as Catalog;
-export const records = catalog.records;
+/** A paper published on this site, in the shape of a catalog record. */
+export function sitePaperRecord(p: SitePaper): CatalogRecord {
+  const v = currentVersion(p);
+  return {
+    id: p.id,
+    title: v.title,
+    subtitle: v.subtitle,
+    authors: v.authors,
+    publicationDate: v.publicationDate,
+    programmes: [],
+    programmeBasis: "title-keywords",
+    abstract: v.abstract,
+    publicationType: "site-preprint",
+    repositoryResourceType: null,
+    publicationStatus: "Published on P/A Institute — preprint, not peer reviewed",
+    peerReviewed: false,
+    doi: publicDoi(p),
+    conceptDoi: null,
+    zenodoRecord: null,
+    philpapersRecord: null,
+    philarchiveRecord: null,
+    pdf: `${site.url}${v.pdf}`,
+    files: p.versions.map((x) => ({ name: `Version ${x.version} (${x.publishedAt.slice(0, 10)}).pdf`, size: x.bytes, url: `${site.url}${x.pdf}` })),
+    associatedDataset: null,
+    associatedSourceCode: null,
+    versionRelationship: p.versions.length > 1 ? `Version ${v.version} of ${p.versions.length}; earlier versions are kept` : null,
+    relatedBook: null,
+    license: v.license,
+    authorship: "author-site",
+    sources: ["site-papers"],
+    sitePaper: { paid: p.paid, keywords: v.keywords, doiStatus: p.doi.status, versions: p.versions },
+  };
+}
+
+/** Site papers first (newest first), then the synchronized catalog. */
+export const records: CatalogRecord[] = [
+  ...sitePapers.map(sitePaperRecord).sort((a, b) => (b.publicationDate ?? "").localeCompare(a.publicationDate ?? "")),
+  ...catalog.records,
+];
 export const recordById = new Map(records.map((r) => [r.id, r]));
 export const books = booksJson as Book[];
 export const bookById = new Map(books.map((b) => [b.id, b]));
@@ -85,7 +127,9 @@ export const researchInProgress = selectedJson.researchInProgress as { title: st
 export const fullTitle = (r: { title: string; subtitle: string | null }) => (r.subtitle ? `${r.title}: ${r.subtitle}` : r.title);
 
 export const typeLabel = (r: CatalogRecord) =>
-  r.publicationType === "repository-deposit"
+  r.publicationType === "site-preprint"
+    ? "Preprint published on P/A Institute"
+    : r.publicationType === "repository-deposit"
     ? `Zenodo deposit${r.repositoryResourceType ? ` (resource type: ${r.repositoryResourceType})` : ""}`
     : "PhilPapers / PhilArchive record";
 
@@ -116,8 +160,9 @@ export function toBibtex(r: CatalogRecord) {
     ["year", r.publicationDate?.slice(0, 4) ?? null],
     ["date", r.publicationDate],
     ["doi", r.doi],
-    ["url", r.zenodoRecord ?? r.philpapersRecord ?? r.philarchiveRecord],
-    ["publisher", r.zenodoRecord ? "Zenodo" : null],
+    ["url", r.sitePaper ? `${site.url}/en/publications/${r.id}` : r.zenodoRecord ?? r.philpapersRecord ?? r.philarchiveRecord],
+    ["publisher", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
+    ["keywords", r.sitePaper?.keywords.join(", ") || null],
     ["note", r.publicationStatus],
   ];
   const body = f.filter(([, v]) => v).map(([k, v]) => `  ${k} = {${bibEscape(v!)}}`).join(",\n");
@@ -133,8 +178,10 @@ export function toRis(r: CatalogRecord) {
     ["DA", r.publicationDate?.replace(/-/g, "/") ?? null],
     ["PY", r.publicationDate?.slice(0, 4) ?? null],
     ["DO", r.doi],
-    ["UR", r.zenodoRecord ?? r.philpapersRecord ?? r.philarchiveRecord],
-    ["PB", r.zenodoRecord ? "Zenodo" : null],
+    ["UR", r.sitePaper ? `${site.url}/en/publications/${r.id}` : r.zenodoRecord ?? r.philpapersRecord ?? r.philarchiveRecord],
+    ...(r.sitePaper?.keywords ?? []).map((k) => ["KW", k] as [string, string]),
+    ["AB", r.sitePaper && r.abstract ? r.abstract.replace(/\s*\n\s*/g, " ") : null],
+    ["PB", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
     ["N1", r.publicationStatus],
     ["ER", ""],
   ];
