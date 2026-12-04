@@ -31,6 +31,13 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
+  // PDFs of papers published on this site are also served inside the paper's own
+  // directory (/<locale>/publications/<id>/v<n>.pdf), as Google Scholar requires
+  // citation_pdf_url to be in the same subdirectory as the abstract page.
+  // The /papers/<id>/v<n>.pdf URLs stay valid.
+  async rewrites() {
+    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }];
+  },
   async redirects() {
     return [{ source: "/", destination: "/en", permanent: false }];
   },

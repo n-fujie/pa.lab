@@ -55,5 +55,8 @@ export const sitePapers = (data as { papers: SitePaper[] }).papers;
 
 export const currentVersion = (p: SitePaper) => p.versions[p.versions.length - 1];
 
+/** Public PDF path of a version, inside the paper's own directory (Google Scholar same-subdirectory rule). */
+export const versionPdfPath = (id: string, version: number, locale: "en" | "ja" = "en") => `/${locale}/publications/${id}/v${version}.pdf`;
+
 /** The DOI that may be shown and cited: only a registered, resolution-checked one. */
 export const publicDoi = (p: SitePaper): string | null => (p.doi.status === "registered" && p.doi.value && p.doi.verifiedAt ? p.doi.value : null);

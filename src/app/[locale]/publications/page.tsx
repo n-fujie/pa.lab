@@ -47,6 +47,9 @@ export default async function Publications({ params }: { params: Promise<{ local
         <UntranslatedNotice locale={locale} />
       </PageHeader>
 
+      <p className="mt-6 text-sm">
+        <a href={`/${locale}/publications/by-date`}>{locale === "ja" ? "全件を公開日順の一覧で見る →" : "Browse all works by date →"}</a>
+      </p>
       <div className="mt-8">
         <PublicationSearch rows={rows} programmes={programmes.map((p) => ({ id: p.id, title: p.title }))} locale={locale} />
       </div>

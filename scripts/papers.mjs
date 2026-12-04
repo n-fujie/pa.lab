@@ -8,6 +8,7 @@
  *   node scripts/papers.mjs doi <id> --registered               (checks doi.org → this page first)
  *   node scripts/papers.mjs doi <id> --failed
  *   node scripts/papers.mjs list
+ *   node scripts/papers.mjs assign-paids                        (gives new catalog works a PAID; never changes existing ones)
  *
  * meta.json: { "title", "subtitle"?, "authors": [..], "abstract", "keywords": [..],
  *              "license", "publicationDate": "YYYY-MM-DD" }
@@ -21,6 +22,7 @@ import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "..");
 const DATA = join(ROOT, "src/data/catalog/site-papers.json");
 const CATALOG = join(ROOT, "src/data/catalog/publications.json");
+const REGISTRY = join(ROOT, "src/data/catalog/paid-registry.json");
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://pa.platodesignlab.com").replace(/\/$/, "");
 const DOI_RE = /^10\.\d{4,9}\/\S+$/;
 
@@ -35,6 +37,26 @@ const arg = (name) => {
 const flag = (name) => process.argv.includes(`--${name}`);
 const load = () => JSON.parse(readFileSync(DATA, "utf8"));
 const save = (d) => writeFileSync(DATA, JSON.stringify(d, null, 2) + "\n");
+
+const loadRegistry = () => (existsSync(REGISTRY) ? JSON.parse(readFileSync(REGISTRY, "utf8")) : { archiveMaxNumber: 0, ids: {} });
+const loadCatalog = () => (existsSync(CATALOG) ? JSON.parse(readFileSync(CATALOG, "utf8")).records : []);
+const norm = (s) => (s ?? "").toLowerCase().normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const fullTitle = (t, sub) => (sub ? `${t}: ${sub}` : t);
+
+/** Next PAID number: one sequence across P/A Archive, the catalog registry and site papers. Never reused. */
+function nextPaidNumber(d, reg) {
+  const nums = [reg.archiveMaxNumber ?? 0, (d.paidStart ?? 1) - 1];
+  for (const v of Object.values(reg.ids ?? {})) nums.push(Number(v.paid.split(":")[2]));
+  for (const p of d.papers) nums.push(Number(p.paid.split(":")[2]));
+  return Math.max(...nums) + 1;
+}
+
+/** A catalog work (e.g. already on Zenodo) with the same title, if any. */
+function sameWorkInCatalog(title, subtitle) {
+  const a = norm(fullTitle(title, subtitle));
+  const b = norm(title);
+  return loadCatalog().find((r) => norm(fullTitle(r.title, r.subtitle)) === a || norm(r.title) === b);
+}
 
 function validateMeta(m) {
   const errs = [];
@@ -126,8 +148,10 @@ async function main() {
   if (cmd === "add") {
     const meta = readMeta(arg("meta"));
     const year = new Date().getFullYear();
-    const used = d.papers.map((p) => Number(p.paid.split(":")[2]));
-    const n = Math.max(d.paidStart - 1, ...used) + 1;
+    const n = nextPaidNumber(d, loadRegistry());
+    const existing = sameWorkInCatalog(meta.title, meta.subtitle);
+    if (existing && !flag("allow-same-title"))
+      die(`this title is already published as ${existing.id}${existing.doi ? ` with DOI ${existing.doi}` : ""}; it is not published twice (use --allow-same-title only for a genuinely different work)`);
     const paid = `PAID:${year}:${String(n).padStart(6, "0")}`;
     const newId = `paid-${year}-${String(n).padStart(6, "0")}`;
     const dupTitle = d.papers.find((p) => p.versions.at(-1).title.toLowerCase() === meta.title.trim().toLowerCase());
@@ -159,6 +183,9 @@ async function main() {
       if (p.doi.status === "failed" && p.doi.value && p.doi.value !== doi) die(`DOI ${p.doi.value} failed earlier; re-deposit that DOI rather than a new one`);
       const owner = knownDois(d, p.id).get(doi.toLowerCase());
       if (owner) die(`DOI ${doi} is already used by ${owner}`);
+      const v = p.versions.at(-1);
+      const twin = sameWorkInCatalog(v.title, v.subtitle);
+      if (twin?.doi && !flag("allow-same-title")) die(`the same work already has DOI ${twin.doi} (${twin.id}); a second DOI is not registered`);
       p.doi = { status: "pending", value: doi, verifiedAt: null };
       save(d);
       console.log(`✓ ${p.id}: DOI ${doi} pending — not shown as a DOI until --registered succeeds`);
@@ -183,7 +210,23 @@ async function main() {
     die("doi needs --pending <doi>, --registered or --failed");
   }
 
-  die("usage: papers.mjs add | version | doi | list (see the header of this file)");
+  if (cmd === "assign-paids") {
+    const reg = loadRegistry();
+    let n = nextPaidNumber(d, reg);
+    const year = new Date().getFullYear();
+    const added = [];
+    for (const r of loadCatalog()) {
+      if (reg.ids[r.id]) continue;
+      reg.ids[r.id] = { paid: `PAID:${year}:${String(n).padStart(6, "0")}`, source: `assigned-${new Date().toISOString().slice(0, 10)}` };
+      added.push(`${r.id} → ${reg.ids[r.id].paid}`);
+      n++;
+    }
+    writeFileSync(REGISTRY, JSON.stringify(reg, null, 1) + "\n");
+    console.log(added.length ? added.join("\n") : "every catalog work already has a PAID");
+    return;
+  }
+
+  die("usage: papers.mjs add | version | doi | list | assign-paids (see the header of this file)");
 }
 
 main().catch((e) => die(e.message));

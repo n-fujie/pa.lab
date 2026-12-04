@@ -50,12 +50,16 @@ describe("site papers in the catalog (fixture data)", async () => {
     expect(r.abstract).toBe("Second abstract.");
     expect(r.sitePaper!.paid).toBe("PAID:2026:002001");
     expect(r.sitePaper!.doiStatus).toBe("none");
-    expect(r.files.map((f) => f.url)).toEqual([expect.stringMatching(/\/papers\/paid-2026-002001\/v1\.pdf$/), expect.stringMatching(/\/v2\.pdf$/)]);
+    expect(r.files.map((f) => f.url)).toEqual([expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v1\.pdf$/), expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v2\.pdf$/)]);
     expect(r.peerReviewed).toBe(false);
     const m = await meta(r.id);
     expect(m.alternates.canonical).toBe("/en/publications/paid-2026-002001");
     expect(m.other.citation_doi).toBeUndefined();
-    expect(m.other.citation_pdf_url).toMatch(/\/papers\/paid-2026-002001\/v2\.pdf$/);
+    // Google Scholar: PDFs in the same subdirectory as the abstract page, latest first, every version.
+    expect(m.other.citation_pdf_url).toEqual([expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v2\.pdf$/), expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v1\.pdf$/)]);
+    expect(m.other.citation_technical_report_institution).toBe("P/A Institute");
+    expect(m.other.citation_technical_report_number).toBe("PAID:2026:002001");
+    expect(r.paid).toBe("PAID:2026:002001");
     expect(m.other.citation_keywords).toBe("ontology; shape");
     expect(m.other.citation_publication_date).toBe("2026/12/01");
     expect(m.openGraph.type).toBe("article");
@@ -81,6 +85,24 @@ describe("site papers in the catalog (fixture data)", async () => {
     expect(m.other.citation_doi).toBe("10.99999/pa.2026.002003");
     expect(m.alternates.canonical).toBe("/en/publications/paid-2026-002003");
     expect(toRis(r)).toContain("DO  - 10.99999/pa.2026.002003");
+  });
+
+  it("keeps one canonical URL per work across languages, and per-language PDF URLs in the page's directory", async () => {
+    const ja = (await generateMetadata({ params: Promise.resolve({ locale: "ja", slug: "paid-2026-002001" }) })) as unknown as Meta;
+    expect(ja.alternates.canonical).toBe("/en/publications/paid-2026-002001");
+    expect((ja.other.citation_pdf_url as string[])[0]).toMatch(/\/ja\/publications\/paid-2026-002001\/v2\.pdf$/);
+  });
+
+  it("gives a recommended citation and CSL JSON; DOI only when registered", async () => {
+    const { citationText, toCslJson } = await import("@/lib/catalog");
+    const a = recordById.get("paid-2026-002001")!;
+    expect(citationText(a)).toMatch(/^Fujie, N\. \(2026\)\. Fixture Preprint: Revised \[Preprint, version 2\]\. P\/A Institute\. PAID:2026:002001\. https?:\/\/\S+\/en\/publications\/paid-2026-002001$/);
+    expect(citationText(recordById.get("paid-2026-002002")!)).not.toContain("10.99999");
+    expect(citationText(recordById.get("paid-2026-002003")!)).toMatch(/https:\/\/doi\.org\/10\.99999\/pa\.2026\.002003$/);
+    const csl = toCslJson(a);
+    expect(csl).toMatchObject({ id: "PAID:2026:002001", type: "article", genre: "Preprint", author: [{ family: "Fujie", given: "Naoto" }], issued: { "date-parts": [[2026, 12, 1]] }, publisher: "P/A Institute", version: "2" });
+    expect(csl).not.toHaveProperty("DOI");
+    expect(toCslJson(recordById.get("paid-2026-002003")!)).toHaveProperty("DOI", "10.99999/pa.2026.002003");
   });
 
   it("exports BibTeX and RIS pointing at the site page", () => {
@@ -124,7 +146,8 @@ describe("scripts/papers.mjs", () => {
   mkdirSync(join(root, "src/data/catalog"), { recursive: true });
   copyFileSync(join(process.cwd(), "scripts/papers.mjs"), join(root, "scripts/papers.mjs"));
   writeFileSync(join(root, "src/data/catalog/site-papers.json"), JSON.stringify({ schema: "pa-site-papers/1", paidStart: 2001, papers: [] }));
-  writeFileSync(join(root, "src/data/catalog/publications.json"), JSON.stringify({ records: [{ id: "zenodo-1", doi: "10.5281/zenodo.1", conceptDoi: null }] }));
+  writeFileSync(join(root, "src/data/catalog/publications.json"), JSON.stringify({ records: [{ id: "zenodo-1", title: "Already On Zenodo", subtitle: null, doi: "10.5281/zenodo.1", conceptDoi: null }] }));
+  writeFileSync(join(root, "src/data/catalog/paid-registry.json"), JSON.stringify({ archiveMaxNumber: 724, ids: { "zenodo-1": { paid: "PAID:2026:000001", source: "archive" } } }));
   const pdf = join(root, "p.pdf");
   writeFileSync(pdf, "%PDF-1.4\n% test\n%%EOF\n");
   const meta = join(root, "meta.json");
@@ -163,5 +186,16 @@ describe("scripts/papers.mjs", () => {
     expect(run("doi", id, "--failed").ok).toBe(true);
     expect(run("doi", id, "--pending", "10.99999/pa.3").out).toMatch(/failed earlier/);
     expect(data().papers[0].doi.status).toBe("failed");
+
+    // A work already published elsewhere (here: on Zenodo, with a DOI) is not published again.
+    writeFileSync(join(root, "dup.json"), JSON.stringify({ title: "Already on Zenodo", authors: ["Naoto Fujie"], abstract: "x", keywords: [], license: "CC BY 4.0", publicationDate: "2026-12-04" }));
+    expect(run("add", "--pdf", pdf, "--meta", join(root, "dup.json")).out).toMatch(/already published as zenodo-1 with DOI 10\.5281\/zenodo\.1/);
+
+    // New catalog works get the next PAID in the one shared sequence; existing ones never change.
+    writeFileSync(join(root, "src/data/catalog/publications.json"), JSON.stringify({ records: [{ id: "zenodo-1", title: "Already On Zenodo", doi: "10.5281/zenodo.1" }, { id: "zenodo-2", title: "New", doi: "10.5281/zenodo.2" }] }));
+    expect(run("assign-paids").ok).toBe(true);
+    const reg = JSON.parse(readFileSync(join(root, "src/data/catalog/paid-registry.json"), "utf8"));
+    expect(reg.ids["zenodo-1"].paid).toBe("PAID:2026:000001");
+    expect(reg.ids["zenodo-2"].paid).toMatch(/^PAID:\d{4}:002002$/);
   });
 });

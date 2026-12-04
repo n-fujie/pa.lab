@@ -2,7 +2,8 @@ import catalogJson from "@/data/catalog/publications.json";
 import booksJson from "@/data/catalog/books.json";
 import selectedJson from "@/data/catalog/selected-works.json";
 import validationJson from "@/data/catalog/validation.json";
-import { currentVersion, publicDoi, sitePapers, type DoiStatus, type SitePaper } from "@/lib/site-papers";
+import paidRegistryJson from "@/data/catalog/paid-registry.json";
+import { currentVersion, publicDoi, sitePapers, versionPdfPath, type DoiStatus, type SitePaper } from "@/lib/site-papers";
 import { site } from "@/lib/site";
 
 export type ProgrammeId =
@@ -46,6 +47,8 @@ export type CatalogRecord = {
   license: string | null;
   authorship: "orcid-claimed" | "zenodo-creator-name" | "author-site";
   sources: string[];
+  /** Permanent internal identifier (PAID:YYYY:NNNNNN); see paid-registry.json and site-papers.json. */
+  paid: string | null;
   /** Present only for papers published on this site (see lib/site-papers.ts). */
   sitePaper?: { paid: string; keywords: string[]; doiStatus: DoiStatus; versions: SitePaper["versions"] };
 };
@@ -98,8 +101,8 @@ export function sitePaperRecord(p: SitePaper): CatalogRecord {
     zenodoRecord: null,
     philpapersRecord: null,
     philarchiveRecord: null,
-    pdf: `${site.url}${v.pdf}`,
-    files: p.versions.map((x) => ({ name: `Version ${x.version} (${x.publishedAt.slice(0, 10)}).pdf`, size: x.bytes, url: `${site.url}${x.pdf}` })),
+    pdf: `${site.url}${versionPdfPath(p.id, v.version)}`,
+    files: p.versions.map((x) => ({ name: `Version ${x.version} (${x.publishedAt.slice(0, 10)}).pdf`, size: x.bytes, url: `${site.url}${versionPdfPath(p.id, x.version)}` })),
     associatedDataset: null,
     associatedSourceCode: null,
     versionRelationship: p.versions.length > 1 ? `Version ${v.version} of ${p.versions.length}; earlier versions are kept` : null,
@@ -107,9 +110,12 @@ export function sitePaperRecord(p: SitePaper): CatalogRecord {
     license: v.license,
     authorship: "author-site",
     sources: ["site-papers"],
+    paid: p.paid,
     sitePaper: { paid: p.paid, keywords: v.keywords, doiStatus: p.doi.status, versions: p.versions },
   };
 }
+
+export const paidRegistry = paidRegistryJson as { archiveMaxNumber: number; ids: Record<string, { paid: string; source: string }> };
 
 const isZenodoUrl = (u: string | null) => Boolean(u && /^https?:\/\/([a-z0-9-]+\.)*zenodo\.org\//i.test(u));
 
@@ -121,7 +127,7 @@ export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
 /** Site papers first (newest first), then the synchronized catalog. */
 export const records: CatalogRecord[] = [
   ...sitePapers.map(sitePaperRecord).sort((a, b) => (b.publicationDate ?? "").localeCompare(a.publicationDate ?? "")),
-  ...catalog.records.map(withoutZenodoLinks),
+  ...catalog.records.map((r) => withoutZenodoLinks({ ...r, paid: paidRegistry.ids[r.id]?.paid ?? null })),
 ];
 export const recordById = new Map(records.map((r) => [r.id, r]));
 export const books = booksJson as Book[];
@@ -224,3 +230,59 @@ export function publicationLinks(r: Pick<CatalogRecord, "philpapersRecord" | "ph
  * Returns null when no destination is verified; the title then opens the record page on this site, which lists the unverified links.
  */
 export const primaryUrl = (r: Parameters<typeof publicationLinks>[0]) => publicationLinks(r).find((x) => x.verified)?.url ?? null;
+
+/** Page URL of a work on this site (canonical, English). */
+export const recordUrl = (r: Pick<CatalogRecord, "id">) => `${site.url}/en/publications/${r.id}`;
+
+/** "Fujie, N." from "Naoto, Fujie" / "Naoto Fujie" / "Fujie, Naoto"; other names are kept as given. */
+function apaName(a: string): string {
+  const c = citationName(a);
+  const m = c.match(/^([^,]+),\s*(.+)$/);
+  if (!m) return c;
+  const initials = m[2].split(/[\s-]+/).filter(Boolean).map((g) => `${g[0]}.`).join(" ");
+  return `${m[1]}, ${initials}`;
+}
+
+function joinAuthors(xs: string[]): string {
+  if (xs.length <= 1) return xs[0] ?? "";
+  if (xs.length === 2) return `${xs[0]}, & ${xs[1]}`;
+  return `${xs.slice(0, -1).join(", ")}, & ${xs[xs.length - 1]}`;
+}
+
+/**
+ * Recommended citation (APA-style). The link is the DOI only when it is registered
+ * (and, for catalog records, resolved when last checked); otherwise the page on this site.
+ */
+export function citationText(r: CatalogRecord): string {
+  const year = r.publicationDate?.slice(0, 4) ?? "n.d.";
+  const version = r.sitePaper && r.sitePaper.versions.length > 1 ? `, version ${r.sitePaper.versions.length}` : "";
+  const kind = r.sitePaper ? `[Preprint${version}]` : r.publicationType === "repository-deposit" ? "[Preprint]" : "";
+  const doiOk = r.doi && !unresolvedDois.has(r.doi);
+  const where = r.sitePaper ? " P/A Institute." : "";
+  const link = doiOk ? `https://doi.org/${r.doi}` : recordUrl(r);
+  const title = fullTitle(r).replace(/[.?!]$/, "");
+  return `${joinAuthors(r.authors.map(apaName))} (${year}). ${title}${kind ? ` ${kind}` : ""}.${where}${r.paid ? ` ${r.paid}.` : ""} ${link}`;
+}
+
+/** CSL JSON (citation-style language), one item. */
+export function toCslJson(r: CatalogRecord) {
+  const parts = r.publicationDate?.split("-").map(Number);
+  return {
+    id: r.paid ?? r.id,
+    type: "article",
+    genre: "Preprint",
+    title: fullTitle(r),
+    author: r.authors.map((a) => {
+      const m = citationName(a).match(/^([^,]+),\s*(.+)$/);
+      return m ? { family: m[1], given: m[2] } : { literal: a };
+    }),
+    ...(parts ? { issued: { "date-parts": [parts] } } : {}),
+    ...(r.doi && !unresolvedDois.has(r.doi) ? { DOI: r.doi } : {}),
+    URL: recordUrl(r),
+    ...(r.sitePaper ? { publisher: "P/A Institute", version: String(r.sitePaper.versions.length) } : {}),
+    ...(r.paid ? { number: r.paid } : {}),
+    ...(r.abstract ? { abstract: r.abstract } : {}),
+    ...(r.sitePaper?.keywords.length ? { keyword: r.sitePaper.keywords.join(", ") } : {}),
+    ...(r.license ? { license: r.license } : {}),
+  };
+}

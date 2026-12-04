@@ -1,0 +1,2999 @@
+{
+ "schema": "pa-paid-registry/1",
+ "rules": "A PAID is permanent and never reused or reassigned. Works migrated to P/A Archive keep the PAID assigned there (source: archive). Numbers continue one sequence shared with site-papers.json. Numbers up to 000724 were allocated by P/A Archive.",
+ "archiveMaxNumber": 724,
+ "ids": {
+  "zenodo-24737831": {
+   "paid": "PAID:2026:000001",
+   "source": "archive"
+  },
+  "zenodo-24745210": {
+   "paid": "PAID:2026:000002",
+   "source": "archive"
+  },
+  "zenodo-24734157": {
+   "paid": "PAID:2026:000003",
+   "source": "archive"
+  },
+  "zenodo-24739081": {
+   "paid": "PAID:2026:000004",
+   "source": "archive"
+  },
+  "zenodo-24740773": {
+   "paid": "PAID:2026:000005",
+   "source": "archive"
+  },
+  "zenodo-24743167": {
+   "paid": "PAID:2026:000006",
+   "source": "archive"
+  },
+  "zenodo-24718726": {
+   "paid": "PAID:2026:000007",
+   "source": "archive"
+  },
+  "zenodo-24706506": {
+   "paid": "PAID:2026:000008",
+   "source": "archive"
+  },
+  "zenodo-24709462": {
+   "paid": "PAID:2026:000009",
+   "source": "archive"
+  },
+  "zenodo-24718056": {
+   "paid": "PAID:2026:000010",
+   "source": "archive"
+  },
+  "zenodo-24672400": {
+   "paid": "PAID:2026:000011",
+   "source": "archive"
+  },
+  "zenodo-24691713": {
+   "paid": "PAID:2026:000012",
+   "source": "archive"
+  },
+  "zenodo-24679525": {
+   "paid": "PAID:2026:000013",
+   "source": "archive"
+  },
+  "zenodo-24682933": {
+   "paid": "PAID:2026:000014",
+   "source": "archive"
+  },
+  "zenodo-24687030": {
+   "paid": "PAID:2026:000015",
+   "source": "archive"
+  },
+  "zenodo-24654871": {
+   "paid": "PAID:2026:000016",
+   "source": "archive"
+  },
+  "zenodo-24658072": {
+   "paid": "PAID:2026:000017",
+   "source": "archive"
+  },
+  "zenodo-24644737": {
+   "paid": "PAID:2026:000018",
+   "source": "archive"
+  },
+  "zenodo-24657838": {
+   "paid": "PAID:2026:000019",
+   "source": "archive"
+  },
+  "zenodo-24652503": {
+   "paid": "PAID:2026:000020",
+   "source": "archive"
+  },
+  "zenodo-24642542": {
+   "paid": "PAID:2026:000021",
+   "source": "archive"
+  },
+  "zenodo-24640250": {
+   "paid": "PAID:2026:000022",
+   "source": "archive"
+  },
+  "zenodo-24622250": {
+   "paid": "PAID:2026:000023",
+   "source": "archive"
+  },
+  "zenodo-24625306": {
+   "paid": "PAID:2026:000024",
+   "source": "archive"
+  },
+  "zenodo-24620364": {
+   "paid": "PAID:2026:000025",
+   "source": "archive"
+  },
+  "zenodo-24621962": {
+   "paid": "PAID:2026:000026",
+   "source": "archive"
+  },
+  "zenodo-24619788": {
+   "paid": "PAID:2026:000027",
+   "source": "archive"
+  },
+  "zenodo-24588579": {
+   "paid": "PAID:2026:000028",
+   "source": "archive"
+  },
+  "zenodo-24576602": {
+   "paid": "PAID:2026:000029",
+   "source": "archive"
+  },
+  "zenodo-24574875": {
+   "paid": "PAID:2026:000030",
+   "source": "archive"
+  },
+  "zenodo-24578082": {
+   "paid": "PAID:2026:000031",
+   "source": "archive"
+  },
+  "zenodo-24549094": {
+   "paid": "PAID:2026:000032",
+   "source": "archive"
+  },
+  "zenodo-24547271": {
+   "paid": "PAID:2026:000033",
+   "source": "archive"
+  },
+  "zenodo-24548986": {
+   "paid": "PAID:2026:000034",
+   "source": "archive"
+  },
+  "zenodo-24562364": {
+   "paid": "PAID:2026:000035",
+   "source": "archive"
+  },
+  "zenodo-24550162": {
+   "paid": "PAID:2026:000036",
+   "source": "archive"
+  },
+  "zenodo-24517957": {
+   "paid": "PAID:2026:000037",
+   "source": "archive"
+  },
+  "zenodo-24518674": {
+   "paid": "PAID:2026:000038",
+   "source": "archive"
+  },
+  "zenodo-24531000": {
+   "paid": "PAID:2026:000039",
+   "source": "archive"
+  },
+  "zenodo-24523280": {
+   "paid": "PAID:2026:000040",
+   "source": "archive"
+  },
+  "zenodo-24528140": {
+   "paid": "PAID:2026:000041",
+   "source": "archive"
+  },
+  "zenodo-24521698": {
+   "paid": "PAID:2026:000042",
+   "source": "archive"
+  },
+  "zenodo-24526458": {
+   "paid": "PAID:2026:000043",
+   "source": "archive"
+  },
+  "zenodo-24526266": {
+   "paid": "PAID:2026:000044",
+   "source": "archive"
+  },
+  "zenodo-24487767": {
+   "paid": "PAID:2026:000045",
+   "source": "archive"
+  },
+  "zenodo-24502386": {
+   "paid": "PAID:2026:000046",
+   "source": "archive"
+  },
+  "zenodo-24454617": {
+   "paid": "PAID:2026:000047",
+   "source": "archive"
+  },
+  "zenodo-24453907": {
+   "paid": "PAID:2026:000048",
+   "source": "archive"
+  },
+  "zenodo-24457270": {
+   "paid": "PAID:2026:000049",
+   "source": "archive"
+  },
+  "zenodo-24459455": {
+   "paid": "PAID:2026:000050",
+   "source": "archive"
+  },
+  "zenodo-24434046": {
+   "paid": "PAID:2026:000051",
+   "source": "archive"
+  },
+  "zenodo-24437719": {
+   "paid": "PAID:2026:000052",
+   "source": "archive"
+  },
+  "zenodo-24441370": {
+   "paid": "PAID:2026:000053",
+   "source": "archive"
+  },
+  "zenodo-24432023": {
+   "paid": "PAID:2026:000054",
+   "source": "archive"
+  },
+  "zenodo-24420083": {
+   "paid": "PAID:2026:000055",
+   "source": "archive"
+  },
+  "zenodo-24422076": {
+   "paid": "PAID:2026:000056",
+   "source": "archive"
+  },
+  "zenodo-24410253": {
+   "paid": "PAID:2026:000057",
+   "source": "archive"
+  },
+  "zenodo-24409265": {
+   "paid": "PAID:2026:000058",
+   "source": "archive"
+  },
+  "zenodo-24415863": {
+   "paid": "PAID:2026:000059",
+   "source": "archive"
+  },
+  "zenodo-24413765": {
+   "paid": "PAID:2026:000060",
+   "source": "archive"
+  },
+  "zenodo-24409332": {
+   "paid": "PAID:2026:000061",
+   "source": "archive"
+  },
+  "zenodo-24413536": {
+   "paid": "PAID:2026:000062",
+   "source": "archive"
+  },
+  "zenodo-24397244": {
+   "paid": "PAID:2026:000063",
+   "source": "archive"
+  },
+  "zenodo-24390499": {
+   "paid": "PAID:2026:000064",
+   "source": "archive"
+  },
+  "zenodo-24399888": {
+   "paid": "PAID:2026:000065",
+   "source": "archive"
+  },
+  "zenodo-24369692": {
+   "paid": "PAID:2026:000066",
+   "source": "archive"
+  },
+  "zenodo-24360373": {
+   "paid": "PAID:2026:000067",
+   "source": "archive"
+  },
+  "zenodo-24358533": {
+   "paid": "PAID:2026:000068",
+   "source": "archive"
+  },
+  "zenodo-24329789": {
+   "paid": "PAID:2026:000069",
+   "source": "archive"
+  },
+  "zenodo-24332400": {
+   "paid": "PAID:2026:000070",
+   "source": "archive"
+  },
+  "zenodo-24338544": {
+   "paid": "PAID:2026:000071",
+   "source": "archive"
+  },
+  "zenodo-24305609": {
+   "paid": "PAID:2026:000072",
+   "source": "archive"
+  },
+  "zenodo-24310001": {
+   "paid": "PAID:2026:000073",
+   "source": "archive"
+  },
+  "zenodo-24270665": {
+   "paid": "PAID:2026:000074",
+   "source": "archive"
+  },
+  "zenodo-24246617": {
+   "paid": "PAID:2026:000075",
+   "source": "archive"
+  },
+  "zenodo-24246110": {
+   "paid": "PAID:2026:000076",
+   "source": "archive"
+  },
+  "zenodo-24249872": {
+   "paid": "PAID:2026:000077",
+   "source": "archive"
+  },
+  "zenodo-24238484": {
+   "paid": "PAID:2026:000078",
+   "source": "archive"
+  },
+  "zenodo-24185313": {
+   "paid": "PAID:2026:000079",
+   "source": "archive"
+  },
+  "zenodo-24156205": {
+   "paid": "PAID:2026:000080",
+   "source": "archive"
+  },
+  "zenodo-24152470": {
+   "paid": "PAID:2026:000081",
+   "source": "archive"
+  },
+  "zenodo-24150936": {
+   "paid": "PAID:2026:000082",
+   "source": "archive"
+  },
+  "zenodo-24150351": {
+   "paid": "PAID:2026:000083",
+   "source": "archive"
+  },
+  "zenodo-24156762": {
+   "paid": "PAID:2026:000084",
+   "source": "archive"
+  },
+  "zenodo-24158329": {
+   "paid": "PAID:2026:000085",
+   "source": "archive"
+  },
+  "zenodo-24134217": {
+   "paid": "PAID:2026:000086",
+   "source": "archive"
+  },
+  "zenodo-24112763": {
+   "paid": "PAID:2026:000087",
+   "source": "archive"
+  },
+  "zenodo-24103144": {
+   "paid": "PAID:2026:000088",
+   "source": "archive"
+  },
+  "zenodo-24079883": {
+   "paid": "PAID:2026:000089",
+   "source": "archive"
+  },
+  "zenodo-24079742": {
+   "paid": "PAID:2026:000090",
+   "source": "archive"
+  },
+  "zenodo-24066725": {
+   "paid": "PAID:2026:000091",
+   "source": "archive"
+  },
+  "zenodo-24028675": {
+   "paid": "PAID:2026:000092",
+   "source": "archive"
+  },
+  "zenodo-24026318": {
+   "paid": "PAID:2026:000093",
+   "source": "archive"
+  },
+  "zenodo-24028435": {
+   "paid": "PAID:2026:000094",
+   "source": "archive"
+  },
+  "zenodo-24008931": {
+   "paid": "PAID:2026:000095",
+   "source": "archive"
+  },
+  "zenodo-23974818": {
+   "paid": "PAID:2026:000096",
+   "source": "archive"
+  },
+  "zenodo-23941216": {
+   "paid": "PAID:2026:000097",
+   "source": "archive"
+  },
+  "zenodo-23943788": {
+   "paid": "PAID:2026:000098",
+   "source": "archive"
+  },
+  "zenodo-23902930": {
+   "paid": "PAID:2026:000099",
+   "source": "archive"
+  },
+  "zenodo-23917991": {
+   "paid": "PAID:2026:000100",
+   "source": "archive"
+  },
+  "zenodo-23922719": {
+   "paid": "PAID:2026:000101",
+   "source": "archive"
+  },
+  "zenodo-23922369": {
+   "paid": "PAID:2026:000102",
+   "source": "archive"
+  },
+  "zenodo-23851415": {
+   "paid": "PAID:2026:000103",
+   "source": "archive"
+  },
+  "zenodo-23829317": {
+   "paid": "PAID:2026:000104",
+   "source": "archive"
+  },
+  "zenodo-23829557": {
+   "paid": "PAID:2026:000105",
+   "source": "archive"
+  },
+  "zenodo-23803641": {
+   "paid": "PAID:2026:000106",
+   "source": "archive"
+  },
+  "zenodo-23788620": {
+   "paid": "PAID:2026:000107",
+   "source": "archive"
+  },
+  "zenodo-23751647": {
+   "paid": "PAID:2026:000108",
+   "source": "archive"
+  },
+  "zenodo-23725247": {
+   "paid": "PAID:2026:000109",
+   "source": "archive"
+  },
+  "zenodo-23723750": {
+   "paid": "PAID:2026:000110",
+   "source": "archive"
+  },
+  "zenodo-23689939": {
+   "paid": "PAID:2026:000111",
+   "source": "archive"
+  },
+  "zenodo-23682185": {
+   "paid": "PAID:2026:000112",
+   "source": "archive"
+  },
+  "zenodo-23686098": {
+   "paid": "PAID:2026:000113",
+   "source": "archive"
+  },
+  "zenodo-23666890": {
+   "paid": "PAID:2026:000114",
+   "source": "archive"
+  },
+  "zenodo-23637246": {
+   "paid": "PAID:2026:000115",
+   "source": "archive"
+  },
+  "zenodo-23637747": {
+   "paid": "PAID:2026:000116",
+   "source": "archive"
+  },
+  "zenodo-23639393": {
+   "paid": "PAID:2026:000117",
+   "source": "archive"
+  },
+  "zenodo-23634150": {
+   "paid": "PAID:2026:000118",
+   "source": "archive"
+  },
+  "zenodo-23638575": {
+   "paid": "PAID:2026:000119",
+   "source": "archive"
+  },
+  "zenodo-23614374": {
+   "paid": "PAID:2026:000120",
+   "source": "archive"
+  },
+  "zenodo-23613537": {
+   "paid": "PAID:2026:000121",
+   "source": "archive"
+  },
+  "zenodo-23582345": {
+   "paid": "PAID:2026:000122",
+   "source": "archive"
+  },
+  "zenodo-23589201": {
+   "paid": "PAID:2026:000123",
+   "source": "archive"
+  },
+  "zenodo-23588173": {
+   "paid": "PAID:2026:000124",
+   "source": "archive"
+  },
+  "zenodo-23589379": {
+   "paid": "PAID:2026:000125",
+   "source": "archive"
+  },
+  "zenodo-23592827": {
+   "paid": "PAID:2026:000126",
+   "source": "archive"
+  },
+  "zenodo-23591749": {
+   "paid": "PAID:2026:000127",
+   "source": "archive"
+  },
+  "zenodo-23592819": {
+   "paid": "PAID:2026:000128",
+   "source": "archive"
+  },
+  "zenodo-23586153": {
+   "paid": "PAID:2026:000129",
+   "source": "archive"
+  },
+  "zenodo-23551213": {
+   "paid": "PAID:2026:000130",
+   "source": "archive"
+  },
+  "zenodo-23552199": {
+   "paid": "PAID:2026:000131",
+   "source": "archive"
+  },
+  "zenodo-23521513": {
+   "paid": "PAID:2026:000132",
+   "source": "archive"
+  },
+  "zenodo-23523914": {
+   "paid": "PAID:2026:000133",
+   "source": "archive"
+  },
+  "zenodo-23537455": {
+   "paid": "PAID:2026:000134",
+   "source": "archive"
+  },
+  "zenodo-23533586": {
+   "paid": "PAID:2026:000135",
+   "source": "archive"
+  },
+  "zenodo-23536742": {
+   "paid": "PAID:2026:000136",
+   "source": "archive"
+  },
+  "zenodo-23492869": {
+   "paid": "PAID:2026:000137",
+   "source": "archive"
+  },
+  "zenodo-23490032": {
+   "paid": "PAID:2026:000138",
+   "source": "archive"
+  },
+  "zenodo-23462966": {
+   "paid": "PAID:2026:000139",
+   "source": "archive"
+  },
+  "zenodo-23471742": {
+   "paid": "PAID:2026:000140",
+   "source": "archive"
+  },
+  "zenodo-23470487": {
+   "paid": "PAID:2026:000141",
+   "source": "archive"
+  },
+  "zenodo-23467391": {
+   "paid": "PAID:2026:000142",
+   "source": "archive"
+  },
+  "zenodo-23454884": {
+   "paid": "PAID:2026:000143",
+   "source": "archive"
+  },
+  "zenodo-23428371": {
+   "paid": "PAID:2026:000144",
+   "source": "archive"
+  },
+  "zenodo-23436093": {
+   "paid": "PAID:2026:000145",
+   "source": "archive"
+  },
+  "zenodo-23429467": {
+   "paid": "PAID:2026:000146",
+   "source": "archive"
+  },
+  "zenodo-23408146": {
+   "paid": "PAID:2026:000147",
+   "source": "archive"
+  },
+  "zenodo-23382470": {
+   "paid": "PAID:2026:000148",
+   "source": "archive"
+  },
+  "zenodo-23382395": {
+   "paid": "PAID:2026:000149",
+   "source": "archive"
+  },
+  "zenodo-23358621": {
+   "paid": "PAID:2026:000150",
+   "source": "archive"
+  },
+  "zenodo-23364792": {
+   "paid": "PAID:2026:000151",
+   "source": "archive"
+  },
+  "zenodo-23361732": {
+   "paid": "PAID:2026:000152",
+   "source": "archive"
+  },
+  "zenodo-23364515": {
+   "paid": "PAID:2026:000153",
+   "source": "archive"
+  },
+  "zenodo-23364381": {
+   "paid": "PAID:2026:000154",
+   "source": "archive"
+  },
+  "zenodo-23361415": {
+   "paid": "PAID:2026:000155",
+   "source": "archive"
+  },
+  "zenodo-23331204": {
+   "paid": "PAID:2026:000156",
+   "source": "archive"
+  },
+  "zenodo-23333621": {
+   "paid": "PAID:2026:000157",
+   "source": "archive"
+  },
+  "zenodo-23333619": {
+   "paid": "PAID:2026:000158",
+   "source": "archive"
+  },
+  "zenodo-23331472": {
+   "paid": "PAID:2026:000159",
+   "source": "archive"
+  },
+  "zenodo-23334517": {
+   "paid": "PAID:2026:000160",
+   "source": "archive"
+  },
+  "zenodo-23344937": {
+   "paid": "PAID:2026:000161",
+   "source": "archive"
+  },
+  "zenodo-23335040": {
+   "paid": "PAID:2026:000162",
+   "source": "archive"
+  },
+  "zenodo-23329792": {
+   "paid": "PAID:2026:000163",
+   "source": "archive"
+  },
+  "zenodo-23345798": {
+   "paid": "PAID:2026:000164",
+   "source": "archive"
+  },
+  "zenodo-23330323": {
+   "paid": "PAID:2026:000165",
+   "source": "archive"
+  },
+  "zenodo-23317340": {
+   "paid": "PAID:2026:000166",
+   "source": "archive"
+  },
+  "zenodo-23318612": {
+   "paid": "PAID:2026:000167",
+   "source": "archive"
+  },
+  "zenodo-23313557": {
+   "paid": "PAID:2026:000168",
+   "source": "archive"
+  },
+  "zenodo-23290404": {
+   "paid": "PAID:2026:000169",
+   "source": "archive"
+  },
+  "zenodo-23291678": {
+   "paid": "PAID:2026:000170",
+   "source": "archive"
+  },
+  "zenodo-23291195": {
+   "paid": "PAID:2026:000171",
+   "source": "archive"
+  },
+  "zenodo-23280818": {
+   "paid": "PAID:2026:000172",
+   "source": "archive"
+  },
+  "zenodo-23273017": {
+   "paid": "PAID:2026:000173",
+   "source": "archive"
+  },
+  "zenodo-23285183": {
+   "paid": "PAID:2026:000174",
+   "source": "archive"
+  },
+  "zenodo-23263609": {
+   "paid": "PAID:2026:000175",
+   "source": "archive"
+  },
+  "zenodo-23258307": {
+   "paid": "PAID:2026:000176",
+   "source": "archive"
+  },
+  "zenodo-23251803": {
+   "paid": "PAID:2026:000177",
+   "source": "archive"
+  },
+  "zenodo-23252160": {
+   "paid": "PAID:2026:000178",
+   "source": "archive"
+  },
+  "zenodo-23255879": {
+   "paid": "PAID:2026:000179",
+   "source": "archive"
+  },
+  "zenodo-23239832": {
+   "paid": "PAID:2026:000180",
+   "source": "archive"
+  },
+  "zenodo-23243148": {
+   "paid": "PAID:2026:000181",
+   "source": "archive"
+  },
+  "zenodo-23229313": {
+   "paid": "PAID:2026:000182",
+   "source": "archive"
+  },
+  "zenodo-23208792": {
+   "paid": "PAID:2026:000183",
+   "source": "archive"
+  },
+  "zenodo-23212082": {
+   "paid": "PAID:2026:000184",
+   "source": "archive"
+  },
+  "zenodo-23204256": {
+   "paid": "PAID:2026:000185",
+   "source": "archive"
+  },
+  "zenodo-23201125": {
+   "paid": "PAID:2026:000186",
+   "source": "archive"
+  },
+  "zenodo-23207454": {
+   "paid": "PAID:2026:000187",
+   "source": "archive"
+  },
+  "zenodo-23214698": {
+   "paid": "PAID:2026:000188",
+   "source": "archive"
+  },
+  "zenodo-23210353": {
+   "paid": "PAID:2026:000189",
+   "source": "archive"
+  },
+  "zenodo-23214509": {
+   "paid": "PAID:2026:000190",
+   "source": "archive"
+  },
+  "zenodo-23213749": {
+   "paid": "PAID:2026:000191",
+   "source": "archive"
+  },
+  "zenodo-23204455": {
+   "paid": "PAID:2026:000192",
+   "source": "archive"
+  },
+  "zenodo-23210465": {
+   "paid": "PAID:2026:000193",
+   "source": "archive"
+  },
+  "zenodo-23190558": {
+   "paid": "PAID:2026:000194",
+   "source": "archive"
+  },
+  "zenodo-23151034": {
+   "paid": "PAID:2026:000195",
+   "source": "archive"
+  },
+  "zenodo-23149114": {
+   "paid": "PAID:2026:000196",
+   "source": "archive"
+  },
+  "zenodo-23150755": {
+   "paid": "PAID:2026:000197",
+   "source": "archive"
+  },
+  "zenodo-23139057": {
+   "paid": "PAID:2026:000198",
+   "source": "archive"
+  },
+  "zenodo-23136188": {
+   "paid": "PAID:2026:000199",
+   "source": "archive"
+  },
+  "zenodo-23129997": {
+   "paid": "PAID:2026:000200",
+   "source": "archive"
+  },
+  "zenodo-23130980": {
+   "paid": "PAID:2026:000201",
+   "source": "archive"
+  },
+  "zenodo-23135968": {
+   "paid": "PAID:2026:000202",
+   "source": "archive"
+  },
+  "zenodo-23132323": {
+   "paid": "PAID:2026:000203",
+   "source": "archive"
+  },
+  "zenodo-23131150": {
+   "paid": "PAID:2026:000204",
+   "source": "archive"
+  },
+  "zenodo-23138320": {
+   "paid": "PAID:2026:000205",
+   "source": "archive"
+  },
+  "zenodo-23123293": {
+   "paid": "PAID:2026:000206",
+   "source": "archive"
+  },
+  "zenodo-23113087": {
+   "paid": "PAID:2026:000207",
+   "source": "archive"
+  },
+  "zenodo-23117059": {
+   "paid": "PAID:2026:000208",
+   "source": "archive"
+  },
+  "zenodo-23122300": {
+   "paid": "PAID:2026:000209",
+   "source": "archive"
+  },
+  "zenodo-23113562": {
+   "paid": "PAID:2026:000210",
+   "source": "archive"
+  },
+  "zenodo-23116918": {
+   "paid": "PAID:2026:000211",
+   "source": "archive"
+  },
+  "zenodo-23111140": {
+   "paid": "PAID:2026:000212",
+   "source": "archive"
+  },
+  "zenodo-23100681": {
+   "paid": "PAID:2026:000213",
+   "source": "archive"
+  },
+  "zenodo-23086172": {
+   "paid": "PAID:2026:000214",
+   "source": "archive"
+  },
+  "zenodo-23081949": {
+   "paid": "PAID:2026:000215",
+   "source": "archive"
+  },
+  "zenodo-23082388": {
+   "paid": "PAID:2026:000216",
+   "source": "archive"
+  },
+  "zenodo-23086467": {
+   "paid": "PAID:2026:000217",
+   "source": "archive"
+  },
+  "zenodo-23062895": {
+   "paid": "PAID:2026:000218",
+   "source": "archive"
+  },
+  "zenodo-23065414": {
+   "paid": "PAID:2026:000219",
+   "source": "archive"
+  },
+  "zenodo-23063064": {
+   "paid": "PAID:2026:000220",
+   "source": "archive"
+  },
+  "zenodo-23064569": {
+   "paid": "PAID:2026:000221",
+   "source": "archive"
+  },
+  "zenodo-23056473": {
+   "paid": "PAID:2026:000222",
+   "source": "archive"
+  },
+  "zenodo-23058424": {
+   "paid": "PAID:2026:000223",
+   "source": "archive"
+  },
+  "zenodo-23030930": {
+   "paid": "PAID:2026:000224",
+   "source": "archive"
+  },
+  "zenodo-23041279": {
+   "paid": "PAID:2026:000225",
+   "source": "archive"
+  },
+  "zenodo-23034908": {
+   "paid": "PAID:2026:000226",
+   "source": "archive"
+  },
+  "zenodo-23033536": {
+   "paid": "PAID:2026:000227",
+   "source": "archive"
+  },
+  "zenodo-23037121": {
+   "paid": "PAID:2026:000228",
+   "source": "archive"
+  },
+  "zenodo-23041482": {
+   "paid": "PAID:2026:000229",
+   "source": "archive"
+  },
+  "zenodo-23013438": {
+   "paid": "PAID:2026:000230",
+   "source": "archive"
+  },
+  "zenodo-23008406": {
+   "paid": "PAID:2026:000231",
+   "source": "archive"
+  },
+  "zenodo-23016238": {
+   "paid": "PAID:2026:000232",
+   "source": "archive"
+  },
+  "zenodo-22992578": {
+   "paid": "PAID:2026:000233",
+   "source": "archive"
+  },
+  "zenodo-22985569": {
+   "paid": "PAID:2026:000234",
+   "source": "archive"
+  },
+  "zenodo-22996245": {
+   "paid": "PAID:2026:000235",
+   "source": "archive"
+  },
+  "zenodo-22995996": {
+   "paid": "PAID:2026:000236",
+   "source": "archive"
+  },
+  "zenodo-22995022": {
+   "paid": "PAID:2026:000237",
+   "source": "archive"
+  },
+  "zenodo-22995948": {
+   "paid": "PAID:2026:000238",
+   "source": "archive"
+  },
+  "zenodo-22993411": {
+   "paid": "PAID:2026:000239",
+   "source": "archive"
+  },
+  "zenodo-23002037": {
+   "paid": "PAID:2026:000240",
+   "source": "archive"
+  },
+  "zenodo-22971351": {
+   "paid": "PAID:2026:000241",
+   "source": "archive"
+  },
+  "zenodo-22979070": {
+   "paid": "PAID:2026:000242",
+   "source": "archive"
+  },
+  "zenodo-22976257": {
+   "paid": "PAID:2026:000243",
+   "source": "archive"
+  },
+  "zenodo-22971511": {
+   "paid": "PAID:2026:000244",
+   "source": "archive"
+  },
+  "zenodo-22978905": {
+   "paid": "PAID:2026:000245",
+   "source": "archive"
+  },
+  "zenodo-22976549": {
+   "paid": "PAID:2026:000246",
+   "source": "archive"
+  },
+  "zenodo-22960367": {
+   "paid": "PAID:2026:000247",
+   "source": "archive"
+  },
+  "zenodo-22949299": {
+   "paid": "PAID:2026:000248",
+   "source": "archive"
+  },
+  "zenodo-22959223": {
+   "paid": "PAID:2026:000249",
+   "source": "archive"
+  },
+  "zenodo-22959880": {
+   "paid": "PAID:2026:000250",
+   "source": "archive"
+  },
+  "zenodo-22938619": {
+   "paid": "PAID:2026:000251",
+   "source": "archive"
+  },
+  "zenodo-22942451": {
+   "paid": "PAID:2026:000252",
+   "source": "archive"
+  },
+  "zenodo-22939921": {
+   "paid": "PAID:2026:000253",
+   "source": "archive"
+  },
+  "zenodo-22941249": {
+   "paid": "PAID:2026:000254",
+   "source": "archive"
+  },
+  "zenodo-22942402": {
+   "paid": "PAID:2026:000255",
+   "source": "archive"
+  },
+  "zenodo-22932718": {
+   "paid": "PAID:2026:000256",
+   "source": "archive"
+  },
+  "zenodo-22932936": {
+   "paid": "PAID:2026:000257",
+   "source": "archive"
+  },
+  "zenodo-22942857": {
+   "paid": "PAID:2026:000258",
+   "source": "archive"
+  },
+  "zenodo-22942710": {
+   "paid": "PAID:2026:000259",
+   "source": "archive"
+  },
+  "zenodo-22931486": {
+   "paid": "PAID:2026:000260",
+   "source": "archive"
+  },
+  "zenodo-22937315": {
+   "paid": "PAID:2026:000261",
+   "source": "archive"
+  },
+  "zenodo-22915952": {
+   "paid": "PAID:2026:000262",
+   "source": "archive"
+  },
+  "zenodo-22921619": {
+   "paid": "PAID:2026:000263",
+   "source": "archive"
+  },
+  "zenodo-22918712": {
+   "paid": "PAID:2026:000264",
+   "source": "archive"
+  },
+  "zenodo-22912174": {
+   "paid": "PAID:2026:000265",
+   "source": "archive"
+  },
+  "zenodo-22914736": {
+   "paid": "PAID:2026:000266",
+   "source": "archive"
+  },
+  "zenodo-22921374": {
+   "paid": "PAID:2026:000267",
+   "source": "archive"
+  },
+  "zenodo-22908432": {
+   "paid": "PAID:2026:000268",
+   "source": "archive"
+  },
+  "zenodo-22911255": {
+   "paid": "PAID:2026:000269",
+   "source": "archive"
+  },
+  "zenodo-22893253": {
+   "paid": "PAID:2026:000270",
+   "source": "archive"
+  },
+  "zenodo-22894432": {
+   "paid": "PAID:2026:000271",
+   "source": "archive"
+  },
+  "zenodo-22899142": {
+   "paid": "PAID:2026:000272",
+   "source": "archive"
+  },
+  "zenodo-22885309": {
+   "paid": "PAID:2026:000273",
+   "source": "archive"
+  },
+  "zenodo-22899272": {
+   "paid": "PAID:2026:000274",
+   "source": "archive"
+  },
+  "zenodo-22893310": {
+   "paid": "PAID:2026:000275",
+   "source": "archive"
+  },
+  "zenodo-22867275": {
+   "paid": "PAID:2026:000276",
+   "source": "archive"
+  },
+  "zenodo-22876956": {
+   "paid": "PAID:2026:000277",
+   "source": "archive"
+  },
+  "zenodo-22880096": {
+   "paid": "PAID:2026:000278",
+   "source": "archive"
+  },
+  "zenodo-22876556": {
+   "paid": "PAID:2026:000279",
+   "source": "archive"
+  },
+  "zenodo-22878367": {
+   "paid": "PAID:2026:000280",
+   "source": "archive"
+  },
+  "zenodo-22858046": {
+   "paid": "PAID:2026:000281",
+   "source": "archive"
+  },
+  "zenodo-22857609": {
+   "paid": "PAID:2026:000282",
+   "source": "archive"
+  },
+  "zenodo-22854237": {
+   "paid": "PAID:2026:000283",
+   "source": "archive"
+  },
+  "zenodo-22855100": {
+   "paid": "PAID:2026:000284",
+   "source": "archive"
+  },
+  "zenodo-22829127": {
+   "paid": "PAID:2026:000285",
+   "source": "archive"
+  },
+  "zenodo-22824015": {
+   "paid": "PAID:2026:000286",
+   "source": "archive"
+  },
+  "zenodo-22832535": {
+   "paid": "PAID:2026:000287",
+   "source": "archive"
+  },
+  "zenodo-22822833": {
+   "paid": "PAID:2026:000288",
+   "source": "archive"
+  },
+  "zenodo-22800991": {
+   "paid": "PAID:2026:000289",
+   "source": "archive"
+  },
+  "zenodo-22801295": {
+   "paid": "PAID:2026:000290",
+   "source": "archive"
+  },
+  "zenodo-22766576": {
+   "paid": "PAID:2026:000291",
+   "source": "archive"
+  },
+  "zenodo-22766274": {
+   "paid": "PAID:2026:000292",
+   "source": "archive"
+  },
+  "zenodo-22761218": {
+   "paid": "PAID:2026:000293",
+   "source": "archive"
+  },
+  "zenodo-22765064": {
+   "paid": "PAID:2026:000294",
+   "source": "archive"
+  },
+  "zenodo-22754649": {
+   "paid": "PAID:2026:000295",
+   "source": "archive"
+  },
+  "zenodo-22740947": {
+   "paid": "PAID:2026:000296",
+   "source": "archive"
+  },
+  "zenodo-22740040": {
+   "paid": "PAID:2026:000297",
+   "source": "archive"
+  },
+  "zenodo-22751335": {
+   "paid": "PAID:2026:000298",
+   "source": "archive"
+  },
+  "zenodo-22740558": {
+   "paid": "PAID:2026:000299",
+   "source": "archive"
+  },
+  "zenodo-22741716": {
+   "paid": "PAID:2026:000300",
+   "source": "archive"
+  },
+  "zenodo-22732254": {
+   "paid": "PAID:2026:000301",
+   "source": "archive"
+  },
+  "zenodo-22735342": {
+   "paid": "PAID:2026:000302",
+   "source": "archive"
+  },
+  "zenodo-22731310": {
+   "paid": "PAID:2026:000303",
+   "source": "archive"
+  },
+  "zenodo-22730921": {
+   "paid": "PAID:2026:000304",
+   "source": "archive"
+  },
+  "zenodo-22718264": {
+   "paid": "PAID:2026:000305",
+   "source": "archive"
+  },
+  "zenodo-22721226": {
+   "paid": "PAID:2026:000306",
+   "source": "archive"
+  },
+  "zenodo-22718341": {
+   "paid": "PAID:2026:000307",
+   "source": "archive"
+  },
+  "zenodo-22723824": {
+   "paid": "PAID:2026:000308",
+   "source": "archive"
+  },
+  "zenodo-22718180": {
+   "paid": "PAID:2026:000309",
+   "source": "archive"
+  },
+  "zenodo-22702683": {
+   "paid": "PAID:2026:000310",
+   "source": "archive"
+  },
+  "zenodo-22708088": {
+   "paid": "PAID:2026:000311",
+   "source": "archive"
+  },
+  "zenodo-22711141": {
+   "paid": "PAID:2026:000312",
+   "source": "archive"
+  },
+  "zenodo-22708213": {
+   "paid": "PAID:2026:000313",
+   "source": "archive"
+  },
+  "zenodo-22708576": {
+   "paid": "PAID:2026:000314",
+   "source": "archive"
+  },
+  "zenodo-22686684": {
+   "paid": "PAID:2026:000315",
+   "source": "archive"
+  },
+  "zenodo-22686242": {
+   "paid": "PAID:2026:000316",
+   "source": "archive"
+  },
+  "zenodo-22685935": {
+   "paid": "PAID:2026:000317",
+   "source": "archive"
+  },
+  "zenodo-22694350": {
+   "paid": "PAID:2026:000318",
+   "source": "archive"
+  },
+  "zenodo-22683288": {
+   "paid": "PAID:2026:000319",
+   "source": "archive"
+  },
+  "zenodo-22671746": {
+   "paid": "PAID:2026:000320",
+   "source": "archive"
+  },
+  "zenodo-22679849": {
+   "paid": "PAID:2026:000321",
+   "source": "archive"
+  },
+  "zenodo-22679906": {
+   "paid": "PAID:2026:000322",
+   "source": "archive"
+  },
+  "zenodo-22674514": {
+   "paid": "PAID:2026:000323",
+   "source": "archive"
+  },
+  "zenodo-22668006": {
+   "paid": "PAID:2026:000324",
+   "source": "archive"
+  },
+  "zenodo-22674298": {
+   "paid": "PAID:2026:000325",
+   "source": "archive"
+  },
+  "zenodo-22670499": {
+   "paid": "PAID:2026:000326",
+   "source": "archive"
+  },
+  "zenodo-22667768": {
+   "paid": "PAID:2026:000327",
+   "source": "archive"
+  },
+  "zenodo-22653517": {
+   "paid": "PAID:2026:000328",
+   "source": "archive"
+  },
+  "zenodo-22664383": {
+   "paid": "PAID:2026:000329",
+   "source": "archive"
+  },
+  "zenodo-22654575": {
+   "paid": "PAID:2026:000330",
+   "source": "archive"
+  },
+  "zenodo-22645725": {
+   "paid": "PAID:2026:000331",
+   "source": "archive"
+  },
+  "zenodo-22644854": {
+   "paid": "PAID:2026:000332",
+   "source": "archive"
+  },
+  "zenodo-22647627": {
+   "paid": "PAID:2026:000333",
+   "source": "archive"
+  },
+  "zenodo-22531747": {
+   "paid": "PAID:2026:000334",
+   "source": "archive"
+  },
+  "zenodo-22544462": {
+   "paid": "PAID:2026:000335",
+   "source": "archive"
+  },
+  "zenodo-22317361": {
+   "paid": "PAID:2026:000336",
+   "source": "archive"
+  },
+  "zenodo-22360354": {
+   "paid": "PAID:2026:000337",
+   "source": "archive"
+  },
+  "zenodo-22358334": {
+   "paid": "PAID:2026:000338",
+   "source": "archive"
+  },
+  "zenodo-22335210": {
+   "paid": "PAID:2026:000339",
+   "source": "archive"
+  },
+  "zenodo-22305890": {
+   "paid": "PAID:2026:000340",
+   "source": "archive"
+  },
+  "zenodo-22300091": {
+   "paid": "PAID:2026:000341",
+   "source": "archive"
+  },
+  "zenodo-22305046": {
+   "paid": "PAID:2026:000342",
+   "source": "archive"
+  },
+  "zenodo-22293725": {
+   "paid": "PAID:2026:000343",
+   "source": "archive"
+  },
+  "zenodo-22306741": {
+   "paid": "PAID:2026:000344",
+   "source": "archive"
+  },
+  "zenodo-22307123": {
+   "paid": "PAID:2026:000345",
+   "source": "archive"
+  },
+  "zenodo-22271256": {
+   "paid": "PAID:2026:000346",
+   "source": "archive"
+  },
+  "zenodo-22285286": {
+   "paid": "PAID:2026:000347",
+   "source": "archive"
+  },
+  "zenodo-22285156": {
+   "paid": "PAID:2026:000348",
+   "source": "archive"
+  },
+  "zenodo-22270340": {
+   "paid": "PAID:2026:000349",
+   "source": "archive"
+  },
+  "zenodo-22265371": {
+   "paid": "PAID:2026:000350",
+   "source": "archive"
+  },
+  "zenodo-22246138": {
+   "paid": "PAID:2026:000351",
+   "source": "archive"
+  },
+  "zenodo-22241408": {
+   "paid": "PAID:2026:000352",
+   "source": "archive"
+  },
+  "zenodo-22255517": {
+   "paid": "PAID:2026:000353",
+   "source": "archive"
+  },
+  "zenodo-22235297": {
+   "paid": "PAID:2026:000354",
+   "source": "archive"
+  },
+  "zenodo-22235625": {
+   "paid": "PAID:2026:000355",
+   "source": "archive"
+  },
+  "zenodo-22184598": {
+   "paid": "PAID:2026:000356",
+   "source": "archive"
+  },
+  "zenodo-22211692": {
+   "paid": "PAID:2026:000357",
+   "source": "archive"
+  },
+  "zenodo-22209692": {
+   "paid": "PAID:2026:000358",
+   "source": "archive"
+  },
+  "zenodo-22210556": {
+   "paid": "PAID:2026:000359",
+   "source": "archive"
+  },
+  "zenodo-22171859": {
+   "paid": "PAID:2026:000360",
+   "source": "archive"
+  },
+  "zenodo-22170285": {
+   "paid": "PAID:2026:000361",
+   "source": "archive"
+  },
+  "zenodo-22168063": {
+   "paid": "PAID:2026:000362",
+   "source": "archive"
+  },
+  "zenodo-22142694": {
+   "paid": "PAID:2026:000363",
+   "source": "archive"
+  },
+  "zenodo-22148522": {
+   "paid": "PAID:2026:000364",
+   "source": "archive"
+  },
+  "zenodo-22129775": {
+   "paid": "PAID:2026:000365",
+   "source": "archive"
+  },
+  "zenodo-22125613": {
+   "paid": "PAID:2026:000366",
+   "source": "archive"
+  },
+  "zenodo-22126276": {
+   "paid": "PAID:2026:000367",
+   "source": "archive"
+  },
+  "zenodo-22127585": {
+   "paid": "PAID:2026:000368",
+   "source": "archive"
+  },
+  "zenodo-22105199": {
+   "paid": "PAID:2026:000369",
+   "source": "archive"
+  },
+  "zenodo-22111970": {
+   "paid": "PAID:2026:000370",
+   "source": "archive"
+  },
+  "zenodo-22106726": {
+   "paid": "PAID:2026:000371",
+   "source": "archive"
+  },
+  "zenodo-22088411": {
+   "paid": "PAID:2026:000372",
+   "source": "archive"
+  },
+  "zenodo-22092577": {
+   "paid": "PAID:2026:000373",
+   "source": "archive"
+  },
+  "zenodo-22090955": {
+   "paid": "PAID:2026:000374",
+   "source": "archive"
+  },
+  "zenodo-22092624": {
+   "paid": "PAID:2026:000375",
+   "source": "archive"
+  },
+  "zenodo-22083082": {
+   "paid": "PAID:2026:000376",
+   "source": "archive"
+  },
+  "zenodo-22066507": {
+   "paid": "PAID:2026:000377",
+   "source": "archive"
+  },
+  "zenodo-22068013": {
+   "paid": "PAID:2026:000378",
+   "source": "archive"
+  },
+  "zenodo-22070650": {
+   "paid": "PAID:2026:000379",
+   "source": "archive"
+  },
+  "zenodo-22070318": {
+   "paid": "PAID:2026:000380",
+   "source": "archive"
+  },
+  "zenodo-22069360": {
+   "paid": "PAID:2026:000381",
+   "source": "archive"
+  },
+  "zenodo-22037099": {
+   "paid": "PAID:2026:000382",
+   "source": "archive"
+  },
+  "zenodo-22048162": {
+   "paid": "PAID:2026:000383",
+   "source": "archive"
+  },
+  "zenodo-22042852": {
+   "paid": "PAID:2026:000384",
+   "source": "archive"
+  },
+  "zenodo-22045828": {
+   "paid": "PAID:2026:000385",
+   "source": "archive"
+  },
+  "zenodo-22023793": {
+   "paid": "PAID:2026:000386",
+   "source": "archive"
+  },
+  "zenodo-22020191": {
+   "paid": "PAID:2026:000387",
+   "source": "archive"
+  },
+  "zenodo-22005809": {
+   "paid": "PAID:2026:000388",
+   "source": "archive"
+  },
+  "zenodo-21976045": {
+   "paid": "PAID:2026:000389",
+   "source": "archive"
+  },
+  "zenodo-21973209": {
+   "paid": "PAID:2026:000390",
+   "source": "archive"
+  },
+  "zenodo-21972754": {
+   "paid": "PAID:2026:000391",
+   "source": "archive"
+  },
+  "zenodo-21972932": {
+   "paid": "PAID:2026:000392",
+   "source": "archive"
+  },
+  "zenodo-21964999": {
+   "paid": "PAID:2026:000393",
+   "source": "archive"
+  },
+  "zenodo-21967063": {
+   "paid": "PAID:2026:000394",
+   "source": "archive"
+  },
+  "zenodo-21960262": {
+   "paid": "PAID:2026:000395",
+   "source": "archive"
+  },
+  "zenodo-21942484": {
+   "paid": "PAID:2026:000396",
+   "source": "archive"
+  },
+  "zenodo-21952098": {
+   "paid": "PAID:2026:000397",
+   "source": "archive"
+  },
+  "zenodo-21944559": {
+   "paid": "PAID:2026:000398",
+   "source": "archive"
+  },
+  "zenodo-21933073": {
+   "paid": "PAID:2026:000399",
+   "source": "archive"
+  },
+  "zenodo-21936382": {
+   "paid": "PAID:2026:000400",
+   "source": "archive"
+  },
+  "zenodo-21936156": {
+   "paid": "PAID:2026:000401",
+   "source": "archive"
+  },
+  "zenodo-21927239": {
+   "paid": "PAID:2026:000402",
+   "source": "archive"
+  },
+  "zenodo-21936198": {
+   "paid": "PAID:2026:000403",
+   "source": "archive"
+  },
+  "zenodo-21912091": {
+   "paid": "PAID:2026:000404",
+   "source": "archive"
+  },
+  "zenodo-21886733": {
+   "paid": "PAID:2026:000405",
+   "source": "archive"
+  },
+  "zenodo-21880602": {
+   "paid": "PAID:2026:000406",
+   "source": "archive"
+  },
+  "zenodo-21882587": {
+   "paid": "PAID:2026:000407",
+   "source": "archive"
+  },
+  "zenodo-21893111": {
+   "paid": "PAID:2026:000408",
+   "source": "archive"
+  },
+  "zenodo-21871223": {
+   "paid": "PAID:2026:000409",
+   "source": "archive"
+  },
+  "zenodo-21869115": {
+   "paid": "PAID:2026:000410",
+   "source": "archive"
+  },
+  "zenodo-21866780": {
+   "paid": "PAID:2026:000411",
+   "source": "archive"
+  },
+  "zenodo-21866374": {
+   "paid": "PAID:2026:000412",
+   "source": "archive"
+  },
+  "zenodo-21876475": {
+   "paid": "PAID:2026:000413",
+   "source": "archive"
+  },
+  "zenodo-21859902": {
+   "paid": "PAID:2026:000414",
+   "source": "archive"
+  },
+  "zenodo-21860920": {
+   "paid": "PAID:2026:000415",
+   "source": "archive"
+  },
+  "zenodo-21861235": {
+   "paid": "PAID:2026:000416",
+   "source": "archive"
+  },
+  "zenodo-21849351": {
+   "paid": "PAID:2026:000417",
+   "source": "archive"
+  },
+  "zenodo-21847052": {
+   "paid": "PAID:2026:000418",
+   "source": "archive"
+  },
+  "zenodo-21845529": {
+   "paid": "PAID:2026:000419",
+   "source": "archive"
+  },
+  "zenodo-21846853": {
+   "paid": "PAID:2026:000420",
+   "source": "archive"
+  },
+  "zenodo-21849035": {
+   "paid": "PAID:2026:000421",
+   "source": "archive"
+  },
+  "zenodo-21847393": {
+   "paid": "PAID:2026:000422",
+   "source": "archive"
+  },
+  "zenodo-21854266": {
+   "paid": "PAID:2026:000423",
+   "source": "archive"
+  },
+  "zenodo-21833074": {
+   "paid": "PAID:2026:000424",
+   "source": "archive"
+  },
+  "zenodo-21839802": {
+   "paid": "PAID:2026:000425",
+   "source": "archive"
+  },
+  "zenodo-21840964": {
+   "paid": "PAID:2026:000426",
+   "source": "archive"
+  },
+  "zenodo-21833197": {
+   "paid": "PAID:2026:000427",
+   "source": "archive"
+  },
+  "zenodo-21831986": {
+   "paid": "PAID:2026:000428",
+   "source": "archive"
+  },
+  "zenodo-21840718": {
+   "paid": "PAID:2026:000429",
+   "source": "archive"
+  },
+  "zenodo-21818138": {
+   "paid": "PAID:2026:000430",
+   "source": "archive"
+  },
+  "zenodo-21820765": {
+   "paid": "PAID:2026:000431",
+   "source": "archive"
+  },
+  "zenodo-21817698": {
+   "paid": "PAID:2026:000432",
+   "source": "archive"
+  },
+  "zenodo-21817914": {
+   "paid": "PAID:2026:000433",
+   "source": "archive"
+  },
+  "zenodo-21826248": {
+   "paid": "PAID:2026:000434",
+   "source": "archive"
+  },
+  "zenodo-21800610": {
+   "paid": "PAID:2026:000435",
+   "source": "archive"
+  },
+  "zenodo-21806748": {
+   "paid": "PAID:2026:000436",
+   "source": "archive"
+  },
+  "zenodo-21805825": {
+   "paid": "PAID:2026:000437",
+   "source": "archive"
+  },
+  "zenodo-21788616": {
+   "paid": "PAID:2026:000438",
+   "source": "archive"
+  },
+  "zenodo-21783189": {
+   "paid": "PAID:2026:000439",
+   "source": "archive"
+  },
+  "zenodo-21791483": {
+   "paid": "PAID:2026:000440",
+   "source": "archive"
+  },
+  "zenodo-21782999": {
+   "paid": "PAID:2026:000441",
+   "source": "archive"
+  },
+  "zenodo-21788933": {
+   "paid": "PAID:2026:000442",
+   "source": "archive"
+  },
+  "zenodo-21768487": {
+   "paid": "PAID:2026:000443",
+   "source": "archive"
+  },
+  "zenodo-21769444": {
+   "paid": "PAID:2026:000444",
+   "source": "archive"
+  },
+  "zenodo-21775357": {
+   "paid": "PAID:2026:000445",
+   "source": "archive"
+  },
+  "zenodo-21774547": {
+   "paid": "PAID:2026:000446",
+   "source": "archive"
+  },
+  "zenodo-21761811": {
+   "paid": "PAID:2026:000447",
+   "source": "archive"
+  },
+  "zenodo-21761512": {
+   "paid": "PAID:2026:000448",
+   "source": "archive"
+  },
+  "zenodo-21733462": {
+   "paid": "PAID:2026:000449",
+   "source": "archive"
+  },
+  "zenodo-21744318": {
+   "paid": "PAID:2026:000450",
+   "source": "archive"
+  },
+  "zenodo-21734860": {
+   "paid": "PAID:2026:000451",
+   "source": "archive"
+  },
+  "zenodo-21721847": {
+   "paid": "PAID:2026:000452",
+   "source": "archive"
+  },
+  "zenodo-21717447": {
+   "paid": "PAID:2026:000453",
+   "source": "archive"
+  },
+  "zenodo-21715906": {
+   "paid": "PAID:2026:000454",
+   "source": "archive"
+  },
+  "zenodo-21720075": {
+   "paid": "PAID:2026:000455",
+   "source": "archive"
+  },
+  "zenodo-21702028": {
+   "paid": "PAID:2026:000456",
+   "source": "archive"
+  },
+  "zenodo-21703389": {
+   "paid": "PAID:2026:000457",
+   "source": "archive"
+  },
+  "zenodo-21696313": {
+   "paid": "PAID:2026:000458",
+   "source": "archive"
+  },
+  "zenodo-21699381": {
+   "paid": "PAID:2026:000459",
+   "source": "archive"
+  },
+  "zenodo-21677210": {
+   "paid": "PAID:2026:000460",
+   "source": "archive"
+  },
+  "zenodo-21682460": {
+   "paid": "PAID:2026:000461",
+   "source": "archive"
+  },
+  "zenodo-21676267": {
+   "paid": "PAID:2026:000462",
+   "source": "archive"
+  },
+  "zenodo-21676372": {
+   "paid": "PAID:2026:000463",
+   "source": "archive"
+  },
+  "zenodo-21641498": {
+   "paid": "PAID:2026:000464",
+   "source": "archive"
+  },
+  "zenodo-21637187": {
+   "paid": "PAID:2026:000465",
+   "source": "archive"
+  },
+  "zenodo-21651865": {
+   "paid": "PAID:2026:000466",
+   "source": "archive"
+  },
+  "zenodo-21638502": {
+   "paid": "PAID:2026:000467",
+   "source": "archive"
+  },
+  "zenodo-21641813": {
+   "paid": "PAID:2026:000468",
+   "source": "archive"
+  },
+  "zenodo-21638784": {
+   "paid": "PAID:2026:000469",
+   "source": "archive"
+  },
+  "zenodo-21635948": {
+   "paid": "PAID:2026:000470",
+   "source": "archive"
+  },
+  "zenodo-21615375": {
+   "paid": "PAID:2026:000471",
+   "source": "archive"
+  },
+  "zenodo-21579434": {
+   "paid": "PAID:2026:000472",
+   "source": "archive"
+  },
+  "zenodo-21591051": {
+   "paid": "PAID:2026:000473",
+   "source": "archive"
+  },
+  "zenodo-21605337": {
+   "paid": "PAID:2026:000474",
+   "source": "archive"
+  },
+  "zenodo-21608995": {
+   "paid": "PAID:2026:000475",
+   "source": "archive"
+  },
+  "zenodo-21559301": {
+   "paid": "PAID:2026:000476",
+   "source": "archive"
+  },
+  "zenodo-21545103": {
+   "paid": "PAID:2026:000477",
+   "source": "archive"
+  },
+  "zenodo-21555332": {
+   "paid": "PAID:2026:000478",
+   "source": "archive"
+  },
+  "zenodo-21557175": {
+   "paid": "PAID:2026:000479",
+   "source": "archive"
+  },
+  "zenodo-21526602": {
+   "paid": "PAID:2026:000480",
+   "source": "archive"
+  },
+  "zenodo-21522278": {
+   "paid": "PAID:2026:000481",
+   "source": "archive"
+  },
+  "zenodo-21522939": {
+   "paid": "PAID:2026:000482",
+   "source": "archive"
+  },
+  "zenodo-21523322": {
+   "paid": "PAID:2026:000483",
+   "source": "archive"
+  },
+  "zenodo-21523036": {
+   "paid": "PAID:2026:000484",
+   "source": "archive"
+  },
+  "zenodo-21522752": {
+   "paid": "PAID:2026:000485",
+   "source": "archive"
+  },
+  "zenodo-21512529": {
+   "paid": "PAID:2026:000486",
+   "source": "archive"
+  },
+  "zenodo-21502236": {
+   "paid": "PAID:2026:000487",
+   "source": "archive"
+  },
+  "zenodo-21508284": {
+   "paid": "PAID:2026:000488",
+   "source": "archive"
+  },
+  "zenodo-21507448": {
+   "paid": "PAID:2026:000489",
+   "source": "archive"
+  },
+  "zenodo-21496023": {
+   "paid": "PAID:2026:000490",
+   "source": "archive"
+  },
+  "zenodo-21495186": {
+   "paid": "PAID:2026:000491",
+   "source": "archive"
+  },
+  "zenodo-21476657": {
+   "paid": "PAID:2026:000492",
+   "source": "archive"
+  },
+  "zenodo-21473708": {
+   "paid": "PAID:2026:000493",
+   "source": "archive"
+  },
+  "zenodo-21452312": {
+   "paid": "PAID:2026:000494",
+   "source": "archive"
+  },
+  "zenodo-21458142": {
+   "paid": "PAID:2026:000495",
+   "source": "archive"
+  },
+  "zenodo-21435478": {
+   "paid": "PAID:2026:000496",
+   "source": "archive"
+  },
+  "zenodo-21439733": {
+   "paid": "PAID:2026:000497",
+   "source": "archive"
+  },
+  "zenodo-21439507": {
+   "paid": "PAID:2026:000498",
+   "source": "archive"
+  },
+  "zenodo-21436700": {
+   "paid": "PAID:2026:000499",
+   "source": "archive"
+  },
+  "zenodo-21423765": {
+   "paid": "PAID:2026:000500",
+   "source": "archive"
+  },
+  "zenodo-21421331": {
+   "paid": "PAID:2026:000501",
+   "source": "archive"
+  },
+  "zenodo-21420846": {
+   "paid": "PAID:2026:000502",
+   "source": "archive"
+  },
+  "zenodo-21430658": {
+   "paid": "PAID:2026:000503",
+   "source": "archive"
+  },
+  "zenodo-21429888": {
+   "paid": "PAID:2026:000504",
+   "source": "archive"
+  },
+  "zenodo-21421076": {
+   "paid": "PAID:2026:000505",
+   "source": "archive"
+  },
+  "zenodo-21402435": {
+   "paid": "PAID:2026:000506",
+   "source": "archive"
+  },
+  "zenodo-21402544": {
+   "paid": "PAID:2026:000507",
+   "source": "archive"
+  },
+  "zenodo-21402814": {
+   "paid": "PAID:2026:000508",
+   "source": "archive"
+  },
+  "zenodo-21387116": {
+   "paid": "PAID:2026:000509",
+   "source": "archive"
+  },
+  "zenodo-21388133": {
+   "paid": "PAID:2026:000510",
+   "source": "archive"
+  },
+  "zenodo-21389643": {
+   "paid": "PAID:2026:000511",
+   "source": "archive"
+  },
+  "zenodo-21394431": {
+   "paid": "PAID:2026:000512",
+   "source": "archive"
+  },
+  "zenodo-21397616": {
+   "paid": "PAID:2026:000513",
+   "source": "archive"
+  },
+  "zenodo-21385713": {
+   "paid": "PAID:2026:000514",
+   "source": "archive"
+  },
+  "zenodo-21372216": {
+   "paid": "PAID:2026:000515",
+   "source": "archive"
+  },
+  "zenodo-21366460": {
+   "paid": "PAID:2026:000516",
+   "source": "archive"
+  },
+  "zenodo-21366882": {
+   "paid": "PAID:2026:000517",
+   "source": "archive"
+  },
+  "zenodo-21370746": {
+   "paid": "PAID:2026:000518",
+   "source": "archive"
+  },
+  "zenodo-21366315": {
+   "paid": "PAID:2026:000519",
+   "source": "archive"
+  },
+  "zenodo-21348979": {
+   "paid": "PAID:2026:000520",
+   "source": "archive"
+  },
+  "zenodo-21358920": {
+   "paid": "PAID:2026:000521",
+   "source": "archive"
+  },
+  "zenodo-21351369": {
+   "paid": "PAID:2026:000522",
+   "source": "archive"
+  },
+  "zenodo-21334160": {
+   "paid": "PAID:2026:000523",
+   "source": "archive"
+  },
+  "zenodo-21329749": {
+   "paid": "PAID:2026:000524",
+   "source": "archive"
+  },
+  "zenodo-21340544": {
+   "paid": "PAID:2026:000525",
+   "source": "archive"
+  },
+  "zenodo-21333808": {
+   "paid": "PAID:2026:000526",
+   "source": "archive"
+  },
+  "zenodo-21330218": {
+   "paid": "PAID:2026:000527",
+   "source": "archive"
+  },
+  "zenodo-21331751": {
+   "paid": "PAID:2026:000528",
+   "source": "archive"
+  },
+  "zenodo-21338404": {
+   "paid": "PAID:2026:000529",
+   "source": "archive"
+  },
+  "zenodo-21332009": {
+   "paid": "PAID:2026:000530",
+   "source": "archive"
+  },
+  "zenodo-21330114": {
+   "paid": "PAID:2026:000531",
+   "source": "archive"
+  },
+  "zenodo-21318185": {
+   "paid": "PAID:2026:000532",
+   "source": "archive"
+  },
+  "zenodo-21319950": {
+   "paid": "PAID:2026:000533",
+   "source": "archive"
+  },
+  "zenodo-21317002": {
+   "paid": "PAID:2026:000534",
+   "source": "archive"
+  },
+  "zenodo-21316206": {
+   "paid": "PAID:2026:000535",
+   "source": "archive"
+  },
+  "zenodo-21327149": {
+   "paid": "PAID:2026:000536",
+   "source": "archive"
+  },
+  "zenodo-21306499": {
+   "paid": "PAID:2026:000537",
+   "source": "archive"
+  },
+  "zenodo-21309049": {
+   "paid": "PAID:2026:000538",
+   "source": "archive"
+  },
+  "zenodo-21304242": {
+   "paid": "PAID:2026:000539",
+   "source": "archive"
+  },
+  "zenodo-21305181": {
+   "paid": "PAID:2026:000540",
+   "source": "archive"
+  },
+  "zenodo-21307297": {
+   "paid": "PAID:2026:000541",
+   "source": "archive"
+  },
+  "zenodo-21288429": {
+   "paid": "PAID:2026:000542",
+   "source": "archive"
+  },
+  "zenodo-21287548": {
+   "paid": "PAID:2026:000543",
+   "source": "archive"
+  },
+  "zenodo-21275040": {
+   "paid": "PAID:2026:000544",
+   "source": "archive"
+  },
+  "zenodo-21280612": {
+   "paid": "PAID:2026:000545",
+   "source": "archive"
+  },
+  "zenodo-21271306": {
+   "paid": "PAID:2026:000546",
+   "source": "archive"
+  },
+  "zenodo-21274235": {
+   "paid": "PAID:2026:000547",
+   "source": "archive"
+  },
+  "zenodo-21253351": {
+   "paid": "PAID:2026:000548",
+   "source": "archive"
+  },
+  "zenodo-21255832": {
+   "paid": "PAID:2026:000549",
+   "source": "archive"
+  },
+  "zenodo-21236504": {
+   "paid": "PAID:2026:000550",
+   "source": "archive"
+  },
+  "zenodo-21241061": {
+   "paid": "PAID:2026:000551",
+   "source": "archive"
+  },
+  "zenodo-21230810": {
+   "paid": "PAID:2026:000552",
+   "source": "archive"
+  },
+  "zenodo-21232879": {
+   "paid": "PAID:2026:000553",
+   "source": "archive"
+  },
+  "zenodo-21232137": {
+   "paid": "PAID:2026:000554",
+   "source": "archive"
+  },
+  "zenodo-21242510": {
+   "paid": "PAID:2026:000555",
+   "source": "archive"
+  },
+  "zenodo-21236971": {
+   "paid": "PAID:2026:000556",
+   "source": "archive"
+  },
+  "zenodo-21214646": {
+   "paid": "PAID:2026:000557",
+   "source": "archive"
+  },
+  "zenodo-21220944": {
+   "paid": "PAID:2026:000558",
+   "source": "archive"
+  },
+  "zenodo-21201202": {
+   "paid": "PAID:2026:000559",
+   "source": "archive"
+  },
+  "zenodo-21201635": {
+   "paid": "PAID:2026:000560",
+   "source": "archive"
+  },
+  "zenodo-21199160": {
+   "paid": "PAID:2026:000561",
+   "source": "archive"
+  },
+  "zenodo-21200350": {
+   "paid": "PAID:2026:000562",
+   "source": "archive"
+  },
+  "zenodo-21203941": {
+   "paid": "PAID:2026:000563",
+   "source": "archive"
+  },
+  "zenodo-21185452": {
+   "paid": "PAID:2026:000564",
+   "source": "archive"
+  },
+  "zenodo-21187518": {
+   "paid": "PAID:2026:000565",
+   "source": "archive"
+  },
+  "zenodo-21193151": {
+   "paid": "PAID:2026:000566",
+   "source": "archive"
+  },
+  "zenodo-21190406": {
+   "paid": "PAID:2026:000567",
+   "source": "archive"
+  },
+  "zenodo-21158432": {
+   "paid": "PAID:2026:000568",
+   "source": "archive"
+  },
+  "zenodo-21153369": {
+   "paid": "PAID:2026:000569",
+   "source": "archive"
+  },
+  "zenodo-21167511": {
+   "paid": "PAID:2026:000570",
+   "source": "archive"
+  },
+  "zenodo-21150978": {
+   "paid": "PAID:2026:000571",
+   "source": "archive"
+  },
+  "zenodo-21156188": {
+   "paid": "PAID:2026:000572",
+   "source": "archive"
+  },
+  "zenodo-21159330": {
+   "paid": "PAID:2026:000573",
+   "source": "archive"
+  },
+  "zenodo-21128207": {
+   "paid": "PAID:2026:000574",
+   "source": "archive"
+  },
+  "zenodo-21132012": {
+   "paid": "PAID:2026:000575",
+   "source": "archive"
+  },
+  "zenodo-21122571": {
+   "paid": "PAID:2026:000576",
+   "source": "archive"
+  },
+  "zenodo-21127846": {
+   "paid": "PAID:2026:000577",
+   "source": "archive"
+  },
+  "zenodo-21120885": {
+   "paid": "PAID:2026:000578",
+   "source": "archive"
+  },
+  "zenodo-21130560": {
+   "paid": "PAID:2026:000579",
+   "source": "archive"
+  },
+  "zenodo-21123953": {
+   "paid": "PAID:2026:000580",
+   "source": "archive"
+  },
+  "zenodo-21105503": {
+   "paid": "PAID:2026:000581",
+   "source": "archive"
+  },
+  "zenodo-21103831": {
+   "paid": "PAID:2026:000582",
+   "source": "archive"
+  },
+  "zenodo-21093399": {
+   "paid": "PAID:2026:000583",
+   "source": "archive"
+  },
+  "zenodo-21064305": {
+   "paid": "PAID:2026:000584",
+   "source": "archive"
+  },
+  "zenodo-21063088": {
+   "paid": "PAID:2026:000585",
+   "source": "archive"
+  },
+  "zenodo-21069487": {
+   "paid": "PAID:2026:000586",
+   "source": "archive"
+  },
+  "zenodo-21052142": {
+   "paid": "PAID:2026:000587",
+   "source": "archive"
+  },
+  "zenodo-21032166": {
+   "paid": "PAID:2026:000588",
+   "source": "archive"
+  },
+  "zenodo-21019410": {
+   "paid": "PAID:2026:000589",
+   "source": "archive"
+  },
+  "zenodo-21019099": {
+   "paid": "PAID:2026:000590",
+   "source": "archive"
+  },
+  "zenodo-21034211": {
+   "paid": "PAID:2026:000591",
+   "source": "archive"
+  },
+  "zenodo-21036886": {
+   "paid": "PAID:2026:000592",
+   "source": "archive"
+  },
+  "zenodo-21003986": {
+   "paid": "PAID:2026:000593",
+   "source": "archive"
+  },
+  "zenodo-20993806": {
+   "paid": "PAID:2026:000594",
+   "source": "archive"
+  },
+  "zenodo-20984641": {
+   "paid": "PAID:2026:000595",
+   "source": "archive"
+  },
+  "zenodo-20982579": {
+   "paid": "PAID:2026:000596",
+   "source": "archive"
+  },
+  "zenodo-20991902": {
+   "paid": "PAID:2026:000597",
+   "source": "archive"
+  },
+  "zenodo-20987208": {
+   "paid": "PAID:2026:000598",
+   "source": "archive"
+  },
+  "zenodo-20990229": {
+   "paid": "PAID:2026:000599",
+   "source": "archive"
+  },
+  "zenodo-20949647": {
+   "paid": "PAID:2026:000600",
+   "source": "archive"
+  },
+  "zenodo-20957681": {
+   "paid": "PAID:2026:000601",
+   "source": "archive"
+  },
+  "zenodo-20926052": {
+   "paid": "PAID:2026:000602",
+   "source": "archive"
+  },
+  "zenodo-20921145": {
+   "paid": "PAID:2026:000603",
+   "source": "archive"
+  },
+  "zenodo-20839261": {
+   "paid": "PAID:2026:000604",
+   "source": "archive"
+  },
+  "zenodo-20846119": {
+   "paid": "PAID:2026:000605",
+   "source": "archive"
+  },
+  "zenodo-20839972": {
+   "paid": "PAID:2026:000606",
+   "source": "archive"
+  },
+  "zenodo-20826880": {
+   "paid": "PAID:2026:000607",
+   "source": "archive"
+  },
+  "zenodo-20825237": {
+   "paid": "PAID:2026:000608",
+   "source": "archive"
+  },
+  "zenodo-20822698": {
+   "paid": "PAID:2026:000609",
+   "source": "archive"
+  },
+  "zenodo-20830339": {
+   "paid": "PAID:2026:000610",
+   "source": "archive"
+  },
+  "zenodo-20815004": {
+   "paid": "PAID:2026:000611",
+   "source": "archive"
+  },
+  "zenodo-20805101": {
+   "paid": "PAID:2026:000612",
+   "source": "archive"
+  },
+  "zenodo-20810723": {
+   "paid": "PAID:2026:000613",
+   "source": "archive"
+  },
+  "zenodo-20815653": {
+   "paid": "PAID:2026:000614",
+   "source": "archive"
+  },
+  "zenodo-20796933": {
+   "paid": "PAID:2026:000615",
+   "source": "archive"
+  },
+  "zenodo-20790043": {
+   "paid": "PAID:2026:000616",
+   "source": "archive"
+  },
+  "zenodo-20794978": {
+   "paid": "PAID:2026:000617",
+   "source": "archive"
+  },
+  "zenodo-20784283": {
+   "paid": "PAID:2026:000618",
+   "source": "archive"
+  },
+  "zenodo-20778923": {
+   "paid": "PAID:2026:000619",
+   "source": "archive"
+  },
+  "zenodo-20783806": {
+   "paid": "PAID:2026:000620",
+   "source": "archive"
+  },
+  "zenodo-20779114": {
+   "paid": "PAID:2026:000621",
+   "source": "archive"
+  },
+  "zenodo-20774235": {
+   "paid": "PAID:2026:000622",
+   "source": "archive"
+  },
+  "zenodo-20768164": {
+   "paid": "PAID:2026:000623",
+   "source": "archive"
+  },
+  "zenodo-20758330": {
+   "paid": "PAID:2026:000624",
+   "source": "archive"
+  },
+  "zenodo-20760485": {
+   "paid": "PAID:2026:000625",
+   "source": "archive"
+  },
+  "zenodo-20759113": {
+   "paid": "PAID:2026:000626",
+   "source": "archive"
+  },
+  "zenodo-20756792": {
+   "paid": "PAID:2026:000627",
+   "source": "archive"
+  },
+  "zenodo-20754109": {
+   "paid": "PAID:2026:000628",
+   "source": "archive"
+  },
+  "zenodo-20756569": {
+   "paid": "PAID:2026:000629",
+   "source": "archive"
+  },
+  "zenodo-20760223": {
+   "paid": "PAID:2026:000630",
+   "source": "archive"
+  },
+  "zenodo-20741622": {
+   "paid": "PAID:2026:000631",
+   "source": "archive"
+  },
+  "zenodo-20743447": {
+   "paid": "PAID:2026:000632",
+   "source": "archive"
+  },
+  "zenodo-20741780": {
+   "paid": "PAID:2026:000633",
+   "source": "archive"
+  },
+  "zenodo-20723965": {
+   "paid": "PAID:2026:000634",
+   "source": "archive"
+  },
+  "zenodo-20725277": {
+   "paid": "PAID:2026:000635",
+   "source": "archive"
+  },
+  "zenodo-20728935": {
+   "paid": "PAID:2026:000636",
+   "source": "archive"
+  },
+  "zenodo-20712726": {
+   "paid": "PAID:2026:000637",
+   "source": "archive"
+  },
+  "zenodo-20711037": {
+   "paid": "PAID:2026:000638",
+   "source": "archive"
+  },
+  "zenodo-20715215": {
+   "paid": "PAID:2026:000639",
+   "source": "archive"
+  },
+  "zenodo-20716017": {
+   "paid": "PAID:2026:000640",
+   "source": "archive"
+  },
+  "zenodo-20704239": {
+   "paid": "PAID:2026:000641",
+   "source": "archive"
+  },
+  "zenodo-20694178": {
+   "paid": "PAID:2026:000642",
+   "source": "archive"
+  },
+  "zenodo-20694020": {
+   "paid": "PAID:2026:000643",
+   "source": "archive"
+  },
+  "zenodo-20701633": {
+   "paid": "PAID:2026:000644",
+   "source": "archive"
+  },
+  "zenodo-20700564": {
+   "paid": "PAID:2026:000645",
+   "source": "archive"
+  },
+  "zenodo-20679582": {
+   "paid": "PAID:2026:000646",
+   "source": "archive"
+  },
+  "zenodo-20674494": {
+   "paid": "PAID:2026:000647",
+   "source": "archive"
+  },
+  "zenodo-20678145": {
+   "paid": "PAID:2026:000648",
+   "source": "archive"
+  },
+  "zenodo-20664906": {
+   "paid": "PAID:2026:000649",
+   "source": "archive"
+  },
+  "zenodo-20656321": {
+   "paid": "PAID:2026:000650",
+   "source": "archive"
+  },
+  "zenodo-20642201": {
+   "paid": "PAID:2026:000651",
+   "source": "archive"
+  },
+  "zenodo-20635239": {
+   "paid": "PAID:2026:000652",
+   "source": "archive"
+  },
+  "zenodo-20639411": {
+   "paid": "PAID:2026:000653",
+   "source": "archive"
+  },
+  "zenodo-20618529": {
+   "paid": "PAID:2026:000654",
+   "source": "archive"
+  },
+  "zenodo-20620245": {
+   "paid": "PAID:2026:000655",
+   "source": "archive"
+  },
+  "zenodo-20621225": {
+   "paid": "PAID:2026:000656",
+   "source": "archive"
+  },
+  "zenodo-20624550": {
+   "paid": "PAID:2026:000657",
+   "source": "archive"
+  },
+  "zenodo-20621041": {
+   "paid": "PAID:2026:000658",
+   "source": "archive"
+  },
+  "zenodo-20604025": {
+   "paid": "PAID:2026:000659",
+   "source": "archive"
+  },
+  "zenodo-20610425": {
+   "paid": "PAID:2026:000660",
+   "source": "archive"
+  },
+  "zenodo-20608114": {
+   "paid": "PAID:2026:000661",
+   "source": "archive"
+  },
+  "zenodo-20603612": {
+   "paid": "PAID:2026:000662",
+   "source": "archive"
+  },
+  "zenodo-20604554": {
+   "paid": "PAID:2026:000663",
+   "source": "archive"
+  },
+  "zenodo-20593974": {
+   "paid": "PAID:2026:000664",
+   "source": "archive"
+  },
+  "zenodo-20594367": {
+   "paid": "PAID:2026:000665",
+   "source": "archive"
+  },
+  "zenodo-20590545": {
+   "paid": "PAID:2026:000666",
+   "source": "archive"
+  },
+  "zenodo-20593607": {
+   "paid": "PAID:2026:000667",
+   "source": "archive"
+  },
+  "zenodo-20585642": {
+   "paid": "PAID:2026:000668",
+   "source": "archive"
+  },
+  "zenodo-20578872": {
+   "paid": "PAID:2026:000669",
+   "source": "archive"
+  },
+  "zenodo-20580433": {
+   "paid": "PAID:2026:000670",
+   "source": "archive"
+  },
+  "zenodo-20578379": {
+   "paid": "PAID:2026:000671",
+   "source": "archive"
+  },
+  "zenodo-20566971": {
+   "paid": "PAID:2026:000672",
+   "source": "archive"
+  },
+  "zenodo-20569071": {
+   "paid": "PAID:2026:000673",
+   "source": "archive"
+  },
+  "zenodo-20554758": {
+   "paid": "PAID:2026:000674",
+   "source": "archive"
+  },
+  "zenodo-20535356": {
+   "paid": "PAID:2026:000675",
+   "source": "archive"
+  },
+  "zenodo-20535869": {
+   "paid": "PAID:2026:000676",
+   "source": "archive"
+  },
+  "zenodo-20543404": {
+   "paid": "PAID:2026:000677",
+   "source": "archive"
+  },
+  "zenodo-20541203": {
+   "paid": "PAID:2026:000678",
+   "source": "archive"
+  },
+  "zenodo-20541101": {
+   "paid": "PAID:2026:000679",
+   "source": "archive"
+  },
+  "zenodo-20536646": {
+   "paid": "PAID:2026:000680",
+   "source": "archive"
+  },
+  "zenodo-20519068": {
+   "paid": "PAID:2026:000681",
+   "source": "archive"
+  },
+  "zenodo-20526534": {
+   "paid": "PAID:2026:000682",
+   "source": "archive"
+  },
+  "zenodo-20527937": {
+   "paid": "PAID:2026:000683",
+   "source": "archive"
+  },
+  "zenodo-20504970": {
+   "paid": "PAID:2026:000684",
+   "source": "archive"
+  },
+  "zenodo-20508865": {
+   "paid": "PAID:2026:000685",
+   "source": "archive"
+  },
+  "zenodo-20482290": {
+   "paid": "PAID:2026:000686",
+   "source": "archive"
+  },
+  "zenodo-20481470": {
+   "paid": "PAID:2026:000687",
+   "source": "archive"
+  },
+  "zenodo-20481824": {
+   "paid": "PAID:2026:000688",
+   "source": "archive"
+  },
+  "zenodo-20438154": {
+   "paid": "PAID:2026:000689",
+   "source": "archive"
+  },
+  "zenodo-20438504": {
+   "paid": "PAID:2026:000690",
+   "source": "archive"
+  },
+  "zenodo-20410996": {
+   "paid": "PAID:2026:000691",
+   "source": "archive"
+  },
+  "zenodo-20391527": {
+   "paid": "PAID:2026:000692",
+   "source": "archive"
+  },
+  "zenodo-20372937": {
+   "paid": "PAID:2026:000693",
+   "source": "archive"
+  },
+  "zenodo-20363909": {
+   "paid": "PAID:2026:000694",
+   "source": "archive"
+  },
+  "zenodo-20363763": {
+   "paid": "PAID:2026:000695",
+   "source": "archive"
+  },
+  "zenodo-20365189": {
+   "paid": "PAID:2026:000696",
+   "source": "archive"
+  },
+  "zenodo-20342340": {
+   "paid": "PAID:2026:000697",
+   "source": "archive"
+  },
+  "zenodo-20308151": {
+   "paid": "PAID:2026:000698",
+   "source": "archive"
+  },
+  "zenodo-20284096": {
+   "paid": "PAID:2026:000699",
+   "source": "archive"
+  },
+  "zenodo-20248915": {
+   "paid": "PAID:2026:000700",
+   "source": "archive"
+  },
+  "zenodo-20248445": {
+   "paid": "PAID:2026:000701",
+   "source": "archive"
+  },
+  "zenodo-20258486": {
+   "paid": "PAID:2026:000702",
+   "source": "archive"
+  },
+  "zenodo-20252829": {
+   "paid": "PAID:2026:000703",
+   "source": "archive"
+  },
+  "zenodo-20232815": {
+   "paid": "PAID:2026:000704",
+   "source": "archive"
+  },
+  "zenodo-20200384": {
+   "paid": "PAID:2026:000705",
+   "source": "archive"
+  },
+  "zenodo-20180164": {
+   "paid": "PAID:2026:000706",
+   "source": "archive"
+  },
+  "zenodo-20119914": {
+   "paid": "PAID:2026:000707",
+   "source": "archive"
+  },
+  "pp-FUJVEE": {
+   "paid": "PAID:2026:000708",
+   "source": "archive"
+  },
+  "pp-FUJHHT": {
+   "paid": "PAID:2026:000709",
+   "source": "archive"
+  },
+  "pp-FUJMOS": {
+   "paid": "PAID:2026:000710",
+   "source": "archive"
+  },
+  "pp-FUJOOS": {
+   "paid": "PAID:2026:000711",
+   "source": "archive"
+  },
+  "pp-FUJONT": {
+   "paid": "PAID:2026:000712",
+   "source": "archive"
+  },
+  "pp-FUJTCW": {
+   "paid": "PAID:2026:000713",
+   "source": "archive"
+  },
+  "pp-FUJTOS-6": {
+   "paid": "PAID:2026:000714",
+   "source": "archive"
+  },
+  "pp-FUJTRO-3": {
+   "paid": "PAID:2026:000715",
+   "source": "archive"
+  },
+  "pp-FUJXOR-2": {
+   "paid": "PAID:2026:000716",
+   "source": "archive"
+  },
+  "pp-FUJXAP": {
+   "paid": "PAID:2026:000717",
+   "source": "archive"
+  },
+  "zenodo-20266380": {
+   "paid": "PAID:2026:002014",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-20266410": {
+   "paid": "PAID:2026:002015",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21024827": {
+   "paid": "PAID:2026:002016",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21026245": {
+   "paid": "PAID:2026:002017",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21192683": {
+   "paid": "PAID:2026:002018",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21193415": {
+   "paid": "PAID:2026:002019",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21842091": {
+   "paid": "PAID:2026:002020",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21847879": {
+   "paid": "PAID:2026:002021",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21932917": {
+   "paid": "PAID:2026:002022",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-21934455": {
+   "paid": "PAID:2026:002023",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-22885764": {
+   "paid": "PAID:2026:002024",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-22885773": {
+   "paid": "PAID:2026:002025",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-22934422": {
+   "paid": "PAID:2026:002026",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-22940576": {
+   "paid": "PAID:2026:002027",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-22958645": {
+   "paid": "PAID:2026:002028",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-22959009": {
+   "paid": "PAID:2026:002029",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-23201560": {
+   "paid": "PAID:2026:002030",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-23276403": {
+   "paid": "PAID:2026:002031",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-23290729": {
+   "paid": "PAID:2026:002032",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-23290738": {
+   "paid": "PAID:2026:002033",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-23830002": {
+   "paid": "PAID:2026:002034",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-24397982": {
+   "paid": "PAID:2026:002035",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-24412122": {
+   "paid": "PAID:2026:002036",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-24549661": {
+   "paid": "PAID:2026:002037",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-24576875": {
+   "paid": "PAID:2026:002038",
+   "source": "assigned-2026-12-04"
+  },
+  "zenodo-24640445": {
+   "paid": "PAID:2026:002039",
+   "source": "assigned-2026-12-04"
+  },
+  "pp-FUJCAT-3": {
+   "paid": "PAID:2026:002040",
+   "source": "assigned-2026-12-04"
+  },
+  "pp-FUJMAB": {
+   "paid": "PAID:2026:002041",
+   "source": "assigned-2026-12-04"
+  },
+  "pp-FUJOPD": {
+   "paid": "PAID:2026:002042",
+   "source": "assigned-2026-12-04"
+  },
+  "pp-FUJTCB": {
+   "paid": "PAID:2026:002043",
+   "source": "assigned-2026-12-04"
+  },
+  "pp-FUJXRM": {
+   "paid": "PAID:2026:002044",
+   "source": "assigned-2026-12-04"
+  }
+ }
+}

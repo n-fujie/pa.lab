@@ -31,8 +31,8 @@ export function reviewText(r: Pick<CatalogRecord, "peerReviewed" | "sitePaper">)
 }
 
 /** A DOI is printed on the card only when it resolved at doi.org when last checked. */
-export function cardFootnote(r: Pick<CatalogRecord, "peerReviewed" | "doi" | "sitePaper">): string {
+export function cardFootnote(r: Pick<CatalogRecord, "peerReviewed" | "doi" | "sitePaper"> & { paid?: string | null }): string {
   const unresolved = (validation as { doiUnresolved?: string[] }).doiUnresolved ?? [];
   const doi = r.doi && !unresolved.includes(r.doi) ? `DOI ${r.doi}` : null;
-  return [reviewText(r), doi ?? r.sitePaper?.paid ?? null].filter(Boolean).join(" · ");
+  return [reviewText(r), doi ?? r.paid ?? null].filter(Boolean).join(" · ");
 }

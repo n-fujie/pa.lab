@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { PhilPapersCopy } from "@/components/PhilPapersCopy";
-import { authorshipLabel, bookById, citationName, fullTitle, recordById, records, typeLabel, publicationLinks } from "@/lib/catalog";
+import { authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
 import { locales, type Locale } from "@/lib/i18n/config";
@@ -11,7 +11,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import validation from "@/data/catalog/validation.json";
 import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card-meta";
-import { DOI_STATUS_LABEL } from "@/lib/site-papers";
+import { DOI_STATUS_LABEL, versionPdfPath } from "@/lib/site-papers";
 
 export const dynamicParams = false;
 
@@ -32,19 +32,27 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
   if (r.publicationDate) other.citation_publication_date = r.publicationDate.replace(/-/g, "/");
   if (r.doi) other.citation_doi = r.doi;
-  if (r.pdf) other.citation_pdf_url = r.pdf;
-  if (r.zenodoRecord) other.citation_publisher = "Zenodo";
   if (r.sitePaper) {
+    // Full text on this site: every version, latest first, inside this page's directory (Google Scholar rule).
+    other.citation_pdf_url = [...r.sitePaper.versions].reverse().map((v) => `${site.url}${versionPdfPath(r.id, v.version, locale === "ja" ? "ja" : "en")}`);
+    other.citation_online_date = r.sitePaper.versions[0].publishedAt.slice(0, 10).replace(/-/g, "/");
     other.citation_publisher = "P/A Institute";
+    other.citation_technical_report_institution = "P/A Institute";
+    if (r.paid) other.citation_technical_report_number = r.paid;
     if (r.sitePaper.keywords.length) other.citation_keywords = r.sitePaper.keywords.join("; ");
-  }
+    other.citation_language = /[\u3040-\u30ff\u4e00-\u9fff]/.test(r.title) ? "ja" : "en";
+  } else if (r.pdf) other.citation_pdf_url = r.pdf;
+  other.citation_abstract_html_url = `${site.url}/en/publications/${r.id}`;
   // Per-publication share card (Open Graph / X), readable without JavaScript.
   const image = { url: cardPath(r.id), width: CARD_WIDTH, height: CARD_HEIGHT, alt: fullTitle(r) };
   const description = `${reviewText(r)}. ${r.abstract ?? ""}`.trim().slice(0, 300);
+  // One canonical URL per work (the page is not translated): /en/publications/<id>.
+  const canonical = `/en/publications/${r.id}`;
   return {
     ...base,
+    alternates: { ...base.alternates, canonical },
     description,
-    openGraph: { ...base.openGraph, description, type: "article", images: [image] },
+    openGraph: { ...base.openGraph, url: canonical, description, type: "article", images: [image] },
     twitter: { card: "summary_large_image", title: fullTitle(r), description, images: [image.url] },
     other,
   };
@@ -78,7 +86,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
   const sp = r.sitePaper;
   const ja = locale === "ja";
   const rows: [string, React.ReactNode][] = [
-    ...(sp ? ([["Identifier", <span key="paid" className="mono">{sp.paid}</span>]] as [string, React.ReactNode][]) : []),
+    ...(r.paid ? ([["PAID", <span key="paid" className="mono">{r.paid} <a href={`/paid/${r.paid.slice(5).replace(":", "-")}`} className="text-muted">(permanent link)</a></span>]] as [string, React.ReactNode][]) : []),
     ["Author", r.authors.join("; ")],
     ["Publication date", r.publicationDate ?? "Not recorded"],
     ["Publication type", typeLabel(r)],
@@ -140,24 +148,27 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         {sp && (
           <Section title={ja ? "版" : "Versions"} note={ja ? "公開した各版のPDFと書誌情報を保存しています。URLは版やDOIの追加で変わりません。" : "Every published version is kept with its PDF and bibliographic data. The page URL does not change when a version or a DOI is added."}>
             <ol className="space-y-3 text-sm">
-              {[...sp.versions].reverse().map((v) => (
+              {[...sp.versions].reverse().map((v, i) => (
                 <li key={v.version} className="border-b border-border pb-3">
                   <p className="mono text-xs text-muted">
-                    v{v.version} · {v.publishedAt.slice(0, 10)} · {v.license} · sha256 {v.sha256.slice(0, 12)}…
+                    v{v.version} · {i === 0 ? (ja ? "最新版" : "latest") : ja ? "旧版（保存）" : "superseded, kept"} · {v.publishedAt.slice(0, 10)} · {v.license} · {(v.bytes / 1048576).toFixed(1)} MB
                   </p>
                   <p>
                     {v.title}{v.subtitle ? `: ${v.subtitle}` : ""} — {v.authors.join("; ")} ·{" "}
-                    <a href={v.pdf} rel="noopener">PDF</a>
+                    <a href={versionPdfPath(r.id, v.version, locale === "ja" ? "ja" : "en")} rel="noopener">PDF v{v.version}</a>
                   </p>
+                  <p className="mono break-all text-xs text-muted">SHA-256 {v.sha256}</p>
                   {v.note && <p className="text-muted">{v.note}</p>}
                 </li>
               ))}
             </ol>
           </Section>
         )}
-        <Section title="Cite">
-          <p className="text-sm">
-            <a href={`/cite/${r.id}?format=bibtex`}>BibTeX</a> · <a href={`/cite/${r.id}?format=ris`}>RIS</a> · <a href="/feed.xml">RSS</a>
+        <Section title={ja ? "引用" : "Cite"}>
+          <p className="eyebrow mb-1">{ja ? "推奨引用形式" : "Recommended citation"}</p>
+          <p className="prose-block max-w-[860px] text-sm" lang="en">{citationText(r)}</p>
+          <p className="mt-3 text-sm">
+            <a href={`/cite/${r.id}?format=bibtex`}>BibTeX</a> · <a href={`/cite/${r.id}?format=ris`}>RIS</a> · <a href={`/cite/${r.id}?format=csl`}>CSL JSON</a> · <a href="/feed.xml">RSS</a>
           </p>
           <div className="mt-4">
             <PhilPapersCopy
