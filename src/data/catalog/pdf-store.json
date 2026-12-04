@@ -1,0 +1,1034 @@
+{
+ "schema": "pa-pdf-store/1",
+ "rules": "Every PDF published on pa.platodesignlab.com. Copies: (1) object storage at baseUrl/blobPath, (2) for site papers also public/papers in git, (3) export bundles (scripts/export.mjs) in pa-backups. Served at /<locale>/publications/<id>/<name>. To move storage, copy the objects and change baseUrl; page URLs do not change.",
+ "provider": "vercel-blob",
+ "baseUrl": "https://t5homquhbbpyvcxq.public.blob.vercel-storage.com",
+ "files": [
+  {
+   "id": "zenodo-20982579",
+   "name": "hegelian_dialectical_efficacy_audit_english.pdf",
+   "originalName": "hegelian_dialectical_efficacy_audit_english.pdf",
+   "blobPath": "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf",
+   "bytes": 416673,
+   "sha256": "5c5cf89e996c195462c7ced4f3bd2158e898750e00a935fd601ccd50cd9355a6",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-20993806",
+   "name": "TESA_practical_engineering_model_EN_REVISED.pdf",
+   "originalName": "TESA_practical_engineering_model_EN_REVISED.pdf",
+   "blobPath": "pa-lab/publications/zenodo-20993806/TESA_practical_engineering_model_EN_REVISED.pdf",
+   "bytes": 97677,
+   "sha256": "9de89ba7d27171ba2195eb948b41cdcc9ddd98526ae59d70d263b7d330ee7346",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21064305",
+   "name": "DDAT_2_0_DCE_GEM_Implementation.pdf",
+   "originalName": "DDAT_2_0_DCE_GEM_Implementation.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21064305/DDAT_2_0_DCE_GEM_Implementation.pdf",
+   "bytes": 79914,
+   "sha256": "044a462fcb76f9be6820e68f21663fec4272aebae7ab2aca7eeaf2865c1c4076",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21122571",
+   "name": "Hui_Directional_Audit_Public_Research_Paper.pdf",
+   "originalName": "Hui_Directional_Audit_Public_Research_Paper.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21122571/Hui_Directional_Audit_Public_Research_Paper.pdf",
+   "bytes": 147578,
+   "sha256": "fca45983f8d8d04794f1fa7919106282b47d3adef15c7887bb4d48eeb8b4c005",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21307297",
+   "name": "When_Metaphysics_Becomes_AI_Infrastructure_Three_Case_Methodological_Study_V7.pdf",
+   "originalName": "When_Metaphysics_Becomes_AI_Infrastructure_Three_Case_Methodological_Study_V7.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21307297/When_Metaphysics_Becomes_AI_Infrastructure_Three_Case_Methodological_Study_V7.pdf",
+   "bytes": 436983,
+   "sha256": "d68b74ec5f03951f72eeb0e81d1eb45d959224a23e14f93c6dacfbf50c361221",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21316206",
+   "name": "Libidinal_Score_Society_Full_Manuscript.pdf",
+   "originalName": "Libidinal_Score_Society_Full_Manuscript.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21316206/Libidinal_Score_Society_Full_Manuscript.pdf",
+   "bytes": 1224060,
+   "sha256": "96d2809d2f78976b2327dd91cd6aad1203cc3826f2feb18f0a041a1fa054b87a",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21317002",
+   "name": "Laozi_After_AI.pdf",
+   "originalName": "Laozi_After_AI.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21317002/Laozi_After_AI.pdf",
+   "bytes": 589049,
+   "sha256": "eac3814b880efbb2f8eb6a98a77375d93e5a30be5b2ba560ff2f5302893820ee",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21319950",
+   "name": "AI_Feigned.pdf",
+   "originalName": "AI_Feigned.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21319950/AI_Feigned.pdf",
+   "bytes": 1236282,
+   "sha256": "4c5bfb96c4b77e4b9b021f77e016be6a6992b3e129cb86212aa26830daa4efcb",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21327149",
+   "name": "Three_Architectures_AI.pdf",
+   "originalName": "Three_Architectures_AI.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21327149/Three_Architectures_AI.pdf",
+   "bytes": 311849,
+   "sha256": "ab47e1082c9893166dda158a637a7cc8e192b9f2b48770a21bbd835d3261cab4",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21329749",
+   "name": "BKWA_Volume_I_Chapters_1_7_Peer_Review_Revision_EN.pdf",
+   "originalName": "BKWA_Volume_I_Chapters_1_7_Peer_Review_Revision_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21329749/BKWA_Volume_I_Chapters_1_7_Peer_Review_Revision_EN.pdf",
+   "bytes": 692941,
+   "sha256": "0e141e24f01e589ae7b1cb14e48922d25703e0071448878e280eb641ec59c55b",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21330114",
+   "name": "Myth_Audit_Theory_Integrated.pdf",
+   "originalName": "Myth_Audit_Theory_Integrated.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21330114/Myth_Audit_Theory_Integrated.pdf",
+   "bytes": 1006945,
+   "sha256": "42aa889fc6a8a4410c954f4dd73d2a462083c5669e27664024cd9e657ec60e47",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21330218",
+   "name": "Representation_Transition.pdf",
+   "originalName": "Representation_Transition.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21330218/Representation_Transition.pdf",
+   "bytes": 531008,
+   "sha256": "466e2aa25e18cb183a3533b4036d15cca134f17646a8ac39cc6022cff77203b5",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21331751",
+   "name": "The_Ecological_Dialectic_of_Machine_Intelligence_Dialectically_Reconstructed.pdf",
+   "originalName": "The_Ecological_Dialectic_of_Machine_Intelligence_Dialectically_Reconstructed.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21331751/The_Ecological_Dialectic_of_Machine_Intelligence_Dialectically_Reconstructed.pdf",
+   "bytes": 691656,
+   "sha256": "37973402ced87698b4421c2503c291e7f0016245594d898444c5b7fcfec4f650",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21332009",
+   "name": "When_Biologically_Exceeds_Biology_BVI_Audit_Theory_Master.pdf",
+   "originalName": "When_Biologically_Exceeds_Biology_BVI_Audit_Theory_Master.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21332009/When_Biologically_Exceeds_Biology_BVI_Audit_Theory_Master.pdf",
+   "bytes": 293401,
+   "sha256": "a3a335cbef2332ec8ef71d0582dc760363348db35574ba27ebe7d1f83af40ea1",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21333808",
+   "name": "Hermeneutic_Dialectical_Metaphysics.pdf",
+   "originalName": "Hermeneutic_Dialectical_Metaphysics.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21333808/Hermeneutic_Dialectical_Metaphysics.pdf",
+   "bytes": 265421,
+   "sha256": "ecda4a8c443dcb5bff3d406149d9f3b336eabc20cd5aae9fdd139aab66d49b41",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21334160",
+   "name": "AI_Ontology_Audit_Theory_Crawfordian_Dialectic_Final.pdf",
+   "originalName": "AI_Ontology_Audit_Theory_Crawfordian_Dialectic_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21334160/AI_Ontology_Audit_Theory_Crawfordian_Dialectic_Final.pdf",
+   "bytes": 316881,
+   "sha256": "2184d49e4ff6aa8d7c745e34a5d09d59ea5385da9fd8532578fe064ddb728857",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21338404",
+   "name": "The_Total_Redundancy_of_Quantum_Vocabulary_Case_Audited.pdf",
+   "originalName": "The_Total_Redundancy_of_Quantum_Vocabulary_Case_Audited.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21338404/The_Total_Redundancy_of_Quantum_Vocabulary_Case_Audited.pdf",
+   "bytes": 357727,
+   "sha256": "fa1ab657fa65ca88cd5ae59786c608f256b64e6ce5439d7b067f22f68c9c130f",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21340544",
+   "name": "Dialectical_AI_Score_Fetishism_Submission_Expanded_Manuscript.pdf",
+   "originalName": "Dialectical_AI_Score_Fetishism_Submission_Expanded_Manuscript.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21340544/Dialectical_AI_Score_Fetishism_Submission_Expanded_Manuscript.pdf",
+   "bytes": 266231,
+   "sha256": "01e09b3168163784ef92fb41d7e2c8c9249fe3204f4fe0c0acfa57415e44912f",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21348979",
+   "name": "Audit_Theory_of_Quantum_Information_Complete_Manuscript.pdf",
+   "originalName": "Audit_Theory_of_Quantum_Information_Complete_Manuscript.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21348979/Audit_Theory_of_Quantum_Information_Complete_Manuscript.pdf",
+   "bytes": 241896,
+   "sha256": "09795057612ab032a2ce93d8e6dbfb3f37ccbaabda545ff0429948c24eb1eba9",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21351369",
+   "name": "The_Spectres_of_Marx_and_Hegel.pdf",
+   "originalName": "The_Spectres_of_Marx_and_Hegel.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21351369/The_Spectres_of_Marx_and_Hegel.pdf",
+   "bytes": 1006055,
+   "sha256": "dc442dcbd4be357a20217e210afc4752caf74c7f2a0cc6a0cda99ba7b50ab40e",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21358920",
+   "name": "AI_Scored_Society_Collapse.pdf",
+   "originalName": "AI_Scored_Society_Collapse.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21358920/AI_Scored_Society_Collapse.pdf",
+   "bytes": 1204335,
+   "sha256": "4cb0cb757de76e5b71193b65a66d2b017a1d20c9f0e9bc95358068d335d6b3fd",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-21557175",
+   "name": "The_Transcendental_Remainder_General_Theory_of_Finite_Cognition_FINAL.pdf",
+   "originalName": "The_Transcendental_Remainder_General_Theory_of_Finite_Cognition_FINAL.pdf",
+   "blobPath": "pa-lab/publications/zenodo-21557175/The_Transcendental_Remainder_General_Theory_of_Finite_Cognition_FINAL.pdf",
+   "bytes": 809782,
+   "sha256": "9017b1febb830a57eb4baa78c15789e90399829f8b88e4ceac186659fcd84342",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24112763",
+   "name": "tsp_gh.pdf",
+   "originalName": "tsp_gh.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24112763/tsp_gh.pdf",
+   "bytes": 359946,
+   "sha256": "6d0c33d7d0e139ebf935bf9594a7011263a65c5664195f2e853da2d2d2d6894e",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24156205",
+   "name": "am_r5_pub.pdf",
+   "originalName": "am_r5_pub.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24156205/am_r5_pub.pdf",
+   "bytes": 660072,
+   "sha256": "57bba4d5a3327fcb14cbb27342d6d552405880098db2d6653ebb8beee06e6aa5",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24238484",
+   "name": "ic_r16.pdf",
+   "originalName": "ic_r16.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24238484/ic_r16.pdf",
+   "bytes": 938959,
+   "sha256": "f9608af690717de4070f3cf8bb9b81c59660d3f291bb8191e39bf13d69ff702a",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24246110",
+   "name": "mos_to_r7.pdf",
+   "originalName": "mos_to_r7.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24246110/mos_to_r7.pdf",
+   "bytes": 1003333,
+   "sha256": "dd2dd93ce64358e331ef6dbef45c885144ff7c28c70dde741d6c01f96e33e329",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24246617",
+   "name": "lawlessness.pdf",
+   "originalName": "lawlessness.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24246617/lawlessness.pdf",
+   "bytes": 339359,
+   "sha256": "b8005a679a284bc657dac6835bf74f04669ec8604576d52b4019cc3eb266d781",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24249872",
+   "name": "pwg_r12.pdf",
+   "originalName": "pwg_r12.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24249872/pwg_r12.pdf",
+   "bytes": 1661049,
+   "sha256": "8f848b854191e58a7bb23058f58cd3eae746cd7f462f4a22464f9da5cdad2d9e",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24270665",
+   "name": "sos_r8.pdf",
+   "originalName": "sos_r8.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24270665/sos_r8.pdf",
+   "bytes": 1062091,
+   "sha256": "6568a4aabf2658a69ed8d95dacc59002d474276924030e2cabf5b5e68459b49c",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24305609",
+   "name": "phos_r11_final.pdf",
+   "originalName": "phos_r11_final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24305609/phos_r11_final.pdf",
+   "bytes": 2039146,
+   "sha256": "5b2ab00198659500421d3e6bf0b23b766a608a297d9abad4860067b419806c9f",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24310001",
+   "name": "uvp_r10.pdf",
+   "originalName": "uvp_r10.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24310001/uvp_r10.pdf",
+   "bytes": 545373,
+   "sha256": "ae839384dbe8e07c2133c8e62a8e077b8691cbc06504eb1080f8cdb694e417f6",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24329789",
+   "name": "cybernetic_revision_publication.pdf",
+   "originalName": "cybernetic_revision_publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24329789/cybernetic_revision_publication.pdf",
+   "bytes": 396253,
+   "sha256": "a34b71ba15b147a9dffe2ec02aec4b8c3ee458828932ab98bebe997bed6046df",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24332400",
+   "name": "Reorientation_under_Acceleration_1.pdf",
+   "originalName": "Reorientation_under_Acceleration(1).pdf",
+   "blobPath": "pa-lab/publications/zenodo-24332400/Reorientation_under_Acceleration%281%29.pdf",
+   "bytes": 332636,
+   "sha256": "86ab71bff41a86cd5afa02899ee6bc39188fe205ac47a74a18476291e9fe1805",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24338544",
+   "name": "Volitional_Operational_Shapes_Reconstructed.pdf",
+   "originalName": "Volitional_Operational_Shapes_Reconstructed.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24338544/Volitional_Operational_Shapes_Reconstructed.pdf",
+   "bytes": 264027,
+   "sha256": "17853e1393be43d4aa8215ba4790e7b8211726e2be6753bf23a75675039c07dd",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24360373",
+   "name": "HERR_NEGARESTANI_R7.pdf",
+   "originalName": "HERR_NEGARESTANI_R7.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24360373/HERR_NEGARESTANI_R7.pdf",
+   "bytes": 356428,
+   "sha256": "ad0bf8afd8fba0bcdece0523d4fc89459b96e4382f2db82534efb3b78be16341",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24369692",
+   "name": "AUTISTIC_OPERATIONAL_SHAPES_BEYOND_THE_INDIVIDUAL_R8.pdf",
+   "originalName": "AUTISTIC_OPERATIONAL_SHAPES_BEYOND_THE_INDIVIDUAL_R8.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24369692/AUTISTIC_OPERATIONAL_SHAPES_BEYOND_THE_INDIVIDUAL_R8.pdf",
+   "bytes": 615584,
+   "sha256": "a2667ae7044d8dc66b9330a9de3c539f9ff42c379f004ef0a7bfc5059811613c",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24397244",
+   "name": "NICK_LAND_ON_CHINA_R23_EN_FINAL_2026-11-20.pdf",
+   "originalName": "NICK_LAND_ON_CHINA_R23_EN_FINAL_2026-11-20.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24397244/NICK_LAND_ON_CHINA_R23_EN_FINAL_2026-11-20.pdf",
+   "bytes": 371257,
+   "sha256": "b703ae2244d1ced3360adbee6cba55f9814bfb3289798d9ef91278e8ef2bd0eb",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24397982",
+   "name": "MARX_AGAINST_BRASSIER_R45_FINAL_2026-11-20.pdf",
+   "originalName": "MARX_AGAINST_BRASSIER_R45_FINAL_2026-11-20.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24397982/MARX_AGAINST_BRASSIER_R45_FINAL_2026-11-20.pdf",
+   "bytes": 3295868,
+   "sha256": "d4ceff834cba349ded18c7b650e20d88977e64afd245f269a5cc49dfc9f46cba",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24399888",
+   "name": "XENO_CAPITAL_R52_FINAL_2026-11-20.pdf",
+   "originalName": "XENO_CAPITAL_R52_FINAL_2026-11-20.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24399888/XENO_CAPITAL_R52_FINAL_2026-11-20.pdf",
+   "bytes": 2967011,
+   "sha256": "22da7ac3f202658cf606c727c69ec2af058b5e798641449bbf3f5e0714556437",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24410253",
+   "name": "THE_CHILD_WHO_NEVER_ENTERED_THE_GAME_R5.pdf",
+   "originalName": "THE_CHILD_WHO_NEVER_ENTERED_THE_GAME_R5.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24410253/THE_CHILD_WHO_NEVER_ENTERED_THE_GAME_R5.pdf",
+   "bytes": 612057,
+   "sha256": "be487aff429c971320ebd1bdf6f0ec9d494b2c834d4fe91e454ad533e1061f4f",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24413536",
+   "name": "VIRTUAL_WORLDS_OF_POSTHUMAN_DISCONNECTION_R4.pdf",
+   "originalName": "VIRTUAL_WORLDS_OF_POSTHUMAN_DISCONNECTION_R4.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24413536/VIRTUAL_WORLDS_OF_POSTHUMAN_DISCONNECTION_R4.pdf",
+   "bytes": 548573,
+   "sha256": "9a29a043fe264211f7839cbd31f395cd96a10a0a81785b102084e06f5e092654",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24413765",
+   "name": "THE_EXTINCTION_CONTROL_PROBLEM_Naoto_Fujie_2026_R6_FINAL.pdf",
+   "originalName": "THE_EXTINCTION_CONTROL_PROBLEM_Naoto_Fujie_2026_R6_FINAL.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24413765/THE_EXTINCTION_CONTROL_PROBLEM_Naoto_Fujie_2026_R6_FINAL.pdf",
+   "bytes": 528411,
+   "sha256": "21e1dc8800a6bad1554973a60d8dabb56a5dc263823a63c875754bc3fad44c05",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24415863",
+   "name": "THE_EXTINCTION_CIRCUIT_NAOTO_FUJIE_R9_EN.pdf",
+   "originalName": "THE_EXTINCTION_CIRCUIT_NAOTO_FUJIE_R9_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24415863/THE_EXTINCTION_CIRCUIT_NAOTO_FUJIE_R9_EN.pdf",
+   "bytes": 1395787,
+   "sha256": "2296a6b96f31c194a6b2424232105923a075599d47089299e186ed77e83e147e",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24422076",
+   "name": "ASIAN_TRANSHUMANISM_NAOTO_FUJIE_R8_FINAL_EN.pdf",
+   "originalName": "ASIAN_TRANSHUMANISM_NAOTO_FUJIE_R8_FINAL_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24422076/ASIAN_TRANSHUMANISM_NAOTO_FUJIE_R8_FINAL_EN.pdf",
+   "bytes": 580571,
+   "sha256": "112b88f321bee7f85111dcd4d9ec19efcad93ab46e83d25c1d0ccfe526ffbf9d",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24432023",
+   "name": "XENOMORPHIC_IMAGE_PRACTICE_R4_NAOTO_FUJIE_EN.pdf",
+   "originalName": "XENOMORPHIC_IMAGE_PRACTICE_R4_NAOTO_FUJIE_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24432023/XENOMORPHIC_IMAGE_PRACTICE_R4_NAOTO_FUJIE_EN.pdf",
+   "bytes": 401413,
+   "sha256": "080db68391f57f7d48436ccad589aa79edfa43a08c55f479902f9935dccc0c4c",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24434046",
+   "name": "HERR_CATREN_Naoto_Fujie_R12_FINAL_EN.pdf",
+   "originalName": "HERR_CATREN_Naoto_Fujie_R12_FINAL_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24434046/HERR_CATREN_Naoto_Fujie_R12_FINAL_EN.pdf",
+   "bytes": 723216,
+   "sha256": "8fdde9fb28f964614d256d1c40f59f6000c1253f54ff901876a7a6f7bdd61d80",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24437719",
+   "name": "MARXS_OPERATIONAL_PROPOSITIONS_NAOTO_FUJIE_R11_PUBLICATION_EN.pdf",
+   "originalName": "MARXS_OPERATIONAL_PROPOSITIONS_NAOTO_FUJIE_R11_PUBLICATION_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24437719/MARXS_OPERATIONAL_PROPOSITIONS_NAOTO_FUJIE_R11_PUBLICATION_EN.pdf",
+   "bytes": 1537734,
+   "sha256": "08ab650967f614f0443422a51dfdabf8af83ffd486e3c447d55462b57c05e507",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24441370",
+   "name": "The_Operational_Shapes_of_Reasons_in_Reality_R3_FINAL.pdf",
+   "originalName": "The_Operational_Shapes_of_Reasons_in_Reality_R3_FINAL.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24441370/The_Operational_Shapes_of_Reasons_in_Reality_R3_FINAL.pdf",
+   "bytes": 8154650,
+   "sha256": "9196571f483498f8ea1374c9ef50221984433626ba7dc4eca079a82f53551eda",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24453907",
+   "name": "Scientific_and_Conspiratorial_Operational_Shapes_Publication_Corrected_Naoto_Fujie.pdf",
+   "originalName": "Scientific_and_Conspiratorial_Operational_Shapes_Publication_Corrected_Naoto_Fujie.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24453907/Scientific_and_Conspiratorial_Operational_Shapes_Publication_Corrected_Naoto_Fujie.pdf",
+   "bytes": 726464,
+   "sha256": "9c43247e1c2e83266f4852c5410fdfba747924e5fadd020aa5fff399823f6b10",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24454617",
+   "name": "Critique_of_Cybernetics_Naoto_Fujie_R3.pdf",
+   "originalName": "Critique_of_Cybernetics_Naoto_Fujie_R3.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24454617/Critique_of_Cybernetics_Naoto_Fujie_R3.pdf",
+   "bytes": 236537,
+   "sha256": "2870b0671be17315761c99c244bbdba1ddf02c4a32e32f4423711758a0dc3a29",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24457270",
+   "name": "Whole_Body_Photon_Observation_Embodied_SNN_ON14_FINAL_2026-11-23.pdf",
+   "originalName": "Whole_Body_Photon_Observation_Embodied_SNN_ON14_FINAL_2026-11-23.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24457270/Whole_Body_Photon_Observation_Embodied_SNN_ON14_FINAL_2026-11-23.pdf",
+   "bytes": 285322,
+   "sha256": "9ca53e926e963c7dee02d835e0771c0249cd83d55ed87d4fd3b63c12a308d408",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24459455",
+   "name": "Xeno_Buddhism_Publication_Final_2026-11-23.pdf",
+   "originalName": "Xeno_Buddhism_Publication_Final_2026-11-23.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24459455/Xeno_Buddhism_Publication_Final_2026-11-23.pdf",
+   "bytes": 392435,
+   "sha256": "d838e33564723629be9f7d4893abcd8d0ebf549b5b0336f1c07ab6bb8ebd9dc4",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24502386",
+   "name": "Nick_Lands_Children_Marxs_Children_and_the_Children_of_Operational_Nihilism.pdf",
+   "originalName": "Nick_Lands_Children_Marxs_Children_and_the_Children_of_Operational_Nihilism.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24502386/Nick_Lands_Children_Marxs_Children_and_the_Children_of_Operational_Nihilism.pdf",
+   "bytes": 348635,
+   "sha256": "9aee30e9ae77e2e865c4ecbee4a4af1e189b061bad1dad1dbc6f1886b9090ae1",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24517957",
+   "name": "Critique_of_Ontological_Proliferation_1.pdf",
+   "originalName": "Critique_of_Ontological_Proliferation(1).pdf",
+   "blobPath": "pa-lab/publications/zenodo-24517957/Critique_of_Ontological_Proliferation%281%29.pdf",
+   "bytes": 276178,
+   "sha256": "3b4502b00f38783af23b8031f4a27407a23ab57f1977ef6468c47791533bc275",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24518674",
+   "name": "GAISHO_PDF.pdf",
+   "originalName": "GAISHO_PDF.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24518674/GAISHO_PDF.pdf",
+   "bytes": 36192377,
+   "sha256": "532c53b7fcb5729666289a0c1d8551d5501dbdca4d0e6a9fee79a6ecec296c0d",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24521698",
+   "name": "The_Operational_Shapes_of_Art_Final.pdf",
+   "originalName": "The_Operational_Shapes_of_Art_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf",
+   "bytes": 1258472,
+   "sha256": "3c8a76532f84baa9303711b2dccbece608d1d56e698427c32701fe6dfff52750",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24523280",
+   "name": "The_Archaeology_of_Disconnection_FINAL.pdf",
+   "originalName": "The_Archaeology_of_Disconnection_FINAL.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24523280/The_Archaeology_of_Disconnection_FINAL.pdf",
+   "bytes": 228401,
+   "sha256": "3b700a634f64dd637738219192e5e65fed51643411906ee6aeb3a6a247522b4a",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24526266",
+   "name": "The_Reversed_Chinese_Room_Final.pdf",
+   "originalName": "The_Reversed_Chinese_Room_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24526266/The_Reversed_Chinese_Room_Final.pdf",
+   "bytes": 657048,
+   "sha256": "716c3598e346083c86a1e22f12cd97d6de83a1ee0fc81c7c2ffff2bc41ce7c90",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24526458",
+   "name": "The_Operational_Shapes_of_Japanese_Snobbery_Publication.pdf",
+   "originalName": "The_Operational_Shapes_of_Japanese_Snobbery_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24526458/The_Operational_Shapes_of_Japanese_Snobbery_Publication.pdf",
+   "bytes": 495871,
+   "sha256": "af4cc2302a0cc51f81d220c306d25c718fbec654f1fbbf6a55c4375e0ebe7130",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24528140",
+   "name": "The_Butler_Renaissance.pdf",
+   "originalName": "The_Butler_Renaissance.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24528140/The_Butler_Renaissance.pdf",
+   "bytes": 953120,
+   "sha256": "e7abd6be6b588829efc3a78d0152c8c100a0a9e7e3d12fe88512916c06e0f9ca",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24531000",
+   "name": "Operisma.pdf",
+   "originalName": "Operisma.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24531000/Operisma.pdf",
+   "bytes": 411513,
+   "sha256": "c07ae59e4f003de34ffdd471a5ce318765f8ba6a0be0841657186ac38b7ad90d",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24531000",
+   "name": "Operatima.pdf",
+   "originalName": "Operatima.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24531000/Operatima.pdf",
+   "bytes": 18032333,
+   "sha256": "77868f65b59fee43dcf1f0cbd69bf2e581404066b72c24e82b7a0e43da8a13bb",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24547271",
+   "name": "Comparative_Operational_Morphology.pdf",
+   "originalName": "Comparative_Operational_Morphology.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24547271/Comparative_Operational_Morphology.pdf",
+   "bytes": 1926053,
+   "sha256": "f0f74554988cd12d9835a15deaf5b6c56833cc8eb06d4d0a5eb678f459c9628e",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24548986",
+   "name": "Literature_Without_Practice.pdf",
+   "originalName": "Literature_Without_Practice.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24548986/Literature_Without_Practice.pdf",
+   "bytes": 724692,
+   "sha256": "e3867501cb8958201428fd8dd5486ddaa13cb49fcfb377d156a77d9bbfadb6fb",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24549094",
+   "name": "Children_of_the_Spirit-Seer.pdf",
+   "originalName": "Children_of_the_Spirit-Seer.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24549094/Children_of_the_Spirit-Seer.pdf",
+   "bytes": 265901,
+   "sha256": "bca5aa65faddde2bf0efdd4cbd3d9176ba74a3f74d97ae1b7a8f23db65c686d8",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24549661",
+   "name": "Planetary_Ziran_System.pdf",
+   "originalName": "Planetary_Ziran_System.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24549661/Planetary_Ziran_System.pdf",
+   "bytes": 5965359,
+   "sha256": "017640a5e8bdebe51e9561f726b351a3ff19e9a3469139e991c3db0ebe4e4e70",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24550162",
+   "name": "Xeno_Protocol_and_Xeno_Contestation_Final.pdf",
+   "originalName": "Xeno_Protocol_and_Xeno_Contestation_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24550162/Xeno_Protocol_and_Xeno_Contestation_Final.pdf",
+   "bytes": 863864,
+   "sha256": "e5cd2dc5bd0a4f89e7150b69d0bf87dbad2ad277024861cb1f01a785eb589c92",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24562364",
+   "name": "Fujie_Denko_Subtractive_Neural_Development_Integrated.pdf",
+   "originalName": "Fujie_Denko_Subtractive_Neural_Development_Integrated.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24562364/Fujie_Denko_Subtractive_Neural_Development_Integrated.pdf",
+   "bytes": 523596,
+   "sha256": "24195722c7074d300bbd1265f07c069ea72b88f0273da12ba66d69af1404d9d7",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24574875",
+   "name": "Human_Vulnerabilities_PhilArchive.pdf",
+   "originalName": "Human_Vulnerabilities_PhilArchive.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24574875/Human_Vulnerabilities_PhilArchive.pdf",
+   "bytes": 387458,
+   "sha256": "b5375a1be82dd09ee16416a61304631bdffa2bdef351ea8d54550469b6add65a",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24576602",
+   "name": "P7_Tensegrity_Engineering_Comparison.pdf",
+   "originalName": "P7_Tensegrity_Engineering_Comparison.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24576602/P7_Tensegrity_Engineering_Comparison.pdf",
+   "bytes": 646347,
+   "sha256": "b408ed5f2a8fb85e84981dd2f3e979ddd041693e3ba6c4afd80f811cdd8e378b",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24576875",
+   "name": "Complete_Animism_Corrected.pdf",
+   "originalName": "Complete_Animism_Corrected.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24576875/Complete_Animism_Corrected.pdf",
+   "bytes": 2465219,
+   "sha256": "e5e4b68e7f9a3b22ca5aa9192b789f0db678adf158635b0a341ee833b00c5768",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24578082",
+   "name": "Turing_Operational_Shapes_100000_Final.pdf",
+   "originalName": "Turing_Operational_Shapes_100000_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24578082/Turing_Operational_Shapes_100000_Final.pdf",
+   "bytes": 25781085,
+   "sha256": "e824baf97bd8f9fd4e570a7c2fc8a13e2dc3a6a79090dc6a8ab3a38e7a699c87",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24588579",
+   "name": "Multiscale_Operational_Shape_Index_Publication.pdf",
+   "originalName": "Multiscale_Operational_Shape_Index_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24588579/Multiscale_Operational_Shape_Index_Publication.pdf",
+   "bytes": 3776190,
+   "sha256": "cdf6f3b9a73b1953596002363af2f447fa1df77675fa79dc0b33d0af87bda2f8",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24619788",
+   "name": "V5_Critical_Strengthening_Publication.pdf",
+   "originalName": "V5_Critical_Strengthening_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24619788/V5_Critical_Strengthening_Publication.pdf",
+   "bytes": 1119744,
+   "sha256": "e8ea922e50d0f0fd96945ae326025529e7e288cec606e114662ea0277c21446d",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24620364",
+   "name": "V10_Beyond_Computational_Spiking_Neural_Networks_Final.pdf",
+   "originalName": "V10_Beyond_Computational_Spiking_Neural_Networks_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24620364/V10_Beyond_Computational_Spiking_Neural_Networks_Final.pdf",
+   "bytes": 1396653,
+   "sha256": "c42bdfcc5d5f969272b78b4a979cb21e757b14427f195f8676a3b25070451afb",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24621962",
+   "name": "V5_Embodied_Spiking_Intelligence_ON9_Complete.pdf",
+   "originalName": "V5_Embodied_Spiking_Intelligence_ON9_Complete.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24621962/V5_Embodied_Spiking_Intelligence_ON9_Complete.pdf",
+   "bytes": 701653,
+   "sha256": "afa3f4c0b14ba322bde7061ac6159a23630f923fbc04e2418bf82bac981ed796",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24622250",
+   "name": "Knowledge_Free_Mystical_Experience_Final.pdf",
+   "originalName": "Knowledge_Free_Mystical_Experience_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24622250/Knowledge_Free_Mystical_Experience_Final.pdf",
+   "bytes": 251263,
+   "sha256": "f259a049f6d94701c4fbf702ea6b1e8066b4dfd1b0bc513540aca9cc8c4a59d0",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24625306",
+   "name": "Transcendental_Clues_Publication.pdf",
+   "originalName": "Transcendental_Clues_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24625306/Transcendental_Clues_Publication.pdf",
+   "bytes": 1565730,
+   "sha256": "c91ac727c0a999e223d81c3e42f84b419460723b2e46acef06638269b155465d",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24640250",
+   "name": "Xenophysics_Final_Publication.pdf",
+   "originalName": "Xenophysics_Final_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24640250/Xenophysics_Final_Publication.pdf",
+   "bytes": 3754026,
+   "sha256": "e91e356578b92c45e9c77b3fb6b13b9769096748f80deb4786fcc41471c1e3d1",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24640445",
+   "name": "Xenoscience_Final_Publication.pdf",
+   "originalName": "Xenoscience_Final_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf",
+   "bytes": 23236491,
+   "sha256": "eda741a465e673e41f3336c0a308aef2121b3bbb6b21bd253784fe7cc35d2f11",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24642542",
+   "name": "What_Does_It_Mean_to_Surpass_Marx_Classification_Audit.pdf",
+   "originalName": "What_Does_It_Mean_to_Surpass_Marx_Classification_Audit.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24642542/What_Does_It_Mean_to_Surpass_Marx_Classification_Audit.pdf",
+   "bytes": 1100731,
+   "sha256": "885e5885a0aea1feccac447e18a5681451ec761e36cc1a733843ff2b559987d0",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24644737",
+   "name": "The_Absence_of_Laws_Final.pdf",
+   "originalName": "The_Absence_of_Laws_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24644737/The_Absence_of_Laws_Final.pdf",
+   "bytes": 862054,
+   "sha256": "d1bf03e2532800081763581551d9667cc5e45fe30de47ce35f5909074b7ec79f",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24652503",
+   "name": "The_Operational_Shapes_of_Intelligence_and_Subordination_Final_EN.pdf",
+   "originalName": "The_Operational_Shapes_of_Intelligence_and_Subordination_Final_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24652503/The_Operational_Shapes_of_Intelligence_and_Subordination_Final_EN.pdf",
+   "bytes": 488739,
+   "sha256": "e089079119c398b3f6fd99b04c7435488c06a53790c972cf45a92c994690a4ff",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24654871",
+   "name": "Bodily_Masquerade_and_World_Simulation.pdf",
+   "originalName": "Bodily_Masquerade_and_World_Simulation.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24654871/Bodily_Masquerade_and_World_Simulation.pdf",
+   "bytes": 223049,
+   "sha256": "596b42a677ee76f562da7e1884fd366519ce295de1bc292bd75859eb979330af",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24657838",
+   "name": "The_Disenchantment_of_Philosophy_Final_Integrated.pdf",
+   "originalName": "The_Disenchantment_of_Philosophy_Final_Integrated.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24657838/The_Disenchantment_of_Philosophy_Final_Integrated.pdf",
+   "bytes": 643840,
+   "sha256": "2e4b435498e701e48a78f93ae92c061b7ba25b7798c4382b6d83e6c70b810c44",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24658072",
+   "name": "Herr_Hui_Final_EN.pdf",
+   "originalName": "Herr_Hui_Final_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24658072/Herr_Hui_Final_EN.pdf",
+   "bytes": 292106,
+   "sha256": "3174d8cd1f6a79e2ac70688f3547f92065505c5c1dad0b92181c909f65fd943a",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24672400",
+   "name": "Young_Marx_II_Definitive_English_Paperback_Interior.pdf",
+   "originalName": "Young_Marx_II_Definitive_English_Paperback_Interior.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24672400/Young_Marx_II_Definitive_English_Paperback_Interior.pdf",
+   "bytes": 1850957,
+   "sha256": "836ed5c72a04747e45282df4fe0600beeaa8ab06cf477c4ded6b332c46422799",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24679525",
+   "name": "The_Institutional_Limits_of_Posthuman_Transformation_FINAL.pdf",
+   "originalName": "The_Institutional_Limits_of_Posthuman_Transformation_FINAL.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24679525/The_Institutional_Limits_of_Posthuman_Transformation_FINAL.pdf",
+   "bytes": 281329,
+   "sha256": "c528f2f8d5b48cec2166f8f1c27dac66772995b8876af34e1971c6b094d9d2f6",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24682933",
+   "name": "The_Price_of_Reversible_and_Irreversible_Transhumanism.pdf",
+   "originalName": "The_Price_of_Reversible_and_Irreversible_Transhumanism.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24682933/The_Price_of_Reversible_and_Irreversible_Transhumanism.pdf",
+   "bytes": 342918,
+   "sha256": "2ef2e728f919c7dcb330807a095070542f7309317e3d5b57c393802b4261a98b",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24687030",
+   "name": "Zero_Truncation_FINAL.pdf",
+   "originalName": "Zero_Truncation_FINAL.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24687030/Zero_Truncation_FINAL.pdf",
+   "bytes": 384556,
+   "sha256": "6420c4c4e09b7817d5d48b82c2e591d82619301875ba129e274733317571b2f0",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24691713",
+   "name": "Victory-and-Defeat.pdf",
+   "originalName": "Victory-and-Defeat.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24691713/Victory-and-Defeat.pdf",
+   "bytes": 326041,
+   "sha256": "420eddf78ea429f280c8b06c9523720b22daeea1b4e4c76b05732143daaf2a3b",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24706506",
+   "name": "Young_Marx_III_Who_Can_Change_the_AI_Research_Agenda_Expanded.pdf",
+   "originalName": "Young_Marx_III_Who_Can_Change_the_AI_Research_Agenda_Expanded.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24706506/Young_Marx_III_Who_Can_Change_the_AI_Research_Agenda_Expanded.pdf",
+   "bytes": 2502973,
+   "sha256": "de23ee0f55b37f9155ec3d69b7dc8572f2827c329fb3d2d6dd37d612318ee50f",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24709462",
+   "name": "Young_Marx_IV_The_Political_Economy_of_Bodies_in_Space.pdf",
+   "originalName": "Young_Marx_IV_The_Political_Economy_of_Bodies_in_Space.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24709462/Young_Marx_IV_The_Political_Economy_of_Bodies_in_Space.pdf",
+   "bytes": 364506,
+   "sha256": "f95b966b9d68acc44cd4f4c6f93bfff33768b122ff473bdc6a96ebd7cd9bee6d",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24718056",
+   "name": "The_Illusion_of_Boundaries_Publication.pdf",
+   "originalName": "The_Illusion_of_Boundaries_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24718056/The_Illusion_of_Boundaries_Publication.pdf",
+   "bytes": 286796,
+   "sha256": "32addc5d48de50a37db6abe64820dc7c54bf97ce93717f282832a2d6a7353151",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24718726",
+   "name": "Alien_Sensor_Realism_Final.pdf",
+   "originalName": "Alien_Sensor_Realism_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24718726/Alien_Sensor_Realism_Final.pdf",
+   "bytes": 383326,
+   "sha256": "841898bac16b7cb83df84ec1b0f14b4b7a7df0912d85ce55dad0891d95e4f777",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24734157",
+   "name": "Operational_Nihilism_ON10_Complete_High_Resolution.pdf",
+   "originalName": "Operational_Nihilism_ON10_Complete_High_Resolution.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24734157/Operational_Nihilism_ON10_Complete_High_Resolution.pdf",
+   "bytes": 74340628,
+   "sha256": "00ffbd3fdb42e343d95c6951ac2b8af0db77e51a9c70b4ee0046a81ab61195c1",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24737831",
+   "name": "From_Operational_Shape_Realist_Abstraction_to_Historical_Concreteness_Publication.pdf",
+   "originalName": "From_Operational_Shape_Realist_Abstraction_to_Historical_Concreteness_Publication.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24737831/From_Operational_Shape_Realist_Abstraction_to_Historical_Concreteness_Publication.pdf",
+   "bytes": 1196721,
+   "sha256": "f4212d89923ed8be89ab67272c652aa2f647f740af937a5f7d114182c788f6b4",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24739081",
+   "name": "The_Non_Equivalence_of_Structure_and_Operation_Final.pdf",
+   "originalName": "The_Non_Equivalence_of_Structure_and_Operation_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24739081/The_Non_Equivalence_of_Structure_and_Operation_Final.pdf",
+   "bytes": 274724,
+   "sha256": "0e5f658b42f36d4bc20ea395be86eaab3caea08501d5a6194107fb5a3f5cab11",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24740773",
+   "name": "The_Political_Economy_of_Ethical_Operational_Shapes_in_Future_Bodies_Final.pdf",
+   "originalName": "The_Political_Economy_of_Ethical_Operational_Shapes_in_Future_Bodies_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24740773/The_Political_Economy_of_Ethical_Operational_Shapes_in_Future_Bodies_Final.pdf",
+   "bytes": 418286,
+   "sha256": "d9cdc3b7faa41e290ba0e34741cc7876c67ecc01f9aca3f579f7a999d1a05e57",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24743167",
+   "name": "Institutional_Thresholds_Publication_EN.pdf",
+   "originalName": "Institutional_Thresholds_Publication_EN.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24743167/Institutional_Thresholds_Publication_EN.pdf",
+   "bytes": 2043200,
+   "sha256": "73c09476eabc2b399fbfe4532bb9832e143f8dae8b2613331cc89b43eb6d1ae5",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "zenodo-24745210",
+   "name": "Methodological_Differences_Between_Structural_Extraction_and_Operational_Shape_Extraction_Final.pdf",
+   "originalName": "Methodological_Differences_Between_Structural_Extraction_and_Operational_Shape_Extraction_Final.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24745210/Methodological_Differences_Between_Structural_Extraction_and_Operational_Shape_Extraction_Final.pdf",
+   "bytes": 409571,
+   "sha256": "d47e503e7f10530fc2d555d567b3d082a31b3733b1d061b58b0b7ef36a96dc6e",
+   "source": "zenodo-deposit"
+  },
+  {
+   "id": "paid-2026-002001",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002001/v1.pdf",
+   "bytes": 3266690,
+   "sha256": "9e78f514eb1fb29bda7dc3abf2a2c7a2588c7f3584b34b4387475a5a55ae3ed0",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002002",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002002/v1.pdf",
+   "bytes": 399174,
+   "sha256": "76966751f0cfbb86f059968012fba33760f166351c2d24a46c5a778e9d241fad",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002003",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002003/v1.pdf",
+   "bytes": 268744,
+   "sha256": "ca560d802f57406f411bd8aca9c18d31d3847d08155b44b2f7ce971f4ef4fe72",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002004",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002004/v1.pdf",
+   "bytes": 519643,
+   "sha256": "c00a54d7ecafa467e2f24eb121e533904e4fe978ce11cec929ca7b08519fc737",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002005",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002005/v1.pdf",
+   "bytes": 1358584,
+   "sha256": "6965354b3b64c9c618daef5c542eb5ddedb5264d60bde5a31b143eab9d7b2c3c",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002006",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002006/v1.pdf",
+   "bytes": 1590075,
+   "sha256": "c0d97eaacbf9500b7201bae9bc6689c0b630c579554b7b7e988ec023d270e055",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002007",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002007/v1.pdf",
+   "bytes": 10489630,
+   "sha256": "75835f93e759d8f4e6545481c705fb4a70f8950f0e0063a89bf18e5f4526a4b4",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002008",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002008/v1.pdf",
+   "bytes": 316744,
+   "sha256": "4a02c4064ce122e40e4fdda7ebecd17ea76ea338a85d502e62d8402d1b6f1cb3",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002009",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002009/v1.pdf",
+   "bytes": 347911,
+   "sha256": "9280fd8e325de6a198f6be22564939b060b1592af332c793047cc9ddd4c0366f",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002010",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002010/v1.pdf",
+   "bytes": 462196,
+   "sha256": "3c0d01db83483f77e0517bf3182abaf3ba14babe9d2ec15bd3a1cd92385edb21",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002011",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002011/v1.pdf",
+   "bytes": 315919,
+   "sha256": "960e260dca9d99c0cb2c97981bbb794317bd12f0d980c762d982a2bd4e120dc3",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002012",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002012/v1.pdf",
+   "bytes": 329738,
+   "sha256": "a49a4254ddb70ec3b8f8ba8c444904145f06c3eb2ea0f95aeabff6efe72ccd69",
+   "source": "site-paper"
+  },
+  {
+   "id": "paid-2026-002013",
+   "name": "v1.pdf",
+   "originalName": "v1.pdf",
+   "blobPath": "pa-lab/publications/paid-2026-002013/v1.pdf",
+   "bytes": 6139659,
+   "sha256": "590cffcb84601fe6097f1d37fa844194d0b0779565314bc6e308470f5154217d",
+   "source": "site-paper"
+  }
+ ]
+}

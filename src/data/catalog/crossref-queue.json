@@ -1,0 +1,84 @@
+{
+ "schema": "pa-crossref-queue/1",
+ "rules": "Works waiting for a Crossref DOI. Nothing here is a DOI. When the DOI is deposited: papers.mjs doi <id> --pending <doi>; when doi.org resolves to the page: --registered.",
+ "queue": [
+  {
+   "id": "paid-2026-002001",
+   "paid": "PAID:2026:002001",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002002",
+   "paid": "PAID:2026:002002",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002003",
+   "paid": "PAID:2026:002003",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002004",
+   "paid": "PAID:2026:002004",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002005",
+   "paid": "PAID:2026:002005",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002006",
+   "paid": "PAID:2026:002006",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002007",
+   "paid": "PAID:2026:002007",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002008",
+   "paid": "PAID:2026:002008",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002009",
+   "paid": "PAID:2026:002009",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002010",
+   "paid": "PAID:2026:002010",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002011",
+   "paid": "PAID:2026:002011",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002012",
+   "paid": "PAID:2026:002012",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  },
+  {
+   "id": "paid-2026-002013",
+   "paid": "PAID:2026:002013",
+   "queuedAt": "2026-12-04T00:00:00.000Z",
+   "status": "waiting"
+  }
+ ]
+}

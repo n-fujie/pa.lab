@@ -26,3 +26,23 @@
 - **引用**: ページに推奨引用形式。`/cite/<id>?format=bibtex|ris|csl|text`。
 - **一括エクスポート**: 公開JSON `/export/works.json`。PDFを含む完全な束は `node scripts/export.mjs export --out <保存先>`（既定 `../pa-backups`）。`verify <束>` で検査、`restore <束> --into <チェックアウト>` で復元。
 - **Google Scholar**: citation_pdf_url はページと同じディレクトリ（`/en/publications/<id>/v<n>.pdf`）。PDFは1ファイル5MB以下が条件。
+
+## 日々の追加（iPhone / PC 共通）
+
+1. GitHub の pa.lab リポジトリで `inbox/` を開き、「Add file → Upload files」で新しいフォルダ（例 `inbox/2026-12-05-title/`）に PDF・DOCX（任意）・`meta.txt` を入れてコミット。書式は `inbox/README.md`。
+2. Actions「Ingest papers」が自動で：重複検出（同一PDFのハッシュ）→ 同題なら新版判定（古い版は拒否）→ PAID 付与 → PDF 配置 → Crossref 待ち行列（`src/data/catalog/crossref-queue.json`）へ登録 → テスト → main にコミット。
+3. main へのコミットで Vercel が本番デプロイ。論文ページ・一覧・公開日順・カード・sitemap はビルド時に自動生成。
+4. PC からは `node scripts/papers.mjs ingest inbox/<folder>` でも同じ。
+
+Actions に `BLOB_READ_WRITE_TOKEN` シークレットを設定すると、新しい PDF はオブジェクトストレージにも自動で複製されます（未設定なら git とバックアップのみ。後から `papers.mjs mirror` で複製）。
+
+## PDF の保存先
+
+- `src/data/catalog/pdf-store.json`：全 PDF の保存先・SHA-256。旧リポジトリ登録分（回収 101 ファイル）は Vercel Blob に保存し、`/<locale>/publications/<id>/<file>.pdf` から配信。
+- 自サイト論文は git（public/papers）と Blob の二重保存。
+- ストレージ移行：オブジェクトを同じ blobPath で新しい保存先へコピーし、`baseUrl` を変えるだけ。ページと PDF の URL は変わりません。
+- 回収できなかった論文：`src/data/catalog/pdf-unrecovered.json`、公開ページ `/en/publications/pdf-status`。
+
+## バックアップ
+
+`node scripts/export.mjs export` → `../pa-backups/pa-export-<時刻>/`（全書誌・全 PDF・DOCX・SHA-256 一覧）。Blob 上の PDF は `../pa-backups/pdf-mirror/` にも保持。`verify`・`restore` は上記の通り。

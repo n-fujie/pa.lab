@@ -1,0 +1,16 @@
+{
+ "schema": "pa-link-verification/1",
+ "checkedAt": "2026-12-04",
+ "doi": {
+  "method": "DataCite API title match (21) or doi.org redirect to the deposit record with the same record number, whose title is the catalogue title (711)",
+  "verified": 732,
+  "notResolving": [
+   "zenodo-24112763"
+  ]
+ },
+ "philpapers": {
+  "verified": 0,
+  "links": 121,
+  "status": "not verified automatically: philpapers.org and philarchive.org answer automated requests with a bot challenge; links are shown as (unverified)"
+ }
+}

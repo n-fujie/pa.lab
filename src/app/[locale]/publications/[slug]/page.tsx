@@ -12,6 +12,7 @@ import { site } from "@/lib/site";
 import validation from "@/data/catalog/validation.json";
 import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card-meta";
 import { DOI_STATUS_LABEL, versionPdfPath } from "@/lib/site-papers";
+import { servedPdfPath } from "@/lib/pdf-store";
 
 export const dynamicParams = false;
 
@@ -41,6 +42,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     if (r.paid) other.citation_technical_report_number = r.paid;
     if (r.sitePaper.keywords.length) other.citation_keywords = r.sitePaper.keywords.join("; ");
     other.citation_language = /[\u3040-\u30ff\u4e00-\u9fff]/.test(r.title) ? "ja" : "en";
+  } else if (r.hostedPdfs?.length) {
+    // Recovered deposit PDF(s), served from this page's directory.
+    other.citation_pdf_url = r.hostedPdfs.map((f) => `${site.url}${servedPdfPath(r.id, f.name, locale === "ja" ? "ja" : "en")}`);
   } else if (r.pdf) other.citation_pdf_url = r.pdf;
   other.citation_abstract_html_url = `${site.url}/en/publications/${r.id}`;
   // Per-publication share card (Open Graph / X), readable without JavaScript.
@@ -77,9 +81,16 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     author: [{ "@type": "Person", name: "Naoto Fujie", identifier: "https://orcid.org/0009-0003-0435-181X" }],
     datePublished: r.publicationDate ?? undefined,
     abstract: r.abstract ?? undefined,
-    identifier: r.doi ? { "@type": "PropertyValue", propertyID: "DOI", value: r.doi } : undefined,
-    sameAs: [r.doi ? `https://doi.org/${r.doi}` : null, r.zenodoRecord, r.philpapersRecord, r.philarchiveRecord].filter(Boolean),
-    publisher: r.zenodoRecord ? { "@type": "Organization", name: "Zenodo" } : undefined,
+    identifier: [
+      r.paid ? { "@type": "PropertyValue", propertyID: "PAID", value: r.paid } : null,
+      r.doi ? { "@type": "PropertyValue", propertyID: "DOI", value: r.doi } : null,
+    ].filter(Boolean),
+    sameAs: [r.doi ? `https://doi.org/${r.doi}` : null, r.philpapersRecord, r.philarchiveRecord].filter(Boolean),
+    publisher: r.sitePaper ? { "@type": "Organization", name: "P/A Institute", url: site.url } : undefined,
+    keywords: r.sitePaper?.keywords.length ? r.sitePaper.keywords.join(", ") : undefined,
+    license: r.license ?? undefined,
+    isAccessibleForFree: true,
+    encoding: r.files.filter((f) => f.url.startsWith(site.url)).map((f) => ({ "@type": "MediaObject", contentUrl: f.url, encodingFormat: "application/pdf", contentSize: f.size ?? undefined })),
     url: `${site.url}/en/publications/${r.id}`,
   };
 
@@ -87,8 +98,11 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
   const ja = locale === "ja";
   const rows: [string, React.ReactNode][] = [
     ...(r.paid ? ([["PAID", <span key="paid" className="mono">{r.paid} <a href={`/paid/${r.paid.slice(5).replace(":", "-")}`} className="text-muted">(permanent link)</a></span>]] as [string, React.ReactNode][]) : []),
+    ["Permanent URL", <span key="url" className="mono break-all">{`${site.url}/en/publications/${r.id}`}</span>],
     ["Author", r.authors.join("; ")],
-    ["Publication date", r.publicationDate ?? "Not recorded"],
+    ["First publication date", sp ? sp.versions[0].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
+    ["Current version date", sp ? sp.versions[sp.versions.length - 1].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
+    ["Category", r.programmes.length ? r.programmes.map((x) => programmeById.get(x)?.title).filter(Boolean).join("; ") : "Not categorised"],
     ["Publication type", typeLabel(r)],
     ["Status", r.publicationStatus],
     ["Peer review", sp ? (ja ? "プレプリント・未査読 (Preprint, not peer reviewed)" : "Preprint — not peer reviewed") : r.peerReviewed === false ? "Not peer reviewed" : "Not stated"],
@@ -101,15 +115,37 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
       ),
     ],
+    ["DOI registration", sp ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "Not registered" : validation.doiUnresolved.includes(r.doi) ? "Registered elsewhere, not resolving" : "Registered (DataCite, at the original repository deposit)"],
     ["PhilPapers record", r.philpapersRecord ? <a href={r.philpapersRecord} rel="noopener noreferrer">{r.philpapersRecord.replace("https://", "")}</a> : "None recorded"],
     ["PhilArchive record", r.philarchiveRecord ? <a href={r.philarchiveRecord} rel="noopener noreferrer">{r.philarchiveRecord.replace("https://", "")}</a> : "None recorded"],
-    ["PDF", r.pdf ? <a href={r.pdf} rel="noopener noreferrer">Download PDF</a> : "None"],
-    ["Files", r.files.length ? r.files.map((f) => <a key={f.url} href={f.url} rel="noopener noreferrer" className="mr-3 block">{f.name}</a>) : "None"],
+    [
+      "PDF",
+      r.hostedPdfs?.length ? (
+        <span key="pdf">
+          {r.hostedPdfs.map((f) => (
+            <span key={f.name} className="block">
+              <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")}>{f.originalName}</a> <span className="text-muted">· {(f.bytes / 1048576).toFixed(1)} MB</span>
+              <span className="mono block break-all text-xs text-muted">SHA-256 {f.sha256}</span>
+            </span>
+          ))}
+          <span className="block text-xs text-muted">{ja ? "原リポジトリ登録時のPDF（チェックサム照合済み）を本サイトで公開しています。" : "The PDF as originally deposited, checked against the repository checksum, published on this site."}</span>
+        </span>
+      ) : sp ? (
+        <a href={versionPdfPath(r.id, sp.versions[sp.versions.length - 1].version, ja ? "ja" : "en")}>PDF v{sp.versions[sp.versions.length - 1].version}</a>
+      ) : r.pdf ? (
+        <a href={r.pdf} rel="noopener noreferrer">Download PDF</a>
+      ) : ja ? (
+        "本サイトにPDFなし（未回収）"
+      ) : (
+        "No PDF on this site (not recovered)"
+      ),
+    ],
     ["Associated dataset", r.associatedDataset ?? "None recorded"],
     ["Associated source code", r.associatedSourceCode ?? "None recorded"],
     ["Version relationship", r.versionRelationship ?? "None recorded"],
     ["Related book", book ? <Link href={`/${locale}/books/${book.id}`}>{book.title}</Link> : "None recorded"],
     ["Licence", r.license ?? "Not recorded"],
+    ["Copyright", `© ${r.publicationDate?.slice(0, 4) ?? ""} ${r.authors.join("; ")}`.replace("©  ", "© ")],
     ["Authorship basis", authorshipLabel[r.authorship]],
   ];
 
@@ -131,7 +167,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       </PageHeader>
       <div lang={en}>
         {r.abstract && (
-          <Section title="Abstract" note={r.zenodoRecord ? "As deposited on Zenodo." : sp ? (ja ? "プレプリント・未査読。" : "Preprint, not peer reviewed.") : undefined}>
+          <Section title="Abstract" note={r.publicationType === "repository-deposit" ? "As given in the original repository deposit." : sp ? (ja ? "プレプリント・未査読。" : "Preprint, not peer reviewed.") : undefined}>
             <p className="prose-block whitespace-pre-line">{r.abstract}</p>
           </Section>
         )}

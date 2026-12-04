@@ -9,7 +9,9 @@
  * A bundle holds, without needing this site or any other service to read it:
  *   works.json        every work: PAID, title, authors, date, abstract, keywords, licence, DOI and
  *                     DOI state, page URL, and for papers published here every version with its SHA-256
- *   pdf/<id>/v<n>.pdf every PDF published on this site (all versions)
+ *   pdf/<id>/<file>   every PDF published on this site: site-paper versions and recovered deposit PDFs
+ *                     (the latter are fetched from object storage once and kept in --mirror, default ../pa-backups/pdf-mirror)
+ *   sources/          DOCX manuscripts kept with the papers
  *   data/*.json       the site's source data files, byte for byte
  *   MANIFEST.sha256   SHA-256 of every file in the bundle
  */
@@ -19,7 +21,7 @@ import { dirname, join, relative, resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://pa.platodesignlab.com").replace(/\/$/, "");
-const DATA_FILES = ["site-papers.json", "paid-registry.json", "publications.json", "books.json"];
+const DATA_FILES = ["site-papers.json", "paid-registry.json", "publications.json", "books.json", "pdf-store.json", "crossref-queue.json"];
 
 const die = (m) => {
   console.error(`✗ ${m}`);
@@ -42,6 +44,7 @@ function works(root) {
   const sp = json(join(cat, "site-papers.json")).papers;
   const reg = json(join(cat, "paid-registry.json")).ids;
   const pubs = json(join(cat, "publications.json")).records;
+  const store = json(join(cat, "pdf-store.json")).files.filter((f) => f.source === "zenodo-deposit");
   const out = sp.map((p) => {
     const v = p.versions.at(-1);
     return {
@@ -82,7 +85,7 @@ function works(root) {
       doiState: r.doi ? "registered-elsewhere" : "none",
       publicationStatus: r.publicationStatus,
       sourceRecords: [r.zenodoRecord, r.philpapersRecord, r.philarchiveRecord].filter(Boolean),
-      externalPdf: r.pdf,
+      pdfs: store.filter((f) => f.id === r.id).map((f) => ({ name: f.originalName, url: `${SITE}/en/publications/${r.id}/${f.name}`, bytes: f.bytes, sha256: f.sha256, file: `pdf/${r.id}/${f.name}`, blobPath: f.blobPath })),
     });
   return out;
 }
@@ -108,6 +111,8 @@ function verify(dir) {
   // PDFs must also match the SHA-256 recorded in the bibliographic data.
   for (const w of json(join(dir, "works.json")).works.filter((x) => x.hostedHere))
     for (const v of w.versions) if (sha256(readFileSync(join(dir, v.file))) !== v.sha256) bad.push(`${v.file} (≠ recorded sha256)`);
+  for (const w of json(join(dir, "works.json")).works.filter((x) => x.pdfs?.length))
+    for (const f of w.pdfs) if (!existsSync(join(dir, f.file)) || sha256(readFileSync(join(dir, f.file))) !== f.sha256) bad.push(`${f.file} (≠ recorded sha256)`);
   return { n, bad };
 }
 
@@ -124,9 +129,31 @@ if (cmd === "export") {
       mkdirSync(join(dir, dirname(v.file)), { recursive: true });
       copyFileSync(join(ROOT, "public", v.pdf), join(dir, v.file));
     }
+  // Recovered deposit PDFs: local mirror first, object storage otherwise; every byte checked.
+  const mirror = resolve(arg("mirror") ?? join(ROOT, "..", "pa-backups", "pdf-mirror"));
+  const base = json(join(ROOT, "src/data/catalog/pdf-store.json")).baseUrl;
+  for (const w of ws.filter((x) => x.pdfs?.length))
+    for (const f of w.pdfs) {
+      const m = join(mirror, f.blobPath);
+      if (!existsSync(m) || sha256(readFileSync(m)) !== f.sha256) {
+        const res = await fetch(`${base}/${f.blobPath}`);
+        const buf = Buffer.from(await res.arrayBuffer());
+        if (!res.ok || sha256(buf) !== f.sha256) die(`${f.blobPath}: storage copy missing or damaged (HTTP ${res.status})`);
+        mkdirSync(dirname(m), { recursive: true });
+        writeFileSync(m, buf);
+      }
+      mkdirSync(join(dir, dirname(f.file)), { recursive: true });
+      copyFileSync(m, join(dir, f.file));
+    }
+  if (existsSync(join(ROOT, "sources")))
+    for (const f of walk(join(ROOT, "sources"))) {
+      const to = join(dir, relative(ROOT, f));
+      mkdirSync(dirname(to), { recursive: true });
+      copyFileSync(f, to);
+    }
   for (const f of DATA_FILES) copyFileSync(join(ROOT, "src/data/catalog", f), join(dir, "data", f));
   writeFileSync(join(dir, "works.json"), JSON.stringify({ schema: "pa-export/1", exportedAt: new Date().toISOString(), site: SITE, count: ws.length, works: ws }, null, 1) + "\n");
-  writeFileSync(join(dir, "README.txt"), "P/A Institute export. works.json = bibliographic data, identifiers, versions; pdf/ = PDFs published on the site; data/ = source data files; MANIFEST.sha256 = checksums (sha256sum -c MANIFEST.sha256).\n");
+  writeFileSync(join(dir, "README.txt"), "P/A Institute export. works.json = bibliographic data, identifiers, versions; pdf/ = every PDF published on the site; sources/ = DOCX manuscripts; data/ = source data files; MANIFEST.sha256 = checksums (sha256sum -c MANIFEST.sha256).\n");
   const n = writeManifest(dir);
   const { bad } = verify(dir);
   if (bad.length) die(`export written but failed verification: ${bad.join(", ")}`);
@@ -142,7 +169,13 @@ if (cmd === "export") {
   if (!target || !arg("into")) die("restore needs BUNDLE --into REPO");
   const { bad } = verify(dir);
   if (bad.length) die(`bundle is damaged; nothing restored: ${bad.slice(0, 10).join(", ")}`);
-  for (const f of DATA_FILES) copyFileSync(join(dir, "data", f), join(into, "src/data/catalog", f));
+  for (const f of DATA_FILES) if (existsSync(join(dir, "data", f))) copyFileSync(join(dir, "data", f), join(into, "src/data/catalog", f));
+  if (existsSync(join(dir, "sources")))
+    for (const f of walk(join(dir, "sources"))) {
+      const to = join(into, relative(dir, f));
+      mkdirSync(dirname(to), { recursive: true });
+      copyFileSync(f, to);
+    }
   let pdfs = 0;
   for (const w of json(join(dir, "works.json")).works.filter((x) => x.hostedHere))
     for (const v of w.versions) {
@@ -150,5 +183,7 @@ if (cmd === "export") {
       copyFileSync(join(dir, v.file), join(into, "public", v.pdf));
       pdfs++;
     }
-  console.log(`✓ restored ${DATA_FILES.length} data files and ${pdfs} PDFs into ${into}`);
+  const deposited = json(join(dir, "works.json")).works.flatMap((w) => w.pdfs ?? []);
+  console.log(`✓ restored data files and ${pdfs} site-paper PDFs into ${into}`);
+  console.log(`  ${deposited.length} deposit PDFs are in ${join(dir, "pdf")}; to move storage, upload them to the new store under the same blobPath and set baseUrl in pdf-store.json`);
 } else die("usage: export.mjs export [--out DIR] | verify BUNDLE | restore BUNDLE --into REPO");

@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import pdfStore from "./src/data/catalog/pdf-store.json";
 
 const isDev = process.env.NODE_ENV !== "production";
 
@@ -36,7 +37,12 @@ const nextConfig: NextConfig = {
   // citation_pdf_url to be in the same subdirectory as the abstract page.
   // The /papers/<id>/v<n>.pdf URLs stay valid.
   async rewrites() {
-    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }];
+    // Recovered repository-deposit PDFs live in object storage (src/data/catalog/pdf-store.json)
+    // and are served from the same directory; the page URL does not depend on the storage provider.
+    const deposited = pdfStore.files
+      .filter((f) => f.source === "zenodo-deposit")
+      .map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${pdfStore.baseUrl}/${f.blobPath}` }));
+    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }, ...deposited];
   },
   async redirects() {
     return [{ source: "/", destination: "/en", permanent: false }];

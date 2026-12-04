@@ -9,6 +9,8 @@
  *   node scripts/papers.mjs doi <id> --failed
  *   node scripts/papers.mjs list
  *   node scripts/papers.mjs assign-paids                        (gives new catalog works a PAID; never changes existing ones)
+ *   node scripts/papers.mjs ingest inbox/<folder>               (daily addition: see docs/PUBLISHING.md)
+ *   node scripts/papers.mjs mirror                              (copy site-paper PDFs to object storage; needs BLOB_READ_WRITE_TOKEN)
  *
  * meta.json: { "title", "subtitle"?, "authors": [..], "abstract", "keywords": [..],
  *              "license", "publicationDate": "YYYY-MM-DD" }
@@ -16,13 +18,16 @@
  * Then commit src/data/catalog/site-papers.json and public/papers/ and push to main.
  */
 import { createHash } from "node:crypto";
-import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { basename, join, resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const DATA = join(ROOT, "src/data/catalog/site-papers.json");
 const CATALOG = join(ROOT, "src/data/catalog/publications.json");
 const REGISTRY = join(ROOT, "src/data/catalog/paid-registry.json");
+const STORE = join(ROOT, "src/data/catalog/pdf-store.json");
+const QUEUE = join(ROOT, "src/data/catalog/crossref-queue.json");
+const SOURCES = join(ROOT, "sources/papers");
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://pa.platodesignlab.com").replace(/\/$/, "");
 const DOI_RE = /^10\.\d{4,9}\/\S+$/;
 
@@ -135,6 +140,119 @@ async function resolvesHere(doi, id) {
   return { ok, status: res.status, loc };
 }
 
+/** meta.txt (easy to write on a phone):
+ *    Title: ...            Subtitle: ...        Authors: A; B
+ *    Date: YYYY-MM-DD      License: CC BY 4.0   Keywords: a; b
+ *    Updates: paid-2026-002001   (optional: publish as a new version of that paper)
+ *    (blank line)
+ *    abstract, any number of paragraphs */
+function parseMetaTxt(text) {
+  const [head, ...rest] = text.replace(/\r/g, "").split(/\n\s*\n/);
+  const f = {};
+  for (const line of head.split("\n")) {
+    const m = line.match(/^\s*([A-Za-z]+)\s*:\s*(.*)$/);
+    if (m) f[m[1].toLowerCase()] = m[2].trim();
+  }
+  const list = (v) => (v ? v.split(";").map((x) => x.trim()).filter(Boolean) : []);
+  return {
+    title: f.title,
+    subtitle: f.subtitle || null,
+    authors: list(f.authors ?? f.author),
+    abstract: rest.join("\n\n").trim(),
+    keywords: list(f.keywords),
+    license: f.license ?? f.licence,
+    publicationDate: f.date ?? f.publicationdate,
+    updates: f.updates || null,
+  };
+}
+
+const sha = (buf) => createHash("sha256").update(buf).digest("hex");
+
+/** Every PDF hash already published (site-paper versions and recovered deposits). */
+function publishedHashes(d) {
+  const m = new Map();
+  for (const p of d.papers) for (const v of p.versions) m.set(v.sha256, `${p.id} v${v.version}`);
+  if (existsSync(STORE)) for (const f of JSON.parse(readFileSync(STORE, "utf8")).files) m.set(f.sha256, `${f.id} (${f.originalName})`);
+  return m;
+}
+
+function queueForCrossref(id, paid) {
+  const q = existsSync(QUEUE) ? JSON.parse(readFileSync(QUEUE, "utf8")) : { schema: "pa-crossref-queue/1", rules: "Works waiting for a Crossref DOI. Nothing here is a DOI. When the DOI is deposited: papers.mjs doi <id> --pending <doi>; when doi.org resolves to the page: --registered.", queue: [] };
+  if (!q.queue.some((x) => x.id === id)) q.queue.push({ id, paid, queuedAt: new Date().toISOString(), status: "waiting" });
+  writeFileSync(QUEUE, JSON.stringify(q, null, 1) + "\n");
+}
+
+async function ingest(d, dir) {
+  if (!dir || !existsSync(dir)) die(`folder not found: ${dir}`);
+  const names = readdirSync(dir).filter((n) => !n.startsWith("."));
+  const pdfs = names.filter((n) => /\.pdf$/i.test(n));
+  const docx = names.filter((n) => /\.docx$/i.test(n));
+  if (pdfs.length !== 1) die(`${dir}: put exactly one PDF in the folder (found ${pdfs.length})`);
+  if (docx.length > 1) die(`${dir}: at most one DOCX`);
+  let meta;
+  if (names.includes("meta.json")) meta = JSON.parse(readFileSync(join(dir, "meta.json"), "utf8"));
+  else if (names.includes("meta.txt")) meta = parseMetaTxt(readFileSync(join(dir, "meta.txt"), "utf8"));
+  else die(`${dir}: needs meta.txt or meta.json`);
+  const errs = validateMeta(meta);
+  if (errs.length) die(`${dir}: ${errs.join("; ")}`);
+  const pdfPath = join(dir, pdfs[0]);
+  const hash = sha(readPdf(pdfPath));
+  const dup = publishedHashes(d).get(hash);
+  if (dup) die(`this exact PDF is already published (${dup}); nothing done`);
+
+  // Same work already published here → new version, only if not older than the current one.
+  const target = meta.updates
+    ? find(d, meta.updates)
+    : d.papers.find((p) => norm(fullTitle(p.versions.at(-1).title, p.versions.at(-1).subtitle)) === norm(fullTitle(meta.title, meta.subtitle)));
+  let id, paid, n;
+  if (target) {
+    const cur = target.versions.at(-1);
+    if (meta.publicationDate < cur.publicationDate) die(`${target.id} already has a newer version (${cur.publicationDate}); this file (${meta.publicationDate}) is not published`);
+    n = target.versions.length + 1;
+    target.versions.push(storeVersion(target.id, n, pdfPath, meta, meta.note ?? "New version"));
+    ({ id, paid } = target);
+  } else {
+    const twin = sameWorkInCatalog(meta.title, meta.subtitle);
+    if (twin && !meta.differentWork) die(`the same title is already published as ${twin.id}; add "Updates:" or mark the work as different`);
+    const year = new Date().getFullYear();
+    const num = nextPaidNumber(d, loadRegistry());
+    paid = `PAID:${year}:${String(num).padStart(6, "0")}`;
+    id = `paid-${year}-${String(num).padStart(6, "0")}`;
+    n = 1;
+    d.papers.push({ id, paid, doi: { status: "none", value: null, verifiedAt: null }, versions: [storeVersion(id, 1, pdfPath, meta, null)] });
+    queueForCrossref(id, paid);
+  }
+  if (docx.length) {
+    mkdirSync(join(SOURCES, id), { recursive: true });
+    copyFileSync(join(dir, docx[0]), join(SOURCES, id, `v${n}.docx`));
+  }
+  save(d);
+  rmSync(dir, { recursive: true });
+  console.log(`✓ ${paid} v${n} → ${SITE}/en/publications/${id}${docx.length ? " (DOCX kept in sources/)" : ""}`);
+}
+
+/** Copy site-paper PDFs that are not yet in object storage, and record them in pdf-store.json. */
+async function mirror(d) {
+  const token = process.env.BLOB_READ_WRITE_TOKEN;
+  if (!token) die("BLOB_READ_WRITE_TOKEN is not set; PDFs stay in git and backups until mirrored");
+  const { put } = await import("@vercel/blob");
+  const store = JSON.parse(readFileSync(STORE, "utf8"));
+  const have = new Set(store.files.map((f) => f.sha256));
+  let k = 0;
+  for (const p of d.papers)
+    for (const v of p.versions) {
+      if (have.has(v.sha256)) continue;
+      const buf = readFileSync(join(ROOT, "public", v.pdf));
+      if (sha(buf) !== v.sha256) die(`${v.pdf} does not match its recorded SHA-256`);
+      const name = `v${v.version}.pdf`;
+      const b = await put(`pa-lab/publications/${p.id}/${name}`, buf, { access: "public", addRandomSuffix: false, contentType: "application/pdf", token });
+      store.files.push({ id: p.id, name, originalName: name, blobPath: b.url.slice(store.baseUrl.length + 1), bytes: buf.length, sha256: v.sha256, source: "site-paper" });
+      k++;
+    }
+  writeFileSync(STORE, JSON.stringify(store, null, 1) + "\n");
+  console.log(`✓ ${k} PDF(s) copied to object storage`);
+}
+
 async function main() {
   const [cmd, id] = process.argv.slice(2);
   const d = load();
@@ -210,6 +328,18 @@ async function main() {
     die("doi needs --pending <doi>, --registered or --failed");
   }
 
+  if (cmd === "ingest") {
+    const dirs = id ? [resolve(id)] : existsSync(join(ROOT, "inbox")) ? readdirSync(join(ROOT, "inbox")).filter((n) => !n.startsWith(".") && n !== "README.md").map((n) => join(ROOT, "inbox", n)) : [];
+    if (!dirs.length) return console.log("inbox is empty");
+    for (const dir of dirs) {
+      console.log(`— ${basename(dir)}`);
+      await ingest(load(), dir);
+    }
+    return;
+  }
+
+  if (cmd === "mirror") return mirror(d);
+
   if (cmd === "assign-paids") {
     const reg = loadRegistry();
     let n = nextPaidNumber(d, reg);
@@ -226,7 +356,7 @@ async function main() {
     return;
   }
 
-  die("usage: papers.mjs add | version | doi | list | assign-paids (see the header of this file)");
+  die("usage: papers.mjs add | version | doi | list | assign-paids | ingest | mirror (see the header of this file)");
 }
 
 main().catch((e) => die(e.message));

@@ -5,6 +5,7 @@ import validationJson from "@/data/catalog/validation.json";
 import paidRegistryJson from "@/data/catalog/paid-registry.json";
 import { currentVersion, publicDoi, sitePapers, versionPdfPath, type DoiStatus, type SitePaper } from "@/lib/site-papers";
 import { site } from "@/lib/site";
+import { depositedPdfs, servedPdfPath } from "@/lib/pdf-store";
 
 export type ProgrammeId =
   | "operational-shape-realism"
@@ -51,6 +52,8 @@ export type CatalogRecord = {
   paid: string | null;
   /** Present only for papers published on this site (see lib/site-papers.ts). */
   sitePaper?: { paid: string; keywords: string[]; doiStatus: DoiStatus; versions: SitePaper["versions"] };
+  /** PDFs published on this site for a work first deposited elsewhere (see lib/pdf-store.ts). */
+  hostedPdfs?: { name: string; originalName: string; bytes: number; sha256: string }[];
 };
 
 export type Book = {
@@ -121,11 +124,15 @@ const isZenodoUrl = (u: string | null) => Boolean(u && /^https?:\/\/([a-z0-9-]+\
 
 /** The site does not link to Zenodo: record pages, PDFs and files hosted there are not shown. DOIs are kept. */
 export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
+  // The deposited PDF, recovered and checksum-verified, is published here instead (largest file first).
+  const hosted = [...(depositedPdfs.get(r.id) ?? [])].sort((a, b) => b.bytes - a.bytes);
+  const pdfUrl = (name: string) => `${site.url}${servedPdfPath(r.id, name)}`;
   return {
     ...r,
     zenodoRecord: null,
-    pdf: isZenodoUrl(r.pdf) ? null : r.pdf,
-    files: r.files.filter((f) => !isZenodoUrl(f.url)),
+    pdf: hosted.length ? pdfUrl(hosted[0].name) : isZenodoUrl(r.pdf) ? null : r.pdf,
+    files: [...hosted.map((f) => ({ name: f.originalName, size: f.bytes, url: pdfUrl(f.name) })), ...r.files.filter((f) => !isZenodoUrl(f.url))],
+    ...(hosted.length ? { hostedPdfs: hosted.map(({ name, originalName, bytes, sha256 }) => ({ name, originalName, bytes, sha256 })) } : {}),
     publicationStatus: r.publicationStatus.replace(/^Deposited on Zenodo/, "Repository deposit"),
   };
 }
@@ -264,10 +271,10 @@ export function citationText(r: CatalogRecord): string {
   const version = r.sitePaper && r.sitePaper.versions.length > 1 ? `, version ${r.sitePaper.versions.length}` : "";
   const kind = r.sitePaper ? `[Preprint${version}]` : r.publicationType === "repository-deposit" ? "[Preprint]" : "";
   const doiOk = r.doi && !unresolvedDois.has(r.doi);
-  const where = r.sitePaper ? " P/A Institute." : "";
-  const link = doiOk ? `https://doi.org/${r.doi}` : recordUrl(r);
+  const where = " P/A Institute.";
+  // The work is cited at its permanent page here; a registered DOI is given as an identifier.
   const title = fullTitle(r).replace(/[.?!]$/, "");
-  return `${joinAuthors(r.authors.map(apaName))} (${year}). ${title}${kind ? ` ${kind}` : ""}.${where}${r.paid ? ` ${r.paid}.` : ""} ${link}`;
+  return `${joinAuthors(r.authors.map(apaName))} (${year}). ${title}${kind ? ` ${kind}` : ""}.${where}${r.paid ? ` ${r.paid}.` : ""}${doiOk ? ` DOI: ${r.doi}.` : ""} ${recordUrl(r)}`;
 }
 
 /** CSL JSON (citation-style language), one item. */

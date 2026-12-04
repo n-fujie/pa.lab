@@ -98,7 +98,7 @@ describe("site papers in the catalog (fixture data)", async () => {
     const a = recordById.get("paid-2026-002001")!;
     expect(citationText(a)).toMatch(/^Fujie, N\. \(2026\)\. Fixture Preprint: Revised \[Preprint, version 2\]\. P\/A Institute\. PAID:2026:002001\. https?:\/\/\S+\/en\/publications\/paid-2026-002001$/);
     expect(citationText(recordById.get("paid-2026-002002")!)).not.toContain("10.99999");
-    expect(citationText(recordById.get("paid-2026-002003")!)).toMatch(/https:\/\/doi\.org\/10\.99999\/pa\.2026\.002003$/);
+    expect(citationText(recordById.get("paid-2026-002003")!)).toMatch(/ DOI: 10\.99999\/pa\.2026\.002003\. https?:\/\/\S+\/en\/publications\/paid-2026-002003$/);
     const csl = toCslJson(a);
     expect(csl).toMatchObject({ id: "PAID:2026:002001", type: "article", genre: "Preprint", author: [{ family: "Fujie", given: "Naoto" }], issued: { "date-parts": [[2026, 12, 1]] }, publisher: "P/A Institute", version: "2" });
     expect(csl).not.toHaveProperty("DOI");

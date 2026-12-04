@@ -60,7 +60,8 @@ describe("publication page metadata", () => {
     expect(m.twitter.images).toEqual([`/og/publications/${r.id}`]);
     expect(m.description).toMatch(/^Not peer reviewed\./);
     expect(m.other.citation_title).toBeTruthy();
-    expect(m.other.citation_pdf_url).toBe(r.pdf ?? undefined);
+    if (r.hostedPdfs?.length) expect(m.other.citation_pdf_url).toEqual(r.hostedPdfs.map((f) => expect.stringMatching(new RegExp(`/en/publications/${r.id}/${f.name.replace(/\./g, "\\.")}$`))));
+    else expect(m.other.citation_pdf_url).toBe(r.pdf ?? undefined);
     expect(m.other.citation_doi).toBe(r.doi);
   });
   it("omits citation_doi when a publication has no DOI", async () => {

@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...labAreas.map((a) => `/laboratory/${a.id}`),
     "/publications",
     "/publications/by-date",
+    "/publications/pdf-status",
     ...records.map((r) => `/publications/${r.id}`),
     "/books",
     ...books.map((b) => `/books/${b.id}`),

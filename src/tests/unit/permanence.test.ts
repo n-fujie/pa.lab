@@ -54,7 +54,7 @@ describe("citation formats", () => {
       if (!r.doi) expect(t).not.toMatch(/doi\.org/);
       expect(t).not.toMatch(/zenodo\.org/);
     }
-    expect(citationText(recordById.get(records.find((x) => x.doi)!.id)!)).toMatch(/https:\/\/doi\.org\/10\./);
+    expect(citationText(recordById.get(records.find((x) => x.doi)!.id)!)).toMatch(/ DOI: 10\.\S+\. https?:\/\/\S+\/en\/publications\/\S+$/);
   });
 });
 
