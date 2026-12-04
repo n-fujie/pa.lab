@@ -86,7 +86,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       r.paid ? { "@type": "PropertyValue", propertyID: "PAID", value: r.paid } : null,
       r.doi ? { "@type": "PropertyValue", propertyID: "DOI", value: r.doi } : null,
     ].filter(Boolean),
-    sameAs: [r.doi ? `https://doi.org/${r.doi}` : null, verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
+    sameAs: [verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
     publisher: r.sitePaper ? { "@type": "Organization", name: "P/A Institute", url: site.url } : undefined,
     keywords: r.sitePaper?.keywords.length ? r.sitePaper.keywords.join(", ") : undefined,
     license: r.license ?? undefined,
@@ -110,13 +110,12 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ...(sp ? ([["Keywords", sp.keywords.length ? sp.keywords.join("; ") : "None"]] as [string, React.ReactNode][]) : []),
     [
       "DOI",
-      sp && !r.doi ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "None" : validation.doiUnresolved.includes(r.doi) ? (
-        <span>{r.doi} <span className="text-muted">— shown on Zenodo but did not resolve at doi.org when checked on {validation.checkedAt}</span></span>
-      ) : (
-        <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
+      // The number is kept as a bibliographic record only; it is never a link (the deposit it resolved to was removed).
+      sp && !r.doi ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "None" : (
+        <span>{r.doi} <span className="text-muted">{ja ? "— 旧登録時の番号（書誌履歴。リンクしていません）" : "— number from the original deposit (bibliographic record; not linked)"}</span></span>
       ),
     ],
-    ["DOI registration", sp ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "Not registered" : validation.doiUnresolved.includes(r.doi) ? "Registered elsewhere, not resolving" : linkCheck.doi.depositRemoved.includes(r.id) ? `Registered (DataCite, at the original repository deposit). The repository has since removed the deposit; the DOI leads to its removal notice (checked ${linkCheck.checkedAt}). The work and its record are kept here.` : `Registered (DataCite, at the original repository deposit); resolves to the deposit (checked ${linkCheck.checkedAt})`],
+    ["DOI registration", sp ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "Not registered" : validation.doiUnresolved.includes(r.doi) ? "Registered elsewhere, not resolving" : linkCheck.doi.depositRemoved.includes(r.id) ? `Registered (DataCite, at the original repository deposit). The repository has since removed the deposit (checked ${linkCheck.checkedAt}). The work, its record and the DOI number are kept here.` : `Registered (DataCite, at the original repository deposit); resolves to the deposit (checked ${linkCheck.checkedAt})`],
     ...(["philpapers", "philarchive"] as const).flatMap((svc) => {
       const url = verifiedExternal(r.id, svc);
       return url ? ([[svc === "philpapers" ? "PhilPapers record" : "PhilArchive record", <a key={svc} href={url} rel="noopener noreferrer">{url.replace("https://", "")}</a>]] as [string, React.ReactNode][]) : [];
@@ -215,7 +214,6 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
                 title: fullTitle(r),
                 authors: r.authors.map(citationName).join("; "),
                 abstract: r.abstract,
-                doiUrl: r.doi ? `https://doi.org/${r.doi}` : null,
                 pdfUrl: r.pdf,
                 publicationDate: r.publicationDate,
                 landingPage: `${site.url}/en/publications/${r.id}`,

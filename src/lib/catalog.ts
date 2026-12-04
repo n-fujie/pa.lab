@@ -239,7 +239,7 @@ export const verifiedExternal = (id: string, svc: "philpapers" | "philarchive") 
 
 /**
  * External pages for one work, in display order. Only stored URLs are used — nothing is derived from a title.
- * A DOI is listed only if it resolved at doi.org when last checked.
+ * DOIs are never linked: the number is shown as text on the record page only.
  */
 export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord" | "philarchiveRecord" | "zenodoRecord" | "doi">): PubLink[] {
   const links: PubLink[] = [];
@@ -248,7 +248,6 @@ export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord
   const pa = verifiedExternal(r.id, "philarchive");
   if (pp) links.push({ label: "PhilPapers", url: pp, verified: true });
   if (pa) links.push({ label: "PhilArchive", url: pa, verified: true });
-  if (r.doi && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}`, verified: true });
   return links;
 }
 

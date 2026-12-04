@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  return pageMetadata(locale, "/publications", "Publications", `Searchable database of ${records.length} publication records of P/A Institute (author: Naoto Fujie), with direct links to PhilPapers, PhilArchive and DOI.`);
+  return pageMetadata(locale, "/publications", "Publications", `Searchable database of ${records.length} publication records of P/A Institute (author: Naoto Fujie), with links to verified PhilPapers and PhilArchive records.`);
 }
 
 export default async function Publications({ params }: { params: Promise<{ locale: string }> }) {
@@ -70,7 +70,7 @@ export default async function Publications({ params }: { params: Promise<{ local
             Each work&apos;s page on this site is its primary publication. PhilPapers and PhilArchive are secondary channels: their links are
             shown only after the record was matched to the work (title, author, record ID).
           </li>
-          <li>A DOI is linked only if it resolved at doi.org when last checked.</li>
+          <li>DOI numbers from the original deposits are kept as bibliographic records and are not linked.</li>
           {unverified.map((s) => (
             <li key={s.id}>
               Zenodo record {s.id} (“{s.title.split(/\s{2,}/)[0]}”) lists the creator “{s.creators.join("; ")}”, not Naoto Fujie. It is excluded until authorship is confirmed.

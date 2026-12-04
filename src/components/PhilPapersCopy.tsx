@@ -6,7 +6,6 @@ export type PhilPapersFields = {
   title: string;
   authors: string;
   abstract: string | null;
-  doiUrl: string | null;
   pdfUrl: string | null;
   publicationDate: string | null;
   landingPage: string;
@@ -16,7 +15,6 @@ const LABELS: Record<keyof PhilPapersFields, string> = {
   title: "Title",
   authors: "Authors",
   abstract: "Abstract",
-  doiUrl: "DOI URL",
   pdfUrl: "PDF URL",
   publicationDate: "Publication date",
   landingPage: "Page URL",
