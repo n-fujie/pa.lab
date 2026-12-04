@@ -38,3 +38,12 @@ describe("PhilPapers link verification", () => {
       }
   });
 });
+
+describe("old Zenodo DOIs", () => {
+  it("are kept as numbers but never linked", async () => {
+    const { isLegacyZenodoDoi } = await import("@/lib/catalog");
+    expect(isLegacyZenodoDoi("10.5281/zenodo.21032166")).toBe(true);
+    expect(isLegacyZenodoDoi("10.12345/pa.2026.000001")).toBe(false);
+    for (const r of records) expect(publicationLinks(r).some((l) => l.url.includes("doi.org/10.5281"))).toBe(false);
+  });
+});

@@ -239,8 +239,12 @@ export const verifiedExternal = (id: string, svc: "philpapers" | "philarchive") 
 
 /**
  * External pages for one work, in display order. Only stored URLs are used — nothing is derived from a title.
- * DOIs are never linked: the number is shown as text on the record page only.
+ * Old Zenodo DOIs (10.5281/zenodo.*) are never linked: Zenodo removed the deposits, so the number is kept as text only.
+ * A DOI registered for a paper of this site (Crossref) is linked.
  */
+/** DOIs of the removed Zenodo deposits: shown as numbers, never as links. */
+export const isLegacyZenodoDoi = (doi: string | null | undefined) => Boolean(doi && /^10\.5281\/zenodo\./i.test(doi));
+
 export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord" | "philarchiveRecord" | "zenodoRecord" | "doi">): PubLink[] {
   const links: PubLink[] = [];
   // PhilPapers / PhilArchive are auxiliary channels: listed only once verified, never as "unverified".
@@ -248,6 +252,7 @@ export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord
   const pa = verifiedExternal(r.id, "philarchive");
   if (pp) links.push({ label: "PhilPapers", url: pp, verified: true });
   if (pa) links.push({ label: "PhilArchive", url: pa, verified: true });
+  if (r.doi && !isLegacyZenodoDoi(r.doi) && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}`, verified: true });
   return links;
 }
 

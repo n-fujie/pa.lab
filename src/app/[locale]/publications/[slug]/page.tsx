@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { PhilPapersCopy } from "@/components/PhilPapersCopy";
-import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks } from "@/lib/catalog";
+import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks, isLegacyZenodoDoi } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
 import { locales, type Locale } from "@/lib/i18n/config";
@@ -86,7 +86,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       r.paid ? { "@type": "PropertyValue", propertyID: "PAID", value: r.paid } : null,
       r.doi ? { "@type": "PropertyValue", propertyID: "DOI", value: r.doi } : null,
     ].filter(Boolean),
-    sameAs: [verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
+    sameAs: [r.doi && !isLegacyZenodoDoi(r.doi) ? `https://doi.org/${r.doi}` : null, verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
     publisher: r.sitePaper ? { "@type": "Organization", name: "P/A Institute", url: site.url } : undefined,
     keywords: r.sitePaper?.keywords.length ? r.sitePaper.keywords.join(", ") : undefined,
     license: r.license ?? undefined,
@@ -111,7 +111,9 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     [
       "DOI",
       // The number is kept as a bibliographic record only; it is never a link (the deposit it resolved to was removed).
-      sp && !r.doi ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "None" : (
+      sp && !r.doi ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "None" : !isLegacyZenodoDoi(r.doi) ? (
+        <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
+      ) : (
         <span>{r.doi} <span className="text-muted">{ja ? "— 旧登録時の番号（書誌履歴。リンクしていません）" : "— number from the original deposit (bibliographic record; not linked)"}</span></span>
       ),
     ],
