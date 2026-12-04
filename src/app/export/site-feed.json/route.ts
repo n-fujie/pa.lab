@@ -114,6 +114,8 @@ export function GET() {
     const { pdfs, originals } = filesOf(w);
     return {
       slug,
+      /** Other homepage URLs of the same work (entries merged into it); the homepage redirects them here. */
+      aliases: w.homepage.slice(1).map((x) => x.slug).filter((x) => x !== slug),
       paid: latest?.paid ?? null,
       title: w.title,
       subtitle: w.subtitle,
