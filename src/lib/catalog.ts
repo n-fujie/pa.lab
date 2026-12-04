@@ -111,10 +111,17 @@ export function sitePaperRecord(p: SitePaper): CatalogRecord {
   };
 }
 
+const isZenodoUrl = (u: string | null) => Boolean(u && /^https?:\/\/([a-z0-9-]+\.)*zenodo\.org\//i.test(u));
+
+/** The site does not link to Zenodo: record pages, PDFs and files hosted there are not shown. DOIs are kept. */
+export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
+  return { ...r, zenodoRecord: null, pdf: isZenodoUrl(r.pdf) ? null : r.pdf, files: r.files.filter((f) => !isZenodoUrl(f.url)) };
+}
+
 /** Site papers first (newest first), then the synchronized catalog. */
 export const records: CatalogRecord[] = [
   ...sitePapers.map(sitePaperRecord).sort((a, b) => (b.publicationDate ?? "").localeCompare(a.publicationDate ?? "")),
-  ...catalog.records,
+  ...catalog.records.map(withoutZenodoLinks),
 ];
 export const recordById = new Map(records.map((r) => [r.id, r]));
 export const books = booksJson as Book[];
@@ -160,7 +167,7 @@ export function toBibtex(r: CatalogRecord) {
     ["year", r.publicationDate?.slice(0, 4) ?? null],
     ["date", r.publicationDate],
     ["doi", r.doi],
-    ["url", r.sitePaper ? `${site.url}/en/publications/${r.id}` : r.zenodoRecord ?? r.philpapersRecord ?? r.philarchiveRecord],
+    ["url", `${site.url}/en/publications/${r.id}`],
     ["publisher", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
     ["keywords", r.sitePaper?.keywords.join(", ") || null],
     ["note", r.publicationStatus],
@@ -178,7 +185,7 @@ export function toRis(r: CatalogRecord) {
     ["DA", r.publicationDate?.replace(/-/g, "/") ?? null],
     ["PY", r.publicationDate?.slice(0, 4) ?? null],
     ["DO", r.doi],
-    ["UR", r.sitePaper ? `${site.url}/en/publications/${r.id}` : r.zenodoRecord ?? r.philpapersRecord ?? r.philarchiveRecord],
+    ["UR", `${site.url}/en/publications/${r.id}`],
     ...(r.sitePaper?.keywords ?? []).map((k) => ["KW", k] as [string, string]),
     ["AB", r.sitePaper && r.abstract ? r.abstract.replace(/\s*\n\s*/g, " ") : null],
     ["PB", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
@@ -189,9 +196,9 @@ export function toRis(r: CatalogRecord) {
 }
 
 export type PubLink = {
-  label: "PhilPapers" | "PhilArchive" | "Zenodo" | "DOI";
+  label: "PhilPapers" | "PhilArchive" | "DOI";
   url: string;
-  /** True when the destination was checked: Zenodo record from the Zenodo API, DOI resolved at doi.org, PhilPapers/PhilArchive page opened and title matched. */
+  /** True when the destination was checked: DOI resolved at doi.org, PhilPapers/PhilArchive page opened and title matched. */
   verified: boolean;
 };
 
@@ -208,13 +215,12 @@ export function publicationLinks(r: Pick<CatalogRecord, "philpapersRecord" | "ph
   const links: PubLink[] = [];
   if (r.philpapersRecord) links.push({ label: "PhilPapers", url: r.philpapersRecord, verified: Boolean(archiveVerified[r.philpapersRecord]) });
   if (r.philarchiveRecord) links.push({ label: "PhilArchive", url: r.philarchiveRecord, verified: Boolean(archiveVerified[r.philarchiveRecord]) });
-  if (r.zenodoRecord) links.push({ label: "Zenodo", url: r.zenodoRecord, verified: true });
   if (r.doi && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}`, verified: true });
   return links;
 }
 
 /**
- * The page a title links to: the first verified destination in the order PhilPapers, PhilArchive, Zenodo, DOI.
+ * The page a title links to: the first verified destination in the order PhilPapers, PhilArchive, DOI.
  * Returns null when no destination is verified; the title then opens the record page on this site, which lists the unverified links.
  */
 export const primaryUrl = (r: Parameters<typeof publicationLinks>[0]) => publicationLinks(r).find((x) => x.verified)?.url ?? null;

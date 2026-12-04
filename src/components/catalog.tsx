@@ -26,7 +26,7 @@ export function PubLinks({ r, locale, details = true }: { r: PubLike; locale: Lo
   );
 }
 
-/** One line in a publication list. The title links directly to the work's own page (PhilPapers, PhilArchive, Zenodo or DOI). */
+/** One line in a publication list. The title links directly to the work's own page (PhilPapers, PhilArchive or DOI), or else its record page on this site. */
 export function PubItem({ r, locale, note }: { r: PubLike; locale: Locale; note?: string }) {
   const href = primaryUrl(r) ?? `/${locale}/publications/${r.id}`;
   const external = href.startsWith("http");

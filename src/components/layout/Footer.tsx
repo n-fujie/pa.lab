@@ -35,7 +35,6 @@ export function Footer({ locale }: { locale: Locale }) {
         <ul className="space-y-1">
           <li><a href={site.orcid} rel="noopener noreferrer">ORCID ↗</a></li>
           <li><a href={site.philpapers} rel="noopener noreferrer">PhilPapers ↗</a></li>
-          <li><a href="https://zenodo.org/search?q=creators.name%3A%22Naoto%2C%20Fujie%22" rel="noopener noreferrer">Zenodo ↗</a></li>
           <li><a href={site.github} rel="noopener noreferrer">GitHub ↗</a></li>
           <li><a href={site.personalUrl} rel="noopener">{t.personalSite} ↗</a></li>
           <li><a href={site.archiveUrl} rel="noopener">{t.archive} ↗</a></li>

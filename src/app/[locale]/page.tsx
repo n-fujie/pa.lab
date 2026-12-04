@@ -108,7 +108,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </ol>
       </Section>
 
-      <Section id="recent" title={h.recent} note={ja ? `各記録の公開日順。${recent.live ? "Zenodoから毎日更新。" : "最新の取得に失敗したため、最後に検証したデータを表示しています。"}` : `Sorted by each record's own publication date. ${recent.live ? "Updated daily from Zenodo." : "Showing the last verified dataset; the live source was unavailable."}`}>
+      <Section id="recent" title={h.recent} note={ja ? "各記録の公開日順。" : "Sorted by each record's own publication date."}>
         <ul>{recent.items.map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul>
         <p className="mt-4 text-sm"><ArrowLink href={l("/publications")}>{h.allPubs(records.length)}</ArrowLink></p>
       </Section>

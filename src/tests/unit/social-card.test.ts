@@ -50,7 +50,7 @@ describe("share card data", () => {
 
 describe("publication page metadata", () => {
   it("has og:image, summary_large_image and citation tags", async () => {
-    const r = records.find((x) => x.doi && x.pdf)!;
+    const r = records.find((x) => x.doi)!;
     const m = (await generateMetadata({ params: Promise.resolve({ locale: "en", slug: r.id }) })) as Meta;
     expect(m.openGraph.type).toBe("article");
     expect(m.openGraph.siteName).toBe("P/A Institute");
@@ -60,7 +60,7 @@ describe("publication page metadata", () => {
     expect(m.twitter.images).toEqual([`/og/publications/${r.id}`]);
     expect(m.description).toMatch(/^Not peer reviewed\./);
     expect(m.other.citation_title).toBeTruthy();
-    expect(m.other.citation_pdf_url).toBe(r.pdf);
+    expect(m.other.citation_pdf_url).toBe(r.pdf ?? undefined);
     expect(m.other.citation_doi).toBe(r.doi);
   });
   it("omits citation_doi when a publication has no DOI", async () => {

@@ -93,7 +93,6 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
       ),
     ],
-    ["Zenodo record", r.zenodoRecord ? <a href={r.zenodoRecord} rel="noopener noreferrer">{r.zenodoRecord.replace("https://", "")}</a> : "None"],
     ["PhilPapers record", r.philpapersRecord ? <a href={r.philpapersRecord} rel="noopener noreferrer">{r.philpapersRecord.replace("https://", "")}</a> : "None recorded"],
     ["PhilArchive record", r.philarchiveRecord ? <a href={r.philarchiveRecord} rel="noopener noreferrer">{r.philarchiveRecord.replace("https://", "")}</a> : "None recorded"],
     ["PDF", r.pdf ? <a href={r.pdf} rel="noopener noreferrer">Download PDF</a> : "None"],

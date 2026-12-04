@@ -13,7 +13,7 @@ describe("publication catalog", () => {
   });
 
   it("uses only identifiers that match their source record", () => {
-    for (const r of records) {
+    for (const r of catalog.records) {
       if (r.zenodoRecord) {
         const id = r.zenodoRecord.split("/").pop();
         expect(r.doi).toBe(`10.5281/zenodo.${id}`);
@@ -23,6 +23,18 @@ describe("publication catalog", () => {
       if (r.philpapersRecord) expect(r.philpapersRecord).toMatch(/^https:\/\/philpapers\.org\/(rec|archive)\/[A-Z0-9-]+$/);
       if (r.philarchiveRecord) expect(r.philarchiveRecord).toMatch(/^https:\/\/philarchive\.org\/(rec|archive)\/[A-Z0-9-]+$/);
     }
+  });
+
+  it("shows no Zenodo links (record pages, PDFs, files); DOIs are kept", () => {
+    const zen = /zenodo\.org/i;
+    for (const r of records) {
+      expect(r.zenodoRecord).toBeNull();
+      expect(zen.test(r.pdf ?? "")).toBe(false);
+      expect(r.files.some((f) => zen.test(f.url))).toBe(false);
+      expect(publicationLinks(r).some((x) => zen.test(x.url))).toBe(false);
+      expect(zen.test(toBibtex(r)) || zen.test(toRis(r))).toBe(false);
+    }
+    expect(records.filter((r) => r.doi?.startsWith("10.5281/zenodo.")).length).toBeGreaterThan(700);
   });
 
   it("never marks a deposit as peer reviewed", () => {
@@ -91,7 +103,6 @@ describe("publication links (P/A Institute, 2 December 2026)", () => {
     for (const r of records) {
       for (const x of publicationLinks(r)) {
         if (x.label === "PhilPapers" || x.label === "PhilArchive") expect(ppSource[x.url]).toBeTruthy();
-        if (x.label === "Zenodo") expect(x.url).toBe(r.zenodoRecord);
         if (x.label === "DOI") expect(x.url).toBe(`https://doi.org/${r.doi}`);
       }
     }
