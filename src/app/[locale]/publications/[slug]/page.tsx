@@ -10,6 +10,7 @@ import { locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import validation from "@/data/catalog/validation.json";
+import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card-meta";
 
 export const dynamicParams = false;
 
@@ -32,7 +33,16 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   if (r.doi) other.citation_doi = r.doi;
   if (r.pdf) other.citation_pdf_url = r.pdf;
   if (r.zenodoRecord) other.citation_publisher = "Zenodo";
-  return { ...base, other };
+  // Per-publication share card (Open Graph / X), readable without JavaScript.
+  const image = { url: cardPath(r.id), width: CARD_WIDTH, height: CARD_HEIGHT, alt: fullTitle(r) };
+  const description = `${reviewText(r)}. ${r.abstract ?? ""}`.trim().slice(0, 300);
+  return {
+    ...base,
+    description,
+    openGraph: { ...base.openGraph, description, type: "article", images: [image] },
+    twitter: { card: "summary_large_image", title: fullTitle(r), description, images: [image.url] },
+    other,
+  };
 }
 
 export default async function PublicationPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
