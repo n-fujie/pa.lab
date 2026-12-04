@@ -1,0 +1,139 @@
+{
+ "schema": "homepage-pdfs/1",
+ "note": "PDFs published on the personal homepage (repository n-fujie/home, public/papers).",
+ "files": [
+  {
+   "name": "fujcom.pdf",
+   "bytes": 1926053,
+   "sha256": "f0f74554988cd12d9835a15deaf5b6c56833cc8eb06d4d0a5eb678f459c9628e",
+   "md5": "87ff36d01abc83f9a02325d41353043d",
+   "source": "www.platodesignlab.com/papers/fujcom.pdf"
+  },
+  {
+   "name": "fujcoo.pdf",
+   "bytes": 276178,
+   "sha256": "3b4502b00f38783af23b8031f4a27407a23ab57f1977ef6468c47791533bc275",
+   "md5": "e3e7a2d4ff0cae1c9db811dc8c1bf780",
+   "source": "www.platodesignlab.com/papers/fujcoo.pdf"
+  },
+  {
+   "name": "fujity.pdf",
+   "bytes": 1850957,
+   "sha256": "836ed5c72a04747e45282df4fe0600beeaa8ab06cf477c4ded6b332c46422799",
+   "md5": "e140268dc8ceb91b75c0a568e80ec3e4",
+   "source": "www.platodesignlab.com/papers/fujity.pdf"
+  },
+  {
+   "name": "fujlwp.pdf",
+   "bytes": 724692,
+   "sha256": "e3867501cb8958201428fd8dd5486ddaa13cb49fcfb377d156a77d9bbfadb6fb",
+   "md5": "e2da340fb4602c25a2ac023ceebc8906",
+   "source": "www.platodesignlab.com/papers/fujlwp.pdf"
+  },
+  {
+   "name": "fujmab.pdf",
+   "bytes": 3295868,
+   "sha256": "d4ceff834cba349ded18c7b650e20d88977e64afd245f269a5cc49dfc9f46cba",
+   "md5": "bd14592b75936d9d4cc8e5b3d6b725d7",
+   "source": "www.platodesignlab.com/papers/fujmab.pdf"
+  },
+  {
+   "name": "fujmrt-2.pdf",
+   "bytes": 1788497,
+   "sha256": "f0bc654069e9185bb4bbb5c33fc56ff0069f8b89b556e623df5318e99593ea69",
+   "md5": "c54a65921b69a8c9892ec1a6fa72bf34",
+   "source": "www.platodesignlab.com/papers/fujmrt-2.pdf"
+  },
+  {
+   "name": "fujont-2.pdf",
+   "bytes": 26789782,
+   "sha256": "ded8f1de806e4e1c392fa9f484ab35cd731900fda50fe97899a543ab3c141e9d",
+   "md5": "cf5e01e3233aca8c2119c145342364a8",
+   "source": "www.platodesignlab.com/papers/fujont-2.pdf"
+  },
+  {
+   "name": "fujoos.pdf",
+   "bytes": 18114719,
+   "sha256": "90c6e4afbd280fb79f01961be83d06fb8d34babc47e55c0c8284e4a991215f3b",
+   "md5": "edd21a873f3a04b2d374c874e6c93b56",
+   "source": "www.platodesignlab.com/papers/fujoos.pdf"
+  },
+  {
+   "name": "fujtab.pdf",
+   "bytes": 557817,
+   "sha256": "34208d9053af06a7d3b367cab1f19ca997bb85eaef338f05ff70ff4e0559b557",
+   "md5": "17bb7d4cff0a56b81c2f9a7ff796901d",
+   "source": "www.platodesignlab.com/papers/fujtab.pdf"
+  },
+  {
+   "name": "fujtao-6.pdf",
+   "bytes": 862054,
+   "sha256": "d1bf03e2532800081763581551d9667cc5e45fe30de47ce35f5909074b7ec79f",
+   "md5": "9c18f9fcacd7476b62bb53bc774e98b9",
+   "source": "www.platodesignlab.com/papers/fujtao-6.pdf"
+  },
+  {
+   "name": "fujtbr.pdf",
+   "bytes": 953120,
+   "sha256": "e7abd6be6b588829efc3a78d0152c8c100a0a9e7e3d12fe88512916c06e0f9ca",
+   "md5": "979e736d9ff76cbc5aa072a0f487695d",
+   "source": "www.platodesignlab.com/papers/fujtbr.pdf"
+  },
+  {
+   "name": "fujtec-2.pdf",
+   "bytes": 1395787,
+   "sha256": "2296a6b96f31c194a6b2424232105923a075599d47089299e186ed77e83e147e",
+   "md5": "acd035e1ae3c426cf5a1ae761b67b1b3",
+   "source": "www.platodesignlab.com/papers/fujtec-2.pdf"
+  },
+  {
+   "name": "fujtil-2.pdf",
+   "bytes": 281329,
+   "sha256": "c528f2f8d5b48cec2166f8f1c27dac66772995b8876af34e1971c6b094d9d2f6",
+   "md5": "9c1c5aafb25e15f2b58d97039a2edc9d",
+   "source": "www.platodesignlab.com/papers/fujtil-2.pdf"
+  },
+  {
+   "name": "fujtos-5.pdf",
+   "bytes": 8154650,
+   "sha256": "9196571f483498f8ea1374c9ef50221984433626ba7dc4eca079a82f53551eda",
+   "md5": "0e246d5d4da3a7d216bd47600b2b460f",
+   "source": "www.platodesignlab.com/papers/fujtos-5.pdf"
+  },
+  {
+   "name": "fujvee.pdf",
+   "bytes": 701653,
+   "sha256": "afa3f4c0b14ba322bde7061ac6159a23630f923fbc04e2418bf82bac981ed796",
+   "md5": "231b5b7a63c8985f10068bec63013ef1",
+   "source": "www.platodesignlab.com/papers/fujvee.pdf"
+  },
+  {
+   "name": "fujwdi.pdf",
+   "bytes": 1100731,
+   "sha256": "885e5885a0aea1feccac447e18a5681451ec761e36cc1a733843ff2b559987d0",
+   "md5": "043fcad35faafd5ae75c58ea861d5410",
+   "source": "www.platodesignlab.com/papers/fujwdi.pdf"
+  },
+  {
+   "name": "fujxan.pdf",
+   "bytes": 392435,
+   "sha256": "d838e33564723629be9f7d4893abcd8d0ebf549b5b0336f1c07ab6bb8ebd9dc4",
+   "md5": "6b9763943782ef2982b06c771e27e6bb",
+   "source": "www.platodesignlab.com/papers/fujxan.pdf"
+  },
+  {
+   "name": "fujxap.pdf",
+   "bytes": 3754026,
+   "sha256": "e91e356578b92c45e9c77b3fb6b13b9769096748f80deb4786fcc41471c1e3d1",
+   "md5": "e75d31dd48e1a4563477d3784f7b41da",
+   "source": "www.platodesignlab.com/papers/fujxap.pdf"
+  },
+  {
+   "name": "fujxrm.pdf",
+   "bytes": 23236491,
+   "sha256": "eda741a465e673e41f3336c0a308aef2121b3bbb6b21bd253784fe7cc35d2f11",
+   "md5": "0ddf3e1197ff92c755e9ead8516fa092",
+   "source": "www.platodesignlab.com/papers/fujxrm.pdf"
+  }
+ ]
+}

@@ -128,22 +128,38 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <span key="pdf">
           {r.hostedPdfs.map((f) => (
             <span key={f.name} className="block">
-              <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")}>{f.originalName}</a> <span className="text-muted">· {(f.bytes / 1048576).toFixed(1)} MB</span>
+              <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} target="_blank" rel="noopener">{f.originalName}</a> <span className="text-muted">· {(f.bytes / 1048576).toFixed(1)} MB{f.source === "homepage" ? (ja ? " · 著者の個人ホームページで公開された版" : " · as published on the author's homepage") : ""}</span>
               <span className="mono block break-all text-xs text-muted">SHA-256 {f.sha256}</span>
             </span>
           ))}
           <span className="block text-xs text-muted">{ja ? "原リポジトリ登録時のPDF（チェックサム照合済み）を本サイトで公開しています。" : "The PDF as originally deposited, checked against the repository checksum, published on this site."}</span>
+          <a href={servedPdfPath(r.id, r.hostedPdfs[0].name, ja ? "ja" : "en")} download className="block text-xs">{ja ? "ダウンロード" : "Download"}</a>
         </span>
       ) : sp ? (
         <a href={versionPdfPath(r.id, sp.versions[sp.versions.length - 1].version, ja ? "ja" : "en")}>PDF v{sp.versions[sp.versions.length - 1].version}</a>
       ) : r.pdf ? (
         <a href={r.pdf} rel="noopener noreferrer">Download PDF</a>
-      ) : ja ? (
-        "本サイトにPDFなし（未回収）"
+      ) : r.originalFiles?.length ? (
+        ja ? "PDFはありません。原本ファイル（下記）を公開しています。" : "No PDF. The original deposited file is available below."
       ) : (
-        "No PDF on this site (not recovered)"
+        <strong key="na">Full Text Currently Unavailable</strong>
       ),
     ],
+    ...(r.originalFiles?.length
+      ? ([[
+          ja ? "原本ファイル" : "Original file",
+          <span key="orig">
+            {r.originalFiles.map((f) => (
+              <span key={f.name} className="block">
+                <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} {...(f.format === "txt" ? { target: "_blank", rel: "noopener" } : { download: f.originalName })}>{f.originalName}</a>{" "}
+                <span className="text-muted">· {f.format.toUpperCase()} · {(f.bytes / 1048576).toFixed(2)} MB</span>
+                <span className="mono block break-all text-xs text-muted">SHA-256 {f.sha256}</span>
+              </span>
+            ))}
+            <span className="block text-xs text-muted">{ja ? "原リポジトリに登録されたファイルそのもの（チェックサム照合済み・無変換）です。" : "The file exactly as deposited in the original repository, checked against its checksum and not converted."}</span>
+          </span>,
+        ]] as [string, React.ReactNode][])
+      : []),
     ["Associated dataset", r.associatedDataset ?? "None recorded"],
     ["Associated source code", r.associatedSourceCode ?? "None recorded"],
     ["Version relationship", r.versionRelationship ?? "None recorded"],

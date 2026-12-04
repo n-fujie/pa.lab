@@ -6,7 +6,7 @@ import paidRegistryJson from "@/data/catalog/paid-registry.json";
 import externalLinksJson from "@/data/catalog/external-links.json";
 import { currentVersion, publicDoi, sitePapers, versionPdfPath, type DoiStatus, type SitePaper } from "@/lib/site-papers";
 import { site } from "@/lib/site";
-import { depositedPdfs, servedPdfPath } from "@/lib/pdf-store";
+import { depositedPdfs, originalFiles, servedPdfPath } from "@/lib/pdf-store";
 
 export type ProgrammeId =
   | "operational-shape-realism"
@@ -54,7 +54,9 @@ export type CatalogRecord = {
   /** Present only for papers published on this site (see lib/site-papers.ts). */
   sitePaper?: { paid: string; keywords: string[]; doiStatus: DoiStatus; versions: SitePaper["versions"] };
   /** PDFs published on this site for a work first deposited elsewhere (see lib/pdf-store.ts). */
-  hostedPdfs?: { name: string; originalName: string; bytes: number; sha256: string }[];
+  hostedPdfs?: { name: string; originalName: string; bytes: number; sha256: string; source: string }[];
+  /** Files of the original deposit that are not PDFs (DOCX, TXT), recovered and served unchanged. */
+  originalFiles?: { name: string; originalName: string; format: string; bytes: number; sha256: string }[];
 };
 
 export type Book = {
@@ -126,14 +128,16 @@ const isZenodoUrl = (u: string | null) => Boolean(u && /^https?:\/\/([a-z0-9-]+\
 /** The site does not link to Zenodo: record pages, PDFs and files hosted there are not shown. DOIs are kept. */
 export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
   // The deposited PDF, recovered and checksum-verified, is published here instead (largest file first).
-  const hosted = [...(depositedPdfs.get(r.id) ?? [])].sort((a, b) => b.bytes - a.bytes);
+  const hosted = depositedPdfs.get(r.id) ?? [];
+  const originals = originalFiles.get(r.id) ?? [];
   const pdfUrl = (name: string) => `${site.url}${servedPdfPath(r.id, name)}`;
   return {
     ...r,
     zenodoRecord: null,
     pdf: hosted.length ? pdfUrl(hosted[0].name) : isZenodoUrl(r.pdf) ? null : r.pdf,
-    files: [...hosted.map((f) => ({ name: f.originalName, size: f.bytes, url: pdfUrl(f.name) })), ...r.files.filter((f) => !isZenodoUrl(f.url))],
-    ...(hosted.length ? { hostedPdfs: hosted.map(({ name, originalName, bytes, sha256 }) => ({ name, originalName, bytes, sha256 })) } : {}),
+    files: [...[...hosted, ...originals].map((f) => ({ name: f.originalName, size: f.bytes, url: pdfUrl(f.name) })), ...r.files.filter((f) => !isZenodoUrl(f.url))],
+    ...(hosted.length ? { hostedPdfs: hosted.map(({ name, originalName, bytes, sha256, source }) => ({ name, originalName, bytes, sha256, source })) } : {}),
+    ...(originals.length ? { originalFiles: originals.map(({ name, originalName, format, bytes, sha256 }) => ({ name, originalName, format, bytes, sha256 })) } : {}),
     publicationStatus: r.publicationStatus.replace(/^Deposited on Zenodo/, "Repository deposit"),
   };
 }

@@ -1029,6 +1029,33 @@
    "bytes": 6139659,
    "sha256": "590cffcb84601fe6097f1d37fa844194d0b0779565314bc6e308470f5154217d",
    "source": "site-paper"
+  },
+  {
+   "id": "zenodo-24734157",
+   "name": "fujont-2_homepage.pdf",
+   "originalName": "fujont-2.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24734157/fujont-2_homepage.pdf",
+   "bytes": 26789782,
+   "sha256": "ded8f1de806e4e1c392fa9f484ab35cd731900fda50fe97899a543ab3c141e9d",
+   "source": "homepage"
+  },
+  {
+   "id": "zenodo-24652503",
+   "name": "fujtab_homepage.pdf",
+   "originalName": "fujtab.pdf",
+   "blobPath": "pa-lab/publications/zenodo-24652503/fujtab_homepage.pdf",
+   "bytes": 557817,
+   "sha256": "34208d9053af06a7d3b367cab1f19ca997bb85eaef338f05ff70ff4e0559b557",
+   "source": "homepage"
+  },
+  {
+   "id": "pp-FUJOOS",
+   "name": "fujoos_homepage.pdf",
+   "originalName": "fujoos.pdf",
+   "blobPath": "pa-lab/publications/pp-FUJOOS/fujoos_homepage.pdf",
+   "bytes": 18114719,
+   "sha256": "90c6e4afbd280fb79f01961be83d06fb8d34babc47e55c0c8284e4a991215f3b",
+   "source": "homepage"
   }
  ]
 }

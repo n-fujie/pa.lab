@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { pdfStore } from "@/lib/pdf-store";
 import { recordById, records } from "@/lib/catalog";
-import unrecovered from "@/data/catalog/pdf-unrecovered.json";
+import ledger from "@/data/catalog/ledger.json";
+import { originalStore } from "@/lib/pdf-store";
 
 describe("PDF store", () => {
   it("every stored PDF belongs to a known work and has a URL-safe served name", () => {
@@ -18,9 +19,23 @@ describe("PDF store", () => {
       for (const f of r.files) expect(f.url).not.toMatch(/zenodo\.org/);
     }
   });
-  it("every work either has a PDF here or is listed as not recovered", () => {
-    const withPdf = new Set(records.filter((r) => r.sitePaper || r.hostedPdfs?.length).map((r) => r.id));
-    const missing = new Set(unrecovered.works.map((w) => w.id));
-    for (const r of records) expect(withPdf.has(r.id) !== missing.has(r.id)).toBe(true);
+  it("every catalog work is in the ledger, and its status matches what the site serves", () => {
+    const status = new Map<string, string>();
+    for (const w of ledger.works) for (const r of w.records) status.set(r.id, w.status);
+    for (const r of records) {
+      const s = status.get(r.id);
+      expect(s).toBeDefined();
+      if (r.sitePaper || r.hostedPdfs?.length) expect(s).toBe("pdf");
+      else if (r.originalFiles?.length) expect(["original-file", "pdf"]).toContain(s);
+      else expect(["lost", "no-file-known", "held", "pdf"]).toContain(s);
+    }
+  });
+  it("original files are served unchanged from the work's directory", () => {
+    for (const f of originalStore.files) {
+      expect(recordById.has(f.id)).toBe(true);
+      expect(f.name).toMatch(/^[A-Za-z0-9._-]+\.(docx|txt|zip)$/);
+      expect(f.blobPath.startsWith(`pa-lab/originals/${f.id}/`)).toBe(true);
+      expect(f.sha256).toMatch(/^[0-9a-f]{64}$/);
+    }
   });
 });

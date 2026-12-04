@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import pdfStore from "./src/data/catalog/pdf-store.json";
+import originalStore from "./src/data/catalog/original-files.json";
 
 const isDev = process.env.NODE_ENV !== "production";
 
@@ -40,9 +41,11 @@ const nextConfig: NextConfig = {
     // Recovered repository-deposit PDFs live in object storage (src/data/catalog/pdf-store.json)
     // and are served from the same directory; the page URL does not depend on the storage provider.
     const deposited = pdfStore.files
-      .filter((f) => f.source === "zenodo-deposit")
+      .filter((f) => f.source !== "site-paper")
       .map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${pdfStore.baseUrl}/${f.blobPath}` }));
-    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }, ...deposited];
+    // Original deposited files that are not PDFs (DOCX, TXT), served unchanged.
+    const originals = originalStore.files.map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${originalStore.baseUrl}/${f.blobPath}` }));
+    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }, ...deposited, ...originals];
   },
   async redirects() {
     return [{ source: "/", destination: "/en", permanent: false }];
