@@ -102,7 +102,9 @@ describe("publication links (P/A Institute, 2 December 2026)", () => {
   it("uses only stored URLs: every PhilPapers/PhilArchive link comes from the author's list", () => {
     for (const r of records) {
       for (const x of publicationLinks(r)) {
-        if (x.label === "PhilPapers" || x.label === "PhilArchive") expect(ppSource[x.url]).toBeTruthy();
+        // A full-text link is the PhilArchive page of a record on that list (checked in philarchive-fulltext.json).
+        if (x.label.endsWith("(full text)")) expect(Object.keys(ppSource).some((u) => u.endsWith(`/rec/${x.url.split("/rec/")[1]}`))).toBe(true);
+        else if (x.label.startsWith("PhilPapers") || x.label === "PhilArchive") expect(ppSource[x.url]).toBeTruthy();
         if (x.label === "DOI") expect(x.url).toBe(`https://doi.org/${r.doi}`);
       }
     }

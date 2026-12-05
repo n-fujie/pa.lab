@@ -32,7 +32,7 @@ export const norm = (s) =>
 const year = (d) => (d ? String(d).slice(0, 4) : null);
 const SHOWN = new Set(["exact", "partial", "corrected"]);
 /** Book editions whose PDF exists but is not published on P/A until the author decides (possible conflict with the KDP edition). */
-const HELD = new Set(["zenodo-24412122", "zenodo-24028435", "zenodo-23829557"]);
+const HELD = new Set([]);
 /** Where files were searched before a work was judged unrecoverable (see the summary in the ledger). */
 export const SEARCHED = [
   "the original Zenodo deposits: 733 records, 750 files, each checked against the MD5/SHA-256 the repository published",
@@ -148,7 +148,7 @@ export function buildLedger() {
   // 5. Status of each work.
   const out = [];
   const statusOf = (files) =>
-    files.some((f) => f.state === "available" && f.format === "pdf") ? "pdf"
+    files.some((f) => (f.state === "available" || f.state === "homepage-only") && f.format === "pdf") ? "pdf"
       : files.some((f) => f.state === "available") ? "original-file"
       : files.some((f) => f.state === "recovered") ? "recovered-not-published"
       : files.some((f) => f.state === "lost") ? "lost"

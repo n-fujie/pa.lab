@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { PhilPapersCopy } from "@/components/PhilPapersCopy";
-import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks, isLegacyZenodoDoi } from "@/lib/catalog";
+import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks, isLegacyZenodoDoi, fullTextElsewhere, philarchiveCheckedAt } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
 import { locales, type Locale } from "@/lib/i18n/config";
@@ -137,6 +137,16 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         </span>
       ) : sp ? (
         <a href={versionPdfPath(r.id, sp.versions[sp.versions.length - 1].version, ja ? "ja" : "en")}>PDF v{sp.versions[sp.versions.length - 1].version}</a>
+      ) : r.homepagePdfs?.length ? (
+        <span key="hpdf">
+          {r.homepagePdfs.map((f) => (
+            <span key={f.url} className="block">
+              <a href={f.url} target="_blank" rel="noopener">{f.name}</a> <span className="text-muted">· {(f.bytes / 1048576).toFixed(1)} MB</span>
+              <span className="mono block break-all text-xs text-muted">SHA-256 {f.sha256}</span>
+            </span>
+          ))}
+          <span className="block text-xs text-muted">{ja ? "著者の個人ホームページで公開しているPDFです。" : "The PDF as published on the author's homepage."}</span>
+        </span>
       ) : r.pdf ? (
         <a href={r.pdf} rel="noopener noreferrer">Download PDF</a>
       ) : r.renderedPdfs?.length ? (
@@ -152,8 +162,18 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         </span>
       ) : r.originalFiles?.length ? (
         ja ? "PDFはありません。原本ファイル（下記）を公開しています。" : "No PDF. The original deposited file is available below."
+      ) : fullTextElsewhere(r.id) ? (
+        <span key="phil">
+          <a href={fullTextElsewhere(r.id)!.url} rel="noopener noreferrer">
+            {ja ? `${fullTextElsewhere(r.id)!.url.includes("philarchive.org") ? "PhilArchive" : "PhilPapers"}で本文を読む（${fullTextElsewhere(r.id)!.format.toUpperCase()}）` : `Full text on ${fullTextElsewhere(r.id)!.url.includes("philarchive.org") ? "PhilArchive" : "PhilPapers"} (${fullTextElsewhere(r.id)!.format.toUpperCase()})`} ↗
+          </a>
+          <span className="block text-xs text-muted">{ja ? `PhilArchiveで本文ファイルが公開されていることを確認済み（${philarchiveCheckedAt}）。` : `Full-text file on PhilArchive, checked ${philarchiveCheckedAt}.`}{fullTextElsewhere(r.id)!.format !== "pdf" ? (ja ? " 本文はPDFではなくDOCXで公開されています（ダウンロードして開きます）。" : " The full text is published as DOCX, not PDF (it downloads).") : ""}</span>
+        </span>
       ) : (
-        <strong key="na">Full Text Currently Unavailable</strong>
+        <span key="na">
+          <strong>Full Text Currently Unavailable</strong>
+          <span className="block text-xs text-muted">{ja ? "本文は現在公開されていません。書誌情報のみ掲載しています。" : "The full text is not currently published. Only the bibliographic record is shown."}</span>
+        </span>
       ),
     ],
     ...(r.originalFiles?.length

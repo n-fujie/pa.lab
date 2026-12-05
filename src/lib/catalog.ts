@@ -4,9 +4,10 @@ import selectedJson from "@/data/catalog/selected-works.json";
 import validationJson from "@/data/catalog/validation.json";
 import paidRegistryJson from "@/data/catalog/paid-registry.json";
 import externalLinksJson from "@/data/catalog/external-links.json";
+import philarchiveFullTextJson from "@/data/catalog/philarchive-fulltext.json";
 import { currentVersion, publicDoi, sitePapers, versionPdfPath, type DoiStatus, type SitePaper } from "@/lib/site-papers";
 import { site } from "@/lib/site";
-import { depositedPdfs, originalFiles, renderedPdfs, servedPdfPath } from "@/lib/pdf-store";
+import { depositedPdfs, homepageCopies, OBJECT_STORE_ONLINE, originalFiles, renderedPdfs, servedPdfPath } from "@/lib/pdf-store";
 
 export type ProgrammeId =
   | "operational-shape-realism"
@@ -59,6 +60,8 @@ export type CatalogRecord = {
   originalFiles?: { name: string; originalName: string; format: string; bytes: number; sha256: string }[];
   /** Reading PDFs laid out from those originals (content unchanged), labelled as renderings. */
   renderedPdfs?: { name: string; source: string; bytes: number; sha256: string }[];
+  /** The same PDF as served by the author's homepage, linked while object storage is offline. */
+  homepagePdfs?: { name: string; url: string; bytes: number; sha256: string }[];
 };
 
 export type Book = {
@@ -130,15 +133,23 @@ const isZenodoUrl = (u: string | null) => Boolean(u && /^https?:\/\/([a-z0-9-]+\
 /** The site does not link to Zenodo: record pages, PDFs and files hosted there are not shown. DOIs are kept. */
 export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
   // The deposited PDF, recovered and checksum-verified, is published here instead (largest file first).
-  const hosted = depositedPdfs.get(r.id) ?? [];
-  const originals = originalFiles.get(r.id) ?? [];
-  const rendered = renderedPdfs.get(r.id) ?? [];
+  // Files held only in object storage are linked only while it serves them (OBJECT_STORE_ONLINE).
+  const hosted = OBJECT_STORE_ONLINE ? (depositedPdfs.get(r.id) ?? []) : [];
+  const originals = OBJECT_STORE_ONLINE ? (originalFiles.get(r.id) ?? []) : [];
+  const rendered = OBJECT_STORE_ONLINE ? (renderedPdfs.get(r.id) ?? []) : [];
+  // Otherwise the same PDF as published on the author's homepage, where one exists.
+  const onHomepage = OBJECT_STORE_ONLINE ? [] : (homepageCopies.get(r.id) ?? []);
   const pdfUrl = (name: string) => `${site.url}${servedPdfPath(r.id, name)}`;
   return {
     ...r,
     zenodoRecord: null,
-    pdf: hosted.length ? pdfUrl(hosted[0].name) : isZenodoUrl(r.pdf) ? null : r.pdf,
-    files: [...[...hosted, ...originals].map((f) => ({ name: f.originalName, size: f.bytes, url: pdfUrl(f.name) })), ...r.files.filter((f) => !isZenodoUrl(f.url))],
+    pdf: hosted.length ? pdfUrl(hosted[0].name) : onHomepage.length ? onHomepage[0].url : isZenodoUrl(r.pdf) ? null : r.pdf,
+    files: [
+      ...[...hosted, ...originals].map((f) => ({ name: f.originalName, size: f.bytes, url: pdfUrl(f.name) })),
+      ...onHomepage.map((f) => ({ name: f.name, size: f.bytes, url: f.url })),
+      ...r.files.filter((f) => !isZenodoUrl(f.url)),
+    ],
+    ...(onHomepage.length ? { homepagePdfs: onHomepage.map(({ name, url, bytes, sha256 }) => ({ name, url, bytes, sha256 })) } : {}),
     ...(hosted.length ? { hostedPdfs: hosted.map(({ name, originalName, bytes, sha256, source }) => ({ name, originalName, bytes, sha256, source })) } : {}),
     ...(originals.length ? { originalFiles: originals.map(({ name, originalName, format, bytes, sha256 }) => ({ name, originalName, format, bytes, sha256 })) } : {}),
     ...(rendered.length ? { renderedPdfs: rendered.map(({ name, source, bytes, sha256 }) => ({ name, source, bytes, sha256 })) } : {}),
@@ -224,7 +235,7 @@ export function toRis(r: CatalogRecord) {
 }
 
 export type PubLink = {
-  label: "PhilPapers" | "PhilArchive" | "DOI";
+  label: "PhilPapers" | "PhilPapers (bibliographic record)" | "PhilPapers (full text)" | "PhilArchive" | "PhilArchive (full text)" | "DOI";
   url: string;
   /** True when the destination was checked: DOI resolved at doi.org, PhilPapers/PhilArchive page opened and title matched. */
   verified: boolean;
@@ -246,6 +257,26 @@ export const verifiedExternal = (id: string, svc: "philpapers" | "philarchive") 
 };
 
 /**
+ * PhilArchive records whose full text was opened and checked (philarchive-fulltext.json). A PhilPapers entry
+ * without such a copy is a bibliographic record only; the two are never presented as the same thing.
+ */
+const philarchiveFullText = philarchiveFullTextJson as unknown as {
+  checkedAt: string;
+  records: Record<string, { fullText: boolean; format: string | null; page: string | null }>;
+};
+export const philarchiveCheckedAt = philarchiveFullText.checkedAt;
+/** Where the full text of a work can be opened (PhilArchive, or its PhilPapers page when PhilArchive has no record page), and its file format. */
+export function fullTextElsewhere(id: string): { url: string; format: string } | null {
+  for (const svc of ["philarchive", "philpapers"] as const) {
+    const l = externalLinks[`${id}|${svc}`];
+    const f = l && SHOWN_STATUS.has(l.status) ? philarchiveFullText.records[l.remoteId] : undefined;
+    if (f?.fullText && f.page && f.format) return { url: f.page, format: f.format };
+  }
+  return null;
+}
+export const philarchiveFullTextUrl = (id: string) => fullTextElsewhere(id)?.url ?? null;
+
+/**
  * External pages for one work, in display order. Only stored URLs are used — nothing is derived from a title.
  * Old Zenodo DOIs (10.5281/zenodo.*) are never linked: Zenodo removed the deposits, so the number is kept as text only.
  * A DOI registered for a paper of this site (Crossref) is linked.
@@ -257,9 +288,13 @@ export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord
   const links: PubLink[] = [];
   // PhilPapers / PhilArchive are auxiliary channels: listed only once verified, never as "unverified".
   const pp = verifiedExternal(r.id, "philpapers");
-  const pa = verifiedExternal(r.id, "philarchive");
-  if (pp) links.push({ label: "PhilPapers", url: pp, verified: true });
-  if (pa) links.push({ label: "PhilArchive", url: pa, verified: true });
+  const full = philarchiveFullTextUrl(r.id);
+  const pa = full ?? verifiedExternal(r.id, "philarchive");
+  // Full text first: the PhilArchive copy when one was checked; the PhilPapers entry is then the bibliographic record.
+  if (full) links.push({ label: full.includes("philarchive.org") ? "PhilArchive (full text)" : "PhilPapers (full text)", url: full, verified: true });
+  // "bibliographic record" only once PhilArchive full texts have actually been checked.
+  if (pp && pp !== full) links.push({ label: full || philarchiveCheckedAt === "pending" ? "PhilPapers" : "PhilPapers (bibliographic record)", url: pp, verified: true });
+  if (pa && !full) links.push({ label: "PhilArchive", url: pa, verified: true });
   if (r.doi && !isLegacyZenodoDoi(r.doi) && !unresolvedDois.has(r.doi)) links.push({ label: "DOI", url: `https://doi.org/${r.doi}`, verified: true });
   return links;
 }

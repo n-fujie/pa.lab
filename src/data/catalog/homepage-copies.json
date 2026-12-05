@@ -1,0 +1,158 @@
+{
+ "schema": "pa-homepage-copies/1",
+ "note": "PDFs the personal homepage (www.platodesignlab.com/papers/) serves itself, mapped to P/A records. Linked from P/A while object storage is offline (OBJECT_STORE_ONLINE in src/lib/pdf-store.ts).",
+ "files": [
+  {
+   "id": "zenodo-24547271",
+   "name": "fujcom.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujcom.pdf",
+   "bytes": 1926053,
+   "sha256": "f0f74554988cd12d9835a15deaf5b6c56833cc8eb06d4d0a5eb678f459c9628e",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24517957",
+   "name": "fujcoo.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujcoo.pdf",
+   "bytes": 276178,
+   "sha256": "3b4502b00f38783af23b8031f4a27407a23ab57f1977ef6468c47791533bc275",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24672400",
+   "name": "fujity.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujity.pdf",
+   "bytes": 1850957,
+   "sha256": "836ed5c72a04747e45282df4fe0600beeaa8ab06cf477c4ded6b332c46422799",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24548986",
+   "name": "fujlwp.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujlwp.pdf",
+   "bytes": 724692,
+   "sha256": "e3867501cb8958201428fd8dd5486ddaa13cb49fcfb377d156a77d9bbfadb6fb",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24397982",
+   "name": "fujmab.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujmab.pdf",
+   "bytes": 3295868,
+   "sha256": "d4ceff834cba349ded18c7b650e20d88977e64afd245f269a5cc49dfc9f46cba",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24412122",
+   "name": "fujmrt-2.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujmrt-2.pdf",
+   "bytes": 1788497,
+   "sha256": "f0bc654069e9185bb4bbb5c33fc56ff0069f8b89b556e623df5318e99593ea69",
+   "match": "the PDF published on the homepage (no P/A copy); title and author match, author decided to publish 2026-12-05"
+  },
+  {
+   "id": "zenodo-24734157",
+   "name": "fujont-2.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujont-2.pdf",
+   "bytes": 26789782,
+   "sha256": "ded8f1de806e4e1c392fa9f484ab35cd731900fda50fe97899a543ab3c141e9d",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "pp-FUJOOS",
+   "name": "fujoos.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujoos.pdf",
+   "bytes": 18114719,
+   "sha256": "90c6e4afbd280fb79f01961be83d06fb8d34babc47e55c0c8284e4a991215f3b",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24652503",
+   "name": "fujtab.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujtab.pdf",
+   "bytes": 557817,
+   "sha256": "34208d9053af06a7d3b367cab1f19ca997bb85eaef338f05ff70ff4e0559b557",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24644737",
+   "name": "fujtao-6.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujtao-6.pdf",
+   "bytes": 862054,
+   "sha256": "d1bf03e2532800081763581551d9667cc5e45fe30de47ce35f5909074b7ec79f",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24528140",
+   "name": "fujtbr.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujtbr.pdf",
+   "bytes": 953120,
+   "sha256": "e7abd6be6b588829efc3a78d0152c8c100a0a9e7e3d12fe88512916c06e0f9ca",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24415863",
+   "name": "fujtec-2.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujtec-2.pdf",
+   "bytes": 1395787,
+   "sha256": "2296a6b96f31c194a6b2424232105923a075599d47089299e186ed77e83e147e",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24679525",
+   "name": "fujtil-2.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujtil-2.pdf",
+   "bytes": 281329,
+   "sha256": "c528f2f8d5b48cec2166f8f1c27dac66772995b8876af34e1971c6b094d9d2f6",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24441370",
+   "name": "fujtos-5.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujtos-5.pdf",
+   "bytes": 8154650,
+   "sha256": "9196571f483498f8ea1374c9ef50221984433626ba7dc4eca079a82f53551eda",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24621962",
+   "name": "fujvee.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujvee.pdf",
+   "bytes": 701653,
+   "sha256": "afa3f4c0b14ba322bde7061ac6159a23630f923fbc04e2418bf82bac981ed796",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24642542",
+   "name": "fujwdi.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujwdi.pdf",
+   "bytes": 1100731,
+   "sha256": "885e5885a0aea1feccac447e18a5681451ec761e36cc1a733843ff2b559987d0",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24459455",
+   "name": "fujxan.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujxan.pdf",
+   "bytes": 392435,
+   "sha256": "d838e33564723629be9f7d4893abcd8d0ebf549b5b0336f1c07ab6bb8ebd9dc4",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24640250",
+   "name": "fujxap.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujxap.pdf",
+   "bytes": 3754026,
+   "sha256": "e91e356578b92c45e9c77b3fb6b13b9769096748f80deb4786fcc41471c1e3d1",
+   "match": "same SHA-256 as the P/A copy"
+  },
+  {
+   "id": "zenodo-24640445",
+   "name": "fujxrm.pdf",
+   "url": "https://www.platodesignlab.com/papers/fujxrm.pdf",
+   "bytes": 23236491,
+   "sha256": "eda741a465e673e41f3336c0a308aef2121b3bbb6b21bd253784fe7cc35d2f11",
+   "match": "same SHA-256 as the P/A copy"
+  }
+ ]
+}

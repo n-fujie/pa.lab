@@ -1,4 +1,4 @@
-import { recordById, recordUrl, type CatalogRecord } from "@/lib/catalog";
+import { fullTextElsewhere, recordById, recordUrl, type CatalogRecord } from "@/lib/catalog";
 import { servedPdfPath } from "@/lib/pdf-store";
 import { versionPdfPath } from "@/lib/site-papers";
 import { site } from "@/lib/site";
@@ -83,6 +83,10 @@ function filesOf(w: LedgerWork) {
             (f.source === "homepage" ? "PDF (homepage edition)" : "PDF") +
             suffix,
         });
+    // While object storage is offline: the same PDF as served by the homepage itself.
+    if (r?.homepagePdfs)
+      for (const f of r.homepagePdfs)
+        pdfs.push({ url: f.url, bytes: f.bytes, label: "PDF" + suffix });
     if (r?.originalFiles)
       for (const f of r.originalFiles)
         originals.push({
@@ -121,6 +125,9 @@ export function GET() {
     while (used.has(slug)) slug = `${slug}-2`;
     used.add(slug);
     const { pdfs, originals, renderings } = filesOf(w);
+    /** PhilArchive page of a full text that was opened and checked; PhilPapers alone is a bibliographic record. */
+    const elsewhere = w.records.map((x) => fullTextElsewhere(x.id)).find(Boolean) ?? null;
+    const philarchive = elsewhere?.url ?? null;
     return {
       slug,
       /** Other homepage URLs of the same work (entries merged into it); the homepage redirects them here. */
@@ -145,9 +152,13 @@ export function GET() {
       page: r ? recordUrl(r) : null,
       fullText: pdfs.length
         ? "pdf"
-        : originals.length
+        : renderings.length || originals.length
           ? "original-file"
-          : "unavailable",
+          : philarchive
+            ? "philarchive"
+            : "unavailable",
+      philarchive,
+      philarchiveFormat: elsewhere?.format ?? null,
       pdfs,
       renderings,
       originals,

@@ -3,6 +3,8 @@ import { PageHeader, Section } from "@/components/ui";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import ledgerJson from "@/data/catalog/ledger.json";
+import { OBJECT_STORE_ONLINE } from "@/lib/pdf-store";
+import { philarchiveFullTextUrl, recordById } from "@/lib/catalog";
 
 /** Full-text availability of every work, from the recovery ledger (scripts/ledger.mjs). */
 export function generateStaticParams() {
@@ -29,16 +31,26 @@ export default async function FullTextStatus({ params }: { params: Promise<{ loc
   const locale = (await params).locale as Locale;
   const ja = locale === "ja";
   const { summary, works } = ledger;
-  const readable = (summary.byStatus.pdf ?? 0) + (summary.byStatus["original-file"] ?? 0);
+  const held = (summary.byStatus.pdf ?? 0) + (summary.byStatus["original-file"] ?? 0);
+  // What can be opened right now: everything held while storage serves; otherwise site papers, homepage PDFs and PhilArchive full texts.
+  const readableNow = (w: LedgerWork) => w.records.some((x) => { const r = recordById.get(x.id); return Boolean(r?.sitePaper || r?.homepagePdfs?.length || philarchiveFullTextUrl(x.id)); });
+  const readable = OBJECT_STORE_ONLINE ? held : works.filter(readableNow).length;
   const href = (w: LedgerWork) => (w.records.length ? `/${locale}/publications/${w.records.at(-1)!.id}` : `https://www.platodesignlab.com/papers/${w.homepage[0]?.slug}`);
   return (
     <>
       <PageHeader eyebrow={ja ? "出版物" : "Publications"} title={ja ? "全文の公開状況" : "Full-text availability"}>
         <p className="mt-3 text-sm">
           {ja
-            ? `全${summary.works}作品のうち${readable}作品は、PDFまたは原本ファイルを本サイトで読めます。`
-            : `${readable} of ${summary.works} works can be read here, as PDF or as the original deposited file.`}
+            ? OBJECT_STORE_ONLINE ? `全${summary.works}作品のうち${readable}作品は、PDFまたは原本ファイルを本サイトで読めます。` : `全${summary.works}作品のうち、現在本文を読めるのは${readable}作品です（本サイト・個人ホームページのPDF、またはPhilArchive）。ファイルを保存済みの作品は${held}作品です。`
+            : OBJECT_STORE_ONLINE ? `${readable} of ${summary.works} works can be read here, as PDF or as the original deposited file.` : `${readable} of ${summary.works} works can be read now (PDF on this site or the author's homepage, or full text on PhilArchive). Files are held for ${held} works.`}
         </p>
+        {!OBJECT_STORE_ONLINE && (
+          <p className="mt-3 text-sm">
+            {ja
+              ? "現在、本サイトのファイル保存領域が停止しているため、保存済みのPDF・原本ファイルの多くを表示していません。本サイトに直接置いた論文PDFと著者の個人ホームページで公開中のPDFは閲覧できます。PhilArchiveで本文が公開されている作品は各ページからPhilArchiveへリンクしています。保存データは削除していません。"
+              : "File storage for this site is currently suspended, so most stored PDFs and original files are not shown. Papers published directly on this site and PDFs on the author's homepage can still be read; works whose full text is on PhilArchive link there from their pages. No stored file has been deleted."}
+          </p>
+        )}
         <p className="mt-2 text-sm text-muted">{ja ? "調査範囲：" : "Searched: "}{summary.searched.join("; ")}.</p>
       </PageHeader>
       {STATUS.map(([k, s]) => {

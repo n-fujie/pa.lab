@@ -9,6 +9,7 @@
 import store from "@/data/catalog/pdf-store.json";
 import originals from "@/data/catalog/original-files.json";
 import rendered from "@/data/catalog/rendered-pdfs.json";
+import homeCopies from "@/data/catalog/homepage-copies.json";
 
 export type StoredPdf = {
   id: string;
@@ -47,3 +48,15 @@ export type RenderedPdf = { id: string; name: string; source: string; method: st
 export const renderedStore = rendered as { schema: string; provider: string; baseUrl: string; files: RenderedPdf[] };
 export const renderedPdfs = new Map<string, RenderedPdf[]>();
 for (const f of renderedStore.files) renderedPdfs.set(f.id, [...(renderedPdfs.get(f.id) ?? []), f]);
+
+/**
+ * Whether object storage (Vercel Blob) is serving files. While false, nothing held only there is linked or embedded
+ * anywhere (record pages, the homepage feed): the store answered 403 "store is blocked" from 2026-12-05. The data
+ * above is kept unchanged; set this back to true once the store serves again and every file link returns.
+ */
+export const OBJECT_STORE_ONLINE = false;
+
+/** PDFs the personal homepage serves itself (www.platodesignlab.com/papers/), mapped to P/A records (homepage-copies.json). */
+export type HomepageCopy = { id: string; name: string; url: string; bytes: number; sha256: string; match: string };
+export const homepageCopies = new Map<string, HomepageCopy[]>();
+for (const f of (homeCopies as { files: HomepageCopy[] }).files) homepageCopies.set(f.id, [...(homepageCopies.get(f.id) ?? []), f]);

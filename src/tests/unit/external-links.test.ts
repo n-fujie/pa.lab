@@ -32,10 +32,21 @@ describe("PhilPapers link verification", () => {
   it("shows a PhilPapers / PhilArchive link only when verified", () => {
     const shown = new Set(["exact", "partial", "corrected"]);
     for (const r of records)
-      for (const x of publicationLinks(r).filter((l) => l.label !== "DOI")) {
-        const l = externalLinks[`${r.id}|${x.label.toLowerCase()}`];
+      for (const x of publicationLinks(r).filter((l) => l.label !== "DOI" && !l.label.endsWith("(full text)"))) {
+        const l = externalLinks[`${r.id}|${x.label.startsWith("PhilPapers") ? "philpapers" : "philarchive"}`];
         expect(l && shown.has(l.status) && l.url === x.url).toBe(true);
       }
+  });
+  it("calls a link full text only for a verified record whose PhilArchive PDF was checked", async () => {
+    const { philarchiveFullTextUrl } = await import("@/lib/catalog");
+    const ft = (await import("@/data/catalog/philarchive-fulltext.json")).default as unknown as { records: Record<string, { fullText: boolean }> };
+    for (const r of records) {
+      const url = philarchiveFullTextUrl(r.id);
+      if (!url) continue;
+      const remote = url.split("/rec/")[1];
+      expect(ft.records[remote]?.fullText).toBe(true);
+      expect(["philpapers", "philarchive"].some((svc) => externalLinks[`${r.id}|${svc}`]?.remoteId === remote)).toBe(true);
+    }
   });
 });
 

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { pdfStore } from "@/lib/pdf-store";
 import { recordById, records } from "@/lib/catalog";
 import ledger from "@/data/catalog/ledger.json";
-import { originalStore } from "@/lib/pdf-store";
+import { depositedPdfs, originalFiles, originalStore } from "@/lib/pdf-store";
 
 describe("PDF store", () => {
   it("every stored PDF belongs to a known work and has a URL-safe served name", () => {
@@ -25,8 +25,9 @@ describe("PDF store", () => {
     for (const r of records) {
       const s = status.get(r.id);
       expect(s).toBeDefined();
-      if (r.sitePaper || r.hostedPdfs?.length) expect(s).toBe("pdf");
-      else if (r.originalFiles?.length) expect(["original-file", "pdf"]).toContain(s);
+      // The ledger records what is held, whether or not object storage is serving it right now.
+      if (r.sitePaper || depositedPdfs.get(r.id)?.length) expect(s).toBe("pdf");
+      else if (originalFiles.get(r.id)?.length) expect(["original-file", "pdf"]).toContain(s);
       else expect(["lost", "no-file-known", "held", "pdf"]).toContain(s);
     }
   });
