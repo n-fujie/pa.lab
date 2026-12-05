@@ -21,20 +21,28 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 const USES: { en: [string, string]; ja: [string, string] }[] = [
   {
-    en: ["Open archive", "Keeping P/A Institute and P/A Archive online: storage of papers and original files, permanent URLs and bibliographic records."],
-    ja: ["オープンアーカイブの維持", "P/A Institute と P/A Archive の運用。論文と原本ファイルの保存、恒久URL、書誌情報の維持。"],
+    en: ["Independent philosophical research", "Research free of institutional or commercial direction: reading, writing, and the philosophical work behind each paper."],
+    ja: ["独立した哲学研究", "制度や商業的な方向づけを受けない研究。文献の調査、執筆、各論文の背後にある哲学的作業。"],
   },
   {
-    en: ["Free publication", "Publishing papers, PDFs and their versions free of charge to readers, without paywalls."],
-    ja: ["論文の無料公開", "論文・PDF・各版を、読者に費用負担なく公開し続けること。"],
+    en: ["Xenoneural research", "Theory and experimental design for testing operational shapes in neurobiophysics, spiking neural networks and heterogeneous substrates."],
+    ja: ["ゼノ神経研究", "神経生物物理学・スパイキングニューラルネットワーク・異種物質基盤において作動形状を検証するための理論と実験設計。"],
   },
   {
-    en: ["Translation and editing", "Translation between English and Japanese, copy-editing and preparation of manuscripts."],
-    ja: ["翻訳・編集", "英語・日本語間の翻訳、校正、原稿の整備。"],
+    en: ["Scientific simulation", "Computing resources for simulations and computational experiments, including reruns and negative results."],
+    ja: ["科学シミュレーション", "シミュレーションと計算実験のための計算資源（再実行や否定的結果の検証を含む）。"],
   },
   {
-    en: ["Research and experiments", "Costs of research and experiments: computing, equipment, materials and literature."],
-    ja: ["研究・実験の費用", "計算資源、機材、材料、文献など、研究と実験にかかる費用。"],
+    en: ["Experimental apparatus development", "Design and development of apparatus for future physical experiments. No such experiment has been carried out yet."],
+    ja: ["実験装置の開発", "今後の物理実験のための装置の設計・開発。現時点で物理実験は実施していません。"],
+  },
+  {
+    en: ["Open-access publishing", "Publishing papers, PDFs and their versions free of charge to readers, without paywalls, with translation and editing between English and Japanese."],
+    ja: ["オープンアクセス出版", "論文・PDF・各版を読者の費用負担なく公開すること。英語・日本語間の翻訳と編集を含みます。"],
+  },
+  {
+    en: ["Archive maintenance", "Keeping P/A Institute and P/A Archive online: storage of papers and original files, permanent URLs and bibliographic records."],
+    ja: ["アーカイブの維持", "P/A Institute と P/A Archive の運用。論文と原本ファイルの保存、恒久URL、書誌情報の維持。"],
   },
 ];
 
