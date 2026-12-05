@@ -11,6 +11,8 @@
 export type SupportConfig = {
   /** Who receives the payments: must be the holder of the Stripe account behind the links. */
   recipient: { en: string; ja: string };
+  /** The account name Stripe shows on its checkout page (public business name), when it differs from the recipient's name. */
+  checkoutName: string | null;
   oneTime: {
     /** https://buy.stripe.com/... or null while not issued. */
     url: string | null;
@@ -29,7 +31,9 @@ export type SupportConfig = {
 
 export const support: SupportConfig = {
   recipient: { en: "Naoto Fujie, founder of P/A Institute", ja: "Naoto Fujie（P/A Institute 創設者）" },
-  oneTime: { url: null, amount: null },
+  checkoutName: "naotofujie.substack",
+  // Issued 2026-12-05: one-time, amount chosen by the supporter, charged in US dollars.
+  oneTime: { url: "https://buy.stripe.com/00w4gAck0gIodi4f7E7wA00", amount: { en: "Any amount you choose, in US dollars", ja: "金額は任意（米ドル建て）" } },
   monthly: { url: null, amount: null, cancellation: null },
   fees: null,
 };

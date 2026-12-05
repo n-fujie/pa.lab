@@ -101,6 +101,7 @@ export default async function Support({ params }: { params: Promise<{ locale: st
             )}
             <p className="text-xs text-muted sm:col-span-2">
               {ja ? "お支払いは Stripe の決済ページで行われます。本サイトはカード情報を受け取りません。" : "Payment is made on Stripe's checkout page. This site never receives card details."}
+              {support.checkoutName ? (ja ? ` 決済画面には、Stripe のアカウント名「${support.checkoutName}」が表示されます。` : ` The checkout page shows the Stripe account name "${support.checkoutName}".`) : ""}
               {support.fees ? ` ${support.fees[k]}` : ""}
             </p>
           </div>

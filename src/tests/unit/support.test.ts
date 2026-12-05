@@ -15,7 +15,7 @@ describe("support page configuration", () => {
   });
   it("offers no button without a valid link and complete terms", () => {
     const t = { en: "x", ja: "x" };
-    const base: SupportConfig = { recipient: t, oneTime: { url: null, amount: null }, monthly: { url: null, amount: null, cancellation: null }, fees: null };
+    const base: SupportConfig = { recipient: t, checkoutName: null, oneTime: { url: null, amount: null }, monthly: { url: null, amount: null, cancellation: null }, fees: null };
     expect(offeredLinks(base).any).toBe(false);
     expect(offeredLinks({ ...base, oneTime: { url: "https://example.com/pay", amount: t } }).any).toBe(false);
     expect(offeredLinks({ ...base, monthly: { url: "https://buy.stripe.com/abc", amount: t, cancellation: t } }).monthly).toBeNull();
