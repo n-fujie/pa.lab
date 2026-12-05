@@ -2994,6 +2994,42 @@
   "pp-FUJXRM": {
    "paid": "PAID:2026:002044",
    "source": "assigned-2026-12-04"
+  },
+  "pp-FUJCOQ": {
+   "paid": "PAID:2026:002045",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJTCI-2": {
+   "paid": "PAID:2026:002046",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJTNO-4": {
+   "paid": "PAID:2026:002047",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJCSC": {
+   "paid": "PAID:2026:002048",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJTMG": {
+   "paid": "PAID:2026:002049",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJTCI-3": {
+   "paid": "PAID:2026:002050",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJTDA": {
+   "paid": "PAID:2026:002051",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJWBD": {
+   "paid": "PAID:2026:002052",
+   "source": "assigned-2026-12-05"
+  },
+  "pp-FUJXES": {
+   "paid": "PAID:2026:002053",
+   "source": "assigned-2026-12-05"
   }
  }
 }

@@ -14,7 +14,7 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "P/A Institute — Independent Research in Philosophy, Science, and Technology", template: "%s — P/A Institute" },
+  title: { default: "P/A Institute — Transhumanism and Xenoneural Research", template: "%s — P/A Institute" },
   description: "P/A Institute investigates the emergence, transformation, retention, and extinction of operational shapes across physical, biological, computational, technological, institutional, and historical configurations.",
   applicationName: "P/A Institute",
   openGraph: { siteName: "P/A Institute", type: "website" },

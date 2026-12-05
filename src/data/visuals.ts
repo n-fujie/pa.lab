@@ -18,13 +18,13 @@ export type Visual = {
 };
 
 export const visualKindLabel: Record<VisualKind, string> = {
-  "apparatus-photo": "Photograph of research apparatus",
-  "simulator-screen": "Simulator screen",
-  "result-figure": "Figure from experimental results",
-  "technical-drawing": "Technical drawing of an implementation",
-  "interface-visual": "Interface visual — not verified as a capture of the published simulator",
-  "design-visual": "Design visual — not a built device, not an experimental record",
-  artwork: "Artwork — not a photograph of P/A facilities or devices",
+  "apparatus-photo": "Measured data — photograph of research apparatus",
+  "simulator-screen": "Executed simulation — simulator screen",
+  "result-figure": "Result figure — from an executed experiment or simulation",
+  "technical-drawing": "Design drawing — technical drawing of an implementation",
+  "interface-visual": "Concept diagram — interface visual, not verified as a capture of the published simulator",
+  "design-visual": "Design drawing — not a built device, not an experimental record",
+  artwork: "Concept image — artwork, not a photograph of P/A facilities or devices",
 };
 
 export const visuals: Visual[] = [

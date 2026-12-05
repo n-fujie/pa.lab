@@ -20,7 +20,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; id: string }> }) {
   const { locale, id } = await params;
   const p = programmeById.get(id as ProgrammeId);
-  return pageMetadata(locale as Locale, `/research/programmes/${id}`, p?.title ?? "Research", p ? `${p.title} — research programme of P/A Institute.` : undefined);
+  return pageMetadata(locale as Locale, `/research/programmes/${id}`, p ? (locale === "ja" ? p.titleJa : p.title) : "Research", p ? p.summary[locale === "ja" ? "ja" : "en"] : undefined);
 }
 
 const outcomeLabel: Record<ExperimentalResult["hypothesisOutcome"], string> = {
@@ -79,9 +79,13 @@ export default async function ProgrammePage({ params }: { params: Promise<{ loca
 
   return (
     <>
-      <PageHeader eyebrow={locale === "ja" ? "研究領域" : "Research programme"} title={p.title}>
+      <PageHeader eyebrow={locale === "ja" ? "研究領域" : "Research area"} title={locale === "ja" ? p.titleJa : p.title} lead={<p>{p.summary[locale === "ja" ? "ja" : "en"]}</p>}>
+        {locale === "ja" && <p className="mt-1 text-sm text-muted" lang="en">{p.title}</p>}
         <UntranslatedNotice locale={locale} />
       </PageHeader>
+      <Section title={locale === "ja" ? "伝統的分野との接続" : "Connections to traditional fields"}>
+        <p className="text-sm">{p.connections.map((c) => (locale === "ja" ? c.ja : c.en)).join(locale === "ja" ? "、" : "; ")}</p>
+      </Section>
       <div lang={en}>
         <Section title="Scope">
           {p.scope.length > 0 ? (
@@ -174,7 +178,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ loca
 
         <Section
           title={`Publications (${pubs.length})`}
-          note="Philosophical and research texts deposited by the author; not peer reviewed. Assigned to programmes by keywords in each title — an index aid, not the author's classification. A work may belong to several programmes. Each title opens the work's own page."
+          note="Philosophical and research texts by the author; not peer reviewed. Works registered from PhilArchive in December 2026 are assigned to areas by the author; earlier works are assigned by keywords in each title — an index aid, not the author's classification. A work may belong to several areas. Each title opens the work's own page."
         >
           {pubs.length ? <ul>{pubs.slice(0, 30).map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul> : <Empty>No publication title matches this programme.</Empty>}
           {pubs.length > 30 && (

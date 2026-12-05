@@ -3,7 +3,8 @@ import { ArrowLink, Section } from "@/components/ui";
 import { BookItem, JsonLd, PubItem, PubLinks } from "@/components/catalog";
 import { bookById, books, records, recordById, researchInProgress, selectedWorks } from "@/lib/catalog";
 import { recentPublications } from "@/lib/recent";
-import { identity, programmes } from "@/data/programmes";
+import { identity, programmes, roleSeparation, traditionalFields, programmeById } from "@/data/programmes";
+import { xenoneuralStateLabel, xenoneuralStatus } from "@/data/xenoneural";
 import { experiments } from "@/data/experiments/experiments";
 import { evidenceClassLabel } from "@/types/experiment";
 import { site } from "@/lib/site";
@@ -14,12 +15,12 @@ export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  const meta = pageMetadata(locale, "", "P/A Institute — Independent Research in Philosophy, Science, and Technology", identity.description[0]);
-  return { ...meta, title: { absolute: "P/A Institute — Independent Research in Philosophy, Science, and Technology" } };
+  const meta = pageMetadata(locale, "", "P/A Institute — Transhumanism and Xenoneural Research", identity.description[0]);
+  return { ...meta, title: { absolute: "P/A Institute — Transhumanism and Xenoneural Research" } };
 }
 
 const heading = {
-  en: { programmes: "Research Programmes", selected: "Selected Works", recent: "Recent Publications", books: "Books", systems: "Experimental Systems", progress: "Research in Progress", all: "All research programmes", allPubs: (n: number) => `All ${n} publications`, allBooks: (n: number) => `All ${n} books` },
+  en: { programmes: "Research Areas", selected: "Selected Works", recent: "Recent Publications", books: "Books", systems: "Experimental Systems", progress: "Research in Progress", all: "All research programmes", allPubs: (n: number) => `All ${n} publications`, allBooks: (n: number) => `All ${n} books` },
   ja: { programmes: "研究領域", selected: "主要著作", recent: "最新の論文", books: "書籍", systems: "実験システム", progress: "進行中の研究", all: "研究領域一覧", allPubs: (n: number) => `全${n}件の論文`, allBooks: (n: number) => `全${n}冊の書籍` },
 };
 
@@ -68,21 +69,69 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </section>
 
       <Section id="programmes" title={h.programmes} note={ja ? "相互に関連する研究領域。閉じた哲学体系でも、段階的な発展の階層でもありません。" : "Interconnected programmes. They do not form a closed philosophical system or a developmental hierarchy."}>
-        <ol className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3" lang={en}>
+        <ol className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {programmes.map((p, i) => {
             const n = records.filter((r) => r.programmes.includes(p.id)).length;
             return (
               <li key={p.id} className="bg-background p-5">
                 <p className="mono text-xs text-muted">{String(i + 1).padStart(2, "0")}</p>
-                <h3 className="serif mt-1 text-lg leading-snug"><Link href={l(`/research/programmes/${p.id}`)} className="text-foreground">{p.title}</Link></h3>
-                <p className="mono mt-2 text-xs text-muted">{n} publications</p>
+                <h3 className="serif mt-1 text-lg leading-snug"><Link href={l(`/research/programmes/${p.id}`)} className="text-foreground">{ja ? p.titleJa : p.title}</Link></h3>
+                {ja && <p className="mt-0.5 text-xs text-muted" lang="en">{p.title}</p>}
+                <p className="mt-2 text-sm text-muted">{p.summary[ja ? "ja" : "en"]}</p>
+                <p className="mono mt-2 text-xs text-muted">{ja ? `${n}件の論文` : `${n} publications`}</p>
               </li>
             );
           })}
         </ol>
+        <div className="mt-6 max-w-[80ch]">
+          <h3 className="eyebrow mb-2">{ja ? "伝統的分野との接続" : "Connections to traditional fields"}</h3>
+          <dl className="space-y-1 text-sm">
+            {traditionalFields.map((f) => (
+              <div key={f.en}>
+                <dt className="inline font-medium">{ja ? f.ja : f.en}: </dt>
+                <dd className="inline text-muted">{f.areas.map((a) => { const p = programmeById.get(a)!; return ja ? p.titleJa : p.title; }).join(ja ? "、" : "; ")}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </Section>
 
-      <Section id="selected" title={h.selected} note={ja ? "公開記録が確認できた著作。題名から各論文のページが開きます。公開記録のない題名は「進行中の研究」に分けています。" : "Publicly verified works. Each title opens the work's own page; titles with no public record are listed separately under Research in Progress."}>
+      <Section
+        id="xenoneural"
+        title={ja ? "ゼノ神経研究の位置づけ" : "Xenoneural Research: What It Is and Where It Stands"}
+        note={
+          ja
+            ? "ゼノ神経研究は新しい独立体系ではなく、作動形状実在論・作動的ニヒリズム・異星センサー実在論・ゼノサイエンスを、神経生物物理学・SNN・ニューロモルフィック工学・異種物質基盤において実装し検証するものです。未実施の作業を実施済みとして示すことはありません。"
+            : "Xenoneural research is not a new standalone system. It implements and tests Operational-Shape Realism, Operational Nihilism, Alien Sensor Realism and Xenoscience in neurobiophysics, spiking neural networks, neuromorphic engineering and heterogeneous substrates. Work that has not been carried out is never shown as done."
+        }
+      >
+        <dl className="grid max-w-[90ch] gap-x-8 gap-y-4 md:grid-cols-2">
+          {xenoneuralStatus.map((x) => (
+            <div key={x.kind.en} className="border-t border-border pt-3">
+              <dt className="flex flex-wrap items-baseline justify-between gap-2">
+                <span className="font-medium">{x.kind[ja ? "ja" : "en"]}</span>
+                <span className={`mono text-xs ${x.state === "done" ? "text-foreground" : "text-muted"}`}>{xenoneuralStateLabel[x.state][ja ? "ja" : "en"]}</span>
+              </dt>
+              <dd className="mt-1 text-sm text-muted">
+                {x.text[ja ? "ja" : "en"]}
+                {x.sources.length > 0 && (
+                  <span className="mt-1 block text-xs" lang="en">
+                    {x.sources.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<Link href={l(`/publications/${id}`)}>{r.title}</Link></span> : null; })}
+                  </span>
+                )}
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <div className="mt-8 max-w-[80ch] border-t border-border pt-4 text-sm">
+          <h3 className="eyebrow mb-2">{ja ? "役割の区分" : "Division of roles"}</h3>
+          <p>{roleSeparation.pa[ja ? "ja" : "en"]}</p>
+          <p className="mt-1">{roleSeparation.fujieDenko[ja ? "ja" : "en"]}</p>
+          <p className="mt-2 text-xs text-muted">{roleSeparation.note[ja ? "ja" : "en"]}</p>
+        </div>
+      </Section>
+
+      <Section id="selected" title={h.selected} note={ja ? "8つの研究体系の代表作（公開記録を確認した最新の完成版）。題名から各論文のページが開きます。公開記録のない題名は「進行中の研究」に分けています。" : "The representative work of each research system, in its latest completed and publicly verified version. Each title opens the work's own page; titles with no public record are listed separately under Research in Progress."}>
         <ol className="grid gap-x-10 md:grid-cols-2" lang={en}>
           {selectedWorks.map((w) => {
             const pub = w.refs.find((x) => x.kind === "pub");
@@ -92,6 +141,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             const href = r ? l(`/publications/${r.id}`) : b ? l(`/books/${b.id}`) : null;
             return (
               <li key={w.title} className="border-b border-border py-4">
+                {w.system && <p className="eyebrow mb-1">{w.system}</p>}
                 <h3 className="serif text-lg leading-snug">
                   {href?.startsWith("http") ? <a href={href} rel="noopener noreferrer" className="text-foreground">{w.title}</a> : <Link href={href ?? l("/publications")} className="text-foreground">{w.title}</Link>}
                 </h3>

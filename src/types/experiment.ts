@@ -61,4 +61,22 @@ export type ExperimentalResult = {
   reproductionInstructions: string | null;
   relatedNodes: string[];
   publiclyDeployed: boolean;
+  /**
+   * The study in the order proposition → operated object → intervention (before / after) → control → measurement → consequence
+   * (author's directive, 5 December 2026). Each entry is taken from the source; a step the source does not state is left out
+   * and shown as "not stated separately in the source".
+   */
+  steps?: { proposition?: string; object?: string; intervention?: string; control?: string; measurement?: string; consequence?: string };
+  /** Catalog records (publications) that report this study. */
+  paperIds?: string[];
+};
+
+/** The outcome, reduced to the three verdicts the study sequence uses. */
+export const verdict: Record<HypothesisOutcome, "Supported" | "Refuted" | "Undetermined"> = {
+  supported: "Supported",
+  "not-supported": "Refuted",
+  "negative-engineering": "Refuted",
+  conditional: "Undetermined",
+  stop: "Undetermined",
+  "none-stated": "Undetermined",
 };

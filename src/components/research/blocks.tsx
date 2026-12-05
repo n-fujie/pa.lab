@@ -6,7 +6,8 @@ import { GroundingTag, SourceList, Tag } from "@/components/ui";
 import { nodeKindLabel, relationTypeLabel } from "@/lib/research/queries";
 import type { Locale } from "@/lib/i18n/config";
 import type { ResearchNode, ResearchRelation } from "@/types/research";
-import { evidenceClassLabel, type ExperimentalResult } from "@/types/experiment";
+import { evidenceClassLabel, verdict, type ExperimentalResult } from "@/types/experiment";
+import { recordById } from "@/lib/catalog";
 import type { Publication } from "@/types/publication";
 
 export function NodeCard({ node, locale }: { node: ResearchNode; locale: Locale }) {
@@ -92,6 +93,40 @@ const outcomeLabel: Record<ExperimentalResult["hypothesisOutcome"], { text: stri
   "none-stated": { text: "No hypothesis outcome stated", tone: "muted" },
 };
 
+const NOT_STATED = "Not stated separately in the source.";
+
+/** proposition → operated object → intervention (before / after) → control → measurement → verdict → consequence */
+function StudySequence({ e }: { e: ExperimentalResult }) {
+  const st = e.steps ?? {};
+  const v = verdict[e.hypothesisOutcome];
+  const rows: [string, React.ReactNode][] = [
+    ["Proposition", st.proposition ?? e.question ?? NOT_STATED],
+    ["Operated object", st.object ?? e.configuration ?? NOT_STATED],
+    ["Intervention (before / after)", st.intervention ?? NOT_STATED],
+    ["Control", st.control ?? NOT_STATED],
+    ["Measurement", st.measurement ?? (e.resultSummary ?? NOT_STATED)],
+    [
+      "Verdict",
+      <span key="v">
+        <span className={v === "Supported" ? "text-foreground" : v === "Refuted" ? "text-red" : "text-muted"}>{v}</span>
+        <span className="text-muted"> — {outcomeLabel[e.hypothesisOutcome].text}</span>
+      </span>,
+    ],
+    ["Consequence", st.consequence ?? (st.measurement && e.resultSummary ? e.resultSummary : NOT_STATED)],
+  ];
+  return (
+    <ol className="mt-4 border-t border-border">
+      {rows.map(([k, val], i) => (
+        <li key={k} className="grid gap-1 border-b border-border py-2 text-sm md:grid-cols-[2rem_13rem_1fr]">
+          <span className="mono text-xs text-muted">{i + 1}</span>
+          <span className="eyebrow">{k}</span>
+          <span className={val === NOT_STATED ? "text-muted" : undefined}>{val}</span>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 export function ExperimentCard({ e, locale }: { e: ExperimentalResult; locale: Locale }) {
   const o = outcomeLabel[e.hypothesisOutcome];
   return (
@@ -104,9 +139,7 @@ export function ExperimentCard({ e, locale }: { e: ExperimentalResult; locale: L
         <div><dt className="text-muted">Public</dt><dd>{e.publiclyDeployed ? "yes" : "no — local only"}</dd></div>
       </dl>
       <p className="mt-3 flex flex-wrap gap-2"><Tag tone="blue">{evidenceClassLabel[e.evidenceClass]}</Tag><Tag tone={o.tone}>{o.text}</Tag></p>
-      {e.question && <><h4 className="eyebrow mb-1 mt-4">Question</h4><p className="text-sm">{e.question}</p></>}
-      {e.configuration && <><h4 className="eyebrow mb-1 mt-4">Configuration</h4><p className="text-sm">{e.configuration}</p></>}
-      {e.resultSummary && <><h4 className="eyebrow mb-1 mt-4">Result</h4><p className="text-sm">{e.resultSummary}</p></>}
+      <StudySequence e={e} />
       {e.reportedStatistics.length > 0 && (
         <><h4 className="eyebrow mb-1 mt-4">Reported figures (as published)</h4><ul className="list-dash mono text-xs">{e.reportedStatistics.map((s) => <li key={s}>{s}</li>)}</ul></>
       )}
@@ -127,6 +160,12 @@ export function ExperimentCard({ e, locale }: { e: ExperimentalResult; locale: L
       )}
       {e.reproductionInstructions && <><h4 className="eyebrow mb-1 mt-4">Reproduction</h4><pre className="mono overflow-x-auto whitespace-pre-wrap bg-background p-3 text-xs">{e.reproductionInstructions}</pre></>}
       {e.repositoryUrl && <p className="mt-3 text-sm"><a href={e.repositoryUrl} rel="noopener noreferrer">Repository / protocol ↗</a></p>}
+      {e.paperIds && e.paperIds.length > 0 && (
+        <p className="mt-3 text-sm">
+          Reported in:{" "}
+          {e.paperIds.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<Link href={`/${locale}/publications/${id}`}>{r.title}</Link></span> : null; })}
+        </p>
+      )}
       <SourceList ids={e.evidenceReferences} locale={locale} />
     </article>
   );

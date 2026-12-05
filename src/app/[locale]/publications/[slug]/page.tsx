@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { PhilPapersCopy } from "@/components/PhilPapersCopy";
-import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks, isLegacyZenodoDoi, fullTextElsewhere, philarchiveCheckedAt } from "@/lib/catalog";
+import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks, isLegacyZenodoDoi, fullTextElsewhere, philarchiveCheckedAt, recordKeywords } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
 import { locales, type Locale } from "@/lib/i18n/config";
@@ -47,6 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     // Recovered deposit PDF(s), served from this page's directory.
     other.citation_pdf_url = r.hostedPdfs.map((f) => `${site.url}${servedPdfPath(r.id, f.name, locale === "ja" ? "ja" : "en")}`);
   } else if (r.pdf) other.citation_pdf_url = r.pdf;
+  if (!r.sitePaper && recordKeywords(r).length) other.citation_keywords = recordKeywords(r).join("; ");
   other.citation_abstract_html_url = `${site.url}/en/publications/${r.id}`;
   // Per-publication share card (Open Graph / X), readable without JavaScript.
   const image = { url: cardPath(r.id), width: CARD_WIDTH, height: CARD_HEIGHT, alt: fullTitle(r) };
@@ -88,7 +89,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ].filter(Boolean),
     sameAs: [r.doi && !isLegacyZenodoDoi(r.doi) ? `https://doi.org/${r.doi}` : null, verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
     publisher: r.sitePaper ? { "@type": "Organization", name: "P/A Institute", url: site.url } : undefined,
-    keywords: r.sitePaper?.keywords.length ? r.sitePaper.keywords.join(", ") : undefined,
+    keywords: recordKeywords(r).length ? recordKeywords(r).join(", ") : undefined,
     license: r.license ?? undefined,
     isAccessibleForFree: true,
     encoding: r.files.filter((f) => f.url.startsWith(site.url)).map((f) => ({ "@type": "MediaObject", contentUrl: f.url, encodingFormat: "application/pdf", contentSize: f.size ?? undefined })),
@@ -107,7 +108,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ["Publication type", typeLabel(r)],
     ["Status", r.publicationStatus],
     ["Peer review", sp ? (ja ? "プレプリント・未査読 (Preprint, not peer reviewed)" : "Preprint — not peer reviewed") : r.peerReviewed === false ? "Not peer reviewed" : "Not stated"],
-    ...(sp ? ([["Keywords", sp.keywords.length ? sp.keywords.join("; ") : "None"]] as [string, React.ReactNode][]) : []),
+    ...(sp || r.keywords ? ([["Keywords", recordKeywords(r).length ? recordKeywords(r).join("; ") : "None given on the record"]] as [string, React.ReactNode][]) : []),
     [
       "DOI",
       // The number is kept as a bibliographic record only; it is never a link (the deposit it resolved to was removed).

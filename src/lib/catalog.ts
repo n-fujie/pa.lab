@@ -10,15 +10,15 @@ import { site } from "@/lib/site";
 import { depositedPdfs, homepageCopies, OBJECT_STORE_ONLINE, originalFiles, renderedPdfs, servedPdfPath } from "@/lib/pdf-store";
 
 export type ProgrammeId =
-  | "operational-shape-realism"
-  | "xenoscience"
-  | "total-observation-ziran"
-  | "operational-nihilism"
-  | "embodied-intelligence"
-  | "alien-realism"
   | "transhumanism-posthumanism"
+  | "embodied-intelligence"
+  | "operational-shape-realism"
+  | "operational-nihilism"
+  | "alien-realism"
+  | "xenoscience"
+  | "transcendental-dissolution"
   | "marxian-political-economy"
-  | "philosophy-of-science";
+  | "ethics-intelligence";
 
 export type CatalogFile = { name: string; size: number | null; url: string };
 
@@ -30,7 +30,9 @@ export type CatalogRecord = {
   authors: string[];
   publicationDate: string | null;
   programmes: ProgrammeId[];
-  programmeBasis: "title-keywords";
+  programmeBasis: "title-keywords" | "author-assigned";
+  /** Keywords as given on the work's PhilArchive record (only for records registered from PhilArchive). */
+  keywords?: string[];
   abstract: string | null;
   publicationType: "repository-deposit" | "philpapers-record" | "site-preprint";
   repositoryResourceType: string | null;
@@ -166,9 +168,12 @@ export const recordById = new Map(records.map((r) => [r.id, r]));
 export const books = booksJson as Book[];
 export const bookById = new Map(books.map((b) => [b.id, b]));
 
-export type SelectedWork = { title: string; refs: { kind: "pub" | "book"; id: string }[]; matchBasis: string };
+export type SelectedWork = { system?: string; title: string; refs: { kind: "pub" | "book"; id: string }[]; matchBasis: string };
 export const selectedWorks = selectedJson.selectedWorks as SelectedWork[];
 export const researchInProgress = selectedJson.researchInProgress as { title: string; note: string }[];
+
+/** Keywords of a work: those of its site paper, else those given on its PhilArchive record. */
+export const recordKeywords = (r: Pick<CatalogRecord, "sitePaper" | "keywords">) => r.sitePaper?.keywords ?? r.keywords ?? [];
 
 export const fullTitle = (r: { title: string; subtitle: string | null }) => (r.subtitle ? `${r.title}: ${r.subtitle}` : r.title);
 
@@ -208,7 +213,7 @@ export function toBibtex(r: CatalogRecord) {
     ["doi", r.doi],
     ["url", `${site.url}/en/publications/${r.id}`],
     ["publisher", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
-    ["keywords", r.sitePaper?.keywords.join(", ") || null],
+    ["keywords", recordKeywords(r).join(", ") || null],
     ["note", r.publicationStatus],
   ];
   const body = f.filter(([, v]) => v).map(([k, v]) => `  ${k} = {${bibEscape(v!)}}`).join(",\n");
@@ -225,8 +230,8 @@ export function toRis(r: CatalogRecord) {
     ["PY", r.publicationDate?.slice(0, 4) ?? null],
     ["DO", r.doi],
     ["UR", `${site.url}/en/publications/${r.id}`],
-    ...(r.sitePaper?.keywords ?? []).map((k) => ["KW", k] as [string, string]),
-    ["AB", r.sitePaper && r.abstract ? r.abstract.replace(/\s*\n\s*/g, " ") : null],
+    ...recordKeywords(r).map((k) => ["KW", k] as [string, string]),
+    ["AB", (r.sitePaper || r.keywords) && r.abstract ? r.abstract.replace(/\s*\n\s*/g, " ") : null],
     ["PB", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
     ["N1", r.publicationStatus],
     ["ER", ""],
@@ -356,7 +361,7 @@ export function toCslJson(r: CatalogRecord) {
     ...(r.sitePaper ? { publisher: "P/A Institute", version: String(r.sitePaper.versions.length) } : {}),
     ...(r.paid ? { number: r.paid } : {}),
     ...(r.abstract ? { abstract: r.abstract } : {}),
-    ...(r.sitePaper?.keywords.length ? { keyword: r.sitePaper.keywords.join(", ") } : {}),
+    ...(recordKeywords(r).length ? { keyword: recordKeywords(r).join(", ") } : {}),
     ...(r.license ? { license: r.license } : {}),
   };
 }

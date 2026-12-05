@@ -18,7 +18,7 @@ export default async function Experiments({ params }: { params: Promise<{ locale
       <PageHeader
         eyebrow={locale === "ja" ? "実験" : "Experiments"}
         title={locale === "ja" ? "実験" : "Experiments"}
-        lead="Experimental and computational research records. Each record states its kind of evidence separately from its implementation state, observation state, and outcome. Theoretical objectives are never shown as completed implementations."
+        lead="Experimental and computational research records. Each study is set out in the same order — proposition, operated object, intervention (before / after), control, measurement, verdict (supported / refuted / undetermined), consequence — and states its kind of evidence separately from its implementation state and outcome. Negative results are shown. Theoretical objectives are never shown as completed implementations."
       >
         <UntranslatedNotice locale={locale} />
       </PageHeader>
@@ -29,7 +29,7 @@ export default async function Experiments({ params }: { params: Promise<{ locale
             return <li key={c} className="border border-border px-3 py-2"><span className="text-foreground">{evidenceClassLabel[c]}</span> <span className="text-muted">· {n} record{n === 1 ? "" : "s"}</span></li>;
           })}
         </ul>
-        <p className="mt-3 max-w-[80ch] text-sm text-muted">No physical experiment and no proposed-experiment protocol has been recorded on this site. All current records are computational experiments or simulations.</p>
+        <p className="mt-3 max-w-[80ch] text-sm text-muted">No physical experiment and no proposed-experiment protocol has been recorded on this site. All current records are computational experiments or simulations; none is measured data from a physical system. Images elsewhere on the site are labelled as measured data, executed simulation, concept diagram or design drawing.</p>
       </Section>
       {classes.filter((c) => experiments.some((e) => e.evidenceClass === c)).map((c) => (
         <Section key={c} id={c} title={evidenceClassLabel[c]}>

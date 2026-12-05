@@ -3,33 +3,153 @@ import type { ProgrammeId } from "@/lib/catalog";
 export type Programme = {
   id: ProgrammeId;
   title: string;
+  titleJa: string;
+  /** One-paragraph statement of the area (author's directive of 5 December 2026), English and Japanese. */
+  summary: { en: string; ja: string };
   /** Scope as stated by the author. Empty when no scope statement has been supplied. */
   scope: string[];
   /** Where the scope statement comes from. */
   scopeSource: string | null;
   /** Distinctions the author asked to be kept explicit. */
   distinctions?: string[];
+  /** Traditional fields this area is connected to (political philosophy, philosophy of science, epistemology, ethics, ...). */
+  connections: { en: string; ja: string }[];
   /** Research records on this site (programmes, concepts, systems) that belong to this programme. */
   relatedNodes: string[];
 };
 
 const brief = "Author's site brief, 1 December 2026";
+const brief5 = "Author's directive, 5 December 2026";
+
+const F = {
+  pos: { en: "Philosophy of science", ja: "科学哲学" },
+  epi: { en: "Epistemology", ja: "認識論" },
+  pol: { en: "Political philosophy", ja: "政治哲学" },
+  eth: { en: "Ethics", ja: "倫理学" },
+  mind: { en: "Philosophy of mind", ja: "心の哲学" },
+  meta: { en: "Metaphysics and ontology", ja: "形而上学・存在論" },
+  pe: { en: "Political economy", ja: "政治経済学" },
+  law: { en: "Philosophy of law", ja: "法哲学" },
+  neuro: { en: "Neurobiophysics", ja: "神経生物物理学" },
+  eng: { en: "Neuromorphic engineering", ja: "ニューロモルフィック工学" },
+  math: { en: "Philosophy of mathematics", ja: "数学の哲学" },
+  qm: { en: "Philosophy of physics", ja: "物理学の哲学" },
+};
 
 /**
- * Research programmes of P/A Institute (programme list supplied by the author on 2 December 2026).
- * Interconnected programmes — not a closed philosophical system and not a developmental hierarchy.
+ * The nine research areas of P/A Institute (author's directive, 5 December 2026), centred on transhumanism and
+ * xenoneural research. Interconnected areas — not a closed philosophical system and not a developmental hierarchy.
+ * Ids are kept from the earlier programme list so that existing URLs stay stable.
  */
 export const programmes: Programme[] = [
   {
+    id: "transhumanism-posthumanism",
+    title: "Transhumanism and Heterogeneous Embodiment",
+    titleJa: "トランスヒューマニズムと異種身体化",
+    summary: {
+      en: "How bodies are transformed, extended, subtracted from and redesigned, and under which material and institutional conditions such transformations remain reversible, available, or valuable.",
+      ja: "身体がどのように変容・拡張・減算・再設計されるのか、そしてその変容がどの物質的・制度的条件のもとで可逆的・利用可能・価値あるものであり続けるのかを研究する。",
+    },
+    scope: [
+      "Heterogeneous embodiment",
+      "Reversible and irreversible bodily transformations",
+      "Successor bodies and the inheritance of criteria for improvement",
+      "Asian Transhumanism",
+      "Industrial anatomy",
+      "Technological dependence",
+      "The material conditions of effective freedom",
+      "The transformation of collective agency",
+    ],
+    scopeSource: `${brief}; ${brief5}`,
+    connections: [F.eth, F.pol, F.mind],
+    relatedNodes: ["ext-roden", "xenobody", "xeno-14"],
+  },
+  {
+    id: "embodied-intelligence",
+    title: "Xenoneural Research and Neurobiophysics",
+    titleJa: "ゼノ神経研究と神経生物物理学",
+    summary: {
+      en: "The implementation and test of Operational-Shape Realism, Operational Nihilism, Alien Sensor Realism and Xenoscience in neurobiophysics, spiking neural networks, neuromorphic engineering and heterogeneous material substrates. It is not a new standalone system.",
+      ja: "作動形状実在論・作動的ニヒリズム・異星センサー実在論・ゼノサイエンスを、神経生物物理学、スパイキングニューラルネットワーク、ニューロモルフィック工学、異種物質基盤において実装し検証する研究。新たな独立体系ではない。",
+    },
+    scope: [
+      "Xenoneural Engineering",
+      "Neural operational shapes: formation, retention, transformation, expiration and reconstruction",
+      "Embodied Spiking Neural Networks",
+      "Membrane conductance and synaptic subtraction",
+      "Neuromorphic iontronics and biohybrid systems",
+      "Heterogeneous sensory discrimination",
+      "Physical AI and sensorimotor learning",
+    ],
+    scopeSource: `${brief}; ${brief5}`,
+    distinctions: [
+      "Theoretical propositions, executed computational experiments, simulation results, implemented software, hardware designs, future physical experiments, and collaboration or product plans are listed separately. Work that has not been carried out is not presented as done.",
+    ],
+    connections: [F.neuro, F.eng, F.pos, F.mind],
+    relatedNodes: ["philosophical-ai", "zoitpcs", "body-without-commands", "xenosnn"],
+  },
+  {
     id: "operational-shape-realism",
     title: "Operational-Shape Realism",
+    titleJa: "作動形状実在論",
+    summary: {
+      en: "A realism about multiscale operational shapes: how operations emerge, are retained, transform and expire across physical, biological, computational and institutional configurations, without closure into a final ontology.",
+      ja: "多スケールの作動形状についての実在論。物理的・生物的・計算的・制度的配置にわたって作動がどのように発生・保持・変容・消滅するかを、最終的な存在論へ閉じることなく研究する。",
+    },
     scope: ["Multiscale operational shapes", "Heterogeneous material relations", "Operational transitions", "Retention", "Extinction", "Non-Closure Realism"],
     scopeSource: brief,
+    connections: [F.meta, F.pos, F.epi],
     relatedNodes: ["osr", "non-closure", "tosm"],
   },
   {
+    id: "operational-nihilism",
+    title: "Operational Nihilism and Subtractive Bodily Practice",
+    titleJa: "作動的ニヒリズムと減算的身体実践",
+    summary: {
+      en: "The Non-Guaranteed Life and subtractive bodily practice: what remains, ceases or is generated when operations are withdrawn from a body, and under which conditions such practices remain available or become invalid.",
+      ja: "保証されない生と減算的身体実践。身体から作動を取り去るとき何が残り、何が止み、何が生じるのか、そしてその実践がどの条件で利用可能であり続け、あるいは無効になるのかを研究する。",
+    },
+    scope: [
+      "The Non-Guaranteed Life",
+      "Subtractive bodily practice",
+      "Non-teleological transformation",
+      "Laoist operational shapes",
+      "The ten current bodily practices (ON10)",
+      "XenoBody-14",
+      "The material and institutional conditions under which these practices remain available or become invalidated",
+    ],
+    scopeSource: brief,
+    distinctions: ["Philosophical proposals, bodily-practice instructions, and empirically supported physiological claims are distinguished. No physiological claim on this site is presented as empirically supported unless a source is cited for it."],
+    connections: [F.eth, F.mind, F.epi],
+    relatedNodes: ["nihilistic-operationalism", "xenobody", "xeno-14"],
+  },
+  {
+    id: "alien-realism",
+    title: "Alien Sensor Realism",
+    titleJa: "異星センサー実在論",
+    summary: {
+      en: "How observational discriminators fix what can be detected, formulated and questioned, and how heterogeneous sensors and bodies could transform the distinctions, problems and domains available to inquiry.",
+      ja: "観測の弁別器が、検出・定式化・問いの可能な範囲をどのように定めるのか、そして異種のセンサーや身体が探究に利用可能な区別・問題・領域をどのように変えうるのかを研究する。",
+    },
+    scope: [
+      "Observational discriminators",
+      "Heterogeneous sensors and bodies",
+      "Unsolved, unformulated and unformulable problems",
+      "The material genesis of unknown philosophical domains",
+      "Numerical exteriority and nonhuman forms of discrimination",
+    ],
+    scopeSource: `${brief5}; terms from the author's papers in this area`,
+    connections: [F.epi, F.pos, F.math],
+    relatedNodes: [],
+  },
+  {
     id: "xenoscience",
-    title: "Xenoscience and Automated Physics",
+    title: "Xenoscience and Autonomous Scientific Inquiry",
+    titleJa: "ゼノサイエンスと自律的科学探究",
+    summary: {
+      en: "Scientific operations beyond inherited epistemic architectures: automated and autonomous science, heterogeneous scientific operations, and the observational and computational infrastructure (Total Observation, the Ziran System) through which they are tested.",
+      ja: "継承された認識論的構造を超える科学的作動。自動化・自律化された科学、異種的な科学的作動、それを検証する観測・計算基盤（全観測、Ziran System）を研究する。",
+    },
     scope: [
       "Automated Physics",
       "Heterogeneous scientific operations",
@@ -38,126 +158,139 @@ export const programmes: Programme[] = [
       "Scientific autonomy",
       "The absence of universal governing laws, as a philosophical hypothesis",
       "The revisability of scientific configurations",
-    ],
-    scopeSource: brief,
-    relatedNodes: ["xenoscience", "anescire", "hrgi", "cicgi", "stellarization"],
-  },
-  {
-    id: "total-observation-ziran",
-    title: "Total Observation and the Ziran System",
-    scope: [
-      "Multiscale observation",
-      "Address domains",
-      "Acquisition",
-      "Recording",
-      "Retention",
-      "Replay",
-      "Intervention",
-      "Ziran System",
-      "Xeno Ziran Simulator",
-      "Computational research infrastructure",
+      "Total Observation: multiscale observation, address domains, acquisition, recording, retention, replay, intervention",
+      "Ziran System, Xeno Ziran Simulator and computational research infrastructure",
       "Experimental reproducibility",
     ],
-    scopeSource: `${brief} (scopes of the former Xenophysics and Research Engineering programmes, merged)`,
+    scopeSource: `${brief} (including the scope of the former Total Observation and Ziran System programme)`,
     distinctions: ["The unrestricted ambition of Total Observation is distinct from technically achievable, finite observational coverage."],
-    relatedNodes: ["ziran-system", "xz-simulator", "xz-runtime", "tii", "xb-tro", "autonomous-rd"],
+    connections: [F.pos, F.epi, F.qm],
+    relatedNodes: ["xenoscience", "anescire", "hrgi", "cicgi", "stellarization", "ziran-system", "xz-simulator", "xz-runtime", "tii", "xb-tro", "autonomous-rd"],
   },
   {
-    id: "operational-nihilism",
-    title: "Operational Nihilism and Embodied Practice",
+    id: "transcendental-dissolution",
+    title: "Transcendental Dissolution",
+    titleJa: "超越論的解体",
+    summary: {
+      en: "The dissolution and transformation of self-boundaries and of the observer, distinguished from the operations through which such dissolution is recognized, justified or valued as knowledge or transcendence.",
+      ja: "自己境界と観測者の解体・変容を、その解体が知識や超越として認識・正当化・評価される作動から区別して研究する。",
+    },
     scope: [
-      "The Non-Guaranteed Life",
-      "Subtractive bodily practice",
-      "Non-teleological transformation",
-      "Laoist operational shapes",
-      "The ten current bodily practices",
-      "XenoBody-14",
-      "The material and institutional conditions under which these practices remain available or become invalidated",
+      "Ontological dissolution and material transcendental dissolution",
+      "Self-boundary dissolution and the Myth of the Given",
+      "The dissolution and transformation of the observer",
+      "Cartesian radical doubt and neurobiophysical subtraction",
+      "The Transcendental Clues series",
     ],
-    scopeSource: brief,
-    distinctions: ["Philosophical proposals, bodily-practice instructions, and empirically supported physiological claims are distinguished. No physiological claim on this site is presented as empirically supported unless a source is cited for it."],
-    relatedNodes: ["nihilistic-operationalism", "xenobody", "xeno-14"],
-  },
-  {
-    id: "embodied-intelligence",
-    title: "Embodied Spiking Neural Networks",
-    scope: ["Embodied Spiking Neural Networks", "Heterogeneous intelligence", "Neurobiophysical differentiation", "Subtractive neural development", "Physical AI", "Sensorimotor learning"],
-    scopeSource: brief,
-    relatedNodes: ["philosophical-ai", "zoitpcs", "body-without-commands", "xenosnn"],
-  },
-  {
-    id: "alien-realism",
-    title: "Alien Realism",
-    scope: [],
-    scopeSource: null,
+    scopeSource: `${brief5}; terms from the author's papers in this area`,
+    connections: [F.epi, F.mind, F.qm],
     relatedNodes: [],
   },
   {
-    id: "transhumanism-posthumanism",
-    title: "Transhumanism and Posthuman Intelligence",
-    scope: [
-      "Reversible and irreversible bodily transformations",
-      "Asian Transhumanism",
-      "Industrial anatomy",
-      "Technological dependence",
-      "The material conditions of effective freedom",
-      "The transformation of collective agency",
-    ],
-    scopeSource: brief,
-    relatedNodes: ["ext-roden"],
-  },
-  {
     id: "marxian-political-economy",
-    title: "Political Economy of Technological Transformation",
-    scope: ["Capital accumulation", "AI credit scoring", "Intellectual labour", "Data workers", "Bodily augmentation", "Institutional authority", "Technological reproduction", "Non-teleological institutional design"],
-    scopeSource: brief,
+    title: "Political Economy and Collective Intervention",
+    titleJa: "政治経済学と集団的介入",
+    summary: {
+      en: "The political economy of technological transformation, and institutional designs through which affected people can contest, intervene in and change the rules of AI scoring and other technical authorities.",
+      ja: "技術的変容の政治経済学と、影響を受ける人々がAIスコアリングなどの技術的権威に異議を申し立て、介入し、そのルールを変えるための制度設計を研究する。",
+    },
+    scope: [
+      "Capital accumulation",
+      "AI credit scoring",
+      "Credit Score Communism System (CSCS): collective intervention in AI scoring",
+      "Intellectual labour and data workers",
+      "Bodily augmentation",
+      "Institutional authority and contestability",
+      "Technological reproduction",
+      "Non-teleological institutional design",
+    ],
+    scopeSource: `${brief}; ${brief5}`,
+    connections: [F.pol, F.pe, F.law],
     relatedNodes: ["audit-philosophy"],
   },
   {
-    id: "philosophy-of-science",
-    title: "Philosophy of Science",
+    id: "ethics-intelligence",
+    title: "Ethics and the Transformation of Intelligence",
+    titleJa: "倫理と知性の変容",
+    summary: {
+      en: "What changes in ethical and normative participation when intelligence, rationality and the bodies that bear them are transformed: criteria of improvement, routes of refusal, human dignity, and the limits of attributing knowledge or consciousness to artificial systems.",
+      ja: "知性・合理性とそれを担う身体が変容するとき、倫理的・規範的参加の何が変わるのか。改良の基準、拒否の経路、人間の尊厳、人工システムへの知識や意識の帰属の限界を研究する。",
+    },
     scope: [
-      "Methodological Naturalism and Methodological Pragmatism",
-      "Critical engagement with Marx, Hegel, Aristotle, Laozi, Sellars, Brandom, Brassier, Land, Roden, Negarestani, Wolfendale, Simondon, Rouse, O'Shea, and Hui",
-      "The critique of inferential privilege",
-      "The critique of cybernetics",
-      "The critique of philosophical mediation",
-      "The distinction between logical validity and material efficacy",
+      "Criteria for improvement and their inheritance",
+      "Routes of refusal and ethical synchronization",
+      "Human dignity under technological acceleration",
+      "Finite artificial cognition and institutional audit",
+      "The limits of attributing knowledge or consciousness to artificial systems",
     ],
-    scopeSource: `${brief} (scope of the former Philosophical Research programme)`,
+    scopeSource: `${brief5}; terms from the author's papers in this area`,
+    connections: [F.eth, F.pol, F.mind],
     relatedNodes: ["post-brassier", "xenoantiphilosophy", "ext-pittsburgh", "ext-hegel", "ext-simondon"],
   },
 ];
 
 export const programmeById = new Map(programmes.map((p) => [p.id, p]));
 
-/** Programme ids used before 2 December 2026, mapped to their current programme. */
+/** Programme ids used before, mapped to their current area (their URLs redirect there). */
 export const formerProgrammeIds: Record<string, ProgrammeId> = {
-  xenophysics: "total-observation-ziran",
-  "research-engineering": "total-observation-ziran",
-  "philosophical-research": "philosophy-of-science",
+  xenophysics: "xenoscience",
+  "research-engineering": "xenoscience",
+  "philosophical-research": "xenoscience",
+  "total-observation-ziran": "xenoscience",
+  "philosophy-of-science": "xenoscience",
 };
+
+/**
+ * Traditional fields kept explicit (author's directive, 5 December 2026): each is listed with the areas
+ * through which P/A's research connects to it.
+ */
+export const traditionalFields: { en: string; ja: string; areas: ProgrammeId[] }[] = [
+  { en: "Political philosophy", ja: "政治哲学", areas: ["marxian-political-economy", "ethics-intelligence", "transhumanism-posthumanism"] },
+  { en: "Philosophy of science", ja: "科学哲学", areas: ["xenoscience", "operational-shape-realism", "embodied-intelligence", "alien-realism"] },
+  { en: "Epistemology", ja: "認識論", areas: ["alien-realism", "transcendental-dissolution", "xenoscience", "operational-shape-realism"] },
+  { en: "Ethics", ja: "倫理学", areas: ["ethics-intelligence", "transhumanism-posthumanism", "operational-nihilism"] },
+];
 
 export const identity = {
   name: "P/A Institute",
-  tagline: "Independent Research in Philosophy, Science, and Technology",
-  taglineJa: "哲学・科学・技術の独立研究機関",
-  method: "Methodological Naturalism and Methodological Pragmatism",
-  methodJa: "方法論的自然主義と方法論的プラグマティズム",
+  tagline: "Transhumanism and Xenoneural Research",
+  taglineJa: "トランスヒューマニズムとゼノ神経研究",
+  method: "Methodological Naturalism, Pragmatism, and Functionalism",
+  methodJa: "方法論的自然主義・プラグマティズム・機能主義",
   description: [
-    "P/A Institute investigates the emergence, transformation, retention, and extinction of operational shapes across physical, biological, computational, technological, institutional, and historical configurations.",
-    "Its research integrates philosophical inquiry, scientific observation, computational experimentation, embodied practice, and the political economy of technological transformation.",
+    "P/A Institute is an independent research institute dedicated to transhumanism, xenoneural research, heterogeneous embodiment, operational-shape realism, and the material transformation of intelligence, rationality, and scientific inquiry.",
+    "Its research is grounded in methodological naturalism, pragmatism and functionalism, which together underpin an embodied pragmatism of rational extension.",
   ],
   descriptionJa: [
-    "P/A Instituteは、物理的・生物的・計算的・技術的・制度的・歴史的な配置にわたって、作動形状の発生・変容・保持・消滅を研究する。",
-    "その研究は、哲学的探究、科学的観察、計算実験、身体実践、そして技術的変容の政治経済学を統合する。",
+    "P/A Instituteは、トランスヒューマニズム、ゼノ神経研究、異種身体化、作動形状実在論、知性・合理性・科学的探究の物質的変容を研究する独立研究機関である。",
+    "その研究は、方法論的自然主義・プラグマティズム・機能主義に立脚し、それらが合理性拡張の身体プラグマティズムを基礎づける。",
   ],
   founderRole: "Founder and Independent Researcher",
   founderRoleJa: "創設者・独立研究者",
   person: "Naoto Fujie",
-  role: "Philosopher, Independent Researcher, and Developer",
+  role: "Independent Researcher",
   /** Former identity text, kept for the About page. */
   formerName: "p/A — Philosophical AI",
+  formerTagline: "Independent Research in Philosophy, Science, and Technology",
+};
+
+/**
+ * Division of roles (author's directive, 5 December 2026). This states subject matter only: no legal,
+ * organisational, funding, licensing or collaboration relationship between the two is asserted.
+ */
+export const roleSeparation = {
+  pa: {
+    en: "P/A Institute: theory, philosophy of science, propositions, experimental design, ethics, and heterogeneous embodiment.",
+    ja: "P/A Institute：理論、科学哲学、命題、実験設計、倫理、異種身体化。",
+  },
+  fujieDenko: {
+    en: "Fujie Denko: Xenoneural Engineering and Hardware Manufacturing.",
+    ja: "Fujie Denko：Xenoneural Engineering and Hardware Manufacturing（ゼノ神経工学とハードウェア製造）。",
+  },
+  note: {
+    en: "This is a division of subject matter. No legal, organisational, funding, licensing or collaboration relationship between P/A Institute and Fujie Denko is stated here.",
+    ja: "これは研究・事業の対象領域の区分です。P/A Institute と Fujie Denko の間の法的・組織的・資金的・ライセンス・共同研究の関係については、ここでは何も表明していません。",
+  },
 };
 
 /** Essay titles listed on platodesignlab.com. Their texts are not published on this site. */

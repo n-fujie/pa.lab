@@ -1,34 +1,48 @@
 {
  "selectedWorks": [
   {
-   "title": "Operational Nihilism",
+   "system": "Operational-Shape Realism",
+   "title": "Ziran System: A General Theory of Operational-Shape Realism",
    "refs": [
     {
      "kind": "book",
-     "id": "operational-nihilism"
+     "id": "ziran-system-a-general-theory-of-operational-shape-realism"
     },
+    {
+     "kind": "pub",
+     "id": "pp-FUJOPD"
+    }
+   ],
+   "matchBasis": "Exact title (book and PhilPapers record)"
+  },
+  {
+   "system": "Operational Nihilism",
+   "title": "Operational Nihilism. The Non-Guaranteed Life: Mechanical Neo-Rationalist Body Engineering, Posthuman Enlightenment, and High-Velocity AI-Scored Sociality",
+   "refs": [
     {
      "kind": "pub",
      "id": "zenodo-24734157"
-    }
-   ],
-   "matchBasis": "Exact title (book); Zenodo deposit with the same title and subtitle"
-  },
-  {
-   "title": "Operational-Shape Philosophy",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-23201560"
     },
     {
      "kind": "book",
-     "id": "operational-shape-philosophy-a-general-theory-of-being-conce"
+     "id": "operational-nihilism"
     }
    ],
-   "matchBasis": "Exact title"
+   "matchBasis": "Latest deposit (2026-12-02) with the book of the same title"
   },
   {
+   "system": "Alien Sensor Realism",
+   "title": "Alien Sensor Realism: From Human Ocular Observation Discriminator–Centered Science to Xenoscience",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24718726"
+    }
+   ],
+   "matchBasis": "Title followed by subtitle"
+  },
+  {
+   "system": "Xenoscience",
    "title": "Xenoscience",
    "refs": [
     {
@@ -43,149 +57,44 @@
    "matchBasis": "Exact title"
   },
   {
-   "title": "Xenophysics",
+   "system": "Xenoneural Engineering",
+   "title": "Xenoneural Engineering: Subtractive Reconstruction of Neural Operational Shapes, Heterogeneous Embodiment, and the Exploration of Unknown Forms of Intelligence",
    "refs": [
     {
      "kind": "pub",
-     "id": "zenodo-24640250"
+     "id": "pp-FUJXES"
     }
    ],
-   "matchBasis": "Record title begins with “Xenophysics” followed by its subtitle"
+   "matchBasis": "PhilArchive record FUJXES, full text checked 2026-12-05"
   },
   {
-   "title": "Operatima & Operisma",
+   "system": "Credit Score Communism System",
+   "title": "Credit Score Communism System (CSCS): Collective Intervention in AI Scoring and the Operational Intervals of the Marx and Arendt Machines",
    "refs": [
     {
      "kind": "pub",
-     "id": "zenodo-24531000"
+     "id": "pp-FUJCSC"
     }
    ],
-   "matchBasis": "Both priority titles are published together as one work under this title"
+   "matchBasis": "PhilArchive record FUJCSC, full text checked 2026-12-05"
   },
   {
-   "title": "Zero Truncation",
+   "system": "Transcendental Clues",
+   "title": "Transcendental Clues IV: Transcendental Dissolution",
    "refs": [
     {
      "kind": "pub",
-     "id": "zenodo-24687030"
+     "id": "pp-FUJTCI-3"
     }
    ],
-   "matchBasis": "Title followed by subtitle"
-  },
-  {
-   "title": "The Absence of Laws",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24644737"
-    }
-   ],
-   "matchBasis": "Exact title"
-  },
-  {
-   "title": "The Operational Shapes of Intelligence and Subordination",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24652503"
-    }
-   ],
-   "matchBasis": "Title followed by subtitle"
-  },
-  {
-   "title": "The Disenchantment of Philosophy",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24657838"
-    }
-   ],
-   "matchBasis": "Title followed by subtitle"
-  },
-  {
-   "title": "The Price of Reversible and Irreversible Transhumanism",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24682933"
-    }
-   ],
-   "matchBasis": "Title followed by subtitle"
-  },
-  {
-   "title": "Marx Against Brassier",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24397982"
-    },
-    {
-     "kind": "book",
-     "id": "marx-against-brassier"
-    }
-   ],
-   "matchBasis": "Exact title"
-  },
-  {
-   "title": "Marx Returns to Neo-China in Nickland",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24412122"
-    },
-    {
-     "kind": "book",
-     "id": "marx-returns-to-neo-china-in-nickland"
-    }
-   ],
-   "matchBasis": "Published under the fuller title “… in Nickland”"
-  },
-  {
-   "title": "The Extinction Circuit",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24415863"
-    }
-   ],
-   "matchBasis": "Exact title"
-  },
-  {
-   "title": "Asian Transhumanism",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24422076"
-    }
-   ],
-   "matchBasis": "Exact title"
-  },
-  {
-   "title": "Alien Sensor Realism",
-   "refs": [
-    {
-     "kind": "pub",
-     "id": "zenodo-24718726"
-    }
-   ],
-   "matchBasis": "Title followed by subtitle"
-  },
-  {
-   "title": "If the Young Marx Lived in Contemporary AI Credit-Scoring Society II",
-   "refs": [
-    {
-     "kind": "book",
-     "id": "if-the-young-marx-lived-in-contemporary-ai-credit-scoring-so"
-    },
-    {
-     "kind": "pub",
-     "id": "zenodo-24672400"
-    }
-   ],
-   "matchBasis": "Exact title (book)"
+   "matchBasis": "Latest study of the series; PhilArchive record FUJTCI-3, full text checked 2026-12-05"
   }
  ],
  "researchInProgress": [
+  {
+   "title": "Subtractive Transhumanism",
+   "note": "No work with this title was found on PhilPapers/PhilArchive or in this catalogue (checked 2026-12-05). Related published works — Asian Transhumanism; Operational Nihilism and Subtractive Neural Development — are not assumed to be this work."
+  },
   {
    "title": "Operational Shapes",
    "note": "No record with this exact title was found on Zenodo, ORCID, the author's PhilPapers list or Amazon. A distinct deposit, “Operational Shapes Across Life, AI, and Algorithms”, exists and is not assumed to be this work."
@@ -193,10 +102,6 @@
   {
    "title": "Operisma",
    "note": "Not found as a standalone record; see “Operatima & Operisma”."
-  },
-  {
-   "title": "Subtractive Bodily Practice and Transhumanism",
-   "note": "No public record found."
   },
   {
    "title": "Marx After Brassier",

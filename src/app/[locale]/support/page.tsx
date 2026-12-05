@@ -58,7 +58,7 @@ export default async function Support({ params }: { params: Promise<{ locale: st
         }
       />
 
-      <Section title={ja ? "支援金の使途" : "How support is used"}>
+      <Section title={ja ? "支援の対象となる活動" : "What support is used for"}>
         <dl className="grid max-w-[72ch] gap-4 sm:grid-cols-2">
           {USES.map((u) => (
             <div key={u.en[0]} className="border-t border-border pt-3">

@@ -2,8 +2,8 @@
  "checkedAt": "2026-12-05",
  "method": "Each PhilPapers/PhilArchive record opened in a browser on philarchive.org/rec/<id>; full text = the record's Download file fetched from philarchive.org/archive/<id> (HTTP 200, PDF or DOCX by its first bytes).",
  "summary": {
-  "fullTextPdf": 47,
-  "fullTextDocx": 54,
+  "fullTextPdf": 55,
+  "fullTextDocx": 59,
   "bibliographicOnly": 19,
   "notChecked": 0
  },
@@ -746,6 +746,84 @@
    "page": null,
    "title": null,
    "reason": "not on PhilArchive (404)"
+  },
+  "FUJXES": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJXES",
+   "title": "Xenoneural Engineering: Subtractive Reconstruction of Neural Operational Shapes, Heterogeneous Embodiment, and the Exploration of Unknown Forms of Intelligence"
+  },
+  "FUJWBD": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJWBD",
+   "title": "When Bodies Design Their Successors: The Landian Self-Proliferating Body, Heterogeneous Embodiment, the Inheritance and Transformation of Criteria for Improvement, Transitions in the Speed and Rate of Ethical Synchronization, Cthulhuoid Ethical Rupture, and the Practice of Operational Nihilism"
+  },
+  "FUJTCI-3": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTCI-3",
+   "title": "Transcendental Clues IV: Transcendental Dissolution: The Material Locality of Epistemic and Transcendent Value. Descartes, Schechter, Letheby, Roden, Ontological Dissolution, Heterogeneous Embodiment, and ON10 Practices"
+  },
+  "FUJTDA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTDA",
+   "title": "The Dissolution and Transformation of the Observer: Quantum Measurement, Self-Boundary Dissolution, and Heterogeneous Embodiment"
+  },
+  "FUJTMG": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTMG",
+   "title": "The Material Genesis of Unknown Philosophical Domains: Heterogeneous Intelligences, Alien Sensor Realism, and the Non-Equivalence of Unsolved and Unformulable Problems"
+  },
+  "FUJTCI-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTCI-2",
+   "title": "Transcendental Clues III: Is Self-Boundary Dissolution Knowledge, and Is It Given?: Cartesian Radical Doubt, Mystical Experience, the Myth of the Given, and Alien Sensor Realism"
+  },
+  "FUJTNO-4": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTNO-4",
+   "title": "The Non-Equivalence of Cartesian and Neurobiophysical Subtraction: Algebraic Elimination, the Persistence of Operational Shapes, Mind Itself, and Alien Sensor Realism"
+  },
+  "FUJCOQ": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJCOQ",
+   "title": "Critique of Qabbala 101: The Non-Equivalence of Independence from Human Meaning and Independence from Human Forms of Discrimination, the Subtractive Examination of Numerical Operational Shapes, Nonhuman Exteriority, and Testing Alien Sensor Realism"
+  },
+  "FUJCSC": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJCSC",
+   "title": "Credit Score Communism System (CSCS): Collective Intervention in AI Scoring and the Operational Intervals of the Marx and Arendt Machines"
+  },
+  "NAOAWC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOAWC",
+   "title": "Artificial World Constitution and the Transcendental Remainder: Finite Artificial Cognition and Institutional Audit"
+  },
+  "FUJCFT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCFT",
+   "title": "Communication Failure Theory: Heterogeneous Autonomous Science, Phenomenological Subjects, Unobservable Communicative Operations, Credit Scoring, Structural Mapping, Historical Reinsertion, Reality Permeation, and Xenoscience"
+  },
+  "FUJVTB": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJVTB",
+   "title": "10V — THE GENESIS OF REALITY, KNOWLEDGE, AND OPERATION Ten Philosophical Positions in Generative Confrontation"
+  },
+  "FUJPTW": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPTW",
+   "title": "P/A — THE DICTIONARY OF OPERATIONAL PHILOSOPHY Reality, Ontology, Knowledge, Concepts, Science, Artificial Intelligence, and the Operational Genesis of Philosophical Distinctions"
   }
  }
 }

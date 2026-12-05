@@ -44,16 +44,17 @@ function splitTitle(raw) {
   return { title: raw.trim(), subtitle: null };
 }
 
+// Nine research areas (author's directive, 5 December 2026). Title keywords are an index aid, not the author's classification.
 const PROGRAMMES = [
-  ["operational-shape-realism", ["operational shape", "operational-shape", "non-closure", "reality as a whole", "ontolog"]],
-  ["xenoscience", ["xenoscience", "automated physics", "alien sensor", "scientific autonomy", "autonomous science", "automated science", "discriminator"]],
-  ["total-observation-ziran", ["total observation", "ziran", "xenophysics", "address domain", "simulator", "runtime", "reproducib"]],
-  ["operational-nihilism", ["nihilism", "nihilistic", "laozi", "laozian", "laoist", "askesis", "bodily practice", "embodied practice", "non-guaranteed", "subtractive", "xenobody"]],
-  ["embodied-intelligence", ["spiking", " snn", "neural", "embodied intelligence", "physical ai", "sensorimotor"]],
-  ["alien-realism", [/\balien\b/]],
-  ["transhumanism-posthumanism", ["transhuman", "posthuman", "augmentation", "reversible"]],
-  ["marxian-political-economy", ["marx", "capital", "credit-scoring", "credit scoring", "labour", "labor", "neo-china", "political economy", "accumulation"]],
-  ["philosophy-of-science", ["philosophy of science", "science", "scientific", "naturalism", "pragmatism", "laws", "epistem", "sellars", "brandom", "rouse", "o'shea", "brassier", "negarestani", "wolfendale", "inferential", "cybernetic"]],
+  ["transhumanism-posthumanism", ["transhuman", "posthuman", "augmentation", "reversible", "embodiment", "xenobody", "bodies", "successor", "prosthe", "cyborg"]],
+  ["embodied-intelligence", ["xenoneural", "neural", "neuro", "spiking", " snn", "neuromorphic", "physical ai", "sensorimotor", "embodied intelligence", "iontronic", "biohybrid", "brain"]],
+  ["operational-shape-realism", ["operational shape", "operational-shape", "non-closure", "reality as a whole", "ontolog", "operatima", "operisma"]],
+  ["operational-nihilism", ["nihilism", "nihilistic", "laozi", "laozian", "laoist", "askesis", "bodily practice", "embodied practice", "non-guaranteed", "subtractive", "subtraction", "meditation", "martial"]],
+  ["alien-realism", [/\balien\b/, "discriminator"]],
+  ["xenoscience", ["xenoscience", "automated physics", "xenophysics", "scientific autonomy", "autonomous science", "automated science", "total observation", "ziran", "simulator", "runtime", "reproducib", "address domain", "philosophy of science", "science", "scientific", "naturalism", "pragmatism", "laws", "epistem", "experiment"]],
+  ["transcendental-dissolution", ["transcendental", "dissolution", "self-boundary", "ego dissolution", "cogito", "mystical", "the given"]],
+  ["marxian-political-economy", ["marx", "capital", "credit-scoring", "credit scoring", "credit score", "labour", "labor", "neo-china", "political economy", "accumulation", "communism", "arendt", "collective intervention"]],
+  ["ethics-intelligence", ["ethic", "dignity", "moral", "normativ", "rationality", "artificial intelligence", "artificial cognition", " ai ", "transformation of intelligence", "posthuman intelligence", "forms of intelligence", "human-ethical"]],
 ];
 const programmesFor = (text) => {
   const t = ` ${text.toLowerCase()} `;

@@ -22,6 +22,9 @@ export const sources: Source[] = [
   { id: "dep-tii", kind: "deployment", title: "TII Archive", url: "https://tiiarchive.vercel.app/", retrieved: R, scope: "HTTP reachability only (200)" },
   { id: "author-robotics-23", kind: "author-supplied", title: "Author-supplied design sheet — P/A Xenoantiphilosophical AI Robotics Project, no. 23 “Monolithic Disconnection”", url: "", retrieved: "2026-11-02", scope: "Image supplied by the author in conversation" },
   { id: "author-visuals-batch-2", kind: "author-supplied", title: "Author-supplied images — simulator interface, XB-08 design sheet, robotics artwork", url: "", retrieved: "2026-11-02", scope: "Images supplied by the author in conversation; capture method not stated" },
+  { id: "pa-FUJTCI-3", kind: "philpapers", title: "PhilArchive — Transcendental Clues IV: Transcendental Dissolution (FUJTCI-3)", url: "https://philarchive.org/rec/FUJTCI-3", retrieved: "2026-12-05", scope: "Record page: title, abstract, keywords; full-text file reachable" },
+  { id: "pa-FUJXES", kind: "philpapers", title: "PhilArchive — Xenoneural Engineering (FUJXES)", url: "https://philarchive.org/rec/FUJXES", retrieved: "2026-12-05", scope: "Record page: title, abstract, keywords; full-text file reachable" },
+  { id: "pa-FUJVTB", kind: "philpapers", title: "PhilArchive — 10V: The Genesis of Reality, Knowledge, and Operation (FUJVTB)", url: "https://philarchive.org/rec/FUJVTB", retrieved: "2026-12-05", scope: "Record page: title, abstract, keywords; full-text file reachable" },
   { id: "pp-profile", kind: "philpapers", title: "PhilPapers — author profile", url: "https://philpapers.org/profile/240588", retrieved: R, scope: "Linked from personal site; not read" },
 ];
 
