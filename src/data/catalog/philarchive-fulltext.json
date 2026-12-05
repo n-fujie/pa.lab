@@ -1,1 +1,751 @@
-{"checkedAt":"pending","method":"","records":{}}
+{
+ "checkedAt": "2026-12-05",
+ "method": "Each PhilPapers/PhilArchive record opened in a browser on philarchive.org/rec/<id>; full text = the record's Download file fetched from philarchive.org/archive/<id> (HTTP 200, PDF or DOCX by its first bytes).",
+ "summary": {
+  "fullTextPdf": 47,
+  "fullTextDocx": 54,
+  "bibliographicOnly": 19,
+  "notChecked": 0
+ },
+ "records": {
+  "FUJAIB": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJAIB",
+   "title": null
+  },
+  "FUJAIC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJAIC",
+   "title": null
+  },
+  "FUJAIO-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJAIO-4",
+   "title": null
+  },
+  "FUJAMF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJAMF",
+   "title": null
+  },
+  "FUJAOS-2": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJATB": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJATB",
+   "title": null
+  },
+  "FUJATM-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJATM-2",
+   "title": null
+  },
+  "FUJBJA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJBJA",
+   "title": null
+  },
+  "FUJCAT-2": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJCAT-3": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJCAT-3",
+   "title": null
+  },
+  "FUJCOC": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJCOC",
+   "title": null
+  },
+  "FUJCOM": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJCOM",
+   "title": null
+  },
+  "FUJCOO": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJCOO",
+   "title": null
+  },
+  "FUJCOT-6": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJCOT-6",
+   "title": null
+  },
+  "FUJCPO-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCPO-4",
+   "title": null
+  },
+  "FUJCRU": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJDAH": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDAH",
+   "title": null
+  },
+  "FUJDPF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDPF",
+   "title": null
+  },
+  "FUJEOM-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJEOM-3",
+   "title": null
+  },
+  "FUJESS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJESS",
+   "title": null
+  },
+  "FUJGOR": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJHBQ": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHBQ",
+   "title": null
+  },
+  "FUJHCW": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJHCW",
+   "title": null
+  },
+  "FUJHGW": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHGW",
+   "title": null
+  },
+  "FUJHHD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHHD",
+   "title": null
+  },
+  "FUJHHT": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJHHT",
+   "title": null
+  },
+  "FUJHKJ": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHKJ",
+   "title": null
+  },
+  "FUJHNI": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJHNI",
+   "title": null
+  },
+  "FUJITY": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJLOR": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJLOR",
+   "title": null
+  },
+  "FUJLWP": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJLWP",
+   "title": null
+  },
+  "FUJMAB": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJMAB",
+   "title": null
+  },
+  "FUJMCO": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJMFR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJMFR",
+   "title": null
+  },
+  "FUJMOI": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJMOS": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJMOS",
+   "title": null
+  },
+  "FUJMRT-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJMRT-2",
+   "title": null
+  },
+  "FUJNAO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJNAO",
+   "title": null
+  },
+  "FUJNLC": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJNLC",
+   "title": null
+  },
+  "FUJNLO": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJNLO",
+   "title": null
+  },
+  "FUJOEA-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOEA-3",
+   "title": null
+  },
+  "FUJONA": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJONA",
+   "title": null
+  },
+  "FUJONT": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJONT-2": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJOOS": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJOOS",
+   "title": null
+  },
+  "FUJOPA": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJOPD": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJORA-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJORA-3",
+   "title": null
+  },
+  "FUJORF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJORF",
+   "title": null
+  },
+  "FUJOWP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOWP",
+   "title": null
+  },
+  "FUJPAR-2": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJPOS-3": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJPOS-3",
+   "title": null
+  },
+  "FUJPOS-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPOS-4",
+   "title": null
+  },
+  "FUJPZS": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJPZS",
+   "title": null
+  },
+  "FUJQAT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJQAT",
+   "title": null
+  },
+  "FUJROI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJROI",
+   "title": null
+  },
+  "FUJRUA": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJRUA",
+   "title": null
+  },
+  "FUJRWH": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJRWH",
+   "title": null
+  },
+  "FUJRXO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJRXO",
+   "title": null
+  },
+  "FUJSAC": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJSAC",
+   "title": null
+  },
+  "FUJSBS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJSBS",
+   "title": null
+  },
+  "FUJSOS-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJSOS-2",
+   "title": null
+  },
+  "FUJSRA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJSRA",
+   "title": null
+  },
+  "FUJSRD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJSRD",
+   "title": null
+  },
+  "FUJTAB": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTAB",
+   "title": null
+  },
+  "FUJTAO-3": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTAO-3",
+   "title": null
+  },
+  "FUJTAO-6": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTAO-6",
+   "title": null
+  },
+  "FUJTAT": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTAT",
+   "title": null
+  },
+  "FUJTBM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTBM",
+   "title": null
+  },
+  "FUJTBR": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTBR",
+   "title": null
+  },
+  "FUJTCB": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJTCO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTCO-2",
+   "title": null
+  },
+  "FUJTCW": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTCW",
+   "title": null
+  },
+  "FUJTDO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTDO-3",
+   "title": null
+  },
+  "FUJTEC": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJTEC-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTEC-2",
+   "title": null
+  },
+  "FUJTEO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTEO-3",
+   "title": null
+  },
+  "FUJTFO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTFO-2",
+   "title": null
+  },
+  "FUJTIL-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTIL-2",
+   "title": null
+  },
+  "FUJTIO-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTIO-2",
+   "title": null
+  },
+  "FUJTMO-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTMO-4",
+   "title": null
+  },
+  "FUJTMR": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTMR",
+   "title": null
+  },
+  "FUJTNC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTNC",
+   "title": null
+  },
+  "FUJTOG": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOG",
+   "title": null
+  },
+  "FUJTOG-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOG-2",
+   "title": null
+  },
+  "FUJTOO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOO-3",
+   "title": null
+  },
+  "FUJTOO-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOO-4",
+   "title": null
+  },
+  "FUJTOS-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOS-4",
+   "title": null
+  },
+  "FUJTOS-5": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTOS-5",
+   "title": null
+  },
+  "FUJTOS-6": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTOS-6",
+   "title": null
+  },
+  "FUJTOS-7": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTOS-7",
+   "title": null
+  },
+  "FUJTOT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOT",
+   "title": null
+  },
+  "FUJTRC-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTRC-2",
+   "title": null
+  },
+  "FUJTRO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTRO-3",
+   "title": null
+  },
+  "FUJTSP": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTSP",
+   "title": null
+  },
+  "FUJTUP": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTUP",
+   "title": null
+  },
+  "FUJTZS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTZS",
+   "title": null
+  },
+  "FUJVEE": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJVOS": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJVOS",
+   "title": null
+  },
+  "FUJVWO": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJVWO",
+   "title": null
+  },
+  "FUJWDI": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJWDI",
+   "title": null
+  },
+  "FUJWPO": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJWPO",
+   "title": null
+  },
+  "FUJWTD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWTD",
+   "title": null
+  },
+  "FUJXAN": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJXAN",
+   "title": null
+  },
+  "FUJXDO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXDO",
+   "title": null
+  },
+  "FUJXIP": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJXLP": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJXLP",
+   "title": null
+  },
+  "FUJXOR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXOR",
+   "title": null
+  },
+  "FUJXOR-2": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJXRM": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJXRM",
+   "title": null
+  },
+  "FUJXSO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXSO",
+   "title": null
+  },
+  "FUJXSS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXSS",
+   "title": null
+  },
+  "FUJXTO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXTO",
+   "title": null
+  },
+  "FUJXTO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXTO-2",
+   "title": null
+  },
+  "FUJXTO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXTO-3",
+   "title": null
+  },
+  "FUJXTP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXTP",
+   "title": null
+  },
+  "FUJXXX": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  },
+  "FUJZOT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJZOT",
+   "title": null
+  },
+  "FUJZSA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJZSA",
+   "title": null
+  },
+  "NAOTBW": {
+   "fullText": false,
+   "format": null,
+   "page": null,
+   "title": null,
+   "reason": "not on PhilArchive (404)"
+  }
+ }
+}
