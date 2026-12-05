@@ -29,6 +29,7 @@ export function Footer({ locale }: { locale: Locale }) {
             <li><Link href={l("/research-history")}>{t.nav.history}</Link></li>
             <li><Link href={l("/institute")}>{t.nav.institute}</Link></li>
             <li><Link href={l("/contact")}>{t.nav.contact}</Link></li>
+            <li><Link href={l("/support")}>{t.nav.support}</Link></li>
             <li><Link href={l("/policies")}>{t.nav.policies}</Link></li>
           </ul>
         </nav>

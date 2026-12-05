@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/research-history",
     "/institute",
     "/contact",
+    "/support",
     "/policies",
     ...policies.map((p) => `/policies/${p.id}`),
   ];
