@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localePrefix } from "@/lib/i18n/config";
 import { PageHeader, Section, SourceList, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { NodeCard } from "@/components/research/blocks";
@@ -52,11 +53,11 @@ export default async function Systems({ params }: { params: Promise<{ locale: st
           <ul className="list-dash text-sm">
             {experiments.map((e) => (
               <li key={e.id}>
-                <Link href={`/${locale}/experiments#${e.id}`}>{e.title}</Link> <span className="mono text-xs text-muted">{evidenceClassLabel[e.evidenceClass]} · {e.experimentalState}</span>
+                <Link href={`${localePrefix(locale)}/experiments#${e.id}`}>{e.title}</Link> <span className="mono text-xs text-muted">{evidenceClassLabel[e.evidenceClass]} · {e.experimentalState}</span>
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-sm"><Link href={`/${locale}/experiments`}>Full experiment records, with negative and conditional results →</Link></p>
+          <p className="mt-3 text-sm"><Link href={`${localePrefix(locale)}/experiments`}>Full experiment records, with negative and conditional results →</Link></p>
         </Section>
         <Section title="Systems">
           <ul className="grid gap-4 md:grid-cols-2">
@@ -83,7 +84,7 @@ export default async function Systems({ params }: { params: Promise<{ locale: st
         </Section>
         <Section title="Visual materials">
           <div className="space-y-6">{visuals.filter((v) => v.nodeId === "xz-runtime").map((v) => <VisualFigure key={v.id} v={v} locale={locale} />)}</div>
-          <p className="mt-4 text-sm"><Link href={`/${locale}/laboratory/robotics`}>Robotics visual materials →</Link></p>
+          <p className="mt-4 text-sm"><Link href={`${localePrefix(locale)}/laboratory/robotics`}>Robotics visual materials →</Link></p>
         </Section>
       </div>
     </>

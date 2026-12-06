@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageHeader, Section } from "@/components/ui";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import { offeredLinks, support } from "@/data/support";
@@ -140,7 +140,7 @@ export default async function Support({ params }: { params: Promise<{ locale: st
           </div>
         </dl>
         <p className="mt-6 text-sm">
-          <Link href={`/${locale}/policies`}>{ja ? "運営方針 →" : "Policies →"}</Link>
+          <Link href={`${localePrefix(locale)}/policies`}>{ja ? "運営方針 →" : "Policies →"}</Link>
         </p>
       </Section>
     </>

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHeader, Section } from "@/components/ui";
 import { policies, policyById } from "@/data/policies";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export const dynamicParams = false;
@@ -33,7 +33,7 @@ export default async function PolicyPage({ params }: { params: Promise<{ locale:
         </div>
         <p className="mt-6 text-sm text-muted">
           {ja ? "暫定版です。正式に採択された方針に置き換えられます。" : "Provisional wording, to be replaced by the formally adopted policy."}{" "}
-          <Link href={`/${locale}/policies`}>{ja ? "方針一覧 →" : "All policies →"}</Link>
+          <Link href={`${localePrefix(locale as Locale)}/policies`}>{ja ? "方針一覧 →" : "All policies →"}</Link>
         </p>
       </Section>
     </>

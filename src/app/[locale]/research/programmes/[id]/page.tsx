@@ -7,7 +7,7 @@ import { nodeById } from "@/data/research/nodes";
 import { experiments } from "@/data/experiments/experiments";
 import { evidenceClassLabel, type ExperimentalResult } from "@/types/experiment";
 import { bookById, records, type ProgrammeId } from "@/lib/catalog";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export const dynamicParams = false;
@@ -37,7 +37,7 @@ function ExperimentList({ items, locale }: { items: ExperimentalResult[]; locale
     <ul className="list-dash text-sm">
       {items.map((e) => (
         <li key={e.id}>
-          <Link href={`/${locale}/experiments#${e.id}`}>{e.title}</Link>{" "}
+          <Link href={`${localePrefix(locale)}/experiments#${e.id}`}>{e.title}</Link>{" "}
           <span className="mono text-xs text-muted">
             {evidenceClassLabel[e.evidenceClass]} · {e.experimentalState} · {outcomeLabel[e.hypothesisOutcome]}
           </span>
@@ -54,7 +54,7 @@ function Empty({ children }: { children: React.ReactNode }) {
 export default async function ProgrammePage({ params }: { params: Promise<{ locale: string; id: string }> }) {
   const { locale: raw, id } = await params;
   const locale = raw as Locale;
-  if (formerProgrammeIds[id]) permanentRedirect(`/${locale}/research/programmes/${formerProgrammeIds[id]}`);
+  if (formerProgrammeIds[id]) permanentRedirect(`${localePrefix(locale)}/research/programmes/${formerProgrammeIds[id]}`);
   const p = programmeById.get(id as ProgrammeId);
   if (!p) notFound();
   const en = locale === "ja" ? "en" : undefined;
@@ -115,7 +115,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ loca
                 <ul className="list-dash text-sm">
                   {theory.map((n) => (
                     <li key={n.id}>
-                      <Link href={`/${locale}/projects/${n.id}`}>{n.title}</Link>
+                      <Link href={`${localePrefix(locale)}/projects/${n.id}`}>{n.title}</Link>
                       {n.status ? <span className="text-muted"> — {n.status}</span> : null}
                     </li>
                   ))}
@@ -154,7 +154,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ loca
                 <ul className="list-dash text-sm">
                   {systems.map((n) => (
                     <li key={n.id}>
-                      <Link href={`/${locale}/projects/${n.id}`}>{n.title}</Link>
+                      <Link href={`${localePrefix(locale)}/projects/${n.id}`}>{n.title}</Link>
                       {n.status ? <span className="text-muted"> — {n.status}</span> : null}
                     </li>
                   ))}
@@ -182,7 +182,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ loca
         >
           {pubs.length ? <ul>{pubs.slice(0, 30).map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul> : <Empty>No publication title matches this programme.</Empty>}
           {pubs.length > 30 && (
-            <p className="mt-4 text-sm"><Link href={`/${locale}/publications?programme=${p.id}`}>All {pubs.length} publications in this programme →</Link></p>
+            <p className="mt-4 text-sm"><Link href={`${localePrefix(locale)}/publications?programme=${p.id}`}>All {pubs.length} publications in this programme →</Link></p>
           )}
         </Section>
       </div>

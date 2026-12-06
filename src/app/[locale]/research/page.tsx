@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localePrefix } from "@/lib/i18n/config";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { programmes, traditionalFields, programmeById } from "@/data/programmes";
 import { sections } from "@/data/research/sections";
@@ -39,7 +40,7 @@ export default async function ResearchIndex({ params }: { params: Promise<{ loca
             <li key={p.id} className="grid gap-2 border-b border-border py-6 md:grid-cols-[3rem_1fr_10rem]">
               <span className="mono text-xs text-muted">{String(i + 1).padStart(2, "0")}</span>
               <div>
-                <h2 className="serif text-xl md:text-2xl"><Link href={`/${locale}/research/programmes/${p.id}`} className="text-foreground">{locale === "ja" ? p.titleJa : p.title}</Link></h2>
+                <h2 className="serif text-xl md:text-2xl"><Link href={`${localePrefix(locale)}/research/programmes/${p.id}`} className="text-foreground">{locale === "ja" ? p.titleJa : p.title}</Link></h2>
                 {locale === "ja" && <p className="mt-0.5 text-xs text-muted" lang="en">{p.title}</p>}
                 <p className="mt-2 max-w-[80ch] text-sm">{p.summary[locale === "ja" ? "ja" : "en"]}</p>
                 <p className="mt-2 max-w-[80ch] text-xs text-muted" lang={en}>{p.scope.join(" · ")}</p>
@@ -61,7 +62,7 @@ export default async function ResearchIndex({ params }: { params: Promise<{ loca
       </Section>
       <Section id="earlier-areas" title={locale === "ja" ? "以前の研究区分（アーカイブ）" : "Earlier research areas (archive)"} note="The research areas from the first version of this site remain available with their recovered sources.">
         <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
-          {sections.map((s) => <li key={s.id}><Link href={`/${locale}/research/${s.id}`}>{s.title}</Link></li>)}
+          {sections.map((s) => <li key={s.id}><Link href={`${localePrefix(locale)}/research/${s.id}`}>{s.title}</Link></li>)}
         </ul>
       </Section>
     </>

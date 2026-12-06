@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { localePrefix } from "@/lib/i18n/config";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { nodes, nodeById } from "@/data/research/nodes";
 import { relations } from "@/data/relations/relations";
@@ -261,7 +262,7 @@ export function ResearchMap({ locale }: { locale: Locale }) {
             <p className="mt-3 text-sm">{sel.summary}</p>
             {sel.kind !== "external" && (
               <p className="mt-3 text-sm">
-                <Link href={`/${locale}/projects/${sel.id}`}>Open project page →</Link>
+                <Link href={`${localePrefix(locale)}/projects/${sel.id}`}>Open project page →</Link>
               </p>
             )}
             <h3 className="eyebrow mb-2 mt-5">Relations ({selRelations.length})</h3>
@@ -292,7 +293,7 @@ export function ResearchMap({ locale }: { locale: Locale }) {
                 <ul className="list-dash text-sm">
                   {selExperiments.map((e) => (
                     <li key={e.id}>
-                      <Link href={`/${locale}/laboratory/experiments#${e.id}`}>{e.title}</Link>
+                      <Link href={`${localePrefix(locale)}/laboratory/experiments#${e.id}`}>{e.title}</Link>
                     </li>
                   ))}
                 </ul>
@@ -304,7 +305,7 @@ export function ResearchMap({ locale }: { locale: Locale }) {
                 <ul className="list-dash text-sm">
                   {selPublications.map((p) => (
                     <li key={p.id}>
-                      <Link href={`/${locale}/publications/${p.id}`}>{p.title}</Link>
+                      <Link href={`${localePrefix(locale)}/publications/${p.id}`}>{p.title}</Link>
                     </li>
                   ))}
                 </ul>

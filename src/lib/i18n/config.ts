@@ -2,6 +2,11 @@ export const locales = ["en", "ja"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
+/** English is served at the root (/research); every other language under its own prefix (/ja/research). */
+export const localePrefix = (l: Locale) => (l === defaultLocale ? "" : `/${l}`);
+/** Site path for a locale. `path` starts with "/" or is empty (home). */
+export const localeHref = (l: Locale, path = "") => `${localePrefix(l)}${path}` || "/";
+
 export function isLocale(value: string): value is Locale {
   return (locales as readonly string[]).includes(value);
 }

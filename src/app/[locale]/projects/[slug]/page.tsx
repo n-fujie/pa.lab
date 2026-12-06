@@ -8,7 +8,7 @@ import { history } from "@/data/research/history";
 import { visuals } from "@/data/visuals";
 import { VisualFigure } from "@/components/research/VisualFigure";
 import { experimentsFor, nodeKindLabel, projectNodes, publicationsFor, relationsFor } from "@/lib/research/queries";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export const dynamicParams = false;
@@ -56,7 +56,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ locale
         <div className="mt-4 flex flex-wrap gap-2">
           <GroundingTag state={n.grounding} locale={locale} />
           {n.sections.map((s) => (
-            <Link key={s} href={`/${locale}/research/${s}`} className="tag text-muted no-underline">{sectionById.get(s)?.title}</Link>
+            <Link key={s} href={`${localePrefix(locale)}/research/${s}`} className="tag text-muted no-underline">{sectionById.get(s)?.title}</Link>
           ))}
         </div>
         {!n.unrecovered && <UntranslatedNotice locale={locale} />}

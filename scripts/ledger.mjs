@@ -165,7 +165,7 @@ export function buildLedger() {
     out.push({
       id: latest.paid ?? latest.recordId, title: latest.title, subtitle: latest.subtitle, authors: ["Fujie, Naoto"],
       firstDate: w.versions[0].date ?? null, latestDate: latest.date ?? null,
-      records: w.versions.map((v) => ({ id: v.recordId, paid: v.paid, date: v.date, version: v.version, legacyDoi: v.legacyDoi, page: `https://pa.platodesignlab.com/en/publications/${v.recordId}` })),
+      records: w.versions.map((v) => ({ id: v.recordId, paid: v.paid, date: v.date, version: v.version, legacyDoi: v.legacyDoi, page: `https://pa.platodesignlab.com/publications/${v.recordId}` })),
       philpapers: w.philpapers, homepage: w.homepage.map(({ slug, match }) => ({ slug, match })),
       files, status: w.versions.some((v) => HELD.has(v.recordId)) && statusOf(files) !== "pdf" ? "held" : statusOf(files),
     });

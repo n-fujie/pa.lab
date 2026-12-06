@@ -11,5 +11,5 @@ export async function GET(_req: Request, { params }: { params: Promise<{ paid: s
   const m = raw.match(/^(?:PAID[:-])?(?:(\d{4})[:-])?(\d{1,6})$/i);
   const hit = m ? byNumber.get(m[2].padStart(6, "0")) : undefined;
   if (!hit || (m![1] && m![1] !== hit.year)) return new Response("Unknown PAID", { status: 404 });
-  return new Response(null, { status: 308, headers: { location: `/en/publications/${hit.id}` } });
+  return new Response(null, { status: 308, headers: { location: `/publications/${hit.id}` } });
 }

@@ -31,7 +31,7 @@ describe("PAID: permanent identifier for every work", () => {
     for (const form of [`${y}-${n}`, r.paid!, n]) {
       const res = await paidGET(new Request("http://x"), { params: Promise.resolve({ paid: form }) });
       expect(res.status).toBe(308);
-      expect(res.headers.get("location")).toBe(`/en/publications/${r.id}`);
+      expect(res.headers.get("location")).toBe(`/publications/${r.id}`);
     }
     expect((await paidGET(new Request("http://x"), { params: Promise.resolve({ paid: "1999-000001" }) })).status).toBe(404);
   });
@@ -54,7 +54,7 @@ describe("citation formats", () => {
       if (!r.doi) expect(t).not.toMatch(/doi\.org/);
       expect(t).not.toMatch(/zenodo\.org/);
     }
-    expect(citationText(recordById.get(records.find((x) => x.doi)!.id)!)).toMatch(/ DOI: 10\.\S+\. https?:\/\/\S+\/en\/publications\/\S+$/);
+    expect(citationText(recordById.get(records.find((x) => x.doi)!.id)!)).toMatch(/ DOI: 10\.\S+\. https?:\/\/\S+\/publications\/\S+$/);
   });
 });
 

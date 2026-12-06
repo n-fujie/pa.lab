@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { localePrefix, type Locale } from "@/lib/i18n/config";
 import { useEffect, useMemo, useState } from "react";
 
 export type SearchRow = {
@@ -149,7 +150,7 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
       </p>
       <ul>
         {filtered.slice(0, shown).map((r) => {
-          const href = `/${locale}/publications/${r.id}`;
+          const href = `${localePrefix(locale as Locale)}/publications/${r.id}`;
           return (
             <li key={r.id} className="border-b border-border py-3">
               <p className="mono text-xs text-muted">
@@ -171,7 +172,7 @@ export function PublicationSearch({ rows, programmes, locale }: { rows: SearchRo
                     {label}
                   </a>
                 ))}
-                <Link href={`/${locale}/publications/${r.id}`}>{t.details}</Link>
+                <Link href={`${localePrefix(locale as Locale)}/publications/${r.id}`}>{t.details}</Link>
               </p>
             </li>
           );

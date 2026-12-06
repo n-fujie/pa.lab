@@ -39,11 +39,13 @@ const nextConfig: NextConfig = {
       { key: "Content-Security-Policy", value: "frame-ancestors 'self' https://www.platodesignlab.com https://platodesignlab.com" },
     ];
     return [
-      { source: "/:path((?!(?:en|ja)/publications/[^/]+/[^/]+\\.pdf$|papers/[^/]+/[^/]+\\.pdf$).*)", headers: securityHeaders },
+      { source: "/:path((?!(?:(?:en|ja)/)?publications/[^/]+/[^/]+\\.pdf$|papers/[^/]+/[^/]+\\.pdf$).*)", headers: securityHeaders },
+      { source: "/publications/:id/:file([^/]+\\.pdf)", headers: pdfHeaders },
       { source: "/:locale(en|ja)/publications/:id/:file([^/]+\\.pdf)", headers: pdfHeaders },
       { source: "/papers/:id/:file([^/]+\\.pdf)", headers: pdfHeaders },
       // ?download=1 saves the PDF instead of opening it, as it does for PDFs held in object storage.
       { source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", has: [{ type: "query" as const, key: "download" }], headers: [{ key: "Content-Disposition", value: "attachment" }] },
+      { source: "/publications/:id/:file(v\\d+\\.pdf)", has: [{ type: "query" as const, key: "download" }], headers: [{ key: "Content-Disposition", value: "attachment" }] },
       { source: "/papers/:id/:file(v\\d+\\.pdf)", has: [{ type: "query" as const, key: "download" }], headers: [{ key: "Content-Disposition", value: "attachment" }] },
     ];
   },
@@ -61,10 +63,12 @@ const nextConfig: NextConfig = {
     const originals = originalStore.files.map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${originalStore.baseUrl}/${f.blobPath}` }));
     // Reading PDFs laid out from those originals (labelled as such on every page that links them).
     const rendered = renderedStore.files.map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${renderedStore.baseUrl}/${f.blobPath}` }));
-    return [{ source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" }, ...deposited, ...originals, ...rendered];
-  },
-  async redirects() {
-    return [{ source: "/", destination: "/en", permanent: false }];
+    // English pages have no prefix since 6 December 2026. Object-store files keep their prefixed URLs (/en/publications/<id>/<file>).
+    return [
+      { source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
+      { source: "/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
+      ...deposited, ...originals, ...rendered,
+    ];
   },
 };
 

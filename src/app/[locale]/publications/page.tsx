@@ -1,4 +1,5 @@
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
+import { localePrefix } from "@/lib/i18n/config";
 import { PublicationSearch, type SearchRow } from "@/components/PublicationSearch";
 import { catalog, publicationLinks, records } from "@/lib/catalog";
 import { programmes } from "@/data/programmes";
@@ -48,7 +49,7 @@ export default async function Publications({ params }: { params: Promise<{ local
       </PageHeader>
 
       <p className="mt-6 text-sm">
-        <a href={`/${locale}/publications/by-date`}>{locale === "ja" ? "全件を公開日順の一覧で見る →" : "Browse all works by date →"}</a> · <a href={`/${locale}/publications/pdf-status`}>{locale === "ja" ? "PDFの公開状況 →" : "PDF availability →"}</a>
+        <a href={`${localePrefix(locale)}/publications/by-date`}>{locale === "ja" ? "全件を公開日順の一覧で見る →" : "Browse all works by date →"}</a> · <a href={`${localePrefix(locale)}/publications/pdf-status`}>{locale === "ja" ? "PDFの公開状況 →" : "PDF availability →"}</a>
       </p>
       <div className="mt-8">
         <PublicationSearch rows={rows} programmes={programmes.map((p) => ({ id: p.id, title: p.title }))} locale={locale} />

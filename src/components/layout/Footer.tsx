@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { getDictionary, type Locale } from "@/lib/i18n/config";
+import { getDictionary, type Locale, localeHref } from "@/lib/i18n/config";
 import { site } from "@/lib/site";
 import { identity } from "@/data/programmes";
 
 export function Footer({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
-  const l = (p: string) => `/${locale}${p}`;
+  const l = (p: string) => localeHref(locale, p);
   return (
     <footer className="mt-24 border-t border-border">
       <div className="wrap grid gap-8 py-10 text-sm md:grid-cols-4">

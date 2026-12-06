@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localePrefix } from "@/lib/i18n/config";
 import { PageHeader, Section } from "@/components/ui";
 import { policies } from "@/data/policies";
 import type { Locale } from "@/lib/i18n/config";
@@ -19,7 +20,7 @@ export default async function Policies({ params }: { params: Promise<{ locale: s
         <ul className="list-dash">
           {policies.map((p) => (
             <li key={p.id}>
-              <Link href={`/${locale}/policies/${p.id}`}>{ja ? p.titleJa : p.title}</Link>
+              <Link href={`${localePrefix(locale)}/policies/${p.id}`}>{ja ? p.titleJa : p.title}</Link>
             </li>
           ))}
         </ul>

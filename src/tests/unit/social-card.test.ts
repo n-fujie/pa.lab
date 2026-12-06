@@ -54,7 +54,7 @@ describe("publication page metadata", () => {
     const m = (await generateMetadata({ params: Promise.resolve({ locale: "en", slug: r.id }) })) as Meta;
     expect(m.openGraph.type).toBe("article");
     expect(m.openGraph.siteName).toBe("P/A Institute");
-    expect(m.openGraph.url).toBe(`/en/publications/${r.id}`);
+    expect(m.openGraph.url).toBe(`/publications/${r.id}`);
     expect(m.openGraph.images[0]).toMatchObject({ url: `/og/publications/${r.id}`, width: 1200, height: 630 });
     expect(m.twitter.card).toBe("summary_large_image");
     expect(m.twitter.images).toEqual([`/og/publications/${r.id}`]);

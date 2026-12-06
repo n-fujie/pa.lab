@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localePrefix } from "@/lib/i18n/config";
 import { publicationLinks, type Book, type CatalogRecord } from "@/lib/catalog";
 import type { Locale } from "@/lib/i18n/config";
 
@@ -19,7 +20,7 @@ export function PubLinks({ r, locale, details = true }: { r: PubLike; locale: Lo
         </a>
       ))}
       {details && r.inCatalog !== false && (
-        <Link href={`/${locale}/publications/${r.id}`}>{locale === "ja" ? "書誌情報" : "Record details"}</Link>
+        <Link href={`${localePrefix(locale)}/publications/${r.id}`}>{locale === "ja" ? "書誌情報" : "Record details"}</Link>
       )}
     </p>
   );
@@ -27,7 +28,7 @@ export function PubLinks({ r, locale, details = true }: { r: PubLike; locale: Lo
 
 /** One line in a publication list. The title opens the work's page on this site; DOI and PhilPapers links are listed under it. */
 export function PubItem({ r, locale, note }: { r: PubLike; locale: Locale; note?: string }) {
-  const href = `/${locale}/publications/${r.id}`;
+  const href = `${localePrefix(locale)}/publications/${r.id}`;
   const external = href.startsWith("http");
   return (
     <li className="border-b border-border py-4">
@@ -56,7 +57,7 @@ export function BookItem({ b, locale }: { b: Book; locale: Locale }) {
         {b.date ?? b.year ?? "Date not recorded"} · Amazon KDP · ASIN {b.asin}
       </p>
       <h3 className="serif text-lg leading-snug" lang={locale === "ja" ? "en" : undefined}>
-        <Link href={`/${locale}/books/${b.id}`} className="text-foreground">{b.title}</Link>
+        <Link href={`${localePrefix(locale)}/books/${b.id}`} className="text-foreground">{b.title}</Link>
       </h3>
       {b.subtitle && <p className="mt-0.5 text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{b.subtitle}</p>}
     </li>

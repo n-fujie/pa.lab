@@ -13,7 +13,7 @@ export function GET() {
     .slice(0, 50);
   const items = latest
     .map((r) => {
-      const url = `${site.url}/en/publications/${r.id}`;
+      const url = `${site.url}/publications/${r.id}`;
       return [
         "<item>",
         `<title>${esc(fullTitle(r))}</title>`,
@@ -28,7 +28,7 @@ export function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>P/A Institute — Publications</title>
-<link>${esc(site.url)}/en/publications</link>
+<link>${esc(site.url)}/publications</link>
 <description>Recent publications of P/A Institute</description>
 <language>en</language>
 ${items}

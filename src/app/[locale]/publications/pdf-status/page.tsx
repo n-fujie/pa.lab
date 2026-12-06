@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageHeader, Section } from "@/components/ui";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import ledgerJson from "@/data/catalog/ledger.json";
 import { OBJECT_STORE_ONLINE } from "@/lib/pdf-store";
@@ -35,7 +35,7 @@ export default async function FullTextStatus({ params }: { params: Promise<{ loc
   // What can be opened right now: everything held while storage serves; otherwise site papers, homepage PDFs and PhilArchive full texts.
   const readableNow = (w: LedgerWork) => w.records.some((x) => { const r = recordById.get(x.id); return Boolean(r?.sitePaper || r?.homepagePdfs?.length || philarchiveFullTextUrl(x.id)); });
   const readable = OBJECT_STORE_ONLINE ? held : works.filter(readableNow).length;
-  const href = (w: LedgerWork) => (w.records.length ? `/${locale}/publications/${w.records.at(-1)!.id}` : `https://www.platodesignlab.com/papers/${w.homepage[0]?.slug}`);
+  const href = (w: LedgerWork) => (w.records.length ? `${localePrefix(locale)}/publications/${w.records.at(-1)!.id}` : `https://www.platodesignlab.com/papers/${w.homepage[0]?.slug}`);
   return (
     <>
       <PageHeader eyebrow={ja ? "出版物" : "Publications"} title={ja ? "全文の公開状況" : "Full-text availability"}>

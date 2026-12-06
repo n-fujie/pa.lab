@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localePrefix } from "@/lib/i18n/config";
 import { nodeById } from "@/data/research/nodes";
 import { relations } from "@/data/relations/relations";
 import { sourceById } from "@/data/sources";
@@ -18,7 +19,7 @@ export function NodeCard({ node, locale }: { node: ResearchNode; locale: Locale 
         <GroundingTag state={node.grounding} locale={locale} />
       </div>
       <h3 className="serif text-xl leading-snug">
-        {node.kind === "external" ? node.title : <Link href={`/${locale}/projects/${node.id}`} className="text-foreground">{node.title}</Link>}
+        {node.kind === "external" ? node.title : <Link href={`${localePrefix(locale)}/projects/${node.id}`} className="text-foreground">{node.title}</Link>}
       </h3>
       {node.subtitle && <p className="mt-1 text-sm text-muted">{node.subtitle}</p>}
       {node.aliases && <p className="mt-1 text-sm text-muted" lang="ja">{node.aliases.join(" · ")}</p>}
@@ -53,7 +54,7 @@ export function RelationTable({ locale, items = relations }: { locale: Locale; i
           {items.map((r) => {
             const a = nodeById.get(r.from)!;
             const b = nodeById.get(r.to)!;
-            const link = (n: ResearchNode) => (n.kind === "external" ? n.title : <Link href={`/${locale}/projects/${n.id}`}>{n.title}</Link>);
+            const link = (n: ResearchNode) => (n.kind === "external" ? n.title : <Link href={`${localePrefix(locale)}/projects/${n.id}`}>{n.title}</Link>);
             return (
               <tr key={r.id} id={r.id} className="border-b border-border align-top">
                 <td className="py-2 pr-3">{link(a)}</td>
@@ -163,7 +164,7 @@ export function ExperimentCard({ e, locale }: { e: ExperimentalResult; locale: L
       {e.paperIds && e.paperIds.length > 0 && (
         <p className="mt-3 text-sm">
           Reported in:{" "}
-          {e.paperIds.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<Link href={`/${locale}/publications/${id}`}>{r.title}</Link></span> : null; })}
+          {e.paperIds.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<Link href={`${localePrefix(locale)}/publications/${id}`}>{r.title}</Link></span> : null; })}
         </p>
       )}
       <SourceList ids={e.evidenceReferences} locale={locale} />
@@ -178,7 +179,7 @@ export function PublicationRow({ p, locale }: { p: Publication; locale: Locale }
         {p.publicationDate ?? "Date not recorded"} · {p.venue} · {p.publicationType === "preprint" ? "Not peer reviewed" : "Peer review: not applicable / not stated"} · DOI: none recorded
       </p>
       <h3 className="serif text-lg leading-snug" lang={locale === "ja" ? "en" : undefined}>
-        <Link href={`/${locale}/publications/${p.id}`} className="text-foreground">{p.title}</Link>
+        <Link href={`${localePrefix(locale)}/publications/${p.id}`} className="text-foreground">{p.title}</Link>
       </h3>
       {p.abstract && <p className="mt-1 max-w-[72ch] text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{p.abstract}</p>}
     </li>

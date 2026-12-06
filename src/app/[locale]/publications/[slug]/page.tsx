@@ -6,7 +6,7 @@ import { PhilPapersCopy } from "@/components/PhilPapersCopy";
 import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks, isLegacyZenodoDoi, fullTextElsewhere, philarchiveCheckedAt, recordKeywords } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
 import { programmeById } from "@/data/programmes";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import validation from "@/data/catalog/validation.json";
@@ -48,12 +48,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     other.citation_pdf_url = r.hostedPdfs.map((f) => `${site.url}${servedPdfPath(r.id, f.name, locale === "ja" ? "ja" : "en")}`);
   } else if (r.pdf) other.citation_pdf_url = r.pdf;
   if (!r.sitePaper && recordKeywords(r).length) other.citation_keywords = recordKeywords(r).join("; ");
-  other.citation_abstract_html_url = `${site.url}/en/publications/${r.id}`;
+  other.citation_abstract_html_url = `${site.url}/publications/${r.id}`;
   // Per-publication share card (Open Graph / X), readable without JavaScript.
   const image = { url: cardPath(r.id), width: CARD_WIDTH, height: CARD_HEIGHT, alt: fullTitle(r) };
   const description = `${reviewText(r)}. ${r.abstract ?? ""}`.trim().slice(0, 300);
-  // One canonical URL per work (the page is not translated): /en/publications/<id>.
-  const canonical = `/en/publications/${r.id}`;
+  // One canonical URL per work (the page is not translated): /publications/<id>, in English.
+  const canonical = `/publications/${r.id}`;
   return {
     ...base,
     alternates: { ...base.alternates, canonical },
@@ -68,7 +68,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
   const { locale: raw, slug } = await params;
   const locale = raw as Locale;
   const legacy = legacyPublicationTargets[slug];
-  if (legacy && !recordById.has(slug)) permanentRedirect(`/${locale}${legacy}`);
+  if (legacy && !recordById.has(slug)) permanentRedirect(`${localePrefix(locale)}${legacy}`);
   const r = recordById.get(slug);
   if (!r) notFound();
   const book = r.relatedBook ? bookById.get(r.relatedBook) : undefined;
@@ -93,14 +93,14 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     license: r.license ?? undefined,
     isAccessibleForFree: true,
     encoding: r.files.filter((f) => f.url.startsWith(site.url)).map((f) => ({ "@type": "MediaObject", contentUrl: f.url, encodingFormat: "application/pdf", contentSize: f.size ?? undefined })),
-    url: `${site.url}/en/publications/${r.id}`,
+    url: `${site.url}/publications/${r.id}`,
   };
 
   const sp = r.sitePaper;
   const ja = locale === "ja";
   const rows: [string, React.ReactNode][] = [
     ...(r.paid ? ([["PAID", <span key="paid" className="mono">{r.paid} <a href={`/paid/${r.paid.slice(5).replace(":", "-")}`} className="text-muted">(permanent link)</a></span>]] as [string, React.ReactNode][]) : []),
-    ["Permanent URL", <span key="url" className="mono break-all">{`${site.url}/en/publications/${r.id}`}</span>],
+    ["Permanent URL", <span key="url" className="mono break-all">{`${site.url}/publications/${r.id}`}</span>],
     ["Author", r.authors.join("; ")],
     ["First publication date", sp ? sp.versions[0].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
     ["Current version date", sp ? sp.versions[sp.versions.length - 1].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
@@ -195,7 +195,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ["Associated dataset", r.associatedDataset ?? "None recorded"],
     ["Associated source code", r.associatedSourceCode ?? "None recorded"],
     ["Version relationship", r.versionRelationship ?? "None recorded"],
-    ["Related book", book ? <Link href={`/${locale}/books/${book.id}`}>{book.title}</Link> : "None recorded"],
+    ["Related book", book ? <Link href={`${localePrefix(locale)}/books/${book.id}`}>{book.title}</Link> : "None recorded"],
     ["Licence", r.license ?? "Not recorded"],
     ["Copyright", `© ${r.publicationDate?.slice(0, 4) ?? ""} ${r.authors.join("; ")}`.replace("©  ", "© ")],
     ["Authorship basis", authorshipLabel[r.authorship]],
@@ -213,7 +213,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
           </p>
         )}
         <p className="mt-4 flex flex-wrap gap-x-4 text-sm">
-          {r.programmes.map((p) => <Link key={p} href={`/${locale}/research/programmes/${p}`}>{programmeById.get(p)?.title}</Link>)}
+          {r.programmes.map((p) => <Link key={p} href={`${localePrefix(locale)}/research/programmes/${p}`}>{programmeById.get(p)?.title}</Link>)}
         </p>
         <UntranslatedNotice locale={locale} />
       </PageHeader>
@@ -266,7 +266,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
                 abstract: r.abstract,
                 pdfUrl: r.pdf,
                 publicationDate: r.publicationDate,
-                landingPage: `${site.url}/en/publications/${r.id}`,
+                landingPage: `${site.url}/publications/${r.id}`,
               }}
             />
           </div>

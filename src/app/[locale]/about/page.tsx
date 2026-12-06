@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localeHref } from "@/lib/i18n/config";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { identity } from "@/data/programmes";
@@ -13,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function About({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  const l = (p: string) => `/${locale}${p}`;
+  const l = (p: string) => localeHref(locale, p);
   const ja = locale === "ja";
   const org = {
     "@context": "https://schema.org",

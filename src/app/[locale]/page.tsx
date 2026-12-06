@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localeHref } from "@/lib/i18n/config";
 import { ArrowLink, Section } from "@/components/ui";
 import { BookItem, JsonLd, PubItem, PubLinks } from "@/components/catalog";
 import { bookById, books, records, recordById, researchInProgress, selectedWorks } from "@/lib/catalog";
@@ -29,7 +30,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const locale = (await params).locale as Locale;
   const ja = locale === "ja";
   const h = ja ? heading.ja : heading.en;
-  const l = (p: string) => `/${locale}${p}`;
+  const l = (p: string) => localeHref(locale, p);
   const recent = await recentPublications(8);
   const en = ja ? "en" : undefined;
 

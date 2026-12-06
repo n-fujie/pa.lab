@@ -50,7 +50,7 @@ function works(root) {
     return {
       paid: p.paid,
       id: p.id,
-      url: `${SITE}/en/publications/${p.id}`,
+      url: `${SITE}/publications/${p.id}`,
       hostedHere: true,
       title: v.title,
       subtitle: v.subtitle,
@@ -71,7 +71,7 @@ function works(root) {
     out.push({
       paid: reg[r.id]?.paid ?? null,
       id: r.id,
-      url: `${SITE}/en/publications/${r.id}`,
+      url: `${SITE}/publications/${r.id}`,
       hostedHere: false,
       title: r.title,
       subtitle: r.subtitle,

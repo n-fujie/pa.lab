@@ -228,7 +228,7 @@ async function ingest(d, dir) {
   }
   save(d);
   rmSync(dir, { recursive: true });
-  console.log(`✓ ${paid} v${n} → ${SITE}/en/publications/${id}${docx.length ? " (DOCX kept in sources/)" : ""}`);
+  console.log(`✓ ${paid} v${n} → ${SITE}/publications/${id}${docx.length ? " (DOCX kept in sources/)" : ""}`);
 }
 
 /** Copy site-paper PDFs that are not yet in object storage, and record them in pdf-store.json. */
@@ -277,7 +277,7 @@ async function main() {
     const v = storeVersion(newId, 1, arg("pdf"), meta, null);
     d.papers.push({ id: newId, paid, doi: { status: "none", value: null, verifiedAt: null }, versions: [v] });
     save(d);
-    console.log(`✓ published ${paid} at ${SITE}/en/publications/${newId} (no DOI)`);
+    console.log(`✓ published ${paid} at ${SITE}/publications/${newId} (no DOI)`);
     return;
   }
 

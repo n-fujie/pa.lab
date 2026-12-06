@@ -211,7 +211,7 @@ export function toBibtex(r: CatalogRecord) {
     ["year", r.publicationDate?.slice(0, 4) ?? null],
     ["date", r.publicationDate],
     ["doi", r.doi],
-    ["url", `${site.url}/en/publications/${r.id}`],
+    ["url", `${site.url}/publications/${r.id}`],
     ["publisher", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
     ["keywords", recordKeywords(r).join(", ") || null],
     ["note", r.publicationStatus],
@@ -229,7 +229,7 @@ export function toRis(r: CatalogRecord) {
     ["DA", r.publicationDate?.replace(/-/g, "/") ?? null],
     ["PY", r.publicationDate?.slice(0, 4) ?? null],
     ["DO", r.doi],
-    ["UR", `${site.url}/en/publications/${r.id}`],
+    ["UR", `${site.url}/publications/${r.id}`],
     ...recordKeywords(r).map((k) => ["KW", k] as [string, string]),
     ["AB", (r.sitePaper || r.keywords) && r.abstract ? r.abstract.replace(/\s*\n\s*/g, " ") : null],
     ["PB", r.zenodoRecord ? "Zenodo" : r.sitePaper ? "P/A Institute" : null],
@@ -311,7 +311,7 @@ export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord
 export const primaryUrl = (r: Parameters<typeof publicationLinks>[0]) => publicationLinks(r).find((x) => x.verified)?.url ?? null;
 
 /** Page URL of a work on this site (canonical, English). */
-export const recordUrl = (r: Pick<CatalogRecord, "id">) => `${site.url}/en/publications/${r.id}`;
+export const recordUrl = (r: Pick<CatalogRecord, "id">) => `${site.url}/publications/${r.id}`;
 
 /** "Fujie, N." from "Naoto, Fujie" / "Naoto Fujie" / "Fujie, Naoto"; other names are kept as given. */
 function apaName(a: string): string {

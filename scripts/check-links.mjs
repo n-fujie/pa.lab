@@ -136,7 +136,7 @@ function extractAnchors(page, html) {
 
 const sitemap = await (await fetchRetry(`${BASE}/sitemap.xml`)).text();
 const seeds = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
-const queue = [...new Set(["/en", "/ja", ...seeds])];
+const queue = [...new Set(["/", "/ja", ...seeds])];
 const visited = new Set();
 while (queue.length) {
   const batch = queue.splice(0, 16).filter((p) => !visited.has(p));
@@ -176,8 +176,12 @@ for (const a of anchors) {
     list.push({ page: a.page, text: a.text });
     internalTargets.set(a.href, list);
     // Locale consistency: a Japanese page links to Japanese pages, except the language switcher (text "EN").
-    if (a.page.startsWith("/ja") && /^\/en(\/|$)/.test(a.href) && a.text !== "EN") errors.push({ kind: "locale-mismatch", where, href: a.href });
-    if (a.page.startsWith("/en") && /^\/ja(\/|$)/.test(a.href) && a.text !== "JA") errors.push({ kind: "locale-mismatch", where, href: a.href });
+    // English pages have no prefix (since 6 December 2026); a link to an old /en/ URL is an error everywhere.
+    const isJa = (p) => /^\/ja(\/|$)/.test(p);
+    const isPage = (p) => !/\.[a-z0-9]+$/i.test(p.split(/[?#]/)[0]) && !/^\/(paid|cite|export|og|papers|_next)\//.test(p);
+    if (/^\/en(\/|$)/.test(a.href)) errors.push({ kind: "old-en-url", where, href: a.href });
+    if (isJa(a.page) && isPage(a.href) && !isJa(a.href) && a.text !== "EN") errors.push({ kind: "locale-mismatch", where, href: a.href });
+    if (!isJa(a.page) && isJa(a.href) && a.text !== "JA") errors.push({ kind: "locale-mismatch", where, href: a.href });
   } else if (/^https?:\/\//i.test(a.href)) {
     try {
       new URL(a.href);

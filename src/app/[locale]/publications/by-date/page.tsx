@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { PageHeader, Section } from "@/components/ui";
 import { fullTitle, records } from "@/lib/catalog";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 /** Every work as a plain HTML link, grouped by publication month (browse interface for crawlers and readers). */
@@ -33,7 +33,7 @@ export default async function ByDate({ params }: { params: Promise<{ locale: str
             {rs.map((r) => (
               <li key={r.id}>
                 <span className="mono text-xs text-muted">{r.paid ?? ""} </span>
-                <Link href={`/${locale}/publications/${r.id}`}>{fullTitle(r)}</Link>
+                <Link href={`${localePrefix(locale)}/publications/${r.id}`}>{fullTitle(r)}</Link>
               </li>
             ))}
           </ul>

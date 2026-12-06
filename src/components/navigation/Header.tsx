@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { getDictionary, locales, type Locale } from "@/lib/i18n/config";
+import { getDictionary, locales, type Locale, localeHref, localePrefix } from "@/lib/i18n/config";
 
 const items = [
   ["research", "research", []],
@@ -15,7 +15,7 @@ const items = [
 
 export function Header({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
-  const pathname = usePathname() || `/${locale}`;
+  const pathname = usePathname() || localeHref(locale);
   const rest = pathname.replace(/^\/(en|ja)(?=\/|$)/, "");
   const [open, setOpen] = useState(false);
 
@@ -25,7 +25,7 @@ export function Header({ locale }: { locale: Locale }) {
         {t.skip}
       </a>
       <div className="wrap flex h-14 items-center justify-between gap-4">
-        <Link href={`/${locale}`} className="flex items-center gap-3 text-foreground no-underline" aria-label="P/A Institute, home">
+        <Link href={localeHref(locale)} className="flex items-center gap-3 text-foreground no-underline" aria-label="P/A Institute, home">
           {/* eslint-disable-next-line @next/next/no-img-element -- small static logo with a transparent ground */}
           <img src="/images/pa-logo.png" alt="" width={569} height={289} className="h-6 w-auto" />
           <span className="serif text-base tracking-wide">Institute</span>
@@ -37,7 +37,7 @@ export function Header({ locale }: { locale: Locale }) {
               return (
                 <li key={href}>
                   <Link
-                    href={`/${locale}/${href}`}
+                    href={`${localePrefix(locale)}/${href}`}
                     aria-current={active ? "page" : undefined}
                     className={`nav-mono no-underline before:mr-1.5 before:text-blue before:content-['+'] ${active ? "text-foreground" : "text-muted hover:text-foreground"}`}
                   >
@@ -54,7 +54,7 @@ export function Header({ locale }: { locale: Locale }) {
               {locales.map((l) => (
                 <li key={l}>
                   <Link
-                    href={`/${l}${rest}`}
+                    href={localeHref(l, rest)}
                     hrefLang={l}
                     lang={l}
                     aria-current={l === locale ? "true" : undefined}
@@ -82,7 +82,7 @@ export function Header({ locale }: { locale: Locale }) {
           <ul className="wrap py-3">
             {items.map(([href, key]) => (
               <li key={href}>
-                <Link href={`/${locale}/${href}`} className="block py-3 text-foreground" onClick={() => setOpen(false)}>
+                <Link href={`${localePrefix(locale)}/${href}`} className="block py-3 text-foreground" onClick={() => setOpen(false)}>
                   {t.nav[key]}
                 </Link>
               </li>

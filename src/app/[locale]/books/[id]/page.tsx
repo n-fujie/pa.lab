@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
 import { bookById, books, records } from "@/lib/catalog";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export const dynamicParams = false;
@@ -64,7 +64,7 @@ export default async function BookPage({ params }: { params: Promise<{ locale: s
       </Section>
       {related.length > 0 && (
         <Section title="Related deposits">
-          <ul className="list-dash text-sm">{related.map((r) => <li key={r.id}><Link href={`/${locale}/publications/${r.id}`}>{r.title}</Link> <span className="mono text-xs text-muted">{r.publicationDate}</span></li>)}</ul>
+          <ul className="list-dash text-sm">{related.map((r) => <li key={r.id}><Link href={`${localePrefix(locale)}/publications/${r.id}`}>{r.title}</Link> <span className="mono text-xs text-muted">{r.publicationDate}</span></li>)}</ul>
         </Section>
       )}
     </>

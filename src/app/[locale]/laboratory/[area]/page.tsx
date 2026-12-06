@@ -7,7 +7,7 @@ import { experiments } from "@/data/experiments/experiments";
 import { nodeById } from "@/data/research/nodes";
 import { visuals } from "@/data/visuals";
 import { VisualFigure } from "@/components/research/VisualFigure";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export const dynamicParams = false;
@@ -110,7 +110,7 @@ export default async function LabAreaPage({ params }: { params: Promise<{ locale
         {id === "robotics" && (
           <Section title="Robotics">
             <div className="panel p-5">
-              <h3 className="serif text-xl"><Link href={`/${locale}/projects/robotics`} className="text-foreground">{robotics.title}</Link></h3>
+              <h3 className="serif text-xl"><Link href={`${localePrefix(locale)}/projects/robotics`} className="text-foreground">{robotics.title}</Link></h3>
               <p className="mt-2 text-sm">{robotics.summary}</p>
             </div>
             <div className="mt-6 space-y-6">

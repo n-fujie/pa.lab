@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localePrefix } from "@/lib/i18n/config";
 import { PageHeader, Section, Tag, UntranslatedNotice } from "@/components/ui";
 import { history } from "@/data/research/history";
 import { nodeById } from "@/data/research/nodes";
@@ -38,7 +39,7 @@ export default async function ResearchHistory({ params }: { params: Promise<{ lo
                   nodeById.get(id)?.kind === "external" ? (
                     <span key={id} className="mr-3">{nodeById.get(id)?.title}</span>
                   ) : (
-                    <Link key={id} href={`/${locale}/projects/${id}`} className="mr-3">{nodeById.get(id)?.title}</Link>
+                    <Link key={id} href={`${localePrefix(locale)}/projects/${id}`} className="mr-3">{nodeById.get(id)?.title}</Link>
                   ),
                 )}
                 {h.sources.map((s) => (

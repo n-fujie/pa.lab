@@ -50,13 +50,13 @@ describe("site papers in the catalog (fixture data)", async () => {
     expect(r.abstract).toBe("Second abstract.");
     expect(r.sitePaper!.paid).toBe("PAID:2026:002001");
     expect(r.sitePaper!.doiStatus).toBe("none");
-    expect(r.files.map((f) => f.url)).toEqual([expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v1\.pdf$/), expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v2\.pdf$/)]);
+    expect(r.files.map((f) => f.url)).toEqual([expect.stringMatching(/\/publications\/paid-2026-002001\/v1\.pdf$/), expect.stringMatching(/\/publications\/paid-2026-002001\/v2\.pdf$/)]);
     expect(r.peerReviewed).toBe(false);
     const m = await meta(r.id);
-    expect(m.alternates.canonical).toBe("/en/publications/paid-2026-002001");
+    expect(m.alternates.canonical).toBe("/publications/paid-2026-002001");
     expect(m.other.citation_doi).toBeUndefined();
     // Google Scholar: PDFs in the same subdirectory as the abstract page, latest first, every version.
-    expect(m.other.citation_pdf_url).toEqual([expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v2\.pdf$/), expect.stringMatching(/\/en\/publications\/paid-2026-002001\/v1\.pdf$/)]);
+    expect(m.other.citation_pdf_url).toEqual([expect.stringMatching(/\/publications\/paid-2026-002001\/v2\.pdf$/), expect.stringMatching(/\/publications\/paid-2026-002001\/v1\.pdf$/)]);
     expect(m.other.citation_technical_report_institution).toBe("P/A Institute");
     expect(m.other.citation_technical_report_number).toBe("PAID:2026:002001");
     expect(r.paid).toBe("PAID:2026:002001");
@@ -83,22 +83,22 @@ describe("site papers in the catalog (fixture data)", async () => {
     expect(r.doi).toBe("10.99999/pa.2026.002003");
     const m = await meta(r.id);
     expect(m.other.citation_doi).toBe("10.99999/pa.2026.002003");
-    expect(m.alternates.canonical).toBe("/en/publications/paid-2026-002003");
+    expect(m.alternates.canonical).toBe("/publications/paid-2026-002003");
     expect(toRis(r)).toContain("DO  - 10.99999/pa.2026.002003");
   });
 
   it("keeps one canonical URL per work across languages, and per-language PDF URLs in the page's directory", async () => {
     const ja = (await generateMetadata({ params: Promise.resolve({ locale: "ja", slug: "paid-2026-002001" }) })) as unknown as Meta;
-    expect(ja.alternates.canonical).toBe("/en/publications/paid-2026-002001");
+    expect(ja.alternates.canonical).toBe("/publications/paid-2026-002001");
     expect((ja.other.citation_pdf_url as string[])[0]).toMatch(/\/ja\/publications\/paid-2026-002001\/v2\.pdf$/);
   });
 
   it("gives a recommended citation and CSL JSON; DOI only when registered", async () => {
     const { citationText, toCslJson } = await import("@/lib/catalog");
     const a = recordById.get("paid-2026-002001")!;
-    expect(citationText(a)).toMatch(/^Fujie, N\. \(2026\)\. Fixture Preprint: Revised \[Preprint, version 2\]\. P\/A Institute\. PAID:2026:002001\. https?:\/\/\S+\/en\/publications\/paid-2026-002001$/);
+    expect(citationText(a)).toMatch(/^Fujie, N\. \(2026\)\. Fixture Preprint: Revised \[Preprint, version 2\]\. P\/A Institute\. PAID:2026:002001\. https?:\/\/\S+\/publications\/paid-2026-002001$/);
     expect(citationText(recordById.get("paid-2026-002002")!)).not.toContain("10.99999");
-    expect(citationText(recordById.get("paid-2026-002003")!)).toMatch(/ DOI: 10\.99999\/pa\.2026\.002003\. https?:\/\/\S+\/en\/publications\/paid-2026-002003$/);
+    expect(citationText(recordById.get("paid-2026-002003")!)).toMatch(/ DOI: 10\.99999\/pa\.2026\.002003\. https?:\/\/\S+\/publications\/paid-2026-002003$/);
     const csl = toCslJson(a);
     expect(csl).toMatchObject({ id: "PAID:2026:002001", type: "article", genre: "Preprint", author: [{ family: "Fujie", given: "Naoto" }], issued: { "date-parts": [[2026, 12, 1]] }, publisher: "P/A Institute", version: "2" });
     expect(csl).not.toHaveProperty("DOI");
@@ -107,10 +107,10 @@ describe("site papers in the catalog (fixture data)", async () => {
 
   it("exports BibTeX and RIS pointing at the site page", () => {
     const r = recordById.get("paid-2026-002001")!;
-    expect(toBibtex(r)).toMatch(/url = \{.*\/en\/publications\/paid-2026-002001\}/);
+    expect(toBibtex(r)).toMatch(/url = \{.*\/publications\/paid-2026-002001\}/);
     expect(toBibtex(r)).toContain("publisher = {P/A Institute}");
     const ris = toRis(r);
-    expect(ris).toMatch(/UR {2}- .*\/en\/publications\/paid-2026-002001/);
+    expect(ris).toMatch(/UR {2}- .*\/publications\/paid-2026-002001/);
     expect(ris).toContain("KW  - shape");
     expect(ris).toContain("AB  - Second abstract.");
   });

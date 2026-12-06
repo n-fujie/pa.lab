@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
-import { locales } from "@/lib/i18n/config";
+import { localePrefix, locales } from "@/lib/i18n/config";
 import { sections } from "@/data/research/sections";
 import { labAreas } from "@/data/laboratory";
 import { books, records } from "@/lib/catalog";
@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...policies.map((p) => `/policies/${p.id}`),
   ];
   return paths.map((p) => ({
-    url: `${site.url}/en${p}`,
-    alternates: { languages: Object.fromEntries(locales.map((l) => [l, `${site.url}/${l}${p}`])) },
+    url: `${site.url}${p}`,
+    alternates: { languages: Object.fromEntries(locales.map((l) => [l, `${site.url}${localePrefix(l)}${p}`])) },
   }));
 }
