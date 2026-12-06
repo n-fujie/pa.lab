@@ -26,6 +26,15 @@
 - 本番検証：閲覧用PDF 406件（HTTP 200・application/pdf・SHA-256一致・ホームページ埋め込み許可・?download=1で保存）、ホームページ論文ページ386件（Open PDF・埋め込み表示・Zenodoリンクなし）、P/A記録ページ392件×日英。異常0件。
 - サイト掲載論文13本の「Download PDF」が保存されずに表示されていた問題を修正。
 
+## ファイル保存領域の停止への対応（2026-12-05〜06）
+
+- 2026-12-05、ファイル保存領域（Vercel Blob・Hobbyプラン）が上限超過で停止し、保存済みのPDF・原本DOCX/TXT・閲覧用PDFが 403（store blocked）になった。上の「ブラウザでの閲覧」は停止前の検証結果。
+- 方針（著者決定）：有料化・新規サービスは使わない。保存データは削除しない。403になるファイルへのリンク・埋め込み・ボタンは出さない。PhilPapers/PhilArchiveの個別リンクを優先し、本文公開と書誌のみを区別する。本文未公開は明示する。
+- 実装：`src/lib/pdf-store.ts` の `OBJECT_STORE_ONLINE = false` で、保存領域だけにあるファイルを全ページ・フィードで非表示（データは保持。保存領域が復旧したら true に戻すだけで元に戻る）。個人ホームページが自前で配信しているPDF 19件（P/A保存分と同一SHA-256、またはホームページ公開版）はそのURLで表示（`homepage-copies.json`）。
+- PhilArchive本文：検証済みPhilPapers/PhilArchiveレコードをブラウザで開き、本文ファイル（philpapers.org/archive/<ID>.pdf）を実際に取得して先頭バイトでPDF/DOCXを判定（`philarchive-fulltext.json`）。2026-12-06の再確認で FUJMOI・FUJPAR-2・FUJVEE が新たに本文PDFを公開していたため反映（PDF 58・DOCX 59・書誌のみ 16）。DOCXの場合は「PDFではなくDOCX（ダウンロード）」と表示。
+- MARX RETURNS TO NEO-CHINA IN NICKLAND：ホームページ公開版PDF（KDP版と同一SHA-256）をP/Aからも表示。保留していた他の2件は候補PDFが別作品だったため未回収（lost）。
+- 本番検証（2026-12-06）：P/A記録ページ770件・ホームページ論文ページ766件を取得。ページ内のファイルリンク・埋め込み32件はすべて HTTP 200・PDF。Zenodoリンク 0件。問題 0件。ホームページの各作品の表示内訳：PDF 32、PhilArchive本文 101、本文未公開（Full Text Currently Unavailable）633。
+
 ## 調査範囲
 
 - the original Zenodo deposits: 733 records, 750 files, each checked against the MD5/SHA-256 the repository published
