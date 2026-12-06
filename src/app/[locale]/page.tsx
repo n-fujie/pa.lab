@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { localeHref } from "@/lib/i18n/config";
+import { localeHref, localePrefix } from "@/lib/i18n/config";
 import { ArrowLink, Section } from "@/components/ui";
 import { BookItem, JsonLd, PubItem, PubLinks } from "@/components/catalog";
 import { bookById, books, records, recordById, researchInProgress, selectedWorks } from "@/lib/catalog";
@@ -41,7 +41,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     name: identity.name,
     alternateName: "P/A",
     description: identity.description.join(" "),
-    url: `${site.url}/${locale}`,
+    url: `${site.url}${localePrefix(locale)}`,
     logo: `${site.url}/images/pa-logo.png`,
     founder: {
       "@type": "Person",

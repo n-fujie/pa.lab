@@ -26,6 +26,12 @@ describe("canonical domain", () => {
     expect(hits).toEqual([]);
   });
 
+  it("builds absolute URLs without an /en prefix (English is served at the root)", () => {
+    const files = walk(join(process.cwd(), "src")).filter((f) => /\.(ts|tsx)$/.test(f) && !f.includes("/tests/"));
+    const hits = files.filter((f) => /\$\{site\.url\}\/(\$\{locale\}|en\/)/.test(readFileSync(f, "utf8")));
+    expect(hits).toEqual([]);
+  });
+
   it("redirects requests for the retired host to the same path on the canonical domain", async () => {
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://www.painstitute.io");
     const { middleware } = await import("@/middleware");
