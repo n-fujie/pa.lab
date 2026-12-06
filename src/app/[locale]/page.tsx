@@ -66,7 +66,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="relative md:max-w-[58%]">
           <p className="eyebrow label-plus mb-6">{ja ? identity.methodJa : identity.method}</p>
           <h1 className="display text-[48px] sm:text-[64px] lg:text-[96px]">P/A Institute</h1>
-          <p className="display mt-4 text-[24px] text-blue md:text-[34px]">{ja ? identity.taglineJa : identity.tagline}</p>
+          <p className="display mt-4 text-[22px] text-blue md:text-[28px] lg:text-[34px]">{ja ? identity.taglineJa : identity.tagline}</p>
           <div className="brackets mt-8 h-40 md:hidden">
             <DotField />
           </div>

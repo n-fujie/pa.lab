@@ -203,7 +203,6 @@ main {
 
 /* Four corner brackets drawn with background gradients; no extra markup. */
 .brackets {
-  position: relative;
   --b: 10px;
   --c: var(--foreground);
   --g: linear-gradient(var(--c), var(--c));
