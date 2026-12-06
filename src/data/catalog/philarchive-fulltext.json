@@ -2,9 +2,9 @@
  "checkedAt": "2026-12-05",
  "method": "Each PhilPapers/PhilArchive record opened in a browser on philarchive.org/rec/<id>; full text = the record's Download file fetched from philarchive.org/archive/<id> (HTTP 200, PDF or DOCX by its first bytes).",
  "summary": {
-  "fullTextPdf": 55,
+  "fullTextPdf": 58,
   "fullTextDocx": 59,
-  "bibliographicOnly": 19,
+  "bibliographicOnly": 16,
   "notChecked": 0
  },
  "records": {
@@ -219,11 +219,11 @@
    "title": null
   },
   "FUJMOI": {
-   "fullText": false,
-   "format": null,
-   "page": null,
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJMOI",
    "title": null,
-   "reason": "not on PhilArchive (404)"
+   "rechecked": "2026-12-06: PDF opened (HTTP 200, %PDF-); the PhilArchive record page offers the download"
   },
   "FUJMOS": {
    "fullText": true,
@@ -320,11 +320,11 @@
    "title": null
   },
   "FUJPAR-2": {
-   "fullText": false,
-   "format": null,
-   "page": null,
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJPAR-2",
    "title": null,
-   "reason": "not on PhilArchive (404)"
+   "rechecked": "2026-12-06: PDF opened (HTTP 200, %PDF-); the PhilArchive record page offers the download"
   },
   "FUJPOS-3": {
    "fullText": true,
@@ -605,11 +605,11 @@
    "title": null
   },
   "FUJVEE": {
-   "fullText": false,
-   "format": null,
-   "page": null,
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJVEE",
    "title": null,
-   "reason": "not on PhilArchive (404)"
+   "rechecked": "2026-12-06: PDF opened (HTTP 200, %PDF-); the PhilArchive record page offers the download"
   },
   "FUJVOS": {
    "fullText": true,
