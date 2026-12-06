@@ -7,6 +7,7 @@ import { books, records } from "@/lib/catalog";
 import { programmes } from "@/data/programmes";
 import { projectNodes } from "@/lib/research/queries";
 import { policies } from "@/data/policies";
+import { reviewedWorks } from "@/data/review";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -34,6 +35,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/institute",
     "/contact",
     "/support",
+    "/review",
+    "/review/submit",
+    "/review/integrity",
+    "/review/archive",
+    ...reviewedWorks.map((w) => `/review/archive/${w.id}`),
+    "/editorial",
     "/policies",
     ...policies.map((p) => `/policies/${p.id}`),
   ];

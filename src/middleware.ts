@@ -8,7 +8,7 @@ import { NextResponse, type NextRequest } from "next/server";
  */
 const SECTIONS = new Set([
   "about", "books", "contact", "essays", "experiments", "institute", "laboratory", "methods", "policies",
-  "projects", "publications", "research", "research-history", "research-map", "support", "systems",
+  "projects", "publications", "research", "research-history", "research-map", "support", "systems", "review", "editorial",
 ]);
 
 export function middleware(req: NextRequest) {

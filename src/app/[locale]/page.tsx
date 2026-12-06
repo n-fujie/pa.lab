@@ -10,6 +10,7 @@ import { experiments } from "@/data/experiments/experiments";
 import { evidenceClassLabel } from "@/types/experiment";
 import { site } from "@/lib/site";
 import { DotField } from "@/components/visualization/DotField";
+import { reviewBrand } from "@/data/review";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -140,6 +141,20 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <p>{roleSeparation.pa[ja ? "ja" : "en"]}</p>
           <p className="mt-1">{roleSeparation.fujieDenko[ja ? "ja" : "en"]}</p>
           <p className="mt-2 text-xs text-muted">{roleSeparation.note[ja ? "ja" : "en"]}</p>
+        </div>
+      </Section>
+
+      <Section id="review" title={ja ? "研究審査と編集" : "Research Review and Editorial"}>
+        <div className="grid gap-6 md:grid-cols-[1.2fr_1fr]" lang="en">
+          <div>
+            <p className="display text-[26px] md:text-[34px]">{reviewBrand.tagline}</p>
+            <p className="prose-block mt-4 text-muted">{reviewBrand.support}</p>
+          </div>
+          <ul className="space-y-3 self-end">
+            <li><Link href={l("/review")} className="text-foreground">P/A Research Review</Link><span className="block text-sm text-muted">Independent evaluation of frontier research.</span></li>
+            <li><Link href={l("/review/submit")} className="text-foreground">Submit Your Research</Link><span className="block text-sm text-muted">No affiliation, credentials, or DOI required.</span></li>
+            <li><Link href={l("/editorial")} className="text-foreground">P/A Editorial</Link><span className="block text-sm text-muted">Review, critique, cite, and circulate.</span></li>
+          </ul>
         </div>
       </Section>
 
