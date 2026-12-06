@@ -20,7 +20,7 @@ export function Header({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background">
+    <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-md">
       <a href="#main" className="sr-only-focusable absolute left-2 top-2 z-50 bg-surface p-2">
         {t.skip}
       </a>
@@ -39,7 +39,7 @@ export function Header({ locale }: { locale: Locale }) {
                   <Link
                     href={`/${locale}/${href}`}
                     aria-current={active ? "page" : undefined}
-                    className={`text-sm no-underline ${active ? "text-foreground underline" : "text-muted hover:text-foreground"}`}
+                    className={`nav-mono no-underline before:mr-1.5 before:text-blue before:content-['+'] ${active ? "text-foreground" : "text-muted hover:text-foreground"}`}
                   >
                     {t.nav[key]}
                   </Link>

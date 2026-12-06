@@ -8,6 +8,7 @@ import { xenoneuralStateLabel, xenoneuralStatus } from "@/data/xenoneural";
 import { experiments } from "@/data/experiments/experiments";
 import { evidenceClassLabel } from "@/types/experiment";
 import { site } from "@/lib/site";
+import { DotField } from "@/components/visualization/DotField";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -56,16 +57,26 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <JsonLd data={org} />
 
-      <section className="border-b border-border pb-10 pt-10 md:pb-12 md:pt-14">
-        <p className="eyebrow mb-3">{ja ? identity.methodJa : identity.method}</p>
-        <h1 className="serif text-[30px] leading-tight md:text-[36px]">P/A Institute</h1>
-        <p className="serif mt-2 text-lg text-muted md:text-xl">{ja ? identity.taglineJa : identity.tagline}</p>
-        <div className="prose-block mt-6 space-y-3">
-          {(ja ? identity.descriptionJa : identity.description).map((p) => <p key={p}>{p}</p>)}
+      <section className="relative -mx-5 overflow-hidden border-b border-border px-5 pb-14 pt-14 sm:-mx-6 sm:px-6 md:pb-20 md:pt-24 lg:-mx-8 lg:px-8">
+        <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] md:block">
+          <div className="brackets absolute inset-8 lg:inset-12">
+            <DotField />
+          </div>
         </div>
-        <p className="mt-6 text-sm text-muted">
-          {ja ? identity.founderRoleJa : identity.founderRole}: <Link href={l("/about")} lang="en">{identity.person}</Link>
-        </p>
+        <div className="relative md:max-w-[58%]">
+          <p className="eyebrow label-plus mb-6">{ja ? identity.methodJa : identity.method}</p>
+          <h1 className="display text-[48px] sm:text-[64px] lg:text-[96px]">P/A Institute</h1>
+          <p className="display mt-4 text-[24px] text-blue md:text-[34px]">{ja ? identity.taglineJa : identity.tagline}</p>
+          <div className="brackets mt-8 h-40 md:hidden">
+            <DotField />
+          </div>
+          <div className="prose-block mt-8 space-y-3">
+            {(ja ? identity.descriptionJa : identity.description).map((p) => <p key={p}>{p}</p>)}
+          </div>
+          <p className="nav-mono caret mt-8 text-muted">
+            {ja ? identity.founderRoleJa : identity.founderRole}: <Link href={l("/about")} lang="en">{identity.person}</Link>
+          </p>
+        </div>
       </section>
 
       <Section id="programmes" title={h.programmes} note={ja ? "相互に関連する研究領域。閉じた哲学体系でも、段階的な発展の階層でもありません。" : "Interconnected programmes. They do not form a closed philosophical system or a developmental hierarchy."}>
@@ -73,12 +84,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           {programmes.map((p, i) => {
             const n = records.filter((r) => r.programmes.includes(p.id)).length;
             return (
-              <li key={p.id} className="bg-background p-5">
-                <p className="mono text-xs text-muted">{String(i + 1).padStart(2, "0")}</p>
-                <h3 className="serif mt-1 text-lg leading-snug"><Link href={l(`/research/programmes/${p.id}`)} className="text-foreground">{ja ? p.titleJa : p.title}</Link></h3>
+              <li key={p.id} className="brackets brackets-hover bg-background p-6">
+                <p className="nav-mono text-blue">{String(i + 1).padStart(2, "0")} / {String(programmes.length).padStart(2, "0")}</p>
+                <h3 className="display mt-3 text-[22px] leading-tight tracking-tight"><Link href={l(`/research/programmes/${p.id}`)} className="text-foreground">{ja ? p.titleJa : p.title}</Link></h3>
                 {ja && <p className="mt-0.5 text-xs text-muted" lang="en">{p.title}</p>}
                 <p className="mt-2 text-sm text-muted">{p.summary[ja ? "ja" : "en"]}</p>
-                <p className="mono mt-2 text-xs text-muted">{ja ? `${n}件の論文` : `${n} publications`}</p>
+                <p className="nav-mono mt-4 text-muted">{ja ? `${n}件の論文` : `${n} publications`}</p>
               </li>
             );
           })}
@@ -110,7 +121,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <div key={x.kind.en} className="border-t border-border pt-3">
               <dt className="flex flex-wrap items-baseline justify-between gap-2">
                 <span className="font-medium">{x.kind[ja ? "ja" : "en"]}</span>
-                <span className={`mono text-xs ${x.state === "done" ? "text-foreground" : "text-muted"}`}>{xenoneuralStateLabel[x.state][ja ? "ja" : "en"]}</span>
+                <span className={`nav-mono ${x.state === "done" ? "text-blue" : "text-muted"}`}>[ {xenoneuralStateLabel[x.state][ja ? "ja" : "en"]} ]</span>
               </dt>
               <dd className="mt-1 text-sm text-muted">
                 {x.text[ja ? "ja" : "en"]}

@@ -6,9 +6,9 @@ import type { GroundingState } from "@/types/research";
 
 export function PageHeader({ eyebrow, title, lead, children }: { eyebrow?: string; title: string; lead?: ReactNode; children?: ReactNode }) {
   return (
-    <header className="border-b border-border pb-6 pt-8 md:pb-8 md:pt-12">
-      {eyebrow && <p className="eyebrow mb-3">{eyebrow}</p>}
-      <h1 className="serif text-[30px] leading-tight md:text-[36px]">{title}</h1>
+    <header className="border-b border-border pb-8 pt-10 md:pb-12 md:pt-16">
+      {eyebrow && <p className="eyebrow label-plus mb-5">{eyebrow}</p>}
+      <h1 className="display text-[40px] md:text-[64px]">{title}</h1>
       {lead && <div className="prose-block mt-4 text-base text-muted md:text-lg">{lead}</div>}
       {children}
     </header>
@@ -17,8 +17,8 @@ export function PageHeader({ eyebrow, title, lead, children }: { eyebrow?: strin
 
 export function Section({ id, title, children, note }: { id?: string; title: string; children: ReactNode; note?: ReactNode }) {
   return (
-    <section id={id} className="mt-10 scroll-mt-24 md:mt-12" aria-labelledby={id ? `${id}-h` : undefined}>
-      <h2 id={id ? `${id}-h` : undefined} className="eyebrow mb-4 border-b border-border pb-2 text-foreground">
+    <section id={id} className="reveal mt-14 scroll-mt-24 md:mt-20" aria-labelledby={id ? `${id}-h` : undefined}>
+      <h2 id={id ? `${id}-h` : undefined} className="eyebrow label-plus mb-6 border-b border-border pb-3 text-foreground">
         {title}
       </h2>
       {note && <p className="mb-4 max-w-[72ch] text-sm text-muted">{note}</p>}
