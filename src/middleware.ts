@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { CANONICAL_ORIGIN, RETIRED_HOSTS } from "@/lib/site";
 
 /**
  * English is the default language and is served at the root: /research, /publications/<id>.
@@ -8,11 +9,17 @@ import { NextResponse, type NextRequest } from "next/server";
  */
 const SECTIONS = new Set([
   "about", "books", "contact", "essays", "experiments", "institute", "laboratory", "methods", "policies",
-  "projects", "publications", "research", "research-history", "research-map", "support", "systems", "review", "editorial",
+  "projects", "publications", "research", "research-history", "research-map", "support", "systems", "review", "editorial", "infrastructure",
 ]);
 
 export function middleware(req: NextRequest) {
-  const { pathname } = req.nextUrl;
+  const { pathname, search } = req.nextUrl;
+  // The former domain (if it is ever pointed at this project again) sends every path to the same page on the canonical domain.
+  const host = (req.headers.get("host") || "").toLowerCase().replace(/:\d+$/, "");
+  if (RETIRED_HOSTS.includes(host)) {
+    const path = pathname === "/en" || pathname.startsWith("/en/") ? pathname.slice(3) || "/" : pathname;
+    return NextResponse.redirect(`${CANONICAL_ORIGIN}${path}${search}`, 308);
+  }
   if (pathname === "/en" || pathname.startsWith("/en/")) {
     const url = req.nextUrl.clone();
     url.pathname = pathname.slice(3) || "/";

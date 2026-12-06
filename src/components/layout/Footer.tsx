@@ -31,6 +31,7 @@ export function Footer({ locale }: { locale: Locale }) {
             <li><Link href={l("/contact")}>{t.nav.contact}</Link></li>
             <li><Link href={l("/review")}>{t.nav.review}</Link></li>
             <li><Link href={l("/editorial")}>{t.nav.editorial}</Link></li>
+            <li><Link href={l("/infrastructure")}>{locale === "ja" ? "研究基盤" : "Infrastructure"}</Link></li>
             <li><Link href={l("/support")}>{t.nav.support}</Link></li>
             <li><Link href={l("/policies")}>{t.nav.policies}</Link></li>
           </ul>

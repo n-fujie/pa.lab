@@ -36,7 +36,7 @@ const nextConfig: NextConfig = {
     // on Vercel a later rule does not replace a header set by an earlier one.
     const pdfHeaders = [
       ...securityHeaders.filter((h) => h.key !== "Content-Security-Policy" && h.key !== "X-Frame-Options"),
-      { key: "Content-Security-Policy", value: "frame-ancestors 'self' https://www.platodesignlab.com https://platodesignlab.com" },
+      { key: "Content-Security-Policy", value: "frame-ancestors 'self' https://nfujie.painstitute.io https://www.platodesignlab.com https://platodesignlab.com" },
     ];
     return [
       { source: "/:path((?!(?:(?:en|ja)/)?publications/[^/]+/[^/]+\\.pdf$|papers/[^/]+/[^/]+\\.pdf$).*)", headers: securityHeaders },

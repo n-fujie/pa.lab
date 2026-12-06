@@ -1,6 +1,6 @@
 {
  "schema": "pa-pdf-store/1",
- "rules": "Every PDF published on pa.platodesignlab.com. Copies: (1) object storage at baseUrl/blobPath, (2) for site papers also public/papers in git, (3) export bundles (scripts/export.mjs) in pa-backups. Served at /<locale>/publications/<id>/<name>. To move storage, copy the objects and change baseUrl; page URLs do not change.",
+ "rules": "Every PDF published on P/A Institute (www.painstitute.io). Copies: (1) object storage at baseUrl/blobPath, (2) for site papers also public/papers in git, (3) export bundles (scripts/export.mjs) in pa-backups. Served at /<locale>/publications/<id>/<name>. To move storage, copy the objects and change baseUrl; page URLs do not change.",
  "provider": "vercel-blob",
  "baseUrl": "https://t5homquhbbpyvcxq.public.blob.vercel-storage.com",
  "files": [

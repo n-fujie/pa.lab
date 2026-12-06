@@ -38,9 +38,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/review",
     "/review/submit",
     "/review/integrity",
+    "/review/audits",
     "/review/archive",
     ...reviewedWorks.map((w) => `/review/archive/${w.id}`),
     "/editorial",
+    "/infrastructure",
     "/policies",
     ...policies.map((p) => `/policies/${p.id}`),
   ];

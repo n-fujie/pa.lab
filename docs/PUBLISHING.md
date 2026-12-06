@@ -1,4 +1,4 @@
-# DOIなしで論文を公開する（pa.platodesignlab.com）
+# DOIなしで論文を公開する（www.painstitute.io）
 
 1. `meta.json` を用意する（推測で埋めない。欠けていればスクリプトが止まる）:
    ```json

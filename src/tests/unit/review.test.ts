@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { PARR_FORMAT, consents, integrityPolicies, reviewAreas, reviewOperations, reviewServices, reviewedWorks, verdicts } from "@/data/review";
+import { PARR_FORMAT, assessmentDimensions, auditById, audits, consents, integrityPolicies, multiscaleScales, reviewAreas, reviewOperations, reviewServices, reviewedWorks, verdicts } from "@/data/review";
 
 const src = (p: string) => readFileSync(join(process.cwd(), p), "utf8");
 
@@ -18,7 +18,7 @@ describe("P/A Research Review", () => {
     expect(reviewOperations.submission.uploadEnabled).toBe(false);
     const form = src("src/components/review/SubmissionForm.tsx");
     expect(form).toMatch(/disabled=\{!uploadEnabled\}/);
-    expect(form).toMatch(/Manuscript upload is not enabled yet/);
+    expect(form).toMatch(/Manuscript upload is not enabled/);
     expect(form).not.toMatch(/fetch\(|method="post"|action=/i);
   });
 
@@ -34,10 +34,50 @@ describe("P/A Research Review", () => {
     expect(src("src/components/review/SubmissionForm.tsx")).not.toMatch(/defaultChecked|checked=\{true\}/);
   });
 
-  it("lists the 13 areas, 9 audits' verdicts and 10 integrity policies of the specification", () => {
+  it("lists the 13 areas, the three verdicts, and the integrity policies including review/editorial conflicts", () => {
     expect(reviewAreas).toHaveLength(13);
     expect(verdicts.map((v) => v.code)).toEqual(["GO", "CONDITIONAL GO", "STOP"]);
-    expect(integrityPolicies).toHaveLength(10);
+    expect(integrityPolicies.length).toBeGreaterThanOrEqual(11);
+    expect(integrityPolicies.map((p) => p.name)).toContain("Review and editorial conflicts of interest");
+  });
+
+  it("has the twelve audits in order, each fully described", () => {
+    expect(audits.map((a) => a.name)).toEqual([
+      "Comprehensive Research Audit", "Theoretical Regression Audit", "Systemic Coherence Audit", "Cross-Theoretical Integration Audit",
+      "Multiscale Operational-Shape Audit", "Scientific Evidence Audit", "Reproducibility Audit", "Theoretical Invalidation Audit",
+      "Novelty and Redundancy Audit", "Publication Readiness Assessment", "Research Appropriation and Attribution Audit", "Researcher-Body Capital Audit",
+    ]);
+    for (const a of audits) {
+      for (const k of ["purpose", "object", "limits"] as const) expect(a[k].length).toBeGreaterThan(20);
+      for (const k of ["materials", "criteria", "deliverables"] as const) expect(a[k].length).toBeGreaterThan(0);
+    }
+    const m = auditById.get("multiscale-operational-shape")!;
+    expect(multiscaleScales).toEqual(["Molecular", "Cellular", "Neural", "Bodily", "Apparatus", "Institutional", "Economic", "Planetary"]);
+    expect(m.criteria.join(" ")).toMatch(/no scale is applied mechanically/);
+  });
+
+  it("services refer only to existing audits", () => {
+    for (const s of reviewServices) for (const id of s.audits) expect(auditById.has(id)).toBe(true);
+  });
+
+  it("keeps verdict records free of payment fields and the four assessment questions separate", () => {
+    const src_ = src("src/data/review.ts");
+    const block = src_.slice(src_.indexOf("export type VerdictRecord"), src_.indexOf("};", src_.indexOf("export type VerdictRecord")));
+    for (const k of ["grounds", "unresolved", "requiredRevisions", "evidenceLimits", "reassessmentConditions", "dimension"]) expect(block).toContain(k);
+    expect(block).not.toMatch(/price|payment|fee|service|tier|paid/i);
+    expect(assessmentDimensions.map((d) => d.id)).toEqual(["quality", "theoretical-validity", "empirical-support", "circulation"]);
+  });
+
+  it("shows the prepared email for checking before anything is sent, and never asks for unpublished manuscripts", () => {
+    const form = src("src/components/review/SubmissionForm.tsx");
+    expect(form).toMatch(/Check the email before sending/);
+    expect(form).toMatch(/<pre aria-label="Prepared email"/);
+    expect(form).toMatch(/will not ask for unpublished manuscripts/);
+    expect(form).not.toMatch(/will be sent after P\/A Institute replies/);
+  });
+
+  it("publishes no invented review records", () => {
+    expect(reviewedWorks).toEqual([]);
   });
 
   it("gives archive works PARR identifiers distinct from PAID, unique ids and SHA-256 hashes", () => {

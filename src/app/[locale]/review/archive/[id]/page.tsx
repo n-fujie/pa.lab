@@ -5,6 +5,7 @@ import { localeHref, locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import { reviewedWorkById, reviewedWorks } from "@/data/review";
+import { VerdictRecordView } from "@/components/review/VerdictRecordView";
 
 export const dynamicParams = false;
 
@@ -44,7 +45,7 @@ export default async function ReviewedWorkPage({ params }: { params: Promise<{ l
     ["P/A Research Identifier", <span key="p" className="mono">{w.parr}</span>],
     ["Manuscript SHA-256", <span key="h" className="mono break-all">{w.manuscriptSha256}</span>],
     ["Review scope", w.reviewScope.join("; ")],
-    ["Review status", w.reviewStatus + (w.verdict ? ` — ${w.verdict}` : "")],
+    ["Review status", w.reviewStatus],
     ["Review method", w.reviewMethod],
     ["Keywords", w.keywords.join("; ")],
     ["DOI", w.doi ? <a key="d" href={`https://doi.org/${w.doi}`} rel="noopener noreferrer">{w.doi}</a> : "None registered"],
@@ -67,6 +68,9 @@ export default async function ReviewedWorkPage({ params }: { params: Promise<{ l
           {w.philpapersUrl && <a href={w.philpapersUrl} rel="noopener noreferrer">PhilPapers ↗</a>}
           {w.philarchiveUrl && <a href={w.philarchiveUrl} rel="noopener noreferrer">PhilArchive ↗</a>}
         </p>
+      </Section>
+      <Section title="Verdicts" note="One verdict per audit, each with its grounds. Quality, theoretical validity, scientific support, and readiness for circulation are judged separately.">
+        {w.verdicts.length ? <div className="grid gap-4 md:grid-cols-2">{w.verdicts.map((r) => <VerdictRecordView key={r.auditId + r.date} r={r} />)}</div> : <p className="text-muted">No verdict recorded.</p>}
       </Section>
       <Section title="Author-approved review report">
         {w.report ? <div className="prose-block whitespace-pre-line">{w.report}</div> : <p className="text-muted">The author did not approve publication of the report.</p>}

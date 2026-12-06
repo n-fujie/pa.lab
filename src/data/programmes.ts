@@ -284,8 +284,8 @@ export const roleSeparation = {
     ja: "P/A Institute：理論、科学哲学、命題、実験設計、倫理、異種身体化。",
   },
   fujieDenko: {
-    en: "Fujie Denko: Xenoneural Engineering and Hardware Manufacturing.",
-    ja: "Fujie Denko：Xenoneural Engineering and Hardware Manufacturing（ゼノ神経工学とハードウェア製造）。",
+    en: "Fujie Denko: Engineering Implementation and Product Development, including Xenoneural Engineering and hardware manufacturing.",
+    ja: "Fujie Denko：Engineering Implementation and Product Development（工学的実装と製品開発。ゼノ神経工学とハードウェア製造を含む）。",
   },
   note: {
     en: "This is a division of subject matter. No legal, organisational, funding, licensing or collaboration relationship between P/A Institute and Fujie Denko is stated here.",

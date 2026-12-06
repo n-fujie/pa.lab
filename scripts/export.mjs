@@ -20,7 +20,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSyn
 import { dirname, join, relative, resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
-const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://pa.platodesignlab.com").replace(/\/$/, "");
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.painstitute.io").replace(/\/$/, "");
 const DATA_FILES = ["site-papers.json", "paid-registry.json", "publications.json", "books.json", "pdf-store.json", "crossref-queue.json"];
 
 const die = (m) => {

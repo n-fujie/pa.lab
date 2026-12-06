@@ -28,7 +28,7 @@ const REGISTRY = join(ROOT, "src/data/catalog/paid-registry.json");
 const STORE = join(ROOT, "src/data/catalog/pdf-store.json");
 const QUEUE = join(ROOT, "src/data/catalog/crossref-queue.json");
 const SOURCES = join(ROOT, "sources/papers");
-const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://pa.platodesignlab.com").replace(/\/$/, "");
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.painstitute.io").replace(/\/$/, "");
 const DOI_RE = /^10\.\d{4,9}\/\S+$/;
 
 const die = (m) => {

@@ -67,7 +67,7 @@ export function buildLedger() {
     for (const v of p.versions)
       versions.push({
         key: `site:${p.id}`, recordId: p.id, paid: p.paid, title: v.title, subtitle: v.subtitle ?? null, date: v.publicationDate, version: `v${v.version}`, legacyDoi: null,
-        files: [{ name: `v${v.version}.pdf`, format: "pdf", bytes: v.bytes, sha256: v.sha256, origin: "published on P/A Institute", state: "available", url: `https://pa.platodesignlab.com/en/publications/${p.id}/v${v.version}.pdf` }],
+        files: [{ name: `v${v.version}.pdf`, format: "pdf", bytes: v.bytes, sha256: v.sha256, origin: "published on P/A Institute", state: "available", url: `https://www.painstitute.io/en/publications/${p.id}/v${v.version}.pdf` }],
       });
   for (const r of catalog) {
     const files = (zByRecord.get(r.id) ?? []).map((f) => {
@@ -77,7 +77,7 @@ export function buildLedger() {
       const state = s || o ? "available" : f.state === "verified" ? "recovered" : "lost";
       return {
         name: f.key, format: fmt, bytes: f.size, md5: f.md5, sha256: f.sha256 ?? null, origin: "original repository deposit",
-        state, url: s ? `https://pa.platodesignlab.com/en/publications/${s.id}/${s.name}` : o ? `https://pa.platodesignlab.com/en/publications/${o.id}/${o.name}` : null,
+        state, url: s ? `https://www.painstitute.io/en/publications/${s.id}/${s.name}` : o ? `https://www.painstitute.io/en/publications/${o.id}/${o.name}` : null,
       };
     });
     versions.push({ key: r.id, recordId: r.id, paid: paids[r.id]?.paid ?? null, title: r.title, subtitle: r.subtitle ?? null, date: r.publicationDate, version: null, legacyDoi: r.doi ?? null, files });
@@ -143,7 +143,7 @@ export function buildLedger() {
   /** A homepage PDF held in P/A storage is served from there; otherwise it exists only on the homepage. */
   const where = (hp) => {
     const s = storedPdfBySha.get(hp.sha256);
-    return s ? { state: "available", url: `https://pa.platodesignlab.com/en/publications/${s.id}/${s.name}` } : { state: "homepage-only", url: `https://www.platodesignlab.com/papers/${hp.name}` };
+    return s ? { state: "available", url: `https://www.painstitute.io/en/publications/${s.id}/${s.name}` } : { state: "homepage-only", url: `https://www.platodesignlab.com/papers/${hp.name}` };
   };
   // 5. Status of each work.
   const out = [];
@@ -165,7 +165,7 @@ export function buildLedger() {
     out.push({
       id: latest.paid ?? latest.recordId, title: latest.title, subtitle: latest.subtitle, authors: ["Fujie, Naoto"],
       firstDate: w.versions[0].date ?? null, latestDate: latest.date ?? null,
-      records: w.versions.map((v) => ({ id: v.recordId, paid: v.paid, date: v.date, version: v.version, legacyDoi: v.legacyDoi, page: `https://pa.platodesignlab.com/publications/${v.recordId}` })),
+      records: w.versions.map((v) => ({ id: v.recordId, paid: v.paid, date: v.date, version: v.version, legacyDoi: v.legacyDoi, page: `https://www.painstitute.io/publications/${v.recordId}` })),
       philpapers: w.philpapers, homepage: w.homepage.map(({ slug, match }) => ({ slug, match })),
       files, status: w.versions.some((v) => HELD.has(v.recordId)) && statusOf(files) !== "pdf" ? "held" : statusOf(files),
     });

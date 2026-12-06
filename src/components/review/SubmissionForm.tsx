@@ -74,7 +74,7 @@ export function SubmissionForm({ to }: { to: string }) {
       ...consentLines,
       "",
       "Copyright remains with the author. Any permission above is non-exclusive and limited to the use named.",
-      "The manuscript file will be sent after P/A Institute replies.",
+      "No manuscript is attached. P/A Institute does not ask for unpublished manuscripts or confidential material until a secure way to receive them exists.",
     ].join("\n");
     setPrepared({ subject: `P/A Research Review submission: ${v("title")}`.slice(0, 180), body });
     setCopied(false);
@@ -89,7 +89,7 @@ export function SubmissionForm({ to }: { to: string }) {
       <p id="form-note" role="note" className="border-l-2 border-brown bg-surface px-4 py-3 text-sm">
         {uploadEnabled
           ? `Upload a PDF or DOCX manuscript of up to ${maxFileMB} MB.`
-          : "Manuscript upload is not enabled yet: a private, access-controlled file store has not been set up. This form uploads nothing and this site stores nothing. It checks your entries and prepares an email to P/A Institute in your own mail client; we reply with how to send the manuscript."}
+          : "Manuscript upload is not enabled: no private, access-controlled file store has been set up. This form uploads nothing and this site stores nothing. It checks your entries and shows you the email it has prepared; nothing is sent until you send it from your own mail client. Do not include unpublished text, confidential research material, or personal information beyond your name and email. Until a secure way to receive files exists, P/A Institute will not ask for unpublished manuscripts: reviews are limited to work that is already public (give its URL) or to the abstract."}
       </p>
 
       <fieldset className="grid gap-5 sm:grid-cols-2">
@@ -163,11 +163,15 @@ export function SubmissionForm({ to }: { to: string }) {
 
       <p>
         <button type="submit" className="border border-foreground px-5 py-2 text-sm hover:bg-foreground hover:text-background">Prepare submission email</button>
+        <span className="ml-3 text-xs text-muted">Shows the email for you to check. Sends nothing.</span>
       </p>
 
       {prepared && (
         <div role="status" className="brackets space-y-3 p-5">
-          <p className="text-sm">Your submission is ready. Nothing has been sent yet.</p>
+          <p className="text-sm font-medium">Check the email before sending. Nothing has been sent.</p>
+          <p className="text-xs text-muted">To: <span className="mono">{to}</span> · Subject: {prepared.subject}</p>
+          <pre aria-label="Prepared email" tabIndex={0} className="max-h-80 overflow-auto whitespace-pre-wrap border border-border bg-background p-3 text-xs">{prepared.body}</pre>
+          <p className="text-xs text-muted">To change anything, edit the form above and press “Prepare submission email” again.</p>
           <p className="flex flex-wrap gap-3">
             <a
               href={`mailto:${to}?subject=${encodeURIComponent(prepared.subject)}&body=${encodeURIComponent(prepared.body)}`}

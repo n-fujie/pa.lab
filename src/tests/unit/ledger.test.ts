@@ -13,6 +13,6 @@ describe("recovery ledger", () => {
     expect(new Set(ledger.works.map((w) => w.id)).size).toBe(ledger.works.length);
   });
   it("never shows a file as available unless P/A storage holds it", () => {
-    for (const w of ledger.works) for (const f of w.files) if (f.state === "available") expect(f.url).toMatch(/^https:\/\/pa\.platodesignlab\.com\//);
+    for (const w of ledger.works) for (const f of w.files) if (f.state === "available") expect(f.url).toMatch(/^https:\/\/www\.painstitute\.io\//);
   });
 });

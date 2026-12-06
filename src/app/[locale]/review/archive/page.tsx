@@ -30,7 +30,7 @@ export default async function Archive({ params }: { params: Promise<{ locale: st
           <ul>
             {reviewedWorks.map((w) => (
               <li key={w.id} className="border-b border-border py-4">
-                <p className="nav-mono text-muted">{w.parr} · {w.publicationDate}{w.verdict ? ` · [ ${w.verdict} ]` : ""}</p>
+                <p className="nav-mono text-muted">{w.parr} · {w.publicationDate}{w.verdicts.length ? ` · ${w.verdicts.map((v) => `[ ${v.verdict} ]`).join(" ")}` : ""}</p>
                 <h2 className="serif mt-1 text-lg"><Link href={l(`/review/archive/${w.id}`)} className="text-foreground">{w.title}</Link></h2>
                 <p className="text-sm text-muted">{w.authors.map((a) => a.name).join(", ")}</p>
               </li>

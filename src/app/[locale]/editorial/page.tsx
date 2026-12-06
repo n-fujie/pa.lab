@@ -56,6 +56,7 @@ export default async function Editorial({ params }: { params: Promise<{ locale: 
         <div className="prose-block space-y-3 text-sm">
           <p>The Credit Score Communism System (CSCS) is a research prototype. The Research Archive keeps its records in a form that could later connect to it: provenance of a work, contributions to it, evidence preservation by file hash, joint verification, contests and corrections, and shared use of research resources.</p>
           <p>No such connection is running. P/A Institute does not offer confidential evidence sharing or any financial guarantee through CSCS, and review results are never converted into an individual credit score.</p>
+          <p><Link href={l("/infrastructure#cscs")}>Prepared record types and safeguards →</Link></p>
         </div>
       </Section>
 
