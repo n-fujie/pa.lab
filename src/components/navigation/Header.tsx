@@ -28,31 +28,11 @@ export function Header({ locale }: { locale: Locale }) {
         {t.skip}
       </a>
       <div className="wrap flex h-14 items-center justify-between gap-6">
-        <Link href={localeHref(locale)} className="flex items-center gap-3 text-foreground no-underline" aria-label="P/A Institute, home">
+        <Link href={localeHref(locale)} className="flex shrink-0 items-center gap-3 text-foreground no-underline" aria-label="P/A Institute, home">
           {/* eslint-disable-next-line @next/next/no-img-element -- small static logo with a transparent ground */}
           <img src="/images/pa-logo.png" alt="" width={569} height={289} className="h-6 w-auto" />
           <span className="serif text-base tracking-wide">Institute</span>
         </Link>
-        <nav aria-label="Primary" className="hidden xl:block">
-          <ul className="flex items-center gap-4 whitespace-nowrap">
-            {items.map(([href, key, also]) => {
-              const hit = (h: string) => rest === `/${h}` || rest.startsWith(`/${h}/`);
-              // The most specific item wins: /review/submit marks "Submit Your Research", not "Research Review".
-              const active = [href, ...also].some(hit) && !items.some(([h2]) => h2 !== href && h2.startsWith(`${href}/`) && hit(h2));
-              return (
-                <li key={href}>
-                  <Link
-                    href={`${localePrefix(locale)}/${href}`}
-                    aria-current={active ? "page" : undefined}
-                    className={`nav-mono no-underline before:mr-1.5 before:text-blue before:content-['+'] ${active ? "text-foreground" : "text-muted hover:text-foreground"}`}
-                  >
-                    {t.nav[key]}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        </nav>
         <div className="flex items-center gap-3">
           <nav aria-label={t.language}>
             <ul className="mono flex gap-2 text-xs">
@@ -82,6 +62,26 @@ export function Header({ locale }: { locale: Locale }) {
           </button>
         </div>
       </div>
+      <nav aria-label="Primary" className="hidden border-t border-border xl:block">
+        <ul className="wrap flex h-10 items-center gap-6 whitespace-nowrap">
+          {items.map(([href, key, also]) => {
+            const hit = (h: string) => rest === `/${h}` || rest.startsWith(`/${h}/`);
+            // The most specific item wins: /review/submit marks "Submit Your Research", not "Research Review".
+            const active = [href, ...also].some(hit) && !items.some(([h2]) => h2 !== href && h2.startsWith(`${href}/`) && hit(h2));
+            return (
+              <li key={href}>
+                <Link
+                  href={`${localePrefix(locale)}/${href}`}
+                  aria-current={active ? "page" : undefined}
+                  className={`nav-mono no-underline before:mr-1.5 before:text-blue before:content-['+'] ${active ? "text-foreground" : "text-muted hover:text-foreground"}`}
+                >
+                  {t.nav[key]}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
       {open && (
         <nav id="mobile-nav" aria-label="Primary" className="border-t border-border bg-surface xl:hidden">
           <ul className="wrap py-3">
