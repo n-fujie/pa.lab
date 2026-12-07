@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { localePrefix } from "@/lib/i18n/config";
-import { publicationLinks, type Book, type CatalogRecord } from "@/lib/catalog";
+import { bookCover, publicationLinks, type Book, type CatalogRecord } from "@/lib/catalog";
 import type { Locale } from "@/lib/i18n/config";
 
 export function JsonLd({ data }: { data: unknown }) {
@@ -51,15 +51,26 @@ export function PubItem({ r, locale, note }: { r: PubLike; locale: Locale; note?
 }
 
 export function BookItem({ b, locale }: { b: Book; locale: Locale }) {
+  const cover = bookCover(b);
+  const href = `${localePrefix(locale)}/books/${b.id}`;
   return (
-    <li className="border-b border-border py-4">
-      <p className="mono mb-1 text-xs text-muted">
-        {b.date ?? b.year ?? "Date not recorded"} · Amazon KDP · ASIN {b.asin}
-      </p>
-      <h3 className="serif text-lg leading-snug" lang={locale === "ja" ? "en" : undefined}>
-        <Link href={`${localePrefix(locale)}/books/${b.id}`} className="text-foreground">{b.title}</Link>
-      </h3>
-      {b.subtitle && <p className="mt-0.5 text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{b.subtitle}</p>}
+    <li className="flex gap-4 border-b border-border py-4">
+      {cover && (
+        <Link href={href} className="shrink-0" tabIndex={-1} aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={cover} alt="" width={72} height={108} loading="lazy" className="h-[108px] w-[72px] border border-border object-cover" />
+        </Link>
+      )}
+      <div className="min-w-0">
+        <p className="mono mb-1 text-xs text-muted">
+          {b.date ?? b.year ?? "Date not recorded"} · Amazon KDP · ASIN {b.asin}
+        </p>
+        <h3 className="serif text-lg leading-snug" lang={locale === "ja" ? "en" : undefined}>
+          <Link href={href} className="text-foreground">{b.title}</Link>
+        </h3>
+        {b.subtitle && <p className="mt-0.5 text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{b.subtitle}</p>}
+        <p className="mono mt-1 text-xs"><a href={b.amazonUrl} rel="noopener noreferrer">Amazon</a></p>
+      </div>
     </li>
   );
 }

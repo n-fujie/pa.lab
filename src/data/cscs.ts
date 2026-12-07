@@ -1,7 +1,7 @@
 /**
  * Records prepared for a possible future connection to the Credit Score Communism System (CSCS).
  *
- * CSCS is a research, institutional-design and pilot-development project (https://cscs.platodesignlab.com).
+ * CSCS is a research, institutional-design and pilot-development project (https://cscs.painstitute.io).
  * It is not running as an evidence or credit infrastructure, and nothing here is connected to it.
  *
  * Purpose: a basis for verifying evidence about researchers' contributions, later uses of their research,

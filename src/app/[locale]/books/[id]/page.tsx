@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
-import { bookById, books, records } from "@/lib/catalog";
+import { bookById, bookCover, books, records } from "@/lib/catalog";
 import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -24,6 +24,7 @@ export default async function BookPage({ params }: { params: Promise<{ locale: s
   const b = bookById.get(id);
   if (!b) notFound();
   const related = records.filter((r) => r.relatedBook === b.id);
+  const cover = bookCover(b);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Book",
@@ -50,6 +51,11 @@ export default async function BookPage({ params }: { params: Promise<{ locale: s
       <JsonLd data={jsonLd} />
       <PageHeader eyebrow={locale === "ja" ? "書籍" : "Book"} title={b.title}>
         {b.subtitle && <p className="serif mt-3 text-xl text-muted">{b.subtitle}</p>}
+        {cover && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={cover} alt={`Cover of ${b.title}`} width={220} height={330} className="mt-6 h-auto w-[180px] border border-border sm:w-[220px]" />
+        )}
+        <p className="mt-4 text-sm"><a href={b.amazonUrl} rel="noopener noreferrer">Amazon ↗</a></p>
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <Section title="Record">
