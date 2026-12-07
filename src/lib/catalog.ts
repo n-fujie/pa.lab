@@ -171,7 +171,7 @@ export const books = booksJson as Book[];
  * Covers held in public/images/books/<ASIN>.jpg: the cover image of the Amazon listing for that ASIN, so a title
  * and its cover always come from the same listing. Books not listed here show no cover.
  */
-export const BOOK_COVERS = new Set(["B0HRVBKGK5", "B0HV15CFKR", "B0HTYV26WZ", "B0HPZ4SVWT", "B0HKLJS9VG", "B0HHLZ3RWW", "B0HM353HKZ", "B0HL5F3384", "B0HMLRPQ63", "B0HNGVMWXB", "B0HNF9H58H", "B0H2QYMKDJ", "B0HSM11PKV", "B0HRRS5NFG", "B0HTBKLP1C", "B0HQYYLPVQ"]);
+export const BOOK_COVERS = new Set(["B0HQ7BXZCX", "B0HRVBKGK5", "B0HV15CFKR", "B0HTYV26WZ", "B0HPZ4SVWT", "B0HKLJS9VG", "B0HHLZ3RWW", "B0HM353HKZ", "B0HL5F3384", "B0HMLRPQ63", "B0HNGVMWXB", "B0HNF9H58H", "B0H2QYMKDJ", "B0HSM11PKV", "B0HRRS5NFG", "B0HTBKLP1C", "B0HQYYLPVQ"]);
 export const bookCover = (b: Pick<Book, "asin">) => (BOOK_COVERS.has(b.asin) ? `/images/books/${b.asin}.jpg` : null);
 export const bookById = new Map(books.map((b) => [b.id, b]));
 
