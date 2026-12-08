@@ -4,6 +4,7 @@ import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { programmes, traditionalFields, programmeById } from "@/data/programmes";
 import { sections } from "@/data/research/sections";
 import { records } from "@/lib/catalog";
+import { crossProgrammes } from "@/data/cross-programmes";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -22,10 +23,10 @@ export default async function ResearchIndex({ params }: { params: Promise<{ loca
         title={locale === "ja" ? "研究" : "Research"}
         lead={
           locale === "ja" ? (
-            <p>トランスヒューマニズムとゼノ神経研究を中心とする、相互に関連する9つの研究領域。閉じた哲学体系でも、必須の発展段階でもありません。各領域のページでは、哲学的仮説・研究計画・シミュレーション・実装済みシステム・実証結果を区別して示します。</p>
+            <p>トランスヒューマニズムとゼノ神経研究を中心とする、相互に関連する9つの研究領域と、それらを横断する研究プログラム。閉じた哲学体系でも、必須の発展段階でもありません。各領域のページでは、哲学的仮説・研究計画・シミュレーション・実装済みシステム・実証結果を区別して示します。</p>
           ) : (
             <p>
-              Nine interconnected research areas, centred on transhumanism and xenoneural research. They are not a closed philosophical system and not a
+              Nine interconnected research areas, centred on transhumanism and xenoneural research, and cross-disciplinary programmes that run across them. They are not a closed philosophical system and not a
               mandatory developmental hierarchy. Each area page separates philosophical hypotheses, research plans, simulations, implemented systems and empirical results.
             </p>
           )
@@ -50,6 +51,27 @@ export default async function ResearchIndex({ params }: { params: Promise<{ loca
           );
         })}
       </ol>
+      <Section
+        id="cross-disciplinary"
+        title={locale === "ja" ? "分野横断研究プログラム" : "Cross-Disciplinary Research Programmes"}
+        note={locale === "ja" ? "複数の研究領域にまたがる独立した研究プログラム。上の9領域を置き換えるものではありません。" : "Independent programmes that run across several of the areas above. They do not replace those areas."}
+      >
+        <ul className="border-t border-border">
+          {crossProgrammes.map((c) => (
+            <li key={c.id} className="border-b border-border py-6">
+              <h2 className="serif text-xl md:text-2xl"><Link href={`${localePrefix(locale)}/research/programmes/${c.id}`} className="text-foreground">{locale === "ja" ? c.titleJa : c.title}</Link></h2>
+              {locale === "ja" && <p className="mt-0.5 text-xs text-muted" lang="en">{c.title}</p>}
+              <p className="mt-1 text-sm text-muted" lang={en}>{c.subtitle}</p>
+              <p className="mt-3 max-w-[80ch] text-sm" lang={en}>{c.description[0]}</p>
+              <p className="mt-3 max-w-[80ch] font-medium" lang={en}>{c.proposition}</p>
+              <p className="mt-2 text-xs text-muted">
+                {locale === "ja" ? "関連する研究領域：" : "Runs across: "}
+                {c.areas.map((a) => (locale === "ja" ? programmeById.get(a)!.titleJa : programmeById.get(a)!.title)).join(locale === "ja" ? "、" : "; ")}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </Section>
       <Section id="fields" title={locale === "ja" ? "伝統的分野との接続" : "Connections to traditional fields"}>
         <dl className="space-y-1 text-sm">
           {traditionalFields.map((f) => (

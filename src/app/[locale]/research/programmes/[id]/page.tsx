@@ -4,6 +4,7 @@ import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { BookItem, PubItem } from "@/components/catalog";
 import { formerProgrammeIds, programmeById, programmes } from "@/data/programmes";
 import { nodeById } from "@/data/research/nodes";
+import { crossProgrammesForArea } from "@/data/cross-programmes";
 import { experiments } from "@/data/experiments/experiments";
 import { evidenceClassLabel, type ExperimentalResult } from "@/types/experiment";
 import { bookById, records, type ProgrammeId } from "@/lib/catalog";
@@ -83,6 +84,12 @@ export default async function ProgrammePage({ params }: { params: Promise<{ loca
         {locale === "ja" && <p className="mt-1 text-sm text-muted" lang="en">{p.title}</p>}
         <UntranslatedNotice locale={locale} />
       </PageHeader>
+      {crossProgrammesForArea(p.id).map((c) => (
+        <Section key={c.id} title={locale === "ja" ? "分野横断研究プログラム" : "Cross-Disciplinary Research Programme"}>
+          <p className="serif text-lg"><Link href={`${localePrefix(locale)}/research/programmes/${c.id}`}>{locale === "ja" ? c.titleJa : c.title}</Link></p>
+          <p className="mt-1 text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{c.proposition}</p>
+        </Section>
+      ))}
       <Section title={locale === "ja" ? "伝統的分野との接続" : "Connections to traditional fields"}>
         <p className="text-sm">{p.connections.map((c) => (locale === "ja" ? c.ja : c.en)).join(locale === "ja" ? "、" : "; ")}</p>
       </Section>

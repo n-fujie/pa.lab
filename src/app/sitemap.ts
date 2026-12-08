@@ -5,6 +5,7 @@ import { sections } from "@/data/research/sections";
 import { labAreas } from "@/data/laboratory";
 import { books, records } from "@/lib/catalog";
 import { programmes } from "@/data/programmes";
+import { crossProgrammes } from "@/data/cross-programmes";
 import { projectNodes } from "@/lib/research/queries";
 import { policies } from "@/data/policies";
 import { reviewedWorks } from "@/data/review";
@@ -25,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/books",
     ...books.map((b) => `/books/${b.id}`),
     ...programmes.map((p) => `/research/programmes/${p.id}`),
+    ...crossProgrammes.map((p) => `/research/programmes/${p.id}`),
     "/experiments",
     "/systems",
     "/essays",

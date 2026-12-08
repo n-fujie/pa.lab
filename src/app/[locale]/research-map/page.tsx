@@ -2,6 +2,10 @@ import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { RelationTable } from "@/components/research/blocks";
 import { ResearchMap } from "@/components/visualization/ResearchMap";
 import { relations } from "@/data/relations/relations";
+import Link from "next/link";
+import { ProgrammeConnectionDiagram, ProgrammeConnectionList } from "@/components/programme-connections";
+import { featuredProgramme } from "@/data/cross-programmes";
+import { localePrefix } from "@/lib/i18n/config";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -37,6 +41,17 @@ export default async function ResearchMapPage({ params }: { params: Promise<{ lo
       <div className="mt-8">
         <ResearchMap locale={locale} />
       </div>
+      <Section
+        id="programme-connections"
+        title={`Cross-Disciplinary Programme: ${featuredProgramme.title}`}
+        note="This programme's connections use their own types (theoretical, methodological, political-economic, mathematical, experimental, institutional, hypothetical). Their basis is the author's programme statement and the works named for each connection."
+      >
+        <ProgrammeConnectionDiagram programme={featuredProgramme} />
+        <div className="mt-8">
+          <ProgrammeConnectionList programme={featuredProgramme} locale={locale} />
+        </div>
+        <p className="mt-6 text-sm"><Link href={`${localePrefix(locale)}/research/programmes/${featuredProgramme.id}`}>Programme page →</Link></p>
+      </Section>
       <Section id="list" title="Relation list" note="The same information as the graph, available without the drawing.">
         <RelationTable locale={locale} />
       </Section>

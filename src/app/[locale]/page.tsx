@@ -4,6 +4,7 @@ import { ArrowLink, Section } from "@/components/ui";
 import { BookItem, JsonLd, PubItem, PubLinks } from "@/components/catalog";
 import { bookById, books, records, recordById, researchInProgress, selectedWorks } from "@/lib/catalog";
 import { recentPublications } from "@/lib/recent";
+import { featuredProgramme as fp } from "@/data/cross-programmes";
 import { identity, programmes, roleSeparation, traditionalFields, programmeById } from "@/data/programmes";
 import { xenoneuralStateLabel, xenoneuralStatus } from "@/data/xenoneural";
 import { experiments } from "@/data/experiments/experiments";
@@ -23,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 const heading = {
-  en: { programmes: "Research Areas", selected: "Selected Works", recent: "Recent Publications", books: "Books", systems: "Experimental Systems", progress: "Research in Progress", all: "All research programmes", allPubs: (n: number) => `All ${n} publications`, allBooks: (n: number) => `All ${n} books` },
-  ja: { programmes: "研究領域", selected: "主要著作", recent: "最新の論文", books: "書籍", systems: "実験システム", progress: "進行中の研究", all: "研究領域一覧", allPubs: (n: number) => `全${n}件の論文`, allBooks: (n: number) => `全${n}冊の書籍` },
+  en: { programmes: "Research Areas", selected: "Selected Works", recent: "Recent Publications", books: "Books", systems: "Experimental Systems", progress: "Research in Progress", recentResearch: "Recent Research", featured: "Featured Research Programme", all: "All research programmes", allPubs: (n: number) => `All ${n} publications`, allBooks: (n: number) => `All ${n} books` },
+  ja: { programmes: "研究領域", selected: "主要著作", recent: "最新の論文", books: "書籍", systems: "実験システム", progress: "進行中の研究", recentResearch: "最近の研究", featured: "注目の研究プログラム", all: "研究領域一覧", allPubs: (n: number) => `全${n}件の論文`, allBooks: (n: number) => `全${n}冊の書籍` },
 };
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
@@ -79,6 +80,18 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             {ja ? identity.founderRoleJa : identity.founderRole}: <Link href={l("/about")} lang="en">{identity.person}</Link>
           </p>
         </div>
+      </section>
+
+      <section id="featured-programme" className="mt-12 border border-border bg-surface p-6 md:p-10">
+        <p className="eyebrow label-plus mb-4">{h.featured}</p>
+        <h2 className="display text-[28px] leading-tight md:text-[40px]">
+          <Link href={l(`/research/programmes/${fp.id}`)} className="text-foreground">{ja ? fp.titleJa : fp.title}</Link>
+        </h2>
+        {ja && <p className="mt-1 text-sm text-muted" lang="en">{fp.title}</p>}
+        <p className="mt-2 text-blue" lang={en}>{fp.subtitle}</p>
+        <div className="prose-block mt-6 space-y-3" lang={en}>{fp.featured.map((t) => <p key={t}>{t}</p>)}</div>
+        <p className="display mt-6 max-w-[40ch] text-[22px] leading-snug md:text-[26px]" lang={en}>{fp.proposition}</p>
+        <p className="mt-6 text-sm"><ArrowLink href={l(`/research/programmes/${fp.id}`)}>{ja ? "研究プログラムの詳細" : "Read the programme"}</ArrowLink></p>
       </section>
 
       <Section id="programmes" title={h.programmes} note={ja ? "相互に関連する研究領域。閉じた哲学体系でも、段階的な発展の階層でもありません。" : "Interconnected programmes. They do not form a closed philosophical system or a developmental hierarchy."}>
@@ -210,6 +223,23 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <p className="mt-4 text-sm"><ArrowLink href={l("/systems")}>{h.systems}</ArrowLink></p>
         </Section>
       </div>
+
+      <Section
+        id="recent-research"
+        title={h.recentResearch}
+        note={ja ? "著者が完成を伝えた原稿。日付は原稿の完成日で、公開日ではありません。公開記録・PDF・DOIはまだないため、リンクはありません。" : "Manuscripts the author reports as completed. Dates are manuscript completion dates, not publication dates. No public record, PDF or DOI exists yet, so none is linked."}
+      >
+        <ul className="text-sm" lang={en}>
+          {[...fp.manuscripts].sort((a, b) => b.completed.localeCompare(a.completed)).map((m) => (
+            <li key={m.id} className="border-b border-border py-3">
+              <p className="mono text-xs text-muted">Manuscript completed {m.completed} · not yet publicly available</p>
+              <p className="serif mt-1 text-base text-foreground">{m.title}</p>
+              {m.subtitle && <p className="text-muted">{m.subtitle}</p>}
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-sm"><ArrowLink href={l(`/research/programmes/${fp.id}#manuscripts`)}>{fp.title}</ArrowLink></p>
+      </Section>
 
       <Section id="in-progress" title={h.progress} note={ja ? "主要著作として名前が挙がっているが、公開記録が見つからない題名。記録が確認されるまで内容は掲載しません。" : "Titles named as priority works for which no public record was found. Nothing about them is published here until a record exists."}>
         <ul className="list-dash text-sm" lang={en}>

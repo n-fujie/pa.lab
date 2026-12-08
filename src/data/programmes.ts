@@ -253,16 +253,16 @@ export const traditionalFields: { en: string; ja: string; areas: ProgrammeId[] }
 
 export const identity = {
   name: "P/A Institute",
-  tagline: "Transhumanism and Xenoneural Research",
-  taglineJa: "トランスヒューマニズムとゼノ神経研究",
+  tagline: "Transhumanism, Heterogeneous Embodiment, Xenoscience, and Operational-Shape Research",
+  taglineJa: "トランスヒューマニズム・異種身体化・ゼノサイエンス・作動形状研究",
   method: "Methodological Naturalism, Pragmatism, and Functionalism",
   methodJa: "方法論的自然主義・プラグマティズム・機能主義",
   description: [
-    "P/A Institute is an independent research institute dedicated to transhumanism, xenoneural research, heterogeneous embodiment, operational-shape realism, and the material transformation of intelligence, rationality, and scientific inquiry.",
+    "Independent research in bodily transformation, xenoneural engineering, autonomous science, the political economy of heterogeneous embodiment, and the material conditions of scientific and institutional change.",
     "Its research is grounded in methodological naturalism, pragmatism and functionalism, which together underpin an embodied pragmatism of rational extension.",
   ],
   descriptionJa: [
-    "P/A Instituteは、トランスヒューマニズム、ゼノ神経研究、異種身体化、作動形状実在論、知性・合理性・科学的探究の物質的変容を研究する独立研究機関である。",
+    "P/A Instituteは、身体変容、ゼノ神経工学、自律科学、異種身体の政治経済学、そして科学と制度が変化するための物質的条件を研究する独立研究機関である。",
     "その研究は、方法論的自然主義・プラグマティズム・機能主義に立脚し、それらが合理性拡張の身体プラグマティズムを基礎づける。",
   ],
   founderRole: "Founder and Independent Researcher",
