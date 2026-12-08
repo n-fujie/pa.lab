@@ -278,7 +278,7 @@ const tpehe: CrossProgramme = {
     "Theoretical connections between the programmes listed here are not demonstrated causal relations.",
   ],
   records: ["pp-FUJCSC", "pp-FUJWBD", "zenodo-24740773", "pp-FUJXES", "zenodo-22069360", "zenodo-23471742", "zenodo-21555332", "zenodo-24521698"],
-  books: ["operational-nihilism", "the-body-without-commands-xeno-embodied-askesis-and-fourteen", "xenoscience-research-monograph-cumulative-representative-rev"],
+  books: ["transhumanist-political-economy-of-heterogeneous-embodiment", "heterogeneous-factory-self-proliferation", "the-anti-human-threshold-of-self-proliferating-xeno-taylorist-factory-systems", "operational-nihilism", "the-body-without-commands-xeno-embodied-askesis-and-fourteen", "xenoscience-research-monograph-cumulative-representative-rev"],
   manuscripts: [
     {
       id: "factory-that-optimizes-the-body",
