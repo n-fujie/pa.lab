@@ -37,14 +37,14 @@ function Swatch({ type }: { type: ConnectionType }) {
 /** Radial diagram: the programme at the centre, connected research around it, grouped by kind of connection. */
 export function ProgrammeConnectionDiagram({ programme }: { programme: CrossProgramme }) {
   const items = typeOrder.flatMap((t) => programme.connections.filter((c) => c.type === t));
-  const W = 960;
+  const W = 1120;
   const H = 640;
   const cx = W / 2;
   const cy = H / 2;
-  const rx = 300;
-  const ry = 245;
+  const rx = 270;
+  const ry = 250;
   return (
-    <figure className="border border-border bg-surface">
+    <figure className="hidden border border-border bg-surface md:block">
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="pc-title" className="h-auto w-full">
         <title id="pc-title">{`${programme.title}: connected research, by kind of connection`}</title>
         {items.map((c, i) => {
