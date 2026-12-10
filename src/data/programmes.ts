@@ -258,6 +258,8 @@ export const identity = {
   name: "P/A Institute",
   tagline: "Transhumanism, Heterogeneous Embodiment, Xenoscience, and Operational-Shape Research",
   taglineJa: "トランスヒューマニズム・異種身体化・ゼノサイエンス・作動形状研究",
+  theme: "Methodological Operational-Shape Realism",
+  themeJa: "方法論的作動形状実在論",
   description: [
     "Independent research in bodily transformation, xenoneural engineering, autonomous science, the political economy of heterogeneous embodiment, and the material conditions of scientific and institutional change.",
   ],
