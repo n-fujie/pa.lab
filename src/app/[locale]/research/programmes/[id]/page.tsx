@@ -5,6 +5,7 @@ import { BookItem, PubItem } from "@/components/catalog";
 import { formerProgrammeIds, programmeById, programmes } from "@/data/programmes";
 import { nodeById } from "@/data/research/nodes";
 import { crossProgrammesForArea } from "@/data/cross-programmes";
+import { deployments } from "@/data/laboratory";
 import { experiments } from "@/data/experiments/experiments";
 import { evidenceClassLabel, type ExperimentalResult } from "@/types/experiment";
 import { bookById, records, type ProgrammeId } from "@/lib/catalog";
@@ -107,6 +108,20 @@ export default async function ProgrammePage({ params }: { params: Promise<{ loca
         {p.distinctions && (
           <Section title="Distinctions">
             <ul className="list-dash prose-block">{p.distinctions.map((s) => <li key={s}>{s}</li>)}</ul>
+          </Section>
+        )}
+
+        {p.tools && p.tools.length > 0 && (
+          <Section id="tools" title="Practice tools" note="Released tools for this area. A tool records practice; it does not show that the practice works.">
+            <ul className="text-sm">
+              {deployments.filter((d) => p.tools!.includes(d.id)).map((d) => (
+                <li key={d.id} className="border-b border-border py-3">
+                  <p className="font-medium">{d.url ? <a href={d.url} rel="noopener noreferrer">{d.title} ↗</a> : d.title}</p>
+                  <p className="mono text-xs text-muted">{d.state}</p>
+                  <p className="mt-1">{d.note}</p>
+                </li>
+              ))}
+            </ul>
           </Section>
         )}
 

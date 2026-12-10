@@ -25,6 +25,7 @@ export const sources: Source[] = [
   { id: "pa-FUJTCI-3", kind: "philpapers", title: "PhilArchive — Transcendental Clues IV: Transcendental Dissolution (FUJTCI-3)", url: "https://philarchive.org/rec/FUJTCI-3", retrieved: "2026-12-05", scope: "Record page: title, abstract, keywords; full-text file reachable" },
   { id: "pa-FUJXES", kind: "philpapers", title: "PhilArchive — Xenoneural Engineering (FUJXES)", url: "https://philarchive.org/rec/FUJXES", retrieved: "2026-12-05", scope: "Record page: title, abstract, keywords; full-text file reachable" },
   { id: "pa-FUJVTB", kind: "philpapers", title: "PhilArchive — 10V: The Genesis of Reality, Knowledge, and Operation (FUJVTB)", url: "https://philarchive.org/rec/FUJVTB", retrieved: "2026-12-05", scope: "Record page: title, abstract, keywords; full-text file reachable" },
+  { id: "dep-on14", kind: "deployment", title: "App Store — ON14 Body Engineering (id6837557158)", url: "https://apps.apple.com/jp/app/on14-body-engineering/id6837557158", retrieved: "2026-12-10", scope: "App Store lookup data: name, seller, release date, version, price, devices, description" },
   { id: "pp-profile", kind: "philpapers", title: "PhilPapers — author profile", url: "https://philpapers.org/profile/240588", retrieved: R, scope: "Linked from personal site; not read" },
 ];
 

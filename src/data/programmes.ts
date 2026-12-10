@@ -16,6 +16,8 @@ export type Programme = {
   connections: { en: string; ja: string }[];
   /** Research records on this site (programmes, concepts, systems) that belong to this programme. */
   relatedNodes: string[];
+  /** Public tools for this area (ids in laboratory deployments). */
+  tools?: string[];
 };
 
 const brief = "Author's site brief, 1 December 2026";
@@ -119,6 +121,7 @@ export const programmes: Programme[] = [
       "The material and institutional conditions under which these practices remain available or become invalidated",
     ],
     scopeSource: brief,
+    tools: ["on14"],
     distinctions: ["Philosophical proposals, bodily-practice instructions, and empirically supported physiological claims are distinguished. No physiological claim on this site is presented as empirically supported unless a source is cited for it."],
     connections: [F.eth, F.mind, F.epi],
     relatedNodes: ["nihilistic-operationalism", "xenobody", "xeno-14"],
