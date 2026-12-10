@@ -260,6 +260,91 @@
  ],
  "records": [
   {
+   "id": "zenodo-25032089",
+   "title": "Operaexgenesis Category Theory and MS0–MS10 Multiscale Operational-Shape Practical Category Theory",
+   "subtitle": "The Formation, Transformation, and Expiration of Operational Possibilities: Chaotic Operaexgenesis, Heterogeneous Transcendental Intervals, Reason, Embodiment, Capital, Institutions, and Xenoscience",
+   "authors": [
+    "Naoto, Fujie"
+   ],
+   "publicationDate": "2026-12-10",
+   "programmes": [
+    "transhumanism-posthumanism",
+    "operational-shape-realism",
+    "xenoscience",
+    "transcendental-dissolution",
+    "marxian-political-economy"
+   ],
+   "programmeBasis": "title-keywords",
+   "abstract": "This book develops Operaexgenesis Category Theory (OECT) and Chaotic Operaexgenesis Category Theory (COECT) as an integrated research methodology for the formation, composition, transplantation, transformation, expiration, and reconstitution of operational possibilities across heterogeneous scales and material substrates. Through the MS0&ndash;MS10 Multiscale Operational-Shape Index, the investigation extends from heterogeneous phenomenological transcendental intervals and hypothetical primordial protrusion formation within sub-quectometer domains to neural engineering, heterogeneous bodily augmentation, artificial intelligence, rationality, ethics, capitalist self-proliferation, institutional authority, Martian society, and Xenoscience. Rather than treating human cognition, biological embodiment, inherited conceptual systems, or existing institutions as permanent conditions of inquiry, the framework investigates the operational conditions through which they emerge, acquire causal efficacy, undergo functional dissolution, and become replaceable. The functional decomposition of fifty human concepts further examines the conditions under which their constituent operations may be extracted and reconstructed across heterogeneous substrates. Employing typed categorical constructions, finite computational experiments, counterfactual comparisons, and intervention-oriented protocols, the book distinguishes formal expressibility, observational accessibility, causal efficacy, institutional authorization, and ethical legitimacy. It critically reconstructs Landian self-proliferation and",
+   "publicationType": "repository-deposit",
+   "repositoryResourceType": "dataset",
+   "publicationStatus": "Deposited on Zenodo — not peer reviewed",
+   "peerReviewed": false,
+   "doi": "10.5281/zenodo.25032089",
+   "conceptDoi": "10.5281/zenodo.25032088",
+   "zenodoRecord": "https://zenodo.org/records/25032089",
+   "philpapersRecord": null,
+   "philarchiveRecord": null,
+   "pdf": "https://zenodo.org/records/25032089/files/Operaexgenesis_Category_Theory_Integrated_Final.pdf",
+   "files": [
+    {
+     "name": "Operaexgenesis_Category_Theory_Integrated_Final.pdf",
+     "size": 6226020,
+     "url": "https://zenodo.org/records/25032089/files/Operaexgenesis_Category_Theory_Integrated_Final.pdf"
+    }
+   ],
+   "associatedDataset": null,
+   "associatedSourceCode": null,
+   "versionRelationship": "Version of concept record 10.5281/zenodo.25032088",
+   "relatedBook": null,
+   "license": "cc-by-4.0",
+   "authorship": "zenodo-creator-name",
+   "sources": [
+    "zenodo"
+   ]
+  },
+  {
+   "id": "zenodo-25001133",
+   "title": "Operational Nihilism",
+   "subtitle": "The Non-Guaranteed Life: Mechanical Neo-Rationalist Body Engineering, Posthuman Enlightenment, and High-Velocity AI-Scored Sociality",
+   "authors": [
+    "Naoto, Fujie"
+   ],
+   "publicationDate": "2026-12-09",
+   "programmes": [
+    "transhumanism-posthumanism",
+    "operational-nihilism"
+   ],
+   "programmeBasis": "title-keywords",
+   "abstract": "Operational Nihilism develops a practical philosophy of the non-guaranteed life through the integration of methodological naturalism, pragmatism, multiscale operational functionalism, and mechanical neo-rationalist body engineering. Rejecting the presupposition of an ultimate purpose, privileged ontology, or definitive bodily form, it investigates the formation, preservation, transformation, subtraction, and expiration of operational shapes across Reality as a Whole. The book establishes ten bodily practices (ON10) as a revisable methodology for sensory differentiation, bodily coordination, selective attention, operational subtraction, voluntary interruption, and capability formation. Drawing upon contemporary physics, neuroscience, neuromorphic engineering, heterogeneous phenomenology, practical category theory, and alien sensor realism, it extends these investigations toward heterogeneous embodiment and posthuman enlightenment. Its political-economic analysis examines autonomous scientific production, self-proliferating manufacturing systems, artificial intelligence, researcher-body capital, technological unemployment, AI credit-scoring societies, and extraterrestrial infrastructures. Particular attention is given to the distinction between bodily augmentation and freedom, operational efficiency and disposable time, technical replaceability and institutional exclusion, and autonomous production and the expiration of capital. Through MS0&ndash;MS10 multiscale analysis, Rupture-and-Extension Category Theory, constructed computational models, and proposed empirical protocols",
+   "publicationType": "repository-deposit",
+   "repositoryResourceType": "dataset",
+   "publicationStatus": "Deposited on Zenodo — not peer reviewed",
+   "peerReviewed": false,
+   "doi": "10.5281/zenodo.25001133",
+   "conceptDoi": "10.5281/zenodo.24981338",
+   "zenodoRecord": "https://zenodo.org/records/25001133",
+   "philpapersRecord": null,
+   "philarchiveRecord": null,
+   "pdf": "https://zenodo.org/records/25001133/files/ON_PDF.pdf",
+   "files": [
+    {
+     "name": "ON_PDF.pdf",
+     "size": 77998478,
+     "url": "https://zenodo.org/records/25001133/files/ON_PDF.pdf"
+    }
+   ],
+   "associatedDataset": null,
+   "associatedSourceCode": null,
+   "versionRelationship": "Version of concept record 10.5281/zenodo.24981338",
+   "relatedBook": null,
+   "license": "cc-by-4.0",
+   "authorship": "zenodo-creator-name",
+   "sources": [
+    "zenodo"
+   ]
+  },
+  {
    "id": "zenodo-24737831",
    "title": "From Operational-Shape Realist Abstraction to Historical Concreteness: The Multiscale Anatomy of Material Relations from Prehistory to the Age of Artificial Intelligence",
    "subtitle": null,
