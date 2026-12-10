@@ -32,9 +32,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
   return (
     <>
       <JsonLd data={org} />
-      <PageHeader eyebrow={ja ? "概要" : "About"} title={identity.name} lead={<p>{ja ? identity.taglineJa : identity.tagline}</p>}>
-        <p className="eyebrow mt-4">{ja ? identity.methodJa : identity.method}</p>
-      </PageHeader>
+      <PageHeader eyebrow={ja ? "概要" : "About"} title={identity.name} lead={<p>{ja ? identity.taglineJa : identity.tagline}</p>} />
       <Section title={ja ? "研究所" : "The Institute"}>
         <div className="prose-block space-y-3">{(ja ? identity.descriptionJa : identity.description).map((p) => <p key={p}>{p}</p>)}</div>
       </Section>
