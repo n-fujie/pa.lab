@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: "P/A Institute", type: "website" },
 };
 
-export const viewport: Viewport = { themeColor: "#e8dccb", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#0b0b0b", width: "device-width", initialScale: 1 };
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

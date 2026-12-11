@@ -15,9 +15,9 @@ export function DotField({ className = "" }: { className?: string }) {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
     const css = getComputedStyle(document.documentElement);
-    const ink = css.getPropertyValue("--foreground").trim() || "#24211d";
-    const accent = css.getPropertyValue("--institutional-blue").trim() || "#39576b";
-    const red = css.getPropertyValue("--deep-red").trim() || "#851826";
+    const ink = css.getPropertyValue("--foreground").trim() || "#ece6dc";
+    const accent = css.getPropertyValue("--institutional-blue").trim() || "#8fb3cc";
+    const red = css.getPropertyValue("--deep-red").trim() || "#e06b77";
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const gap = 12;
     let w = 0;
