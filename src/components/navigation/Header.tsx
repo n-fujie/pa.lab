@@ -30,7 +30,7 @@ export function Header({ locale }: { locale: Locale }) {
       <div className="wrap flex h-14 items-center justify-between gap-6">
         <Link href={localeHref(locale)} className="flex shrink-0 items-center gap-3 text-foreground no-underline" aria-label="P/A Institute, home">
           {/* eslint-disable-next-line @next/next/no-img-element -- small static logo with a transparent ground */}
-          <img src="/images/pa-logo.png" alt="" width={569} height={289} className="h-6 w-auto" />
+          <img src="/images/pa-logo.png" alt="" width={569} height={289} className="h-6 w-auto invert" />
           <span className="serif text-base tracking-wide">Institute</span>
         </Link>
         <div className="flex items-center gap-3">
