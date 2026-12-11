@@ -3,13 +3,13 @@
 :root {
   /* P/A Institute palette (author's specification, 2 December 2026): aged-paper beige, ink black, blue-grey accent.
      Variable names kept from the first version; --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
-  --background: #0b0b0b;
-  --surface: #161616;
+  --background: #000000;
+  --surface: #0c0c0c;
   --foreground: #ece6dc;
   --institutional-blue: #8fb3cc;
   --deep-red: #e06b77;
   --dark-brown: #c9a26b;
-  --border: #333333;
+  --border: #2a2a2a;
   --muted: #a8a196;
   color-scheme: dark;
 

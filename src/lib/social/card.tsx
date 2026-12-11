@@ -13,7 +13,7 @@ import React from "react"; // explicit for non-Next runtimes (tsx integration te
 
 export const CARD_SIZE = { width: 1200, height: 630 } as const;
 
-const C = { bg: "#0b0b0b", ink: "#ece6dc", muted: "#a8a196", rule: "#333333" };
+const C = { bg: "#000000", ink: "#ece6dc", muted: "#a8a196", rule: "#333333" };
 
 export interface CardInput {
   site: string; // "P/A Institute" | "P/A Archive"

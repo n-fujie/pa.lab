@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { getDictionary, locales, type Locale, localeHref, localePrefix } from "@/lib/i18n/config";
+import { getDictionary, type Locale, localeHref, localePrefix } from "@/lib/i18n/config";
 
 const items = [
   ["research", "research", []],
@@ -34,23 +34,6 @@ export function Header({ locale }: { locale: Locale }) {
           <span className="serif text-base tracking-wide">Institute</span>
         </Link>
         <div className="flex items-center gap-3">
-          <nav aria-label={t.language}>
-            <ul className="mono flex gap-2 text-xs">
-              {locales.map((l) => (
-                <li key={l}>
-                  <Link
-                    href={localeHref(l, rest)}
-                    hrefLang={l}
-                    lang={l}
-                    aria-current={l === locale ? "true" : undefined}
-                    className={`inline-flex min-h-11 min-w-8 items-center justify-center ${l === locale ? "font-bold text-foreground no-underline" : "text-muted"}`}
-                  >
-                    {l.toUpperCase()}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
           <button
             type="button"
             className="mono min-h-11 border border-border px-3 text-xs xl:hidden"
