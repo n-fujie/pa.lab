@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import { publicationImages } from "@/data/publication-images";
 import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
@@ -218,6 +220,13 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <div lang={en}>
+        {publicationImages[r.id] && (
+          <section aria-label={ja ? "図版" : "Images"} className="mb-10 flex flex-col gap-1">
+            {publicationImages[r.id].map((im) => (
+              <Image key={im.src} src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 1024px) 960px, 100vw" className="block h-auto w-full max-w-[960px]" />
+            ))}
+          </section>
+        )}
         {r.abstract && (
           <Section title="Abstract" note={r.publicationType === "repository-deposit" ? "As given in the original repository deposit." : sp ? (ja ? "プレプリント・未査読。" : "Preprint, not peer reviewed.") : undefined}>
             <p className="prose-block whitespace-pre-line">{r.abstract}</p>

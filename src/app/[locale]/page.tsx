@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { localeHref, localePrefix } from "@/lib/i18n/config";
 import { ArrowLink, Section } from "@/components/ui";
 import { BookItem, JsonLd, PubItem, PubLinks } from "@/components/catalog";
@@ -81,12 +80,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             {ja ? identity.founderRoleJa : identity.founderRole}: <Link href={l("/about")} lang="en">{identity.person}</Link>
           </p>
         </div>
-      </section>
-
-      <section aria-label="Images" className="-mx-5 flex flex-col gap-1 sm:-mx-6 lg:-mx-8">
-        {[1, 2, 3, 4, 5, 6, 7].map((n) => (
-          <Image key={n} src={`/images/front/xenoscience-0${n}.webp`} alt="" width={1672} height={941} sizes="100vw" className="block h-auto w-full" />
-        ))}
       </section>
 
       <section id="featured-programme" className="mt-12 border border-border bg-surface p-6 md:p-10">
