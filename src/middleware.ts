@@ -36,5 +36,5 @@ export function middleware(req: NextRequest) {
 
 export const config = {
   // Files (PDFs, images, feeds) are left to next.config rewrites and the file system.
-  matcher: ["/((?!_next/|ja(?:/|$)|.*\\.(?:pdf|docx|txt|png|jpe?g|webp|svg|ico|json|xml|webmanifest|js|css|map)$).*)"],
+  matcher: ["/((?!_next/|ja(?:/|$)|.*\\.(?:pdf|docx|txt|png|jpe?g|webp|svg|ico|json|xml|webmanifest|js|css|map|mp4)$).*)"],
 };

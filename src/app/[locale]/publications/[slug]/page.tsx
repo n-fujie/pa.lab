@@ -222,7 +222,9 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       <div lang={en}>
         {publicationImages[r.id] && (
           <section aria-label={ja ? "図版" : "Images"} className="mb-10 flex flex-col gap-1">
-            {publicationImages[r.id].map((im) => (
+            {publicationImages[r.id].map((im) => im.video ? (
+              <video key={im.video} src={im.video} poster={im.src} aria-label={im.alt} autoPlay muted loop playsInline preload="metadata" width={im.width} height={im.height} className="block h-auto w-full max-w-[960px]" />
+            ) : (
               <Image key={im.src} src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 1024px) 960px, 100vw" className="block h-auto w-full max-w-[960px]" />
             ))}
           </section>
