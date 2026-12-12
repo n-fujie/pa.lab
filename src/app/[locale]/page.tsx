@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { publicationImages } from "@/data/publication-images";
 import Link from "next/link";
 import { localeHref, localePrefix } from "@/lib/i18n/config";
 import { ArrowLink, Section } from "@/components/ui";
@@ -60,6 +62,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <JsonLd data={org} />
 
+      <section aria-label="Xenoscience" className="-mx-5 sm:-mx-6 lg:-mx-8">
+        <video src="/video/xenoscience-reel.mp4" poster="/video/xenoscience-reel.jpg" autoPlay muted loop playsInline preload="auto" width={1280} height={738} className="block h-auto w-full" />
+      </section>
+
       <section className="relative -mx-5 overflow-hidden border-b border-border px-5 pb-14 pt-14 sm:-mx-6 sm:px-6 md:pb-20 md:pt-24 lg:-mx-8 lg:px-8">
         <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] md:block">
           <div className="brackets absolute inset-8 lg:inset-12">
@@ -80,6 +86,20 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             {ja ? identity.founderRoleJa : identity.founderRole}: <Link href={l("/about")} lang="en">{identity.person}</Link>
           </p>
         </div>
+      </section>
+
+      <section aria-label={ja ? "ゼノサイエンスの図版" : "Xenoscience images"} className="mt-12">
+        <p className="eyebrow label-plus mb-4">Xenoscience</p>
+        <ul className="grid grid-cols-1 gap-x-1 gap-y-4 md:grid-cols-2">
+          {Object.entries(publicationImages).flatMap(([id, ims]) => ims.filter((im) => !im.video).map((im) => ({ id, im }))).map(({ id, im }) => (
+            <li key={im.src}>
+              <Link href={l(`/publications/${id}`)} className="block text-foreground">
+                <Image src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 768px) 50vw, 100vw" className="block h-auto w-full" />
+                <span className="mt-1 block text-xs leading-snug text-muted" lang="en">{recordById.get(id)?.title}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section id="featured-programme" className="mt-12 border border-border bg-surface p-6 md:p-10">
