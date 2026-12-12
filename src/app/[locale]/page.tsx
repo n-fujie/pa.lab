@@ -198,7 +198,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             const book = w.refs.find((x) => x.kind === "book");
             const r = pub ? recordById.get(pub.id) : undefined;
             const b = book ? bookById.get(book.id) : undefined;
-            const href = r ? l(`/publications/${r.id}`) : b ? l(`/books/${b.id}`) : null;
+            const href = b ? b.amazonUrl : r ? l(`/publications/${r.id}`) : null;
             return (
               <li key={w.title} className="border-b border-border py-4">
                 {w.system && <p className="eyebrow mb-1">{w.system}</p>}

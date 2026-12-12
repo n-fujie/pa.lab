@@ -197,7 +197,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ["Associated dataset", r.associatedDataset ?? "None recorded"],
     ["Associated source code", r.associatedSourceCode ?? "None recorded"],
     ["Version relationship", r.versionRelationship ?? "None recorded"],
-    ["Related book", book ? <Link href={`${localePrefix(locale)}/books/${book.id}`}>{book.title}</Link> : "None recorded"],
+    ["Related book", book ? <a href={book.amazonUrl} rel="noopener noreferrer">{book.title}</a> : "None recorded"],
     ["Licence", r.license ?? "Not recorded"],
     ["Copyright", `© ${r.publicationDate?.slice(0, 4) ?? ""} ${r.authors.join("; ")}`.replace("©  ", "© ")],
     ["Authorship basis", authorshipLabel[r.authorship]],

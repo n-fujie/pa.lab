@@ -56,20 +56,20 @@ export function BookItem({ b, locale }: { b: Book; locale: Locale }) {
   return (
     <li className="flex gap-4 border-b border-border py-4">
       {cover && (
-        <Link href={href} className="shrink-0" tabIndex={-1} aria-hidden="true">
+        <a href={b.amazonUrl} rel="noopener noreferrer" className="shrink-0" tabIndex={-1} aria-hidden="true">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={cover} alt="" width={72} height={108} loading="lazy" className="h-[108px] w-[72px] border border-border object-cover" />
-        </Link>
+        </a>
       )}
       <div className="min-w-0">
         <p className="mono mb-1 text-xs text-muted">
           {b.date ?? b.year ?? "Date not recorded"} · Amazon KDP · ASIN {b.asin}
         </p>
         <h3 className="serif text-lg leading-snug" lang={locale === "ja" ? "en" : undefined}>
-          <Link href={href} className="text-foreground">{b.title}</Link>
+          <a href={b.amazonUrl} rel="noopener noreferrer" className="text-foreground">{b.title}</a>
         </h3>
         {b.subtitle && <p className="mt-0.5 text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{b.subtitle}</p>}
-        <p className="mono mt-1 text-xs"><a href={b.amazonUrl} rel="noopener noreferrer">Amazon</a></p>
+        <p className="mono mt-1 text-xs"><a href={b.amazonUrl} rel="noopener noreferrer">Amazon</a> · <Link href={href}>{locale === "ja" ? "書誌情報" : "Record"}</Link></p>
       </div>
     </li>
   );
