@@ -3,14 +3,14 @@
 :root {
   /* P/A Institute palette (author's specification, 2 December 2026): aged-paper beige, ink black, blue-grey accent.
      Variable names kept from the first version; --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
-  --background: #d6b497;
-  --surface: #dcbd9f;
+  --background: #e8dccb;
+  --surface: #efe6d9;
   --foreground: #24211d;
-  --institutional-blue: #2c4656;
+  --institutional-blue: #39576b;
   --deep-red: #851826;
   --dark-brown: #57401f;
-  --border: #b8987c;
-  --muted: #4a443d;
+  --border: #c4b6a3;
+  --muted: #59534b;
   color-scheme: light;
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
@@ -64,7 +64,7 @@ input[type="checkbox"] {
 }
 
 ::selection {
-  background: rgba(44, 70, 86, 0.2);
+  background: rgba(57, 87, 107, 0.18);
 }
 
 :focus-visible {

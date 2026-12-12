@@ -16,7 +16,7 @@ export function DotField({ className = "" }: { className?: string }) {
     if (!ctx) return;
     const css = getComputedStyle(document.documentElement);
     const ink = css.getPropertyValue("--foreground").trim() || "#24211d";
-    const accent = css.getPropertyValue("--institutional-blue").trim() || "#2c4656";
+    const accent = css.getPropertyValue("--institutional-blue").trim() || "#39576b";
     const red = css.getPropertyValue("--deep-red").trim() || "#851826";
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const gap = 12;
