@@ -3,15 +3,15 @@
 :root {
   /* P/A Institute palette (author's specification, 2 December 2026): aged-paper beige, ink black, blue-grey accent.
      Variable names kept from the first version; --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
-  --background: #000000;
-  --surface: #0c0c0c;
-  --foreground: #ece6dc;
-  --institutional-blue: #8fb3cc;
-  --deep-red: #e06b77;
-  --dark-brown: #c9a26b;
-  --border: #2a2a2a;
-  --muted: #a8a196;
-  color-scheme: dark;
+  --background: #e8dccb;
+  --surface: #efe6d9;
+  --foreground: #24211d;
+  --institutional-blue: #39576b;
+  --deep-red: #851826;
+  --dark-brown: #57401f;
+  --border: #c4b6a3;
+  --muted: #59534b;
+  color-scheme: light;
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
   --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
@@ -64,7 +64,7 @@ input[type="checkbox"] {
 }
 
 ::selection {
-  background: rgba(143, 179, 204, 0.3);
+  background: rgba(57, 87, 107, 0.18);
 }
 
 :focus-visible {
@@ -182,7 +182,7 @@ main {
    dot-grid textures and quiet reveal motion. Colours are the palette above; nothing new is introduced.
    ------------------------------------------------------------------------------------------------ */
 :root {
-  --grid-dot: rgba(236, 230, 220, 0.14);
+  --grid-dot: rgba(36, 33, 29, 0.16);
   --ease-out: cubic-bezier(0.2, 0.7, 0.1, 1);
 }
 
