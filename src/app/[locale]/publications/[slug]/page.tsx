@@ -225,7 +225,10 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
             {publicationImages[r.id].map((im) => im.video ? (
               <video key={im.video} src={im.video} poster={im.src} aria-label={im.alt} autoPlay muted loop playsInline preload="metadata" width={im.width} height={im.height} className="block h-auto w-full max-w-[960px]" />
             ) : (
-              <Image key={im.src} src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 1024px) 960px, 100vw" className="block h-auto w-full max-w-[960px]" />
+              <figure key={im.src} className="m-0 max-w-[960px]">
+                <Image src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 1024px) 960px, 100vw" className="block h-auto w-full" />
+                {im.caption && <figcaption className="text-muted mt-2 mb-4 text-sm leading-relaxed">{im.caption}</figcaption>}
+              </figure>
             ))}
           </section>
         )}
