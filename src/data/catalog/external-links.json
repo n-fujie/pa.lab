@@ -1474,6 +1474,17 @@
    "remoteTitle": "P/A — THE DICTIONARY OF OPERATIONAL PHILOSOPHY Reality, Ontology, Knowledge, Concepts, Science, Artificial Intelligence, and the Operational Genesis of Philosophical Distinctions",
    "checkedAt": "2026-12-05",
    "source": "PhilArchive record pages opened in the browser, 2026-12-05"
+  },
+  "pp-FUJPFO-2|philarchive": {
+   "workId": "pp-FUJPFO-2",
+   "service": "philarchive",
+   "url": "https://philarchive.org/rec/FUJPFO-2",
+   "originalUrl": "https://philarchive.org/rec/FUJPFO-2",
+   "remoteId": "FUJPFO-2",
+   "status": "exact",
+   "remoteTitle": "Project Federa Operaexgenesis: A Theory for Auditing Directional Legitimacy Rates in Free-Evolution Dialectical Operational Shapes and the Principle of Parallel Inquiry into Differences from Reality as a Whole (RAW) — The Principle of Parallel Inquiry into Differences from RAW, Truncation Rates, Operaexgenesis Category Theory, the Self-Revising Operations of Discrimination Criteria and Reference Relations, and Risk Enlightenment Concerning Creative Transitions and Nonhuman Dialectical Transitions",
+   "checkedAt": "2026-12-15",
+   "source": "PhilPapers OAI-PMH GetRecord oai:philpapers.org/rec/FUJPFO-2, 2026-12-15"
   }
  },
  "rules": "PhilPapers/PhilArchive links of each work. Shown on the site only when status is exact, partial or corrected. Updated by scripts/verify-links.mjs; never edited by guess.",

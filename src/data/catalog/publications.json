@@ -12,7 +12,7 @@
    "worksWithoutDoi": 7
   },
   "authorSite": {
-   "philpapersAndPhilarchiveUrls": 121
+   "philpapersAndPhilarchiveUrls": 122
   }
  },
  "suppliedIdCheck": [
@@ -30775,6 +30775,40 @@
    "authorship": "author-site",
    "sources": [
     "philarchive"
+   ]
+  },
+  {
+   "id": "pp-FUJPFO-2",
+   "title": "Project Federa Operaexgenesis",
+   "subtitle": "A Theory for Auditing Directional Legitimacy Rates in Free-Evolution Dialectical Operational Shapes and the Principle of Parallel Inquiry into Differences from Reality as a Whole (RAW) — The Principle of Parallel Inquiry into Differences from RAW, Truncation Rates, Operaexgenesis Category Theory, the Self-Revising Operations of Discrimination Criteria and Reference Relations, and Risk Enlightenment Concerning Creative Transitions and Nonhuman Dialectical Transitions",
+   "authors": [
+    "Naoto Fujie"
+   ],
+   "publicationDate": "2026-12-15",
+   "programmes": [
+    "operational-shape-realism"
+   ],
+   "programmeBasis": "title-keywords",
+   "abstract": "This monograph develops Free Evolution Dialectics–Directional Legitimacy Rate (FED-DLR) as a recursively revisable audit of material, scientific, and institutional transitions within methodological operational-shape realism. It asks which operations become possible, which are lost, whose capacities and powers of intervention change, and whether the criteria used to judge those changes can themselves be corrected. Parallel inquiry into differences from Reality as a Whole (RAW) joins the study of extracted distinctions to investigation of unextracted differences, boundary relations, and the material operations of extraction. Separate methodological and ontological truncation records distinguish evidential omission and representational loss from the physical absence of a function. A four-panel comparison evaluates old and successor configurations under original and revised criteria, preserving earlier adverse findings. Operaexgenesis Category Theory and the MS0–MS10 reference intervals organize inquiries into the formation, composition, expiry, and reconstruction of operations through explicitly warranted connections. The ten generative-rate families remain differentiated and do not form a universal score. Engagements with Sen, Hegel, Lenin, Bogdanov, Negarestani, and Land connect capability, collective direction, nonhuman coordination, heterogeneous embodiment, and political economy. Finite constructions and source-reported results examine institutional review and restoration, machine coordination, timed resource use, and the divergence between information acquisition and productive output. An exploratory reanalysis of Task Space data uses 120 group-condition estimates across 20 tasks; its divisibility association is sensitive to four response-pooling tasks. These results establish bounded comparisons. Empirical superiority of the framework, autonomous genesis, and a universally legitimate direction of evolution remain unestablished. The proposed audit includes explicit conditions for defeat, suspension, retirement, and material restoration, including its own replacement when a better method is established.",
+   "publicationType": "philpapers-record",
+   "repositoryResourceType": null,
+   "publicationStatus": "Listed on PhilPapers / PhilArchive — peer review not stated",
+   "peerReviewed": null,
+   "doi": null,
+   "conceptDoi": null,
+   "zenodoRecord": null,
+   "philpapersRecord": null,
+   "philarchiveRecord": "https://philarchive.org/rec/FUJPFO-2",
+   "pdf": null,
+   "files": [],
+   "associatedDataset": null,
+   "associatedSourceCode": null,
+   "versionRelationship": null,
+   "relatedBook": null,
+   "license": null,
+   "authorship": "author-site",
+   "sources": [
+    "author-site"
    ]
   }
  ]

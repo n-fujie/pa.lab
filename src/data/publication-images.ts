@@ -7,6 +7,8 @@ const img = (n: number, alt: string, caption?: string): PublicationImage => ({ s
 const plate = (num: string, title: string, text: string): PublicationImage => ({ src: `/images/front/plates/plate-${num.replace(".", "-")}.webp`, alt: title, width: 1672, height: 941, caption: `Plate ${num} · ${title}. ${text}` });
 
 export const publicationImages: Record<string, PublicationImage[]> = {
+  // Project Federa Operaexgenesis: a walled, surveilled city and an open settlement divided by a launch.
+  "pp-FUJPFO-2": [{ src: "/images/front/project-federa.webp", alt: "Project Federa Operaexgenesis: a walled city of queues and cameras on one side of a rocket launch, an open valley of settlers, wetlands and wind turbines on the other", width: 1672, height: 941 }],
   // Material reconfiguration: crystalline growth inside transparent machinery.
   "zenodo-23536742": [img(1, "Crystalline matter forming inside dense transparent machinery")],
   // Planetary-scale observation: an orbital apparatus above the Earth.
