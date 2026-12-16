@@ -266,10 +266,10 @@ export const identity = {
   descriptionJa: [
     "P/A Instituteは、身体変容、ゼノ神経工学、自律科学、異種身体の政治経済学、そして科学と制度が変化するための物質的条件を研究する独立研究機関である。",
   ],
-  founderRole: "Founder and Independent Researcher",
-  founderRoleJa: "創設者・独立研究者",
+  founderRole: "Founder · Theorist · Philosophical Author",
+  founderRoleJa: "創設者・理論家・哲学的著者",
   person: "Naoto Fujie",
-  role: "Independent Researcher",
+  role: "Theorist · Philosophical Author",
   /** Former identity text, kept for the About page. */
   formerName: "p/A — Philosophical AI",
   formerTagline: "Independent Research in Philosophy, Science, and Technology",
