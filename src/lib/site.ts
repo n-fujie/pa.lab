@@ -8,10 +8,12 @@ export const RETIRED_HOSTS = ["pa.platodesignlab.com"];
  */
 const envUrl = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
 const envOk = envUrl && !RETIRED_HOSTS.some((h) => envUrl.includes(h));
+const isDev = process.env.NODE_ENV === "development";
 export const site = {
-  // A retired host in the environment is replaced by the canonical origin; no setting at all means local development.
-  url: envOk ? envUrl : envUrl || process.env.VERCEL_ENV === "production" ? CANONICAL_ORIGIN : "http://localhost:3000",
-  urlConfigured: Boolean(envUrl) || process.env.VERCEL_ENV === "production",
+  // A retired host in the environment is replaced by the canonical origin. Only `next dev` falls back to localhost:
+  // production builds (Cloudflare has no VERCEL_ENV) must always carry the real domain, be indexable and allow crawlers.
+  url: envOk ? envUrl : isDev ? "http://localhost:3000" : CANONICAL_ORIGIN,
+  urlConfigured: Boolean(envOk) || !isDev,
   archiveUrl: process.env.NEXT_PUBLIC_ARCHIVE_URL || "https://archive.platodesignlab.com",
   personalUrl: process.env.NEXT_PUBLIC_PERSONAL_URL || "https://nfujie.painstitute.io",
   contactEmail: "philaicontact@icloud.com",
