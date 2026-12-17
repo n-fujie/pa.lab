@@ -12,7 +12,8 @@ import { bookById, records, type ProgrammeId } from "@/lib/catalog";
 import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
-export const dynamicParams = false;
+// true: on Cloudflare (OpenNext) prerendered /ja pages were answered 404 with false; unknown ids still 404 via notFound().
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   const ids = [...programmes.map((p) => p.id), ...Object.keys(formerProgrammeIds)];

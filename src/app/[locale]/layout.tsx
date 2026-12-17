@@ -6,7 +6,8 @@ import { Footer } from "@/components/layout/Footer";
 import { isLocale, locales } from "@/lib/i18n/config";
 import { site } from "@/lib/site";
 
-export const dynamicParams = false;
+// true: on Cloudflare (OpenNext) prerendered /ja pages were answered 404 with false; unknown ids still 404 via notFound().
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));

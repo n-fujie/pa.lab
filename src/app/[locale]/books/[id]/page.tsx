@@ -6,7 +6,8 @@ import { bookById, bookCover, books, records } from "@/lib/catalog";
 import { locales, type Locale, localePrefix } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
-export const dynamicParams = false;
+// true: on Cloudflare (OpenNext) prerendered /ja pages were answered 404 with false; unknown ids still 404 via notFound().
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return locales.flatMap((locale) => books.map((b) => ({ locale, id: b.id })));

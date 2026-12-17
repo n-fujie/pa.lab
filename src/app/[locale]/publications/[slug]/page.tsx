@@ -17,7 +17,8 @@ import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card
 import { DOI_STATUS_LABEL, versionPdfPath } from "@/lib/site-papers";
 import { servedPdfPath } from "@/lib/pdf-store";
 
-export const dynamicParams = false;
+// true: on Cloudflare (OpenNext) prerendered /ja pages were answered 404 with false; unknown ids still 404 via notFound().
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   const slugs = [...records.map((r) => r.id), ...Object.keys(legacyPublicationTargets)];

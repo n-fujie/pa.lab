@@ -7,7 +7,8 @@ import { site } from "@/lib/site";
 import { reviewedWorkById, reviewedWorks } from "@/data/review";
 import { VerdictRecordView } from "@/components/review/VerdictRecordView";
 
-export const dynamicParams = false;
+// true: on Cloudflare (OpenNext) prerendered /ja pages were answered 404 with false; unknown ids still 404 via notFound().
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return locales.flatMap((locale) => reviewedWorks.map((w) => ({ locale, id: w.id })));
