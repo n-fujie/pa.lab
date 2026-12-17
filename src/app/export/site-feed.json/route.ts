@@ -29,7 +29,7 @@ type LedgerWork = {
   firstDate: string | null;
   latestDate: string | null;
   status: string;
-  records: { id: string; paid: string | null }[];
+  records: { id: string; paid: string | null; date?: string | null }[];
   philpapers: { service: string; url: string; match: string }[];
   homepage: { slug: string }[];
   files: LedgerFile[];
@@ -139,6 +139,10 @@ export function GET() {
         /fujie/i.test(a) ? "Naoto Fujie" : a,
       ),
       date: w.latestDate,
+      /** Date of the earliest dated version (first appearance). Revisions never move it; null if no version is dated. */
+      firstDate: w.records.map((x) => x.date).filter((d): d is string => !!d).sort()[0] ?? null,
+      /** Date of the latest version (most recent revision). */
+      latestDate: w.latestDate,
       year: (w.latestDate ?? h?.year ?? "").slice(0, 4) || null,
       category: h?.category ?? null,
       abstract: r?.abstract || h?.abstract || null,
