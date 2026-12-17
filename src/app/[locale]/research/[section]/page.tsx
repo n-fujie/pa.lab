@@ -8,8 +8,7 @@ import { locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 import type { ResearchSectionId } from "@/types/research";
 
-// true: on Cloudflare (OpenNext) prerendered /ja pages were answered 404 with false; unknown ids still 404 via notFound().
-export const dynamicParams = true;
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return locales.flatMap((locale) => sections.map((s) => ({ locale, section: s.id })));
