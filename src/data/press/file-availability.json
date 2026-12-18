@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-18T03:15:05.174Z",
+ "checkedAt": "2026-12-18T05:20:01.333Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -641,7 +641,8 @@
    "sha256": "eda741a465e673e41f3336c0a308aef2121b3bbb6b21bd253784fe7cc35d2f11",
    "bytes": 23236491,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24642542/What_Does_It_Mean_to_Surpass_Marx_Classification_Audit.pdf": {
    "kind": "deposit-pdf",
@@ -7330,6 +7331,22 @@
    "bytes": 308889,
    "stored": false,
    "served": false
+  },
+  "press/zenodo-24640445/XENOSCIENCE_Final_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24640445",
+   "sha256": "cde2ab0ea3b1f04ac6aa26ef77f201706e0c487108ce5f51be8316a9f82ecd74",
+   "bytes": 20681016,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJCSC/CSCS_Integrated_Monograph.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJCSC",
+   "sha256": "b92b13a82c580a232bf5a9d563bf4afa986fbb134fb9ebaecc97afcb731cc1bf",
+   "bytes": 443184,
+   "stored": true,
+   "served": true
   },
   "pa-lab/papers/paid-2026-002001/v1.pdf": {
    "kind": "site-paper",

@@ -23,6 +23,10 @@
  *   node scripts/press.mjs deploy --user-approved                    7 build → static pages → deploy (only after the user's explicit approval)
  *   node scripts/press.mjs verify <job> [--base <url>]               8 post-publication verification
  *   node scripts/press.mjs archive <job>                             9 archival
+ *   node scripts/press.mjs edition <work id> --file <f> [--file <f>…] --title "…" [--subtitle "…"] [--date YYYY-MM-DD] [--label R7] --basis "…"
+ *                                                                    current edition of an existing work (all formats); files are moved into the store
+ *   node scripts/press.mjs edition-verify <work id> [--base <url>]   download every file of the edition from the site and compare SHA-256;
+ *                                                                    only then are the replaced files removed from the store
  *   node scripts/press.mjs packet <work id>                          registration texts for PhilPapers, PhilArchive, ORCID, GitHub, Substack
  *   node scripts/press.mjs registered <work id> <service> <url>      records a registration only after the URL shows the work
  *
@@ -31,7 +35,7 @@
 import { execFileSync, spawnSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync, cpSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
-import { AUDIT_CHECKS, AUDIT_LABELS, extractMetadata, gate, longQuotations, matchExisting, parseMetaTxt, referenceStats, sha256 } from "./press-lib.mjs";
+import { FORMATS, formatOf, AUDIT_CHECKS, AUDIT_LABELS, extractMetadata, gate, longQuotations, matchExisting, parseMetaTxt, referenceStats, sha256 } from "./press-lib.mjs";
 import { MAX_ASSET_BYTES, PRESS_HOME, STORE } from "./press-store.mjs";
 
 const ROOT = resolve(import.meta.dirname, "..");
@@ -323,6 +327,89 @@ async function registered(workId, service, url) {
   console.log(`✓ ${workId}: ${service} registration confirmed at ${url}`);
 }
 
+// ------------------------------------------------------------------ current editions of existing works
+
+const EDITIONS = join(ROOT, "src/data/press/editions.json");
+
+function edition(workId) {
+  const rec = readJson(CATALOG).records.find((r) => r.id === workId);
+  if (!rec) die(readJson(SITE_PAPERS).papers.some((p) => p.id === workId) ? `${workId} is a site paper: use intake --updates ${workId}` : `no catalogue record ${workId}`);
+  const paths = argv.flatMap((a, i) => (a === "--file" ? [resolve(argv[i + 1])] : []));
+  if (!paths.length) die("give the edition's files: --file <path> (one per format)");
+  const title = arg("title"), basis = arg("basis");
+  if (!title || !basis) die("--title (as printed on the manuscript) and --basis (how the work and the edition were identified) are required");
+  const ctx = context();
+  const files = [];
+  for (const p of paths) {
+    if (!existsSync(p)) die(`not found: ${p}`);
+    const fmt = formatOf(p);
+    if (!FORMATS[fmt]) die(`unsupported format: ${p}`);
+    const buf = readFileSync(p);
+    const h = sha256(buf);
+    const dup = ctx.publishedHashes.get(h);
+    if (dup) { console.log(`= ${basename(p)} is already published (${dup}); skipped`); continue; }
+    files.push({ path: p, name: basename(p).replace(/\(\d+\)(?=\.[a-z0-9]+$)/i, "").replace(/\s+/g, "_"), format: fmt, bytes: buf.length, sha256: h, source: basename(p) });
+  }
+  if (!files.length) return console.log("nothing to register: every file is already published");
+  const eds = readJson(EDITIONS, { schema: "pa-press-editions/1", works: {} });
+  const prev = eds.works[workId];
+  // The files the new edition replaces: every text file now published with the record (and the previous edition's).
+  const av = readJson(AVAIL).files;
+  const replaces = [...new Set([...(prev?.replaces ?? []), ...(prev?.files ?? []).map((f) => `press/${workId}/${f.name}`), ...Object.entries(av).filter(([path, f]) => f.id === workId && f.served && f.kind !== "edition" && f.kind !== "site-paper").map(([path]) => path)])].filter((x) => !files.some((f) => x === `press/${workId}/${f.name}`));
+  for (const f of files) {
+    const dest = join(STORE, "press", workId, f.name);
+    if (existsSync(dest) && sha256(readFileSync(dest)) !== f.sha256) die(`${dest} exists with different content`);
+    mkdirSync(join(dest, ".."), { recursive: true });
+    copyFileSync(f.path, dest);
+    if (sha256(readFileSync(dest)) !== f.sha256) die(`copy of ${f.name} does not verify; nothing changed`);
+    rmSync(f.path); // moved, not duplicated: the store holds the canonical copy
+  }
+  eds.works[workId] = {
+    title,
+    subtitle: arg("subtitle") ?? null,
+    date: arg("date") ?? null,
+    label: arg("label") ?? null,
+    language: arg("language") ?? null,
+    registeredAt: now(),
+    basis,
+    files: files.map(({ name, format, bytes, sha256: h, source }) => ({ name, format, bytes, sha256: h, source })),
+    replaces,
+    pendingRemoval: replaces,
+  };
+  writeJson(EDITIONS, eds);
+  const r = spawnSync(process.execPath, [join(ROOT, "scripts/press-store.mjs"), "sync"], { cwd: ROOT, encoding: "utf8" });
+  if (r.status !== 0) die(`press-store sync failed:\n${r.stderr}`);
+  console.log(`✓ ${workId}: current edition "${title}" — ${files.map((f) => `${f.format.toUpperCase()} ${(f.bytes / 1048576).toFixed(1)} MB`).join(", ")}; replaces ${replaces.length} file(s) (kept until edition-verify passes on the live site)`);
+}
+
+async function editionVerify(workId, base) {
+  const eds = readJson(EDITIONS);
+  const e = eds.works[workId];
+  if (!e) die(`no edition for ${workId}`);
+  let ok = true;
+  for (const f of e.files) {
+    const url = `${base}/en/publications/${workId}/${encodeURIComponent(f.name)}`;
+    const r = spawnSync("sh", ["-c", `curl -sS --retry 3 --max-time 900 -D /dev/stderr '${url}' | shasum -a 256`], { encoding: "utf8" });
+    const got = r.stdout.slice(0, 64);
+    const type = r.stderr.match(/content-type:\s*([^\r\n;]+)/i)?.[1] ?? "?";
+    const pass = got === f.sha256;
+    ok &&= pass;
+    console.log(`${pass ? "✓" : "✗"} ${url} — ${type}, SHA-256 ${pass ? "matches the manuscript" : `DIFFERS (${got.slice(0, 12)}…)`}`);
+  }
+  const page = await fetchOk(`${base}/publications/${workId}`);
+  const linked = e.files.every((f) => (page.body ?? "").includes(`/en/publications/${workId}/${f.name}`));
+  console.log(`${linked ? "✓" : "✗"} work page links the current edition (HTTP ${page.status})`);
+  ok &&= linked;
+  if (!ok) { process.exitCode = 1; return console.log("replaced files kept: verification failed"); }
+  if (base === SITE) {
+    for (const p of e.pendingRemoval ?? []) if (existsSync(join(STORE, p))) rmSync(join(STORE, p));
+    if ((e.pendingRemoval ?? []).length) console.log(`✓ removed ${e.pendingRemoval.length} replaced file(s) from the store`);
+    e.pendingRemoval = [];
+    e.verifiedAt = now();
+    writeJson(EDITIONS, eds);
+  }
+}
+
 // ------------------------------------------------------------------ main
 
 async function main() {
@@ -447,6 +534,8 @@ async function main() {
     rmSync(jobDir(j.id), { recursive: true });
     return console.log(`✓ archived to ${dest}`);
   }
+  if (cmd === "edition") return edition(a1);
+  if (cmd === "edition-verify") return editionVerify(a1, (arg("base") ?? SITE).replace(/\/$/, ""));
   if (cmd === "packet") return packet(a1);
   if (cmd === "registered") return registered(a1, a2, a3);
   console.log(readFileSync(new URL(import.meta.url), "utf8").split("*/")[0]);

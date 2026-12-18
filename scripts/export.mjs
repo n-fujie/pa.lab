@@ -140,14 +140,17 @@ if (cmd === "export") {
   const mirror = resolve(arg("mirror") ?? join(ROOT, "..", "pa-backups", "pdf-mirror"));
   const local = (blobPath, hash) => [join(PRESS_STORE, blobPath), join(mirror, blobPath)].find((p) => existsSync(p) && sha256(readFileSync(p)) === hash);
   const missing = [];
+  const replaced = new Set(catalogFiles().filter((x) => x.replaced).map((x) => x.path));
   for (const w of ws.filter((x) => x.pdfs?.length))
     for (const f of w.pdfs) {
+      if (replaced.has(f.blobPath)) { f.missing = true; continue; }
       const m = local(f.blobPath, f.sha256);
       if (!m) { missing.push({ id: w.id, file: f.file, blobPath: f.blobPath, sha256: f.sha256 }); continue; }
       mkdirSync(join(dir, dirname(f.file)), { recursive: true });
       copyFileSync(m, join(dir, f.file));
     }
   for (const f of json(join(ROOT, "src/data/catalog/original-files.json")).files) {
+    if (replaced.has(f.blobPath)) continue;
     const m = local(f.blobPath, f.sha256);
     const to = `originals/${f.id}/${f.name}`;
     if (!m) { missing.push({ id: f.id, file: to, blobPath: f.blobPath, sha256: f.sha256 }); continue; }
@@ -155,13 +158,13 @@ if (cmd === "export") {
     copyFileSync(m, join(dir, to));
   }
   // Every other stored file the catalogue lists (homepage copies, reading renderings): kept under store/<blobPath>.
-  for (const f of catalogFiles().filter((x) => x.kind === "homepage-pdf" || x.kind === "rendering")) {
+  for (const f of catalogFiles().filter((x) => (x.kind === "homepage-pdf" || x.kind === "rendering" || x.kind === "edition") && !x.replaced)) {
     const m = local(f.path, f.sha256);
     if (!m) { missing.push({ id: f.id, kind: f.kind, blobPath: f.path, sha256: f.sha256 }); continue; }
     mkdirSync(join(dir, "store", dirname(f.path)), { recursive: true });
     copyFileSync(m, join(dir, "store", f.path));
   }
-  for (const w of ws) for (const f of w.pdfs ?? []) f.missing = missing.some((x) => x.file === f.file) || undefined;
+  for (const w of ws) for (const f of w.pdfs ?? []) f.missing = missing.some((x) => x.file === f.file) || replaced.has(f.blobPath) || undefined;
   writeFileSync(join(dir, "MISSING.json"), JSON.stringify({ note: "Files listed in the catalogue for which no checksum-verified local copy exists. Their records are kept.", files: missing }, null, 1) + "\n");
   mkdirSync(join(dir, "data/press"), { recursive: true });
   for (const f of PRESS_FILES) if (existsSync(join(ROOT, "src/data/press", f))) copyFileSync(join(ROOT, "src/data/press", f), join(dir, "data/press", f));

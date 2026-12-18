@@ -14,12 +14,12 @@
   "entriesBeforeDedup": 1094,
   "works": 768,
   "byStatus": {
-   "pdf": 115,
+   "pdf": 116,
    "original-file": 386,
    "recovered-not-published": 0,
    "held": 0,
    "lost": 236,
-   "no-file-known": 31
+   "no-file-known": 30
   },
   "searched": [
    "the original Zenodo deposits: 733 records, 750 files, each checked against the MD5/SHA-256 the repository published",
@@ -345,8 +345,19 @@
      "match": "verified PhilPapers link"
     }
    ],
-   "files": [],
-   "status": "no-file-known"
+   "files": [
+    {
+     "name": "CSCS_Integrated_Monograph.pdf",
+     "format": "pdf",
+     "bytes": 443184,
+     "sha256": "b92b13a82c580a232bf5a9d563bf4afa986fbb134fb9ebaecc97afcb731cc1bf",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/pp-FUJCSC/CSCS_Integrated_Monograph.pdf",
+     "version": "pp-FUJCSC"
+    }
+   ],
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:002004",
@@ -1969,6 +1980,16 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf",
+     "version": "zenodo-24640445"
+    },
+    {
+     "name": "XENOSCIENCE_Final_EN.pdf",
+     "format": "pdf",
+     "bytes": 20681016,
+     "sha256": "cde2ab0ea3b1f04ac6aa26ef77f201706e0c487108ce5f51be8316a9f82ecd74",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24640445/XENOSCIENCE_Final_EN.pdf",
      "version": "zenodo-24640445"
     }
    ],

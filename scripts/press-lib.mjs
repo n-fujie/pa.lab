@@ -280,3 +280,131 @@ export function parseMetaTxt(text) {
     updates: f.updates || null,
   };
 }
+
+// ------------------------------------------------------------------ works, editions, formats
+
+export const FORMATS = {
+  pdf: { role: "text", label: "PDF" },
+  epub: { role: "text", label: "EPUB" },
+  docx: { role: "text", label: "DOCX" },
+  txt: { role: "text", label: "TXT" },
+  html: { role: "text", label: "HTML" },
+  md: { role: "text", label: "Markdown" },
+  jpg: { role: "cover", label: "Cover (JPEG)" },
+  jpeg: { role: "cover", label: "Cover (JPEG)" },
+  png: { role: "cover", label: "Cover (PNG)" },
+  webp: { role: "cover", label: "Cover (WebP)" },
+  zip: { role: "code", label: "Code / materials (ZIP)" },
+  csv: { role: "data", label: "Dataset (CSV)" },
+  json: { role: "data", label: "Dataset (JSON)" },
+  parquet: { role: "data", label: "Dataset (Parquet)" },
+};
+export const formatOf = (name) => (name.match(/\.([a-z0-9]+)$/i)?.[1] ?? "").toLowerCase();
+
+/** Version markers in a file name, removed to find files that belong to one submission ("Title_R7_FINAL(1).pdf" → "title"). */
+export function stemOf(name) {
+  return norm(
+    name
+      .replace(/\.[a-z0-9]+$/i, "")
+      .replace(/\(\d+\)/g, " ")
+      .replace(/[_ -](final|publication|published|kdp|interior|kindle|epub|cover|validated|complete|definitive|revised|audited|en|ja|\d{4}-\d{2}-\d{2}|v\d+(\.\d+)*|r\d+)\b/gi, " ")
+  );
+}
+
+/** Language of a text by script: "ja" when Japanese characters dominate, "en" when Latin letters do; null if unclear. */
+export function languageOf(text) {
+  const s = (text ?? "").slice(0, 20000);
+  const ja = (s.match(/[぀-ヿ一-鿿]/g) ?? []).length;
+  const la = (s.match(/[A-Za-z]/g) ?? []).length;
+  if (ja + la < 200) return null;
+  return ja > la * 0.3 ? "ja" : "en";
+}
+
+/** Version label and date printed in a manuscript (first pages): "R7", "Version 3", "v2.1", "Edition 2", and a date. Nothing is inferred. */
+export function versionOf(text, name = "") {
+  const head = (text ?? "").slice(0, 6000);
+  const rev = head.match(/\b(?:Version|Revision|Edition|Rev\.?)\s*([0-9]+(?:\.[0-9]+)*)\b/i) ?? head.match(/\b[Rr]([0-9]{1,3})\b/) ?? name.match(/[_ -][Rr]([0-9]{1,3})\b/) ?? name.match(/[_ -][Vv]([0-9]+(?:\.[0-9]+)*)\b/);
+  const months = "January|February|March|April|May|June|July|August|September|October|November|December";
+  const mi = (m) => String(months.split("|").indexOf(m) + 1).padStart(2, "0");
+  let date = null;
+  const iso = head.match(/\b(20\d{2})-(\d{2})-(\d{2})\b/) ?? name.match(/(20\d{2})-(\d{2})-(\d{2})/);
+  const dmy = head.match(new RegExp(`\\b(\\d{1,2}) (${months}) (20\\d{2})\\b`));
+  const mdy = head.match(new RegExp(`\\b(${months}) (\\d{1,2}),? (20\\d{2})\\b`));
+  const jp = head.match(/(20\d{2})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/);
+  if (iso) date = `${iso[1]}-${iso[2]}-${iso[3]}`;
+  else if (dmy) date = `${dmy[3]}-${mi(dmy[2])}-${dmy[1].padStart(2, "0")}`;
+  else if (mdy) date = `${mdy[3]}-${mi(mdy[1])}-${mdy[2].padStart(2, "0")}`;
+  else if (jp) date = `${jp[1]}-${jp[2].padStart(2, "0")}-${jp[3].padStart(2, "0")}`;
+  return { label: rev ? rev[1] : null, date };
+}
+
+const tokens = (s) => new Set(norm(s).split(" ").filter((w) => w.length > 2));
+/** Overlap of title words (Jaccard), 0–1. */
+export function titleSimilarity(a, b) {
+  const A = tokens(a), B = tokens(b);
+  if (!A.size || !B.size) return 0;
+  let n = 0;
+  for (const w of A) if (B.has(w)) n++;
+  return n / (A.size + B.size - n);
+}
+
+/**
+ * Which existing work a manuscript is, using (in order of strength) the file's SHA-256, an identifier printed in it
+ * (PAID, DOI, P/A page URL), the exact title, the title with a changed subtitle, and close titles by the same author
+ * in the same language. Returns { kind, target, confidence, basis }:
+ *   duplicate   the same file is already published (or archived) — nothing to do
+ *   same-work   an existing work (confidence "certain" for identifier/title, "probable" for similar titles → held)
+ *   new-work    nothing matches
+ * Works: [{ id, paid, doi, conceptDoi, titles: [..], authors: [..], language }]
+ */
+export function identifyWork({ sha, text, title, subtitle, authors = [], language }, { works, knownHashes }) {
+  const dup = knownHashes.get(sha);
+  if (dup) return { kind: "duplicate", target: dup.id, confidence: "certain", basis: `same file (SHA-256) as ${dup.label}` };
+  const head = (text ?? "").slice(0, 20000);
+  const paid = head.match(/PAID[:\s-]*(20\d{2})[:\s-]*(\d{6})/i);
+  if (paid) {
+    const w = works.find((x) => x.paid === `PAID:${paid[1]}:${paid[2]}`);
+    if (w) return { kind: "same-work", target: w.id, confidence: "certain", basis: `identifier ${w.paid} printed in the manuscript` };
+  }
+  const url = head.match(/painstitute\.io\/(?:en\/)?publications\/([a-z0-9-]+)/i);
+  if (url) {
+    const w = works.find((x) => x.id === url[1]);
+    if (w) return { kind: "same-work", target: w.id, confidence: "certain", basis: `page URL of ${w.id} printed in the manuscript` };
+  }
+  for (const m of head.matchAll(/\b10\.\d{4,9}\/[^\s"<>]+/g)) {
+    const d = m[0].replace(/[.,;)]+$/, "").toLowerCase();
+    const w = works.find((x) => [x.doi, x.conceptDoi].filter(Boolean).some((y) => y.toLowerCase() === d));
+    if (w) return { kind: "same-work", target: w.id, confidence: "certain", basis: `DOI ${d} of ${w.id} printed in the manuscript` };
+  }
+  if (!title) return { kind: "new-work", target: null, confidence: "none", basis: "no title or identifier found" };
+  const full = norm(fullTitle(title, subtitle));
+  const t = norm(title);
+  const sameLang = (w) => !language || !w.language || w.language === language;
+  const exact = works.filter((w) => sameLang(w) && w.titles.some((x) => norm(x) === full || norm(x) === t || norm(x).startsWith(`${t} `) && t.split(" ").length >= 3));
+  if (exact.length === 1) return { kind: "same-work", target: exact[0].id, confidence: "certain", basis: `same title as ${exact[0].id}` };
+  if (exact.length > 1) return { kind: "same-work", target: exact.map((w) => w.id), confidence: "ambiguous", basis: `same title as ${exact.length} works: ${exact.map((w) => w.id).join(", ")}` };
+  const au = new Set(authors.map(norm));
+  const close = works
+    .filter((w) => sameLang(w) && (!au.size || !w.authors.length || w.authors.some((a) => au.has(norm(a)))))
+    .map((w) => ({ w, s: Math.max(...w.titles.map((x) => titleSimilarity(x, fullTitle(title, subtitle))), ...w.titles.map((x) => titleSimilarity(x, title))) }))
+    .filter((x) => x.s >= 0.6)
+    .sort((a, b) => b.s - a.s);
+  if (close.length) return { kind: "same-work", target: close[0].w.id, confidence: "probable", basis: `title close to ${close[0].w.id} (${Math.round(close[0].s * 100)}% of title words shared); confirm before replacing` };
+  const other = works.find((w) => !sameLang(w) && w.titles.some((x) => norm(x) === full || norm(x) === t));
+  if (other) return { kind: "new-work", target: null, confidence: "none", basis: `same title as ${other.id} in another language (a translation is a separate work; held)`, translationOf: other.id };
+  return { kind: "new-work", target: null, confidence: "none", basis: "no published work matches" };
+}
+
+/**
+ * Whether a manuscript is newer than the published edition of the same work. "newer" needs evidence printed in the
+ * documents (a later date or a higher version label); otherwise "older", "same" or "unknown" (→ held, never replaced).
+ */
+export function compareEdition(candidate, current) {
+  const num = (x) => (x ? x.split(".").map(Number) : null);
+  const cmpNum = (a, b) => { for (let i = 0; i < Math.max(a.length, b.length); i++) { const d = (a[i] ?? 0) - (b[i] ?? 0); if (d) return Math.sign(d); } return 0; };
+  if (candidate.date && current.date && candidate.date !== current.date) return candidate.date > current.date ? "newer" : "older";
+  const a = num(candidate.label), b = num(current.label);
+  if (a && b) { const c = cmpNum(a, b); return c > 0 ? "newer" : c < 0 ? "older" : "same"; }
+  if (candidate.date && current.date) return "same";
+  return "unknown";
+}

@@ -51,6 +51,18 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
     ...catalog.filter((f) => f.source !== "site-paper").map((f) => ({ path: f.blobPath, sha256: f.sha256, to: [`en/publications/${f.id}/${f.name}`] })),
     ...sitePapers.flatMap((p) => p.versions.map((v) => ({ path: `pa-lab/papers/${p.id}/v${v.version}.pdf`, sha256: v.sha256, to: [`en/publications/${p.id}/v${v.version}.pdf`, `publications/${p.id}/v${v.version}.pdf`] }))),
   ];
+  const editions = existsSync("src/data/press/editions.json") ? JSON.parse(readFileSync("src/data/press/editions.json", "utf8")).works : {};
+  for (const [id, e] of Object.entries(editions)) for (const f of e.files) targets.push({ path: `press/${id}/${f.name}`, sha256: f.sha256, to: [`en/publications/${id}/${f.name}`] });
+  // A replaced file's old URL leads to the current edition's file of the same format (links and citations keep working).
+  const redirects = [];
+  for (const [id, e] of Object.entries(editions))
+    for (const old of e.replaces ?? []) {
+      const o = catalog.find((f) => f.blobPath === old);
+      const ext = (o?.name.match(/\.([a-z0-9]+)$/i)?.[1] ?? "").toLowerCase();
+      const now = e.files.find((f) => f.name.toLowerCase().endsWith(`.${ext}`)) ?? e.files.find((f) => /\.pdf$/i.test(f.name));
+      if (o && now && o.name !== now.name) redirects.push(`/en/publications/${id}/${encodeURI(o.name)} /en/publications/${id}/${encodeURI(now.name)} 301`);
+    }
+  writeFileSync(join(to, "_redirects"), redirects.join("\n") + (redirects.length ? "\n" : ""));
   let files = 0, missing = 0;
   for (const t of targets) {
     if (!avail[t.path]?.served) continue;
@@ -67,7 +79,7 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
     files++;
   }
   if (missing) process.exit(1);
-  console.log(`static-pages: ${files} stored files (PDF, DOCX, TXT) copied from the P/A Press store`);
+  console.log(`static-pages: ${files} stored files copied from the P/A Press store; ${redirects.length} redirects from replaced files`);
 }
 
 // Same security headers as next.config.ts for the static pages (CSP etc.). PDFs keep their own rules in the Worker.

@@ -11,6 +11,7 @@ import originals from "@/data/catalog/original-files.json";
 import rendered from "@/data/catalog/rendered-pdfs.json";
 import homeCopies from "@/data/catalog/homepage-copies.json";
 import availability from "@/data/press/file-availability.json";
+import editionsJson from "@/data/press/editions.json";
 
 /**
  * Files the site can serve itself: held in the P/A Press store with a matching SHA-256 and small enough for the
@@ -27,7 +28,7 @@ export type StoredPdf = {
   blobPath: string;
   bytes: number;
   sha256: string;
-  source: "zenodo-deposit" | "site-paper" | "homepage";
+  source: "zenodo-deposit" | "site-paper" | "homepage" | "press-edition";
 };
 
 /** A non-PDF file of an original deposit (DOCX, TXT), recovered and checksum-verified, served unchanged. */
@@ -68,3 +69,16 @@ export const OBJECT_STORE_ONLINE = true;
 export type HomepageCopy = { id: string; name: string; url: string; bytes: number; sha256: string; match: string };
 export const homepageCopies = new Map<string, HomepageCopy[]>();
 for (const f of (homeCopies as { files: (HomepageCopy & { available?: boolean })[] }).files) if (f.available !== false) homepageCopies.set(f.id, [...(homepageCopies.get(f.id) ?? []), f]);
+
+/** Current editions (src/data/press/editions.json, written by scripts/press.mjs edition). */
+export type EditionFile = { name: string; format: string; bytes: number; sha256: string; source: string };
+export type Edition = { title: string; subtitle: string | null; date: string | null; label: string | null; language: string | null; registeredAt: string; basis: string; files: EditionFile[]; replaces: string[] };
+export const editions = new Map(Object.entries((editionsJson as unknown as { works: Record<string, Edition> }).works));
+for (const [id, e] of editions) {
+  const served = e.files.filter((f) => servedOnSite(`press/${id}/${f.name}`));
+  const pdfs = served.filter((f) => f.format === "pdf").map((f) => ({ id, name: f.name, originalName: f.name, blobPath: `press/${id}/${f.name}`, bytes: f.bytes, sha256: f.sha256, source: "press-edition" as const }));
+  const others = served.filter((f) => f.format !== "pdf").map((f) => ({ id, name: f.name, originalName: f.name, format: f.format.toUpperCase(), blobPath: `press/${id}/${f.name}`, bytes: f.bytes, sha256: f.sha256, md5: "" }));
+  if (pdfs.length) depositedPdfs.set(id, [...pdfs, ...(depositedPdfs.get(id) ?? []).filter((f) => !e.replaces.includes(f.blobPath))]);
+  if (others.length || e.replaces.length) originalFiles.set(id, [...others, ...(originalFiles.get(id) ?? []).filter((f) => !e.replaces.includes(f.blobPath))]);
+  if (e.replaces.length) for (const [k, v] of renderedPdfs) if (k === id) renderedPdfs.set(k, v.filter((f) => !e.replaces.includes(f.blobPath)));
+}

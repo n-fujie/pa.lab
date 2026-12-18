@@ -1,0 +1,50 @@
+{
+  "schema": "pa-press-editions/1",
+  "note": "The current edition of a work, when it replaces or adds to the files first published with the record. Written by scripts/press.mjs edition. The record keeps its PAID, URL and first publication date; a DOI identifies the version it was registered for.",
+  "works": {
+    "zenodo-24640445": {
+      "title": "XENOSCIENCE",
+      "subtitle": "A Philosophy of Science of Reality as a Whole — The Functional Dissolution of Scientific Operational Shapes, RAW Truncation Rates, and the Automated Cthulhuoid Operaexgenesis of the Conditions of Observation",
+      "date": "2026-12",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T05:19:55.316Z",
+      "basis": "Same author and work title (Xenoscience); the manuscript's references list 'Fujie, Xenoscience — core research dossier retained at pp.109–865; phase-corrected source edition (777 pp.)', i.e. it contains the published 29 November 2026 monograph as its core; dated December 2026, later than the published edition.",
+      "files": [
+        {
+          "name": "XENOSCIENCE_Final_EN.pdf",
+          "format": "pdf",
+          "bytes": 20681016,
+          "sha256": "cde2ab0ea3b1f04ac6aa26ef77f201706e0c487108ce5f51be8316a9f82ecd74",
+          "source": "XENOSCIENCE_Final_EN.pdf"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf"
+      ]
+    },
+    "pp-FUJCSC": {
+      "title": "Credit Score Communism System (CSCS)",
+      "subtitle": "Collective Intervention in AI Scoring and the Operational Intervals of the Marx and Arendt Machines",
+      "date": null,
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T05:19:59.164Z",
+      "basis": "Title and subtitle on the manuscript's title page are identical to the record; author Naoto Fujie; the record had no file published on this site.",
+      "files": [
+        {
+          "name": "CSCS_Integrated_Monograph.pdf",
+          "format": "pdf",
+          "bytes": 443184,
+          "sha256": "b92b13a82c580a232bf5a9d563bf4afa986fbb134fb9ebaecc97afcb731cc1bf",
+          "source": "CSCS_Integrated_Monograph(1).pdf"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    }
+  }
+}

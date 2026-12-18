@@ -51,6 +51,7 @@ export function buildLedger() {
   const zfiles = read("data-sources/zenodo-files-index-2026-12-04.json").files;
   const home = read("data-sources/homepage-papers-2026-12-05.json");
   const homePdfs = read("data-sources/homepage-pdfs-2026-12-05.json").files;
+  const editions = existsSync(join(ROOT, "src/data/press/editions.json")) ? read("src/data/press/editions.json").works : {};
   const original = existsSync(join(ROOT, "src/data/catalog/original-files.json")) ? read("src/data/catalog/original-files.json").files : [];
 
   const storeBySha = new Map(store.files.map((f) => [f.sha256, f]));
@@ -162,6 +163,11 @@ export function buildLedger() {
       if (hp && !files.some((f) => f.sha256 === hp.sha256))
         files.push({ name: hp.name, format: "pdf", bytes: hp.bytes, sha256: hp.sha256, origin: "published on the personal homepage", ...where(hp), version: null });
     }
+    // Current editions registered by P/A Press (src/data/press/editions.json) are files of the work too.
+    for (const v of w.versions)
+      for (const f of editions[v.recordId]?.files ?? [])
+        if (!files.some((x) => x.sha256 === f.sha256))
+          files.push({ name: f.name, format: f.format, bytes: f.bytes, sha256: f.sha256, origin: "current edition registered by P/A Press", state: "available", url: `https://www.painstitute.io/en/publications/${v.recordId}/${f.name}`, version: v.recordId });
     out.push({
       id: latest.paid ?? latest.recordId, title: latest.title, subtitle: latest.subtitle, authors: ["Fujie, Naoto"],
       firstDate: w.versions[0].date ?? null, latestDate: latest.date ?? null,

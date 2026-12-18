@@ -42,6 +42,12 @@ export function catalogFiles() {
       out.push({ kind: f.source === "homepage" ? "homepage-pdf" : kind, id: f.id, name: f.name, path: f.blobPath, bytes: f.bytes, sha256: f.sha256, served: `en/publications/${f.id}/${f.name}` });
     }
   }
+  // Current editions registered with press.mjs edition: served from the work's own directory; the files they replace are not served.
+  const eds = existsSync(join(ROOT, "src/data/press/editions.json")) ? json("src/data/press/editions.json").works : {};
+  const replaced = new Set(Object.values(eds).flatMap((e) => e.replaces ?? []));
+  for (const f of out) if (replaced.has(f.path)) f.replaced = true;
+  for (const [id, e] of Object.entries(eds))
+    for (const f of e.files) out.push({ kind: "edition", id, name: f.name, path: `press/${id}/${f.name}`, bytes: f.bytes, sha256: f.sha256, served: `en/publications/${id}/${f.name}` });
   for (const p of json("src/data/catalog/site-papers.json").papers)
     for (const v of p.versions) out.push({ kind: "site-paper", id: p.id, name: `v${v.version}.pdf`, path: `pa-lab/papers/${p.id}/v${v.version}.pdf`, bytes: v.bytes, sha256: v.sha256, served: `papers/${p.id}/v${v.version}.pdf`, repoCopy: join(ROOT, "public", v.pdf) });
   return out;
@@ -75,6 +81,7 @@ async function sync() {
   const idx = sizeIndex([join(ROOT, "../pa-backups"), join(ROOT, "../pa-archive/.migration-local/zenodo-files")]);
   const result = { stored: 0, alreadyStored: 0, fromHomepage: 0, missing: [] };
   for (const f of files) {
+    if (f.replaced) continue; // superseded by a current edition: not restored into the store
     const dest = storePath(f);
     if (verified(dest, f)) { result.alreadyStored++; continue; }
     let src = f.repoCopy && verified(f.repoCopy, f) ? f.repoCopy : (idx.get(f.bytes) ?? []).find((p) => verified(p, f));
@@ -110,7 +117,7 @@ function writeAvailability(files) {
   const avail = { schema: "pa-press-file-availability/1", checkedAt: new Date().toISOString(), maxAssetBytes: MAX_ASSET_BYTES, files: {} };
   for (const f of files) {
     const ok = verified(storePath(f), f);
-    avail.files[f.path] = { kind: f.kind, id: f.id, sha256: f.sha256, bytes: f.bytes, stored: ok, served: ok && f.bytes <= MAX_ASSET_BYTES };
+    avail.files[f.path] = { kind: f.kind, id: f.id, sha256: f.sha256, bytes: f.bytes, stored: ok, served: ok && !f.replaced && f.bytes <= MAX_ASSET_BYTES, ...(f.replaced ? { replaced: true } : {}) };
   }
   mkdirSync(dirname(AVAIL), { recursive: true });
   writeFileSync(AVAIL, JSON.stringify(avail, null, 1) + "\n");
@@ -120,7 +127,7 @@ function writeAvailability(files) {
 
 function verify() {
   let bad = 0, ok = 0, absent = 0;
-  for (const f of catalogFiles()) {
+  for (const f of catalogFiles().filter((x) => !x.replaced)) {
     const p = storePath(f);
     if (!existsSync(p)) { absent++; continue; }
     if (verified(p, f)) ok++;
