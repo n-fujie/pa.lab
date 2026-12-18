@@ -45,6 +45,265 @@
       "replaces": [],
       "pendingRemoval": [],
       "verifiedAt": "2026-12-18T05:29:14.225Z"
+    },
+    "zenodo-24360373": {
+      "title": "Herr Negarestani",
+      "subtitle": "Intelligence, Rationality, World Engineering, the Non-Identity of Corrigibility and Freedom, and the Conditions of Philosophical Expiration",
+      "date": "2026-12-07",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T06:37:19.826Z",
+      "basis": "Same title and author (Naoto Fujie, P/A Institute); title page dated 7 December 2026, later than the published R7 of 19 November 2026; subtitle extended. PDF, DOCX and EPUB of the same 'Final' edition, uploaded together (ChatGPT library, 2026-12-07).",
+      "files": [
+        {
+          "name": "Herr_Negarestani_Final.pdf",
+          "format": "pdf",
+          "bytes": 471972,
+          "sha256": "521d7583680bfae924d73c190fb291de152a94844e68f5904128206742616304",
+          "source": "Herr_Negarestani_Final.pdf"
+        },
+        {
+          "name": "Herr_Negarestani_Final.docx",
+          "format": "docx",
+          "bytes": 86313,
+          "sha256": "1e6cbfea16084918a80c0fc51167a140159aaa98ae742caa54b24e39c47a3ed5",
+          "source": "Herr_Negarestani_Final.docx"
+        },
+        {
+          "name": "Herr_Negarestani_Final.epub",
+          "format": "epub",
+          "bytes": 119331,
+          "sha256": "f289921e5f14b1059516e7071d66346b9f85fa6ac21da2b8b375354a24475d7e",
+          "source": "Herr_Negarestani_Final.epub"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24360373/HERR_NEGARESTANI_R7.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24360373/HERR_NEGARESTANI_R7.pdf"
+      ]
+    },
+    "zenodo-24415863": {
+      "title": "The Extinction Circuit",
+      "subtitle": "Nick Land, Marx, Technocapital, and the Operational Conditions of Human Extinction — A Marx vs. Land Simulation",
+      "date": "2026-12-10",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T06:37:29.440Z",
+      "basis": "Same title, subtitle and author as the published R9 (21 November 2026); the text states its documentary horizon as 10 December 2026; file named Final_Publication, the last of the 10 December 2026 series (after 'Extended Confrontation' and 'Adversarial Tribunals').",
+      "files": [
+        {
+          "name": "The_Extinction_Circuit_Final_Publication.pdf",
+          "format": "pdf",
+          "bytes": 2391901,
+          "sha256": "cd1af282274b78e2488e4e3d246e50af850942e57aabd5e07b9e7454b16fb859",
+          "source": "The_Extinction_Circuit_Final_Publication.pdf"
+        },
+        {
+          "name": "The_Extinction_Circuit_Final_Publication.docx",
+          "format": "docx",
+          "bytes": 402331,
+          "sha256": "c8626d9ab83e2675c95042f3830adeb79c0ea0b6f828f9b0f0a302d2c513d77f",
+          "source": "The_Extinction_Circuit_Final_Publication.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24415863/THE_EXTINCTION_CIRCUIT_NAOTO_FUJIE_R9_EN.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24415863/THE_EXTINCTION_CIRCUIT_NAOTO_FUJIE_R9_EN.pdf"
+      ]
+    },
+    "zenodo-23592819": {
+      "title": "The Operational Shapes of Good and Evil",
+      "subtitle": "Real Operations, Normative Qualification, and Cross-Domain Transformation",
+      "date": "2026-10-27",
+      "label": "R49",
+      "language": "en",
+      "registeredAt": "2026-12-18T06:37:34.275Z",
+      "basis": "Same title, subtitle and author; same file name as the deposited GoodEvil_EN.docx (23 October 2026) but different content, printed R49 · 27 October 2026.",
+      "files": [
+        {
+          "name": "GoodEvil_EN.docx",
+          "format": "docx",
+          "bytes": 269044,
+          "sha256": "2e51dcde8da57ee26fa7002a8808f0964bae6243905240703cb2e6c030067eae",
+          "source": "GoodEvil_EN.docx"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-23467391": {
+      "title": "When Temporal Discrimination Does Not Establish an Operational Shape",
+      "subtitle": "An Immanent Critique of Nuance-Gaisho Activation Across Tactile Events",
+      "date": "2026-11-03",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T06:37:39.013Z",
+      "basis": "Same title, subtitle and author; same file name as the deposited critique_pub.docx (19 October 2026) but different content, dated 3 November 2026; the latest of three identical uploads.",
+      "files": [
+        {
+          "name": "critique_pub.docx",
+          "format": "docx",
+          "bytes": 248549,
+          "sha256": "7161938dd7598c37188a12bfabc7c98205b69f0733b675db1aeed483bc716fa0",
+          "source": "critique_pub.docx"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-23490032": {
+      "title": "Operational-Shape Realism for AI Law",
+      "subtitle": "Algorithm Development, Governance Architecture, and Fifteen Guarantees of Legal Subjecthood",
+      "date": "2026-11-01",
+      "label": "R16",
+      "language": "en",
+      "registeredAt": "2026-12-18T06:37:42.897Z",
+      "basis": "Same title, subtitle and author; printed 'R16 · Publication Edition', 'Editorially consolidated public research edition, 1 November 2026', later than the deposit of 20 October 2026; PDF and DOCX of the same edition (the last uploads of 1 November 2026, after ailaw_pub_final.docx).",
+      "files": [
+        {
+          "name": "ailaw.pdf",
+          "format": "pdf",
+          "bytes": 2086823,
+          "sha256": "adbd6a90c8b9e10879495d5deb0be97c189b7a34c6d582b19313368003ea0467",
+          "source": "ailaw.pdf"
+        },
+        {
+          "name": "ailaw.docx",
+          "format": "docx",
+          "bytes": 776015,
+          "sha256": "937e97c34e55e969f68b39d76eeb1d4ad35d67dbd549e3dd8c1725b7f09080d8",
+          "source": "ailaw.docx"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-24397244": {
+      "title": "Nick Land on China",
+      "subtitle": "Capital Autonomy, State Mercantilism, and the Limits of Neo-China, 1988–2026",
+      "date": "2026-12-09",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T06:37:48.046Z",
+      "basis": "Same title, subtitle and author as the published R23 (20 November 2026); English edition dated 9 December 2026; Final PDF and DOCX uploaded together, after the non-final versions of the same day.",
+      "files": [
+        {
+          "name": "Nick_Land_on_China_Robotics_Ethics_Final.pdf",
+          "format": "pdf",
+          "bytes": 476470,
+          "sha256": "62d1c0005253b11b7daece1c800fc7c0cc566f4396b87e19286d30fa8ae06e81",
+          "source": "Nick_Land_on_China_Robotics_Ethics_Final.pdf"
+        },
+        {
+          "name": "Nick_Land_on_China_Robotics_Ethics_Final.docx",
+          "format": "docx",
+          "bytes": 93979,
+          "sha256": "f4d356f20e52a5cb63443a6abc6f3529a6ffe1b76456cacf789d00a56be917da",
+          "source": "Nick_Land_on_China_Robotics_Ethics_Final.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24397244/NICK_LAND_ON_CHINA_R23_EN_FINAL_2026-11-20.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24397244/NICK_LAND_ON_CHINA_R23_EN_FINAL_2026-11-20.pdf"
+      ]
+    },
+    "zenodo-24399888": {
+      "title": "Xeno-Capital",
+      "subtitle": "Capital Operational Shapes, Human-System Disconnection, Autonomous Reconstitution, and the Material Conditions of Science and Embodied Futures",
+      "date": "2026-12-07",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T06:39:30.344Z",
+      "basis": "Same title, subtitle and author as the published R52 (20 November 2026); title page 'Naoto Fujie · P/A Institute · 7 December 2026'; PDF, DOCX and EPUB uploaded together on 7 December 2026, the latest Xeno-Capital files in the library.",
+      "files": [
+        {
+          "name": "Xeno_Capital.pdf",
+          "format": "pdf",
+          "bytes": 3055328,
+          "sha256": "ddc8645a63f9114340edea66808de99a6e518ea2d8bf72de76cc2a23860cb9e6",
+          "source": "Xeno_Capital.pdf"
+        },
+        {
+          "name": "Xeno_Capital.docx",
+          "format": "docx",
+          "bytes": 1321094,
+          "sha256": "ffc4afc0874c8c3f6bb4b1a597d3c6e24189055b8895e5a6d1a95209c4b75b80",
+          "source": "Xeno_Capital.docx"
+        },
+        {
+          "name": "Xeno_Capital.epub",
+          "format": "epub",
+          "bytes": 3199063,
+          "sha256": "f8821db397474e96e57f639075b887f0b4f3b646f9710a65a78ed9e96cb8869a",
+          "source": "Xeno_Capital.epub"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24399888/XENO_CAPITAL_R52_FINAL_2026-11-20.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24399888/XENO_CAPITAL_R52_FINAL_2026-11-20.pdf"
+      ]
+    },
+    "zenodo-24028435": {
+      "title": "Xenoantiphilosophy",
+      "subtitle": "From Pre-Philosophical Transitions to Philosophy's Own Withdrawal",
+      "date": "2026-12-04",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T06:39:41.790Z",
+      "basis": "Same work title and author as the deposit (xpa_v5.docx, 7 November 2026); title page 'Representative Philosophical Monograph · 4 December 2026'; files named Publication_2026-12-04 in PDF, DOCX and EPUB, the latest Xenoantiphilosophy files in the library.",
+      "files": [
+        {
+          "name": "Xenoantiphilosophy_Publication_2026-12-04.pdf",
+          "format": "pdf",
+          "bytes": 3214470,
+          "sha256": "3ce1b8f1a8521e7a887b62ce4ca06b9874393a08daf8a7e7d2ed1c7ec9694cd8",
+          "source": "Xenoantiphilosophy_Publication_2026-12-04.pdf"
+        },
+        {
+          "name": "Xenoantiphilosophy_Publication_2026-12-04.docx",
+          "format": "docx",
+          "bytes": 747762,
+          "sha256": "26be4dee6f90b53c4923155b54c985f2ba944cc36589717d925d1e56e1212b75",
+          "source": "Xenoantiphilosophy_Publication_2026-12-04.docx"
+        },
+        {
+          "name": "Xenoantiphilosophy_Publication_2026-12-04.epub",
+          "format": "epub",
+          "bytes": 858930,
+          "sha256": "982ebab569dfc5e9b4a07967a18f552aa54876af3933f8cdd53bd2d64e6bc0d8",
+          "source": "Xenoantiphilosophy_Publication_2026-12-04.epub"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-23589379": {
+      "title": "The Operational Generative Intervals of Knowledge, Concepts, Theories, and Disciplines",
+      "subtitle": "The End of Disciplinary Divisions and the End of Disciplinary Intervals",
+      "date": "2026-11-15",
+      "label": "R34",
+      "language": "en",
+      "registeredAt": "2026-12-18T06:39:54.281Z",
+      "basis": "Same title, subtitle and author; the manuscript states 'R34 cumulative edition | 15 November 2026 (R29 parent: 23 October 2026)', the deposit being pa_genesis_v29.docx of 23 October 2026; r34 is the last of the pa_genesis r30–r34 series in the library.",
+      "files": [
+        {
+          "name": "pa_genesis_r34.docx",
+          "format": "docx",
+          "bytes": 6105597,
+          "sha256": "0b9c04f4360ee55a9ac442328332139e5a39dc4d75e814367551bd36b8017671",
+          "source": "pa_genesis_r34.docx"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
     }
   }
 }

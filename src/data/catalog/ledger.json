@@ -14,11 +14,11 @@
   "entriesBeforeDedup": 1094,
   "works": 768,
   "byStatus": {
-   "pdf": 116,
-   "original-file": 386,
+   "pdf": 118,
+   "original-file": 389,
    "recovered-not-published": 0,
    "held": 0,
-   "lost": 236,
+   "lost": 231,
    "no-file-known": 30
   },
   "searched": [
@@ -3921,6 +3921,26 @@
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24415863/THE_EXTINCTION_CIRCUIT_NAOTO_FUJIE_R9_EN.pdf",
      "version": "zenodo-24415863"
+    },
+    {
+     "name": "The_Extinction_Circuit_Final_Publication.pdf",
+     "format": "pdf",
+     "bytes": 2391901,
+     "sha256": "cd1af282274b78e2488e4e3d246e50af850942e57aabd5e07b9e7454b16fb859",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24415863/The_Extinction_Circuit_Final_Publication.pdf",
+     "version": "zenodo-24415863"
+    },
+    {
+     "name": "The_Extinction_Circuit_Final_Publication.docx",
+     "format": "docx",
+     "bytes": 402331,
+     "sha256": "c8626d9ab83e2675c95042f3830adeb79c0ea0b6f828f9b0f0a302d2c513d77f",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24415863/The_Extinction_Circuit_Final_Publication.docx",
+     "version": "zenodo-24415863"
     }
    ],
    "status": "pdf"
@@ -4179,6 +4199,26 @@
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24397244/NICK_LAND_ON_CHINA_R23_EN_FINAL_2026-11-20.pdf",
      "version": "zenodo-24397244"
+    },
+    {
+     "name": "Nick_Land_on_China_Robotics_Ethics_Final.pdf",
+     "format": "pdf",
+     "bytes": 476470,
+     "sha256": "62d1c0005253b11b7daece1c800fc7c0cc566f4396b87e19286d30fa8ae06e81",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24397244/Nick_Land_on_China_Robotics_Ethics_Final.pdf",
+     "version": "zenodo-24397244"
+    },
+    {
+     "name": "Nick_Land_on_China_Robotics_Ethics_Final.docx",
+     "format": "docx",
+     "bytes": 93979,
+     "sha256": "f4d356f20e52a5cb63443a6abc6f3529a6ffe1b76456cacf789d00a56be917da",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24397244/Nick_Land_on_China_Robotics_Ethics_Final.docx",
+     "version": "zenodo-24397244"
     }
    ],
    "status": "pdf"
@@ -4262,6 +4302,36 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24399888/XENO_CAPITAL_R52_FINAL_2026-11-20.pdf",
+     "version": "zenodo-24399888"
+    },
+    {
+     "name": "Xeno_Capital.pdf",
+     "format": "pdf",
+     "bytes": 3055328,
+     "sha256": "ddc8645a63f9114340edea66808de99a6e518ea2d8bf72de76cc2a23860cb9e6",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24399888/Xeno_Capital.pdf",
+     "version": "zenodo-24399888"
+    },
+    {
+     "name": "Xeno_Capital.docx",
+     "format": "docx",
+     "bytes": 1321094,
+     "sha256": "ffc4afc0874c8c3f6bb4b1a597d3c6e24189055b8895e5a6d1a95209c4b75b80",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24399888/Xeno_Capital.docx",
+     "version": "zenodo-24399888"
+    },
+    {
+     "name": "Xeno_Capital.epub",
+     "format": "epub",
+     "bytes": 3199063,
+     "sha256": "f8821db397474e96e57f639075b887f0b4f3b646f9710a65a78ed9e96cb8869a",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24399888/Xeno_Capital.epub",
      "version": "zenodo-24399888"
     }
    ],
@@ -4358,6 +4428,36 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24360373/HERR_NEGARESTANI_R7.pdf",
+     "version": "zenodo-24360373"
+    },
+    {
+     "name": "Herr_Negarestani_Final.pdf",
+     "format": "pdf",
+     "bytes": 471972,
+     "sha256": "521d7583680bfae924d73c190fb291de152a94844e68f5904128206742616304",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24360373/Herr_Negarestani_Final.pdf",
+     "version": "zenodo-24360373"
+    },
+    {
+     "name": "Herr_Negarestani_Final.docx",
+     "format": "docx",
+     "bytes": 86313,
+     "sha256": "1e6cbfea16084918a80c0fc51167a140159aaa98ae742caa54b24e39c47a3ed5",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24360373/Herr_Negarestani_Final.docx",
+     "version": "zenodo-24360373"
+    },
+    {
+     "name": "Herr_Negarestani_Final.epub",
+     "format": "epub",
+     "bytes": 119331,
+     "sha256": "f289921e5f14b1059516e7071d66346b9f85fa6ac21da2b8b375354a24475d7e",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24360373/Herr_Negarestani_Final.epub",
      "version": "zenodo-24360373"
     }
    ],
@@ -5650,9 +5750,39 @@
      "state": "lost",
      "url": null,
      "version": "zenodo-24028435"
+    },
+    {
+     "name": "Xenoantiphilosophy_Publication_2026-12-04.pdf",
+     "format": "pdf",
+     "bytes": 3214470,
+     "sha256": "3ce1b8f1a8521e7a887b62ce4ca06b9874393a08daf8a7e7d2ed1c7ec9694cd8",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.pdf",
+     "version": "zenodo-24028435"
+    },
+    {
+     "name": "Xenoantiphilosophy_Publication_2026-12-04.docx",
+     "format": "docx",
+     "bytes": 747762,
+     "sha256": "26be4dee6f90b53c4923155b54c985f2ba944cc36589717d925d1e56e1212b75",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.docx",
+     "version": "zenodo-24028435"
+    },
+    {
+     "name": "Xenoantiphilosophy_Publication_2026-12-04.epub",
+     "format": "epub",
+     "bytes": 858930,
+     "sha256": "982ebab569dfc5e9b4a07967a18f552aa54876af3933f8cdd53bd2d64e6bc0d8",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.epub",
+     "version": "zenodo-24028435"
     }
    ],
-   "status": "lost"
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:000095",
@@ -7112,9 +7242,19 @@
      "state": "lost",
      "url": null,
      "version": "zenodo-23589379"
+    },
+    {
+     "name": "pa_genesis_r34.docx",
+     "format": "docx",
+     "bytes": 6105597,
+     "sha256": "0b9c04f4360ee55a9ac442328332139e5a39dc4d75e814367551bd36b8017671",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23589379/pa_genesis_r34.docx",
+     "version": "zenodo-23589379"
     }
    ],
-   "status": "lost"
+   "status": "original-file"
   },
   {
    "id": "PAID:2026:000126",
@@ -7256,9 +7396,19 @@
      "state": "lost",
      "url": null,
      "version": "zenodo-23592819"
+    },
+    {
+     "name": "GoodEvil_EN.docx",
+     "format": "docx",
+     "bytes": 269044,
+     "sha256": "2e51dcde8da57ee26fa7002a8808f0964bae6243905240703cb2e6c030067eae",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23592819/GoodEvil_EN.docx",
+     "version": "zenodo-23592819"
     }
    ],
-   "status": "lost"
+   "status": "original-file"
   },
   {
    "id": "PAID:2026:000129",
@@ -7736,9 +7886,29 @@
      "state": "lost",
      "url": null,
      "version": "zenodo-23490032"
+    },
+    {
+     "name": "ailaw.pdf",
+     "format": "pdf",
+     "bytes": 2086823,
+     "sha256": "adbd6a90c8b9e10879495d5deb0be97c189b7a34c6d582b19313368003ea0467",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23490032/ailaw.pdf",
+     "version": "zenodo-23490032"
+    },
+    {
+     "name": "ailaw.docx",
+     "format": "docx",
+     "bytes": 776015,
+     "sha256": "937e97c34e55e969f68b39d76eeb1d4ad35d67dbd549e3dd8c1725b7f09080d8",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23490032/ailaw.docx",
+     "version": "zenodo-23490032"
     }
    ],
-   "status": "lost"
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:000139",
@@ -7904,9 +8074,19 @@
      "state": "lost",
      "url": null,
      "version": "zenodo-23467391"
+    },
+    {
+     "name": "critique_pub.docx",
+     "format": "docx",
+     "bytes": 248549,
+     "sha256": "7161938dd7598c37188a12bfabc7c98205b69f0733b675db1aeed483bc716fa0",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23467391/critique_pub.docx",
+     "version": "zenodo-23467391"
     }
    ],
-   "status": "lost"
+   "status": "original-file"
   },
   {
    "id": "PAID:2026:000143",

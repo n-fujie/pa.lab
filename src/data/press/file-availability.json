@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-18T05:33:34.280Z",
+ "checkedAt": "2026-12-18T06:40:07.533Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -281,7 +281,8 @@
    "sha256": "ad0bf8afd8fba0bcdece0523d4fc89459b96e4382f2db82534efb3b78be16341",
    "bytes": 356428,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24369692/AUTISTIC_OPERATIONAL_SHAPES_BEYOND_THE_INDIVIDUAL_R8.pdf": {
    "kind": "deposit-pdf",
@@ -297,7 +298,8 @@
    "sha256": "b703ae2244d1ced3360adbee6cba55f9814bfb3289798d9ef91278e8ef2bd0eb",
    "bytes": 371257,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24397982/MARX_AGAINST_BRASSIER_R45_FINAL_2026-11-20.pdf": {
    "kind": "deposit-pdf",
@@ -313,7 +315,8 @@
    "sha256": "22da7ac3f202658cf606c727c69ec2af058b5e798641449bbf3f5e0714556437",
    "bytes": 2967011,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24410253/THE_CHILD_WHO_NEVER_ENTERED_THE_GAME_R5.pdf": {
    "kind": "deposit-pdf",
@@ -345,7 +348,8 @@
    "sha256": "2296a6b96f31c194a6b2424232105923a075599d47089299e186ed77e83e147e",
    "bytes": 1395787,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24422076/ASIAN_TRANSHUMANISM_NAOTO_FUJIE_R8_FINAL_EN.pdf": {
    "kind": "deposit-pdf",
@@ -7345,6 +7349,150 @@
    "id": "pp-FUJCSC",
    "sha256": "b92b13a82c580a232bf5a9d563bf4afa986fbb134fb9ebaecc97afcb731cc1bf",
    "bytes": 443184,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24360373/Herr_Negarestani_Final.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24360373",
+   "sha256": "521d7583680bfae924d73c190fb291de152a94844e68f5904128206742616304",
+   "bytes": 471972,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24360373/Herr_Negarestani_Final.docx": {
+   "kind": "edition",
+   "id": "zenodo-24360373",
+   "sha256": "1e6cbfea16084918a80c0fc51167a140159aaa98ae742caa54b24e39c47a3ed5",
+   "bytes": 86313,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24360373/Herr_Negarestani_Final.epub": {
+   "kind": "edition",
+   "id": "zenodo-24360373",
+   "sha256": "f289921e5f14b1059516e7071d66346b9f85fa6ac21da2b8b375354a24475d7e",
+   "bytes": 119331,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24415863/The_Extinction_Circuit_Final_Publication.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24415863",
+   "sha256": "cd1af282274b78e2488e4e3d246e50af850942e57aabd5e07b9e7454b16fb859",
+   "bytes": 2391901,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24415863/The_Extinction_Circuit_Final_Publication.docx": {
+   "kind": "edition",
+   "id": "zenodo-24415863",
+   "sha256": "c8626d9ab83e2675c95042f3830adeb79c0ea0b6f828f9b0f0a302d2c513d77f",
+   "bytes": 402331,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-23592819/GoodEvil_EN.docx": {
+   "kind": "edition",
+   "id": "zenodo-23592819",
+   "sha256": "2e51dcde8da57ee26fa7002a8808f0964bae6243905240703cb2e6c030067eae",
+   "bytes": 269044,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-23467391/critique_pub.docx": {
+   "kind": "edition",
+   "id": "zenodo-23467391",
+   "sha256": "7161938dd7598c37188a12bfabc7c98205b69f0733b675db1aeed483bc716fa0",
+   "bytes": 248549,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-23490032/ailaw.pdf": {
+   "kind": "edition",
+   "id": "zenodo-23490032",
+   "sha256": "adbd6a90c8b9e10879495d5deb0be97c189b7a34c6d582b19313368003ea0467",
+   "bytes": 2086823,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-23490032/ailaw.docx": {
+   "kind": "edition",
+   "id": "zenodo-23490032",
+   "sha256": "937e97c34e55e969f68b39d76eeb1d4ad35d67dbd549e3dd8c1725b7f09080d8",
+   "bytes": 776015,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24397244/Nick_Land_on_China_Robotics_Ethics_Final.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24397244",
+   "sha256": "62d1c0005253b11b7daece1c800fc7c0cc566f4396b87e19286d30fa8ae06e81",
+   "bytes": 476470,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24397244/Nick_Land_on_China_Robotics_Ethics_Final.docx": {
+   "kind": "edition",
+   "id": "zenodo-24397244",
+   "sha256": "f4d356f20e52a5cb63443a6abc6f3529a6ffe1b76456cacf789d00a56be917da",
+   "bytes": 93979,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24399888/Xeno_Capital.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24399888",
+   "sha256": "ddc8645a63f9114340edea66808de99a6e518ea2d8bf72de76cc2a23860cb9e6",
+   "bytes": 3055328,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24399888/Xeno_Capital.docx": {
+   "kind": "edition",
+   "id": "zenodo-24399888",
+   "sha256": "ffc4afc0874c8c3f6bb4b1a597d3c6e24189055b8895e5a6d1a95209c4b75b80",
+   "bytes": 1321094,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24399888/Xeno_Capital.epub": {
+   "kind": "edition",
+   "id": "zenodo-24399888",
+   "sha256": "f8821db397474e96e57f639075b887f0b4f3b646f9710a65a78ed9e96cb8869a",
+   "bytes": 3199063,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24028435",
+   "sha256": "3ce1b8f1a8521e7a887b62ce4ca06b9874393a08daf8a7e7d2ed1c7ec9694cd8",
+   "bytes": 3214470,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.docx": {
+   "kind": "edition",
+   "id": "zenodo-24028435",
+   "sha256": "26be4dee6f90b53c4923155b54c985f2ba944cc36589717d925d1e56e1212b75",
+   "bytes": 747762,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.epub": {
+   "kind": "edition",
+   "id": "zenodo-24028435",
+   "sha256": "982ebab569dfc5e9b4a07967a18f552aa54876af3933f8cdd53bd2d64e6bc0d8",
+   "bytes": 858930,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-23589379/pa_genesis_r34.docx": {
+   "kind": "edition",
+   "id": "zenodo-23589379",
+   "sha256": "0b9c04f4360ee55a9ac442328332139e5a39dc4d75e814367551bd36b8017671",
+   "bytes": 6105597,
    "stored": true,
    "served": true
   },

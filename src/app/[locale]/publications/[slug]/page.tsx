@@ -139,7 +139,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
           ))}
           {editions.get(r.id) ? (
             <span className="block text-xs text-muted">
-              Current edition: {editions.get(r.id)!.title}{editions.get(r.id)!.subtitle ? `: ${editions.get(r.id)!.subtitle}` : ""}{editions.get(r.id)!.date ? ` (${editions.get(r.id)!.date})` : ""}. It replaces the file first published with this record{r.doi ? `; the DOI ${r.doi} identifies the version deposited on ${r.publicationDate ?? "the record date"}` : ""}.
+              Current edition: {editions.get(r.id)!.title}{editions.get(r.id)!.subtitle ? `: ${editions.get(r.id)!.subtitle}` : ""}{editions.get(r.id)!.date ? ` (${editions.get(r.id)!.date})` : ""}. {editions.get(r.id)!.replaces.length ? "It replaces the file first published with this record" : "The file first deposited with this record remains in the repository"}{r.doi ? `; the DOI ${r.doi} identifies the version deposited on ${r.publicationDate ?? "the record date"}` : ""}.
             </span>
           ) : (
             <span className="block text-xs text-muted">{ja ? "原リポジトリ登録時のPDF（チェックサム照合済み）を本サイトで公開しています。" : "The PDF as originally deposited, checked against the repository checksum, published on this site."}</span>
