@@ -10,17 +10,24 @@
  *   works.json        every work: PAID, title, authors, date, abstract, keywords, licence, DOI and
  *                     DOI state, page URL, and for papers published here every version with its SHA-256
  *   pdf/<id>/<file>   every PDF published on this site: site-paper versions and recovered deposit PDFs
- *                     (the latter are fetched from object storage once and kept in --mirror, default ../pa-backups/pdf-mirror)
+ *                     (taken from the P/A Press store, $PA_PRESS_HOME/store, or --mirror; every byte checked; no network)
+ *   originals/<id>/   the original DOCX/TXT files of deposits, from the same store
+ *   data/press/*.json P/A Press data: series, audit ledger, registrations, file availability
+ *   MISSING.json      files the catalogue lists that no local copy holds (stated, never silently dropped)
  *   sources/          DOCX manuscripts kept with the papers
  *   data/*.json       the site's source data files, byte for byte
  *   MANIFEST.sha256   SHA-256 of every file in the bundle
  */
 import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { catalogFiles } from "./press-store.mjs";
 import { dirname, join, relative, resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.painstitute.io").replace(/\/$/, "");
+const PRESS_FILES = ["press.json", "audits.json", "file-availability.json", "registrations.json"];
+const PRESS_STORE = join(process.env.PA_PRESS_HOME || join(homedir(), "PA-Press"), "store");
 const DATA_FILES = ["site-papers.json", "paid-registry.json", "publications.json", "books.json", "pdf-store.json", "crossref-queue.json"];
 
 const die = (m) => {
@@ -112,7 +119,7 @@ function verify(dir) {
   for (const w of json(join(dir, "works.json")).works.filter((x) => x.hostedHere))
     for (const v of w.versions) if (sha256(readFileSync(join(dir, v.file))) !== v.sha256) bad.push(`${v.file} (≠ recorded sha256)`);
   for (const w of json(join(dir, "works.json")).works.filter((x) => x.pdfs?.length))
-    for (const f of w.pdfs) if (!existsSync(join(dir, f.file)) || sha256(readFileSync(join(dir, f.file))) !== f.sha256) bad.push(`${f.file} (≠ recorded sha256)`);
+    for (const f of w.pdfs) if (!f.missing && (!existsSync(join(dir, f.file)) || sha256(readFileSync(join(dir, f.file))) !== f.sha256)) bad.push(`${f.file} (≠ recorded sha256)`);
   return { n, bad };
 }
 
@@ -129,22 +136,36 @@ if (cmd === "export") {
       mkdirSync(join(dir, dirname(v.file)), { recursive: true });
       copyFileSync(join(ROOT, "public", v.pdf), join(dir, v.file));
     }
-  // Recovered deposit PDFs: local mirror first, object storage otherwise; every byte checked.
+  // Deposit PDFs and original files: from the P/A Press store (or a mirror), every byte checked. No network.
   const mirror = resolve(arg("mirror") ?? join(ROOT, "..", "pa-backups", "pdf-mirror"));
-  const base = json(join(ROOT, "src/data/catalog/pdf-store.json")).baseUrl;
+  const local = (blobPath, hash) => [join(PRESS_STORE, blobPath), join(mirror, blobPath)].find((p) => existsSync(p) && sha256(readFileSync(p)) === hash);
+  const missing = [];
   for (const w of ws.filter((x) => x.pdfs?.length))
     for (const f of w.pdfs) {
-      const m = join(mirror, f.blobPath);
-      if (!existsSync(m) || sha256(readFileSync(m)) !== f.sha256) {
-        const res = await fetch(`${base}/${f.blobPath}`);
-        const buf = Buffer.from(await res.arrayBuffer());
-        if (!res.ok || sha256(buf) !== f.sha256) die(`${f.blobPath}: storage copy missing or damaged (HTTP ${res.status})`);
-        mkdirSync(dirname(m), { recursive: true });
-        writeFileSync(m, buf);
-      }
+      const m = local(f.blobPath, f.sha256);
+      if (!m) { missing.push({ id: w.id, file: f.file, blobPath: f.blobPath, sha256: f.sha256 }); continue; }
       mkdirSync(join(dir, dirname(f.file)), { recursive: true });
       copyFileSync(m, join(dir, f.file));
     }
+  for (const f of json(join(ROOT, "src/data/catalog/original-files.json")).files) {
+    const m = local(f.blobPath, f.sha256);
+    const to = `originals/${f.id}/${f.name}`;
+    if (!m) { missing.push({ id: f.id, file: to, blobPath: f.blobPath, sha256: f.sha256 }); continue; }
+    mkdirSync(join(dir, dirname(to)), { recursive: true });
+    copyFileSync(m, join(dir, to));
+  }
+  // Every other stored file the catalogue lists (homepage copies, reading renderings): kept under store/<blobPath>.
+  for (const f of catalogFiles().filter((x) => x.kind === "homepage-pdf" || x.kind === "rendering")) {
+    const m = local(f.path, f.sha256);
+    if (!m) { missing.push({ id: f.id, kind: f.kind, blobPath: f.path, sha256: f.sha256 }); continue; }
+    mkdirSync(join(dir, "store", dirname(f.path)), { recursive: true });
+    copyFileSync(m, join(dir, "store", f.path));
+  }
+  for (const w of ws) for (const f of w.pdfs ?? []) f.missing = missing.some((x) => x.file === f.file) || undefined;
+  writeFileSync(join(dir, "MISSING.json"), JSON.stringify({ note: "Files listed in the catalogue for which no checksum-verified local copy exists. Their records are kept.", files: missing }, null, 1) + "\n");
+  mkdirSync(join(dir, "data/press"), { recursive: true });
+  for (const f of PRESS_FILES) if (existsSync(join(ROOT, "src/data/press", f))) copyFileSync(join(ROOT, "src/data/press", f), join(dir, "data/press", f));
+  for (const f of ["original-files.json"]) copyFileSync(join(ROOT, "src/data/catalog", f), join(dir, "data", f));
   if (existsSync(join(ROOT, "sources")))
     for (const f of walk(join(ROOT, "sources"))) {
       const to = join(dir, relative(ROOT, f));
@@ -157,7 +178,7 @@ if (cmd === "export") {
   const n = writeManifest(dir);
   const { bad } = verify(dir);
   if (bad.length) die(`export written but failed verification: ${bad.join(", ")}`);
-  console.log(`✓ ${ws.length} works, ${walk(join(dir, "pdf")).length} PDFs, ${n} files → ${dir} (verified)`);
+  console.log(`✓ ${ws.length} works, ${walk(join(dir, "pdf")).length} PDFs, ${existsSync(join(dir, "originals")) ? walk(join(dir, "originals")).length : 0} original files, ${n} files → ${dir} (verified)${missing.length ? `; ${missing.length} catalogue files held nowhere locally (MISSING.json)` : ""}`);
 } else if (cmd === "verify") {
   if (!target) die("verify needs a bundle directory");
   const { n, bad } = verify(resolve(target));
@@ -183,7 +204,21 @@ if (cmd === "export") {
       copyFileSync(join(dir, v.file), join(into, "public", v.pdf));
       pdfs++;
     }
-  const deposited = json(join(dir, "works.json")).works.flatMap((w) => w.pdfs ?? []);
-  console.log(`✓ restored data files and ${pdfs} site-paper PDFs into ${into}`);
-  console.log(`  ${deposited.length} deposit PDFs are in ${join(dir, "pdf")}; to move storage, upload them to the new store under the same blobPath and set baseUrl in pdf-store.json`);
+  if (existsSync(join(dir, "data/original-files.json"))) copyFileSync(join(dir, "data/original-files.json"), join(into, "src/data/catalog/original-files.json"));
+  if (existsSync(join(dir, "data/press"))) {
+    mkdirSync(join(into, "src/data/press"), { recursive: true });
+    for (const f of readdirSync(join(dir, "data/press"))) copyFileSync(join(dir, "data/press", f), join(into, "src/data/press", f));
+  }
+  // Deposit PDFs and originals go back into a P/A Press store (--store), from which static-pages.mjs serves them.
+  let stored = 0;
+  if (arg("store")) {
+    const store = resolve(arg("store"));
+    const put = (from, blobPath) => { mkdirSync(join(store, dirname(blobPath)), { recursive: true }); copyFileSync(from, join(store, blobPath)); stored++; };
+    for (const w of json(join(dir, "works.json")).works) for (const f of w.pdfs ?? []) if (!f.missing) put(join(dir, f.file), f.blobPath);
+    if (existsSync(join(dir, "store"))) for (const f of walk(join(dir, "store"))) put(f, relative(join(dir, "store"), f));
+    if (existsSync(join(dir, "data/original-files.json")))
+      for (const f of json(join(dir, "data/original-files.json")).files) if (existsSync(join(dir, "originals", f.id, f.name))) put(join(dir, "originals", f.id, f.name), f.blobPath);
+  }
+  console.log(`✓ restored data files and ${pdfs} site-paper PDFs into ${into}${arg("store") ? `; ${stored} deposit and original files into the store ${resolve(arg("store"))}` : ""}`);
+  if (!arg("store")) console.log("  add --store <dir> to put deposit PDFs and original files back into a P/A Press store (then: PA_PRESS_HOME=<parent> node scripts/press-store.mjs verify)");
 } else die("usage: export.mjs export [--out DIR] | verify BUNDLE | restore BUNDLE --into REPO");

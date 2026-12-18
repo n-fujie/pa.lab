@@ -9,6 +9,7 @@ const items = [
   ["research", "research", []],
   ["publications", "publications", []],
   ["books", "books", []],
+  ["press", "press", []],
   ["systems", "experimentalSystems", ["experiments", "laboratory"]],
   ["review", "review", []],
   ["review/submit", "submit", []],

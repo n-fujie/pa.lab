@@ -1,0 +1,142 @@
+{
+  "schema": "pa-press/1",
+  "profile": "Independent academic publishing by P/A Institute. Open Access & Data Immortalism. Publishing inquiries via DM.",
+  "contact": {
+    "note": "Publishing inquiries are taken by direct message to the official accounts.",
+    "channels": [
+      {
+        "label": "X (@naotofujie)",
+        "url": "https://x.com/naotofujie"
+      }
+    ]
+  },
+  "series": [
+    {
+      "id": "operational-shape-realism",
+      "title": "Operational-Shape Realism",
+      "pattern": "operational[- ]shape|\\bOSR\\b|gaisho|ziran system",
+      "programme": "operational-shape-realism",
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "operaexgenesis",
+      "title": "Operaexgenesis",
+      "pattern": "operaexgen",
+      "programme": null,
+      "parent": "operational-shape-realism",
+      "formation": null
+    },
+    {
+      "id": "xenoscience",
+      "title": "Xenoscience",
+      "pattern": "xenoscien",
+      "programme": "xenoscience",
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "operational-nihilism",
+      "title": "Operational Nihilism",
+      "pattern": "operational nihilism|nihilistic operational",
+      "programme": "operational-nihilism",
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "on10",
+      "title": "ON10",
+      "pattern": "\\bON10\\b|high-velocity ai-scored sociality",
+      "programme": null,
+      "parent": "operational-nihilism",
+      "formation": null
+    },
+    {
+      "id": "alien-sensor-realism",
+      "title": "Alien Sensor Realism",
+      "pattern": "alien sensor realism",
+      "programme": "alien-realism",
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "xenoneural-engineering",
+      "title": "Xenoneural Engineering",
+      "pattern": "xenoneur",
+      "programme": null,
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "xenobody",
+      "title": "XenoBody",
+      "pattern": "xenobod|xeno-14|\\bX-14\\b",
+      "programme": null,
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "transcendental-clues",
+      "title": "Transcendental Clues",
+      "pattern": "transcendental (clue|dissolution)",
+      "programme": "transcendental-dissolution",
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "project-federa",
+      "title": "Project Federa",
+      "pattern": "\\bfedera\\b",
+      "programme": null,
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "cscs",
+      "title": "CSCS — Credit Score Communism System",
+      "pattern": "\\bCSCS\\b|credit score communism",
+      "programme": null,
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "operagear",
+      "title": "Operagear",
+      "pattern": "operagear",
+      "programme": null,
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "audit-philosophy",
+      "title": "Audit Philosophy",
+      "pattern": "\\baudit",
+      "programme": "ethics-intelligence",
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "laozian-operational-thought",
+      "title": "Laozian Operational Thought",
+      "pattern": "laoz|daodejing|\\bziran\\b",
+      "programme": null,
+      "parent": null,
+      "formation": null
+    },
+    {
+      "id": "marxian-political-economy",
+      "title": "Marxian Political Economy",
+      "pattern": "\\bmarx|political economy|neurocapital",
+      "programme": "marxian-political-economy",
+      "parent": null,
+      "formation": null
+    }
+  ],
+  "classification": {
+    "technicalPattern": "\\b(specification|runtime|implementation|protocol|benchmark|simulator|prototype|software|reference implementation|technical report|EXP-\\d+|(?<!thought )experiments?)\\b",
+    "overrides": {}
+  },
+  "files": {
+    "epub": {}
+  }
+}

@@ -1,7 +1,4 @@
 import type { NextConfig } from "next";
-import pdfStore from "./src/data/catalog/pdf-store.json";
-import originalStore from "./src/data/catalog/original-files.json";
-import renderedStore from "./src/data/catalog/rendered-pdfs.json";
 
 const isDev = process.env.NODE_ENV !== "production";
 
@@ -54,20 +51,12 @@ const nextConfig: NextConfig = {
   // citation_pdf_url to be in the same subdirectory as the abstract page.
   // The /papers/<id>/v<n>.pdf URLs stay valid.
   async rewrites() {
-    // Recovered repository-deposit PDFs live in object storage (src/data/catalog/pdf-store.json)
-    // and are served from the same directory; the page URL does not depend on the storage provider.
-    const deposited = pdfStore.files
-      .filter((f) => f.source !== "site-paper")
-      .map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${pdfStore.baseUrl}/${f.blobPath}` }));
-    // Original deposited files that are not PDFs (DOCX, TXT), served unchanged.
-    const originals = originalStore.files.map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${originalStore.baseUrl}/${f.blobPath}` }));
-    // Reading PDFs laid out from those originals (labelled as such on every page that links them).
-    const rendered = renderedStore.files.map((f) => ({ source: `/:locale(en|ja)/publications/${f.id}/${f.name}`, destination: `${renderedStore.baseUrl}/${f.blobPath}` }));
+    // Recovered deposit PDFs and original files are served from this site's own static assets (P/A Press store,
+    // copied in by scripts/static-pages.mjs). There is no rewrite to external storage: a file that is not held is a 404.
     // English pages have no prefix since 6 December 2026. Object-store files keep their prefixed URLs (/en/publications/<id>/<file>).
     return [
       { source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
       { source: "/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
-      ...deposited, ...originals, ...rendered,
     ];
   },
 };

@@ -9,6 +9,7 @@ import { crossProgrammes } from "@/data/cross-programmes";
 import { projectNodes } from "@/lib/research/queries";
 import { policies } from "@/data/policies";
 import { reviewedWorks } from "@/data/review";
+import { series } from "@/lib/press";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -24,6 +25,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/publications/pdf-status",
     ...records.map((r) => `/publications/${r.id}`),
     "/books",
+    "/press",
+    ...["publications", "monographs", "papers", "technical", "series", "archive", "submissions", "editorial-policy", "about"].map((x) => `/press/${x}`),
+    ...series.map((s) => `/press/series/${s.id}`),
     ...books.map((b) => `/books/${b.id}`),
     ...programmes.map((p) => `/research/programmes/${p.id}`),
     ...crossProgrammes.map((p) => `/research/programmes/${p.id}`),

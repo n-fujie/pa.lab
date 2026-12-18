@@ -10,6 +10,15 @@ import store from "@/data/catalog/pdf-store.json";
 import originals from "@/data/catalog/original-files.json";
 import rendered from "@/data/catalog/rendered-pdfs.json";
 import homeCopies from "@/data/catalog/homepage-copies.json";
+import availability from "@/data/press/file-availability.json";
+
+/**
+ * Files the site can serve itself: held in the P/A Press store with a matching SHA-256 and small enough for the
+ * web host (scripts/press-store.mjs writes file-availability.json; scripts/static-pages.mjs copies them in).
+ */
+const availableFiles = (availability as { files: Record<string, { served: boolean; stored: boolean }> }).files;
+export const servedOnSite = (blobPath: string) => availableFiles[blobPath]?.served === true;
+export const storedInPress = (blobPath: string) => availableFiles[blobPath]?.stored === true;
 
 export type StoredPdf = {
   id: string;
@@ -25,7 +34,7 @@ export type StoredPdf = {
 export type OriginalFile = { id: string; name: string; originalName: string; format: string; blobPath: string; bytes: number; sha256: string; md5: string };
 export const originalStore = originals as { schema: string; provider: string; baseUrl: string; files: OriginalFile[] };
 export const originalFiles = new Map<string, OriginalFile[]>();
-for (const f of originalStore.files) originalFiles.set(f.id, [...(originalFiles.get(f.id) ?? []), f]);
+for (const f of originalStore.files) if (servedOnSite(f.blobPath)) originalFiles.set(f.id, [...(originalFiles.get(f.id) ?? []), f]);
 
 export const pdfStore = store as { schema: string; provider: string; baseUrl: string; files: StoredPdf[] };
 
@@ -34,7 +43,7 @@ export const pdfStore = store as { schema: string; provider: string; baseUrl: st
  * the PDF of the original deposit first, then a PDF the author published on the personal homepage.
  */
 export const depositedPdfs = new Map<string, StoredPdf[]>();
-for (const f of pdfStore.files) if (f.source !== "site-paper") depositedPdfs.set(f.id, [...(depositedPdfs.get(f.id) ?? []), f]);
+for (const f of pdfStore.files) if (f.source !== "site-paper" && servedOnSite(f.blobPath)) depositedPdfs.set(f.id, [...(depositedPdfs.get(f.id) ?? []), f]);
 for (const fs of depositedPdfs.values()) fs.sort((a, b) => Number(a.source === "homepage") - Number(b.source === "homepage") || b.bytes - a.bytes);
 
 export const servedPdfPath = (id: string, name: string, locale: "en" | "ja" = "en") => `/${locale}/publications/${id}/${name}`;
@@ -47,16 +56,15 @@ export const servedPdfPath = (id: string, name: string, locale: "en" | "ja" = "e
 export type RenderedPdf = { id: string; name: string; source: string; method: string; blobPath: string; bytes: number; sha256: string; coverage: number };
 export const renderedStore = rendered as { schema: string; provider: string; baseUrl: string; files: RenderedPdf[] };
 export const renderedPdfs = new Map<string, RenderedPdf[]>();
-for (const f of renderedStore.files) renderedPdfs.set(f.id, [...(renderedPdfs.get(f.id) ?? []), f]);
+for (const f of renderedStore.files) if (servedOnSite(f.blobPath)) renderedPdfs.set(f.id, [...(renderedPdfs.get(f.id) ?? []), f]);
 
 /**
- * Whether object storage (Vercel Blob) is serving files. While false, nothing held only there is linked or embedded
- * anywhere (record pages, the homepage feed): the store answered 403 "store is blocked" from 2026-12-05. The data
- * above is kept unchanged; set this back to true once the store serves again and every file link returns.
+ * Stored files are served from this site's own domain (Cloudflare static assets), one by one as listed in
+ * file-availability.json. Vercel Blob, the earlier store, has refused every request since 2026-12-05; nothing links to it.
  */
-export const OBJECT_STORE_ONLINE = false;
+export const OBJECT_STORE_ONLINE = true;
 
 /** PDFs the personal homepage serves itself (www.platodesignlab.com/papers/), mapped to P/A records (homepage-copies.json). */
 export type HomepageCopy = { id: string; name: string; url: string; bytes: number; sha256: string; match: string };
 export const homepageCopies = new Map<string, HomepageCopy[]>();
-for (const f of (homeCopies as { files: HomepageCopy[] }).files) homepageCopies.set(f.id, [...(homepageCopies.get(f.id) ?? []), f]);
+for (const f of (homeCopies as { files: (HomepageCopy & { available?: boolean })[] }).files) if (f.available !== false) homepageCopies.set(f.id, [...(homepageCopies.get(f.id) ?? []), f]);

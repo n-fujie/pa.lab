@@ -5,7 +5,7 @@
 // Workers Free plan (10 ms CPU per request) rendering pages in the Worker failed with error 1102 once the
 // isolate had rendered a few hundred pages (2026-12-18). Requests without a matching file (redirects,
 // 404s, PDFs from object storage, OG images, /en/... and /ja/... redirects) still go to the Worker.
-import { cpSync, existsSync, mkdirSync, readdirSync, statSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 
 const from = ".next/server/app/en";
@@ -36,6 +36,38 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
   mkdirSync(dirname(join(to, f)), { recursive: true });
   cpSync(body, join(to, f));
   n++;
+}
+
+// P/A Press store: every verified file the site publishes, at the URL its record page links to.
+// file-availability.json (scripts/press-store.mjs) lists which files are held with a matching SHA-256.
+{
+  const { createHash } = await import("node:crypto");
+  const { homedir } = await import("node:os");
+  const store = join(process.env.PA_PRESS_HOME || join(homedir(), "PA-Press"), "store");
+  const avail = JSON.parse(readFileSync("src/data/press/file-availability.json", "utf8")).files;
+  const catalog = ["pdf-store", "original-files", "rendered-pdfs"].flatMap((s) => JSON.parse(readFileSync(`src/data/catalog/${s}.json`, "utf8")).files);
+  const sitePapers = JSON.parse(readFileSync("src/data/catalog/site-papers.json", "utf8")).papers;
+  const targets = [
+    ...catalog.filter((f) => f.source !== "site-paper").map((f) => ({ path: f.blobPath, sha256: f.sha256, to: [`en/publications/${f.id}/${f.name}`] })),
+    ...sitePapers.flatMap((p) => p.versions.map((v) => ({ path: `pa-lab/papers/${p.id}/v${v.version}.pdf`, sha256: v.sha256, to: [`en/publications/${p.id}/v${v.version}.pdf`, `publications/${p.id}/v${v.version}.pdf`] }))),
+  ];
+  let files = 0, missing = 0;
+  for (const t of targets) {
+    if (!avail[t.path]?.served) continue;
+    const src = join(store, t.path);
+    if (!existsSync(src) || createHash("sha256").update(readFileSync(src)).digest("hex") !== t.sha256) {
+      console.error(`static-pages: ✗ ${t.path} is listed as served but missing or changed in the store — run press-store.mjs verify`);
+      missing++;
+      continue;
+    }
+    for (const rel of t.to) {
+      mkdirSync(dirname(join(to, rel)), { recursive: true });
+      cpSync(src, join(to, rel));
+    }
+    files++;
+  }
+  if (missing) process.exit(1);
+  console.log(`static-pages: ${files} stored files (PDF, DOCX, TXT) copied from the P/A Press store`);
 }
 
 // Same security headers as next.config.ts for the static pages (CSP etc.). PDFs keep their own rules in the Worker.

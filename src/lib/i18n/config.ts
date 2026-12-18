@@ -23,6 +23,7 @@ const en = {
   nav: {
     home: "Home",
     books: "Books",
+    press: "P/A Press",
     experiments: "Experiments",
     systems: "Systems",
     experimentalSystems: "Experimental Systems",
@@ -70,6 +71,7 @@ const ja: Dict = {
   nav: {
     home: "ホーム",
     books: "書籍",
+    press: "P/A Press",
     experiments: "実験",
     systems: "システム",
     experimentalSystems: "実験システム",

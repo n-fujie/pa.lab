@@ -136,11 +136,12 @@ const isZenodoUrl = (u: string | null) => Boolean(u && /^https?:\/\/([a-z0-9-]+\
 export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
   // The deposited PDF, recovered and checksum-verified, is published here instead (largest file first).
   // Files held only in object storage are linked only while it serves them (OBJECT_STORE_ONLINE).
+  // Only files served from this site (verified in the P/A Press store; see lib/pdf-store.ts).
   const hosted = OBJECT_STORE_ONLINE ? (depositedPdfs.get(r.id) ?? []) : [];
   const originals = OBJECT_STORE_ONLINE ? (originalFiles.get(r.id) ?? []) : [];
   const rendered = OBJECT_STORE_ONLINE ? (renderedPdfs.get(r.id) ?? []) : [];
   // Otherwise the same PDF as published on the author's homepage, where one exists.
-  const onHomepage = OBJECT_STORE_ONLINE ? [] : (homepageCopies.get(r.id) ?? []);
+  const onHomepage = hosted.length ? [] : (homepageCopies.get(r.id) ?? []);
   const pdfUrl = (name: string) => `${site.url}${servedPdfPath(r.id, name)}`;
   return {
     ...r,

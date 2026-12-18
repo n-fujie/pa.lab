@@ -16,6 +16,8 @@ import linkCheck from "@/data/catalog/link-verification.json";
 import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card-meta";
 import { DOI_STATUS_LABEL, versionPdfPath } from "@/lib/site-papers";
 import { servedPdfPath } from "@/lib/pdf-store";
+import { DIVISION_BASIS_LABEL, DIVISION_LABEL, editionsOf, pressById, relatedWorks, seriesById } from "@/lib/press";
+import { Dl } from "@/components/press";
 
 export const dynamicParams = false;
 
@@ -266,6 +268,32 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
             </ol>
           </Section>
         )}
+        {pressById.get(r.id) && (() => {
+          const pr = pressById.get(r.id)!;
+          const L = localePrefix(locale);
+          const eds = editionsOf(r.id);
+          const rel = relatedWorks(pr, 6);
+          return (
+            <Section title="P/A Press" note={ja ? "出版部門P/A Pressによる管理情報。内部監査は査読ではありません。" : "Managed by P/A Press, the publishing division of P/A Institute. An internal audit is not peer review."}>
+              <Dl
+                rows={[
+                  ["Division", <span key="d"><Link href={`${L}/press/${DIVISION_LABEL[pr.division].path}`}>{DIVISION_LABEL[pr.division].en}</Link> <span className="text-xs text-muted">— {DIVISION_BASIS_LABEL[pr.divisionBasis]}</span></span>],
+                  ...(pr.representative ? ([["Representative work", "Representative work of a research system"]] as [string, React.ReactNode][]) : []),
+                  ["Theory lineage", pr.series.length ? <span key="s">{pr.series.map((x, i) => <span key={x}>{i ? " · " : ""}<Link href={`${L}/press/series/${x}`}>{seriesById.get(x)?.title}</Link></span>)}</span> : "None assigned"],
+                  ["Identifier", r.paid ? `${r.paid} · ${site.url}/publications/${r.id}` : `${site.url}/publications/${r.id}`],
+                  ["First published", pr.firstPublished ?? "Not recorded"],
+                  ["Latest revision", pr.latestRevision ?? "None (first edition)"],
+                  ["Edition", pr.edition ? `Version ${pr.edition}` : pr.editions > 1 ? `One of ${pr.editions} records of this work` : "Single edition"],
+                  ...(pr.epub ? ([["EPUB", `${pr.epub.name} · SHA-256 ${pr.epub.sha256}`]] as [string, React.ReactNode][]) : []),
+                  ["Peer review", pr.peerReview],
+                  ["Internal audit", pr.audit ? `${pr.audit.decision} ${pr.audit.decidedAt.slice(0, 10)} · bound to SHA-256 ${pr.audit.sha256.slice(0, 16)}…` : "No P/A Press audit record (published before P/A Press audits were recorded)"],
+                  ...(eds.length ? ([["Other editions", <span key="e">{eds.map((e) => <span key={e.id} className="block"><Link href={`${L}/publications/${e.id}`}>{e.publicationDate ?? e.id}</Link> <span className="text-xs text-muted">{e.paid ?? ""}</span></span>)}</span>]] as [string, React.ReactNode][]) : []),
+                  ...(rel.length ? ([["Related works", <span key="r">{rel.map((q) => <span key={q.id} className="block"><Link href={`${L}/publications/${q.id}`}>{fullTitle(q.record)}</Link></span>)}</span>]] as [string, React.ReactNode][]) : []),
+                ]}
+              />
+            </Section>
+          );
+        })()}
         <Section title={ja ? "引用" : "Cite"}>
           <p className="eyebrow mb-1">{ja ? "推奨引用形式" : "Recommended citation"}</p>
           <p className="prose-block max-w-[860px] text-sm" lang="en">{citationText(r)}</p>

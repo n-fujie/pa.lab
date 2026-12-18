@@ -46,3 +46,41 @@ Actions に `BLOB_READ_WRITE_TOKEN` シークレットを設定すると、新�
 ## バックアップ
 
 `node scripts/export.mjs export` → `../pa-backups/pa-export-<時刻>/`（全書誌・全 PDF・DOCX・SHA-256 一覧）。Blob 上の PDF は `../pa-backups/pdf-mirror/` にも保持。`verify`・`restore` は上記の通り。
+
+## P/A Press（2026-12-18 追加）
+
+出版部門 P/A Press（`/press`）。研究成果一覧と出版目録は同じカタログ（`src/data/catalog/*`）から生成するため、二重管理はありません。出版社として管理する情報だけを `src/data/press/` に置きます。
+
+- `press.json`：理論系列（成立日は著者が典拠とともに記録した場合のみ。出版日からは推定しない）・技術文書の分類規則・著者による分類指定・EPUB（存在する場合のみ）
+- `audits.json`：内部監査の記録。監査したファイルのSHA-256に結び付けている。査読ではない
+- `file-availability.json`：保存・配信状況（`scripts/press-store.mjs` が生成）
+- `registrations.json`：外部サービスへの登録。相手先の記録ページで確認できたものだけを記録する
+
+出版手順：PDF投入 → メタデータ抽出 → 既存著作との照合 → 監査 → プレビュー → 公開承認 → 反映 → デプロイ（明示承認後）→ 公開後検証 → アーカイブ
+
+```
+node scripts/press.mjs init
+node scripts/press.mjs intake [file.pdf] [--updates <id>]
+node scripts/press.mjs status
+node scripts/press.mjs set <job> <field> "<value>"
+node scripts/press.mjs audit <job> --comprehensive pass:… … --decision approved --by "…"
+node scripts/press.mjs preview <job>
+node scripts/press.mjs approve <job> --by "…"
+node scripts/press.mjs publish <job>
+node scripts/press.mjs deploy --user-approved
+node scripts/press.mjs verify <job>
+node scripts/press.mjs archive <job>
+node scripts/press.mjs packet <id>
+node scripts/press.mjs registered <id> <service> <url>
+```
+
+Claude Code の手順は `.claude/skills/pa-press/SKILL.md` を参照。
+
+### 保存（データ不滅主義）
+
+- PDFの配信元はサイト自身の静的アセット（Cloudflare）。旧 Vercel Blob は使わない。
+- `~/PA-Press/store`：全ファイルのSHA-256照合済み複製（`press-store.mjs sync|verify|status`）。
+- `../pa-backups/pa-export-*`：書誌・全PDF・原本ファイル・P/A Pressデータ・MANIFEST.sha256。ネットワークを使わず保存領域から作成する。どこにも複製がないファイルは `MISSING.json` に記録する。
+- 復元：`export.mjs restore <束> --into <チェックアウト> --store <保存領域>` → `build` → `static-pages.mjs` → 任意のホスティングへ。
+- 25MB超のファイル（Cloudflare静的アセットの上限超過）は保存はするが配信しない。`/press/archive` に記載。
+- デプロイは必ず `build → scripts/static-pages.mjs → deploy`（`npm run cf:deploy` は使わない）。

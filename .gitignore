@@ -17,7 +17,8 @@
 *.pem
 *.tsbuildinfo
 .DS_Store
-.claude/
+.claude/*
+!.claude/skills/
 .env*
 .pnp.*
 .pnpm-debug.log*

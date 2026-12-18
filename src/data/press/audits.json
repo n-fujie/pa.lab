@@ -1,0 +1,5 @@
+{
+  "schema": "pa-press-audits/1",
+  "note": "Internal audit records of P/A Press, written by scripts/press.mjs. Each record is bound to the SHA-256 of the exact PDF it audited. An internal audit is not peer review.",
+  "records": []
+}
