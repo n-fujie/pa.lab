@@ -5,25 +5,26 @@
     "zenodo-24640445": {
       "title": "XENOSCIENCE",
       "subtitle": "A Philosophy of Science of Reality as a Whole — The Functional Dissolution of Scientific Operational Shapes, RAW Truncation Rates, and the Automated Cthulhuoid Operaexgenesis of the Conditions of Observation",
-      "date": "2026-12",
+      "date": "2026-12-18",
       "label": null,
       "language": "en",
-      "registeredAt": "2026-12-18T05:19:55.316Z",
-      "basis": "Same author and work title (Xenoscience); the manuscript's references list 'Fujie, Xenoscience — core research dossier retained at pp.109–865; phase-corrected source edition (777 pp.)', i.e. it contains the published 29 November 2026 monograph as its core; dated December 2026, later than the published edition.",
+      "registeredAt": "2026-12-18T10:56:26.095Z",
+      "basis": "Same title, subtitle, author and abstract as the current edition (December 2026). Dated 18 December 2026 on the title page. Chain checked by comparing texts: the current edition → 17 December manuscript (adds 443 lines) → 18 December 'ROPP' (887 pp.) → this 18 December manuscript (901 pp.), which contains the ROPP text (reflowed) with additions to the abstract and body.",
       "files": [
         {
-          "name": "XENOSCIENCE_Final_EN.pdf",
+          "name": "Xenoscience_Recovery.pdf",
           "format": "pdf",
-          "bytes": 20681016,
-          "sha256": "cde2ab0ea3b1f04ac6aa26ef77f201706e0c487108ce5f51be8316a9f82ecd74",
-          "source": "XENOSCIENCE_Final_EN.pdf"
+          "bytes": 23548368,
+          "sha256": "820624b0be8c258e7d7b97ae4c4df332ebb8faacef2d5c3d50cf66f0cb03cac6",
+          "source": "Xenoscience_Recovery.pdf"
         }
       ],
       "replaces": [
-        "pa-lab/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf"
+        "pa-lab/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf",
+        "press/zenodo-24640445/XENOSCIENCE_Final_EN.pdf"
       ],
       "pendingRemoval": [],
-      "verifiedAt": "2026-12-18T05:29:06.662Z"
+      "verifiedAt": "2026-12-18T11:10:09.256Z"
     },
     "pp-FUJCSC": {
       "title": "Credit Score Communism System (CSCS)",
@@ -305,6 +306,48 @@
       "replaces": [],
       "pendingRemoval": [],
       "verifiedAt": "2026-12-18T06:54:34.808Z"
+    },
+    "zenodo-25032089": {
+      "title": "Autonomous Operaexgenesis Category Theory and MS0–MS10 Multiscale Operational-Shape Practical Category Theory",
+      "subtitle": "The Formation, Transformation, Autonomous Opening, and Expiration of Operational Possibilities: Chaotic Operaexgenesis, Heterogeneous Transcendental Intervals, Reason, Embodiment, Capital, Institutions, and Xenoscience",
+      "date": "2026-12-18",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-18T10:31:41.621Z",
+      "basis": "Same author and work: the record's title and subtitle reappear with 'Autonomous' added; same eleven studies (Study I is the record's title). Dated 18 December 2026 on the title page (record: 10 December 2026). Of two manuscripts dated 18 December, this one contains the full text of the other (AOECT_ROPP_Revised) plus the concluding chapter on construction and material composition (pp. 388–396); checked by comparing their texts.",
+      "files": [
+        {
+          "name": "AOECT_Integrated.pdf",
+          "format": "pdf",
+          "bytes": 5275931,
+          "sha256": "084dcf42296e782e73c73109ac92e5cc71eaf524d9c0bb4377832476e94f9294",
+          "source": "AOECT_Integrated.pdf"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "verifiedAt": "2026-12-18T10:48:26.549Z"
+    },
+    "pp-FUJPFO-2": {
+      "title": "Project Federa Operaexgenesis",
+      "subtitle": "The Operaexgenesis of Freedom-Generative Operational Shapes and the Methodological Audit of Directional Legitimacy Rates — Integration with the Ziran System, Xenoscience, and Operational Nihilism",
+      "date": "2026-12-18",
+      "label": "R14",
+      "language": "en",
+      "registeredAt": "2026-12-18T10:31:46.022Z",
+      "basis": "Same author and work (Project Federa Operaexgenesis; the record's directional-legitimacy-rate audit, RAW and Operaexgenesis Category Theory are its chapters 1–6). Research edition R14 dated 18 December 2026 (record: 15 December 2026; R13 of the same day is earlier). Of two R14 manuscripts, this one (321 pp.) contains the full text of the other (Federa_ROPP, 311 pp.) with additions; checked by comparing their texts.",
+      "files": [
+        {
+          "name": "Federa_Integrated.pdf",
+          "format": "pdf",
+          "bytes": 7794694,
+          "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
+          "source": "Federa_Integrated.pdf"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "verifiedAt": "2026-12-18T10:55:40.553Z"
     }
   }
 }

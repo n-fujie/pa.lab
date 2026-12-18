@@ -57,7 +57,8 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
   const redirects = [];
   for (const [id, e] of Object.entries(editions))
     for (const old of e.replaces ?? []) {
-      const o = catalog.find((f) => f.blobPath === old);
+      // A file of the catalogue, or of an earlier current edition (press/<id>/<name>).
+      const o = catalog.find((f) => f.blobPath === old) ?? (old.startsWith(`press/${id}/`) ? { name: old.slice(`press/${id}/`.length) } : null);
       const ext = (o?.name.match(/\.([a-z0-9]+)$/i)?.[1] ?? "").toLowerCase();
       const now = e.files.find((f) => f.name.toLowerCase().endsWith(`.${ext}`)) ?? e.files.find((f) => /\.pdf$/i.test(f.name));
       if (o && now && o.name !== now.name) redirects.push(`/en/publications/${id}/${encodeURI(o.name)} /en/publications/${id}/${encodeURI(now.name)} 301`);

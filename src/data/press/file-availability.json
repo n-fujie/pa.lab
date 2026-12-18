@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-18T10:06:04.807Z",
+ "checkedAt": "2026-12-18T10:56:34.621Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -7339,11 +7339,11 @@
    "stored": false,
    "served": false
   },
-  "press/zenodo-24640445/XENOSCIENCE_Final_EN.pdf": {
+  "press/zenodo-24640445/Xenoscience_Recovery.pdf": {
    "kind": "edition",
    "id": "zenodo-24640445",
-   "sha256": "cde2ab0ea3b1f04ac6aa26ef77f201706e0c487108ce5f51be8316a9f82ecd74",
-   "bytes": 20681016,
+   "sha256": "820624b0be8c258e7d7b97ae4c4df332ebb8faacef2d5c3d50cf66f0cb03cac6",
+   "bytes": 23548368,
    "stored": true,
    "served": true
   },
@@ -7496,6 +7496,22 @@
    "id": "zenodo-23589379",
    "sha256": "0b9c04f4360ee55a9ac442328332139e5a39dc4d75e814367551bd36b8017671",
    "bytes": 6105597,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25032089/AOECT_Integrated.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25032089",
+   "sha256": "084dcf42296e782e73c73109ac92e5cc71eaf524d9c0bb4377832476e94f9294",
+   "bytes": 5275931,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJPFO-2/Federa_Integrated.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJPFO-2",
+   "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
+   "bytes": 7794694,
    "stored": true,
    "served": true
   },
