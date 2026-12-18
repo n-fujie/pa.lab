@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-18T06:54:44.785Z",
+ "checkedAt": "2026-12-18T10:06:04.807Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -445,7 +445,8 @@
    "sha256": "532c53b7fcb5729666289a0c1d8551d5501dbdca4d0e6a9fee79a6ecec296c0d",
    "bytes": 36192377,
    "stored": true,
-   "served": false
+   "served": false,
+   "delivery": "object-storage"
   },
   "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf": {
    "kind": "deposit-pdf",
@@ -774,7 +775,8 @@
    "sha256": "00ffbd3fdb42e343d95c6951ac2b8af0db77e51a9c70b4ee0046a81ab61195c1",
    "bytes": 74340628,
    "stored": true,
-   "served": false
+   "served": false,
+   "delivery": "object-storage"
   },
   "pa-lab/publications/zenodo-24737831/From_Operational_Shape_Realist_Abstraction_to_Historical_Concreteness_Publication.pdf": {
    "kind": "deposit-pdf",
@@ -822,7 +824,8 @@
    "sha256": "ded8f1de806e4e1c392fa9f484ab35cd731900fda50fe97899a543ab3c141e9d",
    "bytes": 26789782,
    "stored": false,
-   "served": false
+   "served": false,
+   "delivery": "object-storage"
   },
   "pa-lab/publications/zenodo-24652503/fujtab_homepage.pdf": {
    "kind": "homepage-pdf",

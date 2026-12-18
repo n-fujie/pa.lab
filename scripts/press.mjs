@@ -410,6 +410,49 @@ async function editionVerify(workId, base) {
   }
 }
 
+// ------------------------------------------------------------------ object storage (files over 25 MiB)
+
+const BUCKET_OBJECTS = join(ROOT, "src/data/press/bucket-objects.json");
+const MIME = { pdf: "application/pdf", docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", epub: "application/epub+zip", zip: "application/zip" };
+/**
+ * Uploads every stored file over the static-asset limit to the R2 bucket, reads each object back and keeps it only if
+ * its SHA-256 matches the store. Files no longer served (replaced) are deleted from the bucket once their record says so.
+ * Then rewrites file-availability.json, so the next deploy links them. Needs R2 enabled on the Cloudflare account.
+ */
+function bucketSync() {
+  const man = readJson(BUCKET_OBJECTS, { schema: "pa-press-bucket/1", bucket: "pa-press", objects: {} });
+  const av = readJson(AVAIL);
+  const wr = (args, opts = {}) => spawnSync("npx", ["wrangler", ...args], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 30, ...opts });
+  let up = 0, same = 0, bad = 0, removed = 0;
+  for (const [path, f] of Object.entries(av.files)) {
+    if (!f.delivery || !f.stored || f.replaced) continue;
+    if (man.objects[path]?.sha256 === f.sha256) { same++; continue; }
+    const name = path.split("/").at(-1);
+    const type = MIME[formatOf(name)] ?? "application/octet-stream";
+    const put = wr(["r2", "object", "put", `${man.bucket}/${path}`, "--file", join(STORE, path), "--content-type", type, "--remote"]);
+    if (put.status !== 0) { console.log(`✗ upload ${path}: ${(put.stderr || put.stdout).trim().split("\n").slice(-3).join(" ")}`); bad++; continue; }
+    const get = spawnSync("sh", ["-c", `npx wrangler r2 object get '${man.bucket}/${path}' --pipe --remote | shasum -a 256`], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 20 });
+    const got = get.stdout.slice(0, 64);
+    if (got !== f.sha256) { console.log(`✗ ${path}: object read back with SHA-256 ${got.slice(0, 12)}…, not recorded as served`); bad++; continue; }
+    man.objects[path] = { sha256: f.sha256, bytes: f.bytes, type, url: `en/publications/${f.id}/${name}`, verifiedAt: now() };
+    console.log(`✓ ${path} (${(f.bytes / 1048576).toFixed(1)} MB) uploaded and read back with the same SHA-256`);
+    up++;
+  }
+  for (const path of Object.keys(man.objects)) {
+    const f = av.files[path];
+    if (f && !f.replaced && f.sha256 === man.objects[path].sha256) continue;
+    if (f?.replaced && readJson(EDITIONS, { works: {} }).works[f.id]?.pendingRemoval?.includes(path)) continue; // kept until edition-verify
+    const del = wr(["r2", "object", "delete", `${man.bucket}/${path}`, "--remote"]);
+    if (del.status === 0) { delete man.objects[path]; removed++; }
+  }
+  writeJson(BUCKET_OBJECTS, man);
+  const r = spawnSync(process.execPath, [join(ROOT, "scripts/press-store.mjs"), "sync"], { cwd: ROOT, encoding: "utf8" });
+  if (r.status !== 0) die(`press-store sync failed:\n${r.stderr}`);
+  console.log(r.stdout.trim().split("\n").filter((l) => l.startsWith("availability")).join("\n"));
+  console.log(`object storage: ${up} uploaded, ${same} unchanged, ${removed} removed, ${bad} failed`);
+  if (bad) process.exitCode = 1;
+}
+
 // ------------------------------------------------------------------ main
 
 async function main() {
@@ -535,6 +578,7 @@ async function main() {
     return console.log(`✓ archived to ${dest}`);
   }
   if (cmd === "edition") return edition(a1);
+  if (cmd === "bucket-sync") return bucketSync();
   if (cmd === "edition-verify") return editionVerify(a1, (arg("base") ?? SITE).replace(/\/$/, ""));
   if (cmd === "packet") return packet(a1);
   if (cmd === "registered") return registered(a1, a2, a3);

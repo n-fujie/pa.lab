@@ -29,6 +29,7 @@ const AVAIL = join(ROOT, "src/data/press/file-availability.json");
 const HOMEPAGE = "https://nfujie.painstitute.io/papers";
 /** Cloudflare Workers static assets: largest file it will serve. */
 export const MAX_ASSET_BYTES = 25 * 1024 * 1024;
+const BUCKET = join(ROOT, "src/data/press/bucket-objects.json");
 
 const json = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const sha256 = (buf) => createHash("sha256").update(buf).digest("hex");
@@ -115,14 +116,19 @@ async function sync() {
 /** Which files can be published: verified in the store and small enough for the web host. */
 function writeAvailability(files) {
   const avail = { schema: "pa-press-file-availability/1", checkedAt: new Date().toISOString(), maxAssetBytes: MAX_ASSET_BYTES, files: {} };
+  // Files over the static-asset limit are served from object storage once press.mjs bucket-sync has uploaded them
+  // and read them back with the same SHA-256 (src/data/press/bucket-objects.json).
+  const bucket = existsSync(BUCKET) ? JSON.parse(readFileSync(BUCKET, "utf8")).objects : {};
   for (const f of files) {
     const ok = verified(storePath(f), f);
-    avail.files[f.path] = { kind: f.kind, id: f.id, sha256: f.sha256, bytes: f.bytes, stored: ok, served: ok && !f.replaced && f.bytes <= MAX_ASSET_BYTES, ...(f.replaced ? { replaced: true } : {}) };
+    const large = f.bytes > MAX_ASSET_BYTES;
+    const inBucket = bucket[f.path]?.sha256 === f.sha256;
+    avail.files[f.path] = { kind: f.kind, id: f.id, sha256: f.sha256, bytes: f.bytes, stored: ok, served: ok && !f.replaced && (!large || inBucket), ...(large ? { delivery: "object-storage" } : {}), ...(f.replaced ? { replaced: true } : {}) };
   }
   mkdirSync(dirname(AVAIL), { recursive: true });
   writeFileSync(AVAIL, JSON.stringify(avail, null, 1) + "\n");
   const v = Object.values(avail.files);
-  console.log(`availability: ${v.filter((x) => x.served).length} served, ${v.filter((x) => x.stored && !x.served).length} stored but over ${MAX_ASSET_BYTES / 1048576} MB, ${v.filter((x) => !x.stored).length} not held`);
+  console.log(`availability: ${v.filter((x) => x.served).length} served (${v.filter((x) => x.served && x.delivery).length} from object storage), ${v.filter((x) => x.stored && !x.served && !x.replaced).length} stored but over ${MAX_ASSET_BYTES / 1048576} MB and not yet in object storage, ${v.filter((x) => !x.stored).length} not held`);
 }
 
 function verify() {

@@ -63,9 +63,10 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
       if (o && now && o.name !== now.name) redirects.push(`/en/publications/${id}/${encodeURI(o.name)} /en/publications/${id}/${encodeURI(now.name)} 301`);
     }
   writeFileSync(join(to, "_redirects"), redirects.join("\n") + (redirects.length ? "\n" : ""));
-  let files = 0, missing = 0;
+  let files = 0, missing = 0, bucketed = 0;
   for (const t of targets) {
     if (!avail[t.path]?.served) continue;
+    if (avail[t.path].delivery === "object-storage") { bucketed++; continue; } // over 25 MiB: served from R2 (app/press-files)
     const src = join(store, t.path);
     if (!existsSync(src) || createHash("sha256").update(readFileSync(src)).digest("hex") !== t.sha256) {
       console.error(`static-pages: ✗ ${t.path} is listed as served but missing or changed in the store — run press-store.mjs verify`);
@@ -79,7 +80,7 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
     files++;
   }
   if (missing) process.exit(1);
-  console.log(`static-pages: ${files} stored files copied from the P/A Press store; ${redirects.length} redirects from replaced files`);
+  console.log(`static-pages: ${files} stored files copied from the P/A Press store; ${bucketed} served from object storage; ${redirects.length} redirects from replaced files`);
 }
 
 // Same security headers as next.config.ts for the static pages (CSP etc.). PDFs keep their own rules in the Worker.

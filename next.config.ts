@@ -54,10 +54,18 @@ const nextConfig: NextConfig = {
     // Recovered deposit PDFs and original files are served from this site's own static assets (P/A Press store,
     // copied in by scripts/static-pages.mjs). There is no rewrite to external storage: a file that is not held is a 404.
     // English pages have no prefix since 6 December 2026. Object-store files keep their prefixed URLs (/en/publications/<id>/<file>).
-    return [
-      { source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
-      { source: "/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
-    ];
+    return {
+      beforeFiles: [],
+      afterFiles: [
+        { source: "/:locale(en|ja)/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
+        { source: "/publications/:id/:file(v\\d+\\.pdf)", destination: "/papers/:id/:file" },
+      ],
+      // Files over the 25 MiB static-asset limit are not assets: they come from object storage (app/press-files).
+      fallback: [
+        { source: "/:locale(en|ja)/publications/:id/:file([^/]+\\.(?:pdf|docx|epub|zip))", destination: "/press-files/:id/:file" },
+        { source: "/publications/:id/:file([^/]+\\.(?:pdf|docx|epub|zip))", destination: "/press-files/:id/:file" },
+      ],
+    };
   },
 };
 
