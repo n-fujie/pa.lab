@@ -29,6 +29,15 @@ walk(from);
 cpSync(".next/server/app/en.html", join(to, "index.html"));
 n++;
 
+// Prerendered data files (force-static routes): the feed other sites read at build time, sitemap, robots.
+for (const f of ["export/site-feed.json", "export/works.json", "research-data.json", "feed.xml", "sitemap.xml", "robots.txt"]) {
+  const body = `.next/server/app/${f}.body`;
+  if (!existsSync(body)) continue;
+  mkdirSync(dirname(join(to, f)), { recursive: true });
+  cpSync(body, join(to, f));
+  n++;
+}
+
 // Same security headers as next.config.ts for the static pages (CSP etc.). PDFs keep their own rules in the Worker.
 const csp = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
 // Header rules match URL paths (/about), not file names. PDFs (/papers/...) may be framed by the homepage.
