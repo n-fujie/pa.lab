@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return pageMetadata(locale, "/press/archive", "Archive — P/A Press", "Past editions, superseded versions and preserved records of P/A Press. Nothing published is overwritten.");
 }
 
-type Avail = { files: Record<string, { kind: string; id: string; sha256: string; bytes: number; stored: boolean; served: boolean }>; checkedAt: string; maxAssetBytes: number };
+type Avail = { files: Record<string, { kind: string; id: string; sha256: string; bytes: number; stored: boolean; served: boolean; replaced?: boolean }>; checkedAt: string; maxAssetBytes: number };
 
 export default async function Archive({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
@@ -22,8 +22,8 @@ export default async function Archive({ params }: { params: Promise<{ locale: st
   const superseded = pressRecords.flatMap((p) => (p.record.sitePaper?.versions.slice(0, -1) ?? []).map((v) => ({ p, v })));
   const removed = new Set(linkCheck.doi.depositRemoved as string[]);
   const a = availability as unknown as Avail;
-  const heldNotServed = Object.entries(a.files).filter(([, f]) => f.stored && !f.served);
-  const notHeld = Object.values(a.files).filter((f) => !f.stored);
+  const heldNotServed = Object.entries(a.files).filter(([, f]) => f.stored && !f.served && !f.replaced);
+  const notHeld = Object.values(a.files).filter((f) => !f.stored && !f.replaced);
   const notHeldByKind = notHeld.reduce<Record<string, number>>((m, f) => ({ ...m, [f.kind]: (m[f.kind] ?? 0) + 1 }), {});
   return (
     <>
