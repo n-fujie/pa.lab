@@ -22,9 +22,8 @@
       "replaces": [
         "pa-lab/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf"
       ],
-      "pendingRemoval": [
-        "pa-lab/publications/zenodo-24640445/Xenoscience_Final_Publication.pdf"
-      ]
+      "pendingRemoval": [],
+      "verifiedAt": "2026-12-18T05:29:06.662Z"
     },
     "pp-FUJCSC": {
       "title": "Credit Score Communism System (CSCS)",
@@ -44,7 +43,8 @@
         }
       ],
       "replaces": [],
-      "pendingRemoval": []
+      "pendingRemoval": [],
+      "verifiedAt": "2026-12-18T05:29:14.225Z"
     }
   }
 }
