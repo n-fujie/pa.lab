@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-18T06:40:07.533Z",
+ "checkedAt": "2026-12-18T06:54:44.785Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -280,7 +280,7 @@
    "id": "zenodo-24360373",
    "sha256": "ad0bf8afd8fba0bcdece0523d4fc89459b96e4382f2db82534efb3b78be16341",
    "bytes": 356428,
-   "stored": true,
+   "stored": false,
    "served": false,
    "replaced": true
   },
@@ -297,7 +297,7 @@
    "id": "zenodo-24397244",
    "sha256": "b703ae2244d1ced3360adbee6cba55f9814bfb3289798d9ef91278e8ef2bd0eb",
    "bytes": 371257,
-   "stored": true,
+   "stored": false,
    "served": false,
    "replaced": true
   },
@@ -314,7 +314,7 @@
    "id": "zenodo-24399888",
    "sha256": "22da7ac3f202658cf606c727c69ec2af058b5e798641449bbf3f5e0714556437",
    "bytes": 2967011,
-   "stored": true,
+   "stored": false,
    "served": false,
    "replaced": true
   },
@@ -347,7 +347,7 @@
    "id": "zenodo-24415863",
    "sha256": "2296a6b96f31c194a6b2424232105923a075599d47089299e186ed77e83e147e",
    "bytes": 1395787,
-   "stored": true,
+   "stored": false,
    "served": false,
    "replaced": true
   },
