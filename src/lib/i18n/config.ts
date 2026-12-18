@@ -1,5 +1,7 @@
-export const locales = ["en", "ja"] as const;
-export type Locale = (typeof locales)[number];
+/** Interface languages the code knows. Only `locales` are published. */
+export type Locale = "en" | "ja";
+/** Published languages. Japanese pages were withdrawn on 2026-12-18: /ja/... redirects to the English page. */
+export const locales: readonly Locale[] = ["en"];
 export const defaultLocale: Locale = "en";
 
 /** English is served at the root (/research); every other language under its own prefix (/ja/research). */

@@ -20,6 +20,12 @@ export function middleware(req: NextRequest) {
     const path = pathname === "/en" || pathname.startsWith("/en/") ? pathname.slice(3) || "/" : pathname;
     return NextResponse.redirect(`${CANONICAL_ORIGIN}${path}${search}`, 308);
   }
+  // Japanese pages are withdrawn (2026-12-18): old /ja/... links go to the same page in English.
+  if (pathname === "/ja" || pathname.startsWith("/ja/")) {
+    const url = req.nextUrl.clone();
+    url.pathname = pathname.slice(3) || "/";
+    return NextResponse.redirect(url, 308);
+  }
   if (pathname === "/en" || pathname.startsWith("/en/")) {
     const url = req.nextUrl.clone();
     url.pathname = pathname.slice(3) || "/";
@@ -36,5 +42,5 @@ export function middleware(req: NextRequest) {
 
 export const config = {
   // Files (PDFs, images, feeds) are left to next.config rewrites and the file system.
-  matcher: ["/((?!_next/|ja(?:/|$)|.*\\.(?:pdf|docx|txt|png|jpe?g|webp|svg|ico|json|xml|webmanifest|js|css|map|mp4)$).*)"],
+  matcher: ["/((?!_next/|.*\\.(?:pdf|docx|txt|png|jpe?g|webp|svg|ico|json|xml|webmanifest|js|css|map|mp4)$).*)"],
 };
