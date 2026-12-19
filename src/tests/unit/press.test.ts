@@ -188,7 +188,7 @@ describe.skipIf(!hasPoppler)("scripts/press.mjs pipeline (in a scratch copy of t
   const root = mkdtempSync(join(tmpdir(), "pa-press-"));
   const home = join(root, "PA-Press");
   for (const d of ["scripts", "src/data/catalog", "src/data/press", "public/papers"]) mkdirSync(join(root, d), { recursive: true });
-  for (const f of ["scripts/press.mjs", "scripts/press-lib.mjs", "scripts/press-store.mjs", "scripts/papers.mjs"]) copyFileSync(join(process.cwd(), f), join(root, f));
+  for (const f of ["scripts/press.mjs", "scripts/press-lib.mjs", "scripts/press-store.mjs", "scripts/press-integrity.mjs", "scripts/papers.mjs"]) copyFileSync(join(process.cwd(), f), join(root, f));
   for (const f of ["publications.json", "paid-registry.json", "pdf-store.json"]) copyFileSync(join(process.cwd(), "src/data/catalog", f), join(root, "src/data/catalog", f));
   writeFileSync(join(root, "src/data/catalog/site-papers.json"), JSON.stringify({ schema: "pa-site-papers/1", paidStart: 2001, papers: [] }));
   writeFileSync(join(root, "src/data/press/audits.json"), JSON.stringify({ schema: "pa-press-audits/1", records: [] }));

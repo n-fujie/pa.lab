@@ -24,7 +24,14 @@
  *   node scripts/press.mjs verify <job> [--base <url>]               8 post-publication verification
  *   node scripts/press.mjs archive <job>                             9 archival
  *   node scripts/press.mjs edition <work id> --file <f> [--file <f>…] --title "…" [--subtitle "…"] [--date YYYY-MM-DD] [--label R7] --basis "…"
- *                                                                    current edition of an existing work (all formats); files are moved into the store
+ *                              [--against <earlier manuscript> …] [--accept "<the author's own statement of the change>"]
+ *                                                                    current edition of an existing work (all formats); files are moved into the store,
+ *                                                                    unchanged. Before that, every file is checked against the files it replaces and
+ *                                                                    every --against manuscript (scripts/press-integrity.mjs): any lost text, heading,
+ *                                                                    contents entry, appendix, caption, equation, table, raster or vector figure,
+ *                                                                    reference or reported figure, or a cross-reference to content the file lacks,
+ *                                                                    stops the registration. --accept only where the author's manuscript states the
+ *                                                                    removal; the statement is recorded with the edition.
  *   node scripts/press.mjs edition-verify <work id> [--base <url>]   download every file of the edition from the site and compare SHA-256;
  *                                                                    only then are the replaced files removed from the store
  *   node scripts/press.mjs packet <work id>                          registration texts for PhilPapers, PhilArchive, ORCID, GitHub, Substack
@@ -37,6 +44,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameS
 import { basename, join, resolve } from "node:path";
 import { FORMATS, formatOf, AUDIT_CHECKS, AUDIT_LABELS, extractMetadata, gate, longQuotations, matchExisting, parseMetaTxt, referenceStats, sha256 } from "./press-lib.mjs";
 import { MAX_ASSET_BYTES, PRESS_HOME, STORE } from "./press-store.mjs";
+import { check as integrityCheck } from "./press-integrity.mjs";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const SITE = "https://www.painstitute.io";
@@ -356,6 +364,21 @@ function edition(workId) {
   // The files the new edition replaces: every text file now published with the record (and the previous edition's).
   const av = readJson(AVAIL).files;
   const replaces = [...new Set([...(prev?.replaces ?? []), ...(prev?.files ?? []).map((f) => `press/${workId}/${f.name}`), ...Object.entries(av).filter(([path, f]) => f.id === workId && f.served && f.kind !== "edition" && f.kind !== "site-paper").map(([path]) => path)])].filter((x) => !files.some((f) => x === `press/${workId}/${f.name}`));
+  // Integrity: nothing of an earlier manuscript may be lost, and nothing the file refers to may be missing from it.
+  const against = [...replaces.map((x) => join(STORE, x)).filter((x) => existsSync(x) && /\.(pdf|docx|epub)$/i.test(x)), ...argv.flatMap((a, i) => (a === "--against" ? [resolve(argv[i + 1])] : []))];
+  for (const a of against) if (!existsSync(a)) die(`not found: ${a}`);
+  if (!against.length) die("no earlier manuscript to compare with (none stored): give the registered version or the previous edition with --against <file>");
+  const accept = arg("accept") ?? null;
+  const integrity = { checkedAt: now(), against: [...new Set(against.map((a) => basename(a)))], findings: [], accepted: accept };
+  for (const f of files) {
+    if (!/^(pdf|docx|epub)$/.test(f.format)) continue;
+    const same = against.filter((a) => formatOf(a) === f.format);
+    console.log(`integrity: ${f.name}`);
+    const r = integrityCheck(f.path, same.length ? same : against, (l) => console.log(l));
+    for (const a of r.against) for (const x of a.findings) integrity.findings.push(`${f.name} vs ${a.file}: ${x.kind} — ${x.detail}`);
+    for (const d of r.dangling) integrity.findings.push(`${f.name}: refers to absent ${d}`);
+  }
+  if (integrity.findings.length && !accept) die(`${integrity.findings.length} integrity finding(s); nothing registered. Hold the edition, or — only where the author's manuscript itself states the change — re-run with --accept "<that statement>"`);
   for (const f of files) {
     const dest = join(STORE, "press", workId, f.name);
     if (existsSync(dest) && sha256(readFileSync(dest)) !== f.sha256) die(`${dest} exists with different content`);
@@ -375,6 +398,7 @@ function edition(workId) {
     files: files.map(({ name, format, bytes, sha256: h, source }) => ({ name, format, bytes, sha256: h, source })),
     replaces,
     pendingRemoval: replaces,
+    integrity,
   };
   writeJson(EDITIONS, eds);
   const r = spawnSync(process.execPath, [join(ROOT, "scripts/press-store.mjs"), "sync"], { cwd: ROOT, encoding: "utf8" });
