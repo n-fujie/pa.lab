@@ -141,9 +141,7 @@
       "replaces": [
         "press/zenodo-23592819/GoodEvil_EN.docx"
       ],
-      "pendingRemoval": [
-        "press/zenodo-23592819/GoodEvil_EN.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:36:16.964Z",
         "against": [
@@ -156,7 +154,8 @@
           "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx vs GoodEvil_EN.docx: headings — 1 of 49 headings (chapters, sections, contents) not found"
         ],
         "accepted": "Inspected: Figure 3 (Study G defect burden) renders identically in R53 p.23 (raster hash false positive); the conclusion heading was renamed '11. R49 results: conditions of effect, correction, and justified attribution' with its text retained; the remaining text differences are rewordings, no section is absent"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:01:40.178Z"
     },
     "zenodo-23467391": {
       "title": "When Temporal Discrimination Does Not Establish an Operational Shape",
@@ -329,9 +328,7 @@
       "replaces": [
         "press/zenodo-23589379/pa_genesis_r34.docx"
       ],
-      "pendingRemoval": [
-        "press/zenodo-23589379/pa_genesis_r34.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:36:34.485Z",
         "against": [
@@ -342,7 +339,8 @@
           "pg36.docx: refers to absent figure 12.8 — 189: …ses and original field names. Figures 12.8–12.10 are computed from those archive…"
         ],
         "accepted": "Inspected: 'R34 READER NAVIGATION' is renamed 'R36 READER NAVIGATION — ACTUAL PAGINATION'; the sentence citing 'Figures 12.8–12.10' is inherited unchanged from r33 and r34 (parent-manuscript numbering), not content lost in R36"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:01:55.016Z"
     },
     "zenodo-25032089": {
       "title": "Autonomous Operaexgenesis Category Theory and MS0–MS10 Multiscale Operational-Shape Practical Category Theory",
@@ -413,9 +411,7 @@
       "replaces": [
         "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf"
       ],
-      "pendingRemoval": [
-        "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:37:38.996Z",
         "against": [
@@ -430,7 +426,8 @@
           "The_Operational_Shapes_of_Art_Embodied_Generation.docx: refers to absent table 12 — 43: …pattern means in the authors’ table 12, giving each pattern equal weight. I comp…"
         ],
         "accepted": "Inspected: section 14 'Which operations recur across the works?' is moved into the later chapter with its text retained (Table 3 recaptioned 'Five recurring comparisons across historical cases'); the Python enumeration of Appendix G is retained; the closing passage on Reality as a Whole and the title page are reworded; 'authors' table 12' cites another study"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:02:08.145Z"
     },
     "zenodo-24576875": {
       "title": "Complete Animism",
@@ -459,9 +456,7 @@
       "replaces": [
         "pa-lab/publications/zenodo-24576875/Complete_Animism_Corrected.pdf"
       ],
-      "pendingRemoval": [
-        "pa-lab/publications/zenodo-24576875/Complete_Animism_Corrected.pdf"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:38:36.220Z",
         "against": [
@@ -473,7 +468,8 @@
           "Complete_Animism_Final_Publication.docx vs Complete_Animism_Corrected.pdf: headings — 10 of 1723 headings (chapters, sections, contents) not found"
         ],
         "accepted": "Inspected: the PDF has no finding against the published PDF; the DOCX-vs-PDF findings are equation fragments that pdftotext reads as headings (pp.187–189) and the page-40 passage, both present in the Final_Publication PDF; 'Appendix C.14–C.15' cites Operational Shape Realism, another work"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:03:07.235Z"
     },
     "zenodo-22293725": {
       "title": "The Ziran System",
@@ -495,9 +491,7 @@
       "replaces": [
         "pa-lab/originals/zenodo-22293725/The_Ziran_System_Toward_an_Addressable_Reality.docx"
       ],
-      "pendingRemoval": [
-        "pa-lab/originals/zenodo-22293725/The_Ziran_System_Toward_an_Addressable_Reality.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:39:34.185Z",
         "against": [
@@ -508,7 +502,8 @@
           "Ziran_System_Final_Publication_EN.docx vs The_Ziran_System_Toward_an_Addressable_Reality.docx: headings — 3 of 74 headings (chapters, sections, contents) not found"
         ],
         "accepted": "Inspected: 'New Propositions' is renamed 'Core Propositions' with the same propositions; '14. Auditing NASA Life-Detection Frameworks' is renamed '14. Reconsidering NASA Life-Detection Frameworks' and expanded; the flagged section-3 passage is present"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:03:18.070Z"
     },
     "zenodo-22531747": {
       "title": "After the Given: Configuration, Observation, and the Ziran System",
@@ -530,9 +525,7 @@
       "replaces": [
         "pa-lab/originals/zenodo-22531747/After_the_Given.docx"
       ],
-      "pendingRemoval": [
-        "pa-lab/originals/zenodo-22531747/After_the_Given.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:39:39.665Z",
         "against": [
@@ -543,7 +536,8 @@
           "AFTER_THE_GIVEN_RECONSTRUCTED.docx vs After_the_Given.docx: contents — the earlier manuscript has a table of contents; the candidate has none"
         ],
         "accepted": "Author's manuscript: 'This is a major argumentative reconstruction that preserves the original research record, figures, table, case studies and experimental proposals.' The automatic contents field is replaced by 'Outline of the Retained Research Corpus'; the title page is reworded"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:05:25.998Z"
     },
     "zenodo-22667768": {
       "title": "Trigger Philosophy",
@@ -565,9 +559,7 @@
       "replaces": [
         "pa-lab/originals/zenodo-22667768/Trigger_Philosophy.docx"
       ],
-      "pendingRemoval": [
-        "pa-lab/originals/zenodo-22667768/Trigger_Philosophy.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:39:45.212Z",
         "against": [
@@ -578,7 +570,8 @@
           "TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx vs Trigger_Philosophy.docx: headings — 31 of 37 headings (chapters, sections, contents) not found"
         ],
         "accepted": "Author's manuscript: 'This article reconstructs Trigger Philosophy at a higher level rather than adding another parallel framework.' The original numbered sections are regrouped under new headings; their text is retained (e.g. the 360-degree perception section, the propositions P1–P10)"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:05:29.617Z"
     },
     "zenodo-22211692": {
       "title": "Philosophy Begins in the Middle",
@@ -600,9 +593,7 @@
       "replaces": [
         "pa-lab/originals/zenodo-22211692/Philosophy_Begins_in_the_Middle.docx"
       ],
-      "pendingRemoval": [
-        "pa-lab/originals/zenodo-22211692/Philosophy_Begins_in_the_Middle.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:40:00.663Z",
         "against": [
@@ -610,7 +601,8 @@
         ],
         "findings": [],
         "accepted": null
-      }
+      },
+      "verifiedAt": "2026-12-19T08:05:33.218Z"
     },
     "zenodo-21026245": {
       "title": "AI Score Society Is Not the End of Freedom",
@@ -639,9 +631,7 @@
       "replaces": [
         "pa-lab/originals/zenodo-21026245/AI_Score_Society_Main_Manuscript_Anonymous_AI_and_Society_FINALCHECK.docx"
       ],
-      "pendingRemoval": [
-        "pa-lab/originals/zenodo-21026245/AI_Score_Society_Main_Manuscript_Anonymous_AI_and_Society_FINALCHECK.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:40:04.179Z",
         "against": [
@@ -649,7 +639,8 @@
         ],
         "findings": [],
         "accepted": null
-      }
+      },
+      "verifiedAt": "2026-12-19T08:05:46.975Z"
     },
     "zenodo-21555332": {
       "title": "The Ghost-Workerization of AI Society",
@@ -678,9 +669,7 @@
       "replaces": [
         "pa-lab/originals/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx"
       ],
-      "pendingRemoval": [
-        "pa-lab/originals/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx"
-      ],
+      "pendingRemoval": [],
       "integrity": {
         "checkedAt": "2026-12-19T07:40:47.371Z",
         "against": [
@@ -695,7 +684,8 @@
           "The_Ghost_Workerization_of_AI_Society_Final.docx vs The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx: references — 1 of 16 reference entries not found"
         ],
         "accepted": "Inspected: the December manuscript keeps the chapter structure with retitled subsections (e.g. 4.2 'Platform-embedded unpaid data labour' → 'Organised Contributions Within Platform Use'); Rahman and Sultana is not dropped but updated from the 2025 arXiv preprint to the 2026 ACM COMPASS proceedings and cited twice; other differences are the author's rewriting"
-      }
+      },
+      "verifiedAt": "2026-12-19T08:05:52.850Z"
     }
   }
 }
