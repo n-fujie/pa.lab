@@ -116,24 +116,47 @@
     },
     "zenodo-23592819": {
       "title": "The Operational Shapes of Good and Evil",
-      "subtitle": "Real Operations, Normative Qualification, and Cross-Domain Transformation",
-      "date": "2026-10-27",
-      "label": "R49",
+      "subtitle": "Real Operations, Normative Qualification, Historical Revaluation, and Cross-Domain Transformation",
+      "date": "2026-11-22",
+      "label": "R53",
       "language": "en",
-      "registeredAt": "2026-12-18T06:37:34.275Z",
-      "basis": "Same title, subtitle and author; same file name as the deposited GoodEvil_EN.docx (23 October 2026) but different content, printed R49 · 27 October 2026.",
+      "registeredAt": "2026-12-19T07:36:20.227Z",
+      "basis": "ChatGPT library series R50–R53 of 22 Nov 2026 (same title and author, cumulative); R53 'Cumulative English Publication Edition' is the last manuscript of the series and supersedes the 26 Oct GoodEvil_EN edition",
       "files": [
         {
-          "name": "GoodEvil_EN.docx",
+          "name": "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf",
+          "format": "pdf",
+          "bytes": 734579,
+          "sha256": "d829a402b4587bf7efffa7ddbe171e196247522a1d05f9e7d082a7157cf57dee",
+          "source": "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf"
+        },
+        {
+          "name": "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx",
           "format": "docx",
-          "bytes": 269044,
-          "sha256": "2e51dcde8da57ee26fa7002a8808f0964bae6243905240703cb2e6c030067eae",
-          "source": "GoodEvil_EN.docx"
+          "bytes": 284063,
+          "sha256": "415504807f9c971bb209751be3c13e94632c48dd145ebadeca16880260d3e0a5",
+          "source": "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx"
         }
       ],
-      "replaces": [],
-      "pendingRemoval": [],
-      "verifiedAt": "2026-12-18T06:52:37.206Z"
+      "replaces": [
+        "press/zenodo-23592819/GoodEvil_EN.docx"
+      ],
+      "pendingRemoval": [
+        "press/zenodo-23592819/GoodEvil_EN.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:36:16.964Z",
+        "against": [
+          "GoodEvil_EN.docx"
+        ],
+        "findings": [
+          "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf vs GoodEvil_EN.docx: text — 95.9% of the earlier text is in the candidate; 0 section(s) largely absent",
+          "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf vs GoodEvil_EN.docx: raster — 1 of 4 raster figure(s) have no visual match in the candidate",
+          "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx vs GoodEvil_EN.docx: text — 95.4% of the earlier text is in the candidate; 0 section(s) largely absent",
+          "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx vs GoodEvil_EN.docx: headings — 1 of 49 headings (chapters, sections, contents) not found"
+        ],
+        "accepted": "Inspected: Figure 3 (Study G defect burden) renders identically in R53 p.23 (raster hash false positive); the conclusion heading was renamed '11. R49 results: conditions of effect, correction, and justified attribution' with its text retained; the remaining text differences are rewordings, no section is absent"
+      }
     },
     "zenodo-23467391": {
       "title": "When Temporal Discrimination Does Not Establish an Operational Shape",
@@ -290,22 +313,36 @@
       "title": "The Operational Generative Intervals of Knowledge, Concepts, Theories, and Disciplines",
       "subtitle": "The End of Disciplinary Divisions and the End of Disciplinary Intervals",
       "date": "2026-11-15",
-      "label": "R34",
+      "label": "R36",
       "language": "en",
-      "registeredAt": "2026-12-18T06:39:54.281Z",
-      "basis": "Same title, subtitle and author; the manuscript states 'R34 cumulative edition | 15 November 2026 (R29 parent: 23 October 2026)', the deposit being pa_genesis_v29.docx of 23 October 2026; r34 is the last of the pa_genesis r30–r34 series in the library.",
+      "registeredAt": "2026-12-19T07:36:39.676Z",
+      "basis": "pa_genesis cumulative series r33→r34 (registered)→pg35→pg36 (15 Nov 2026); pg36 is 'R36 final source-qualified cumulative correction' and contains the whole of r34",
       "files": [
         {
-          "name": "pa_genesis_r34.docx",
+          "name": "pg36.docx",
           "format": "docx",
-          "bytes": 6105597,
-          "sha256": "0b9c04f4360ee55a9ac442328332139e5a39dc4d75e814367551bd36b8017671",
-          "source": "pa_genesis_r34.docx"
+          "bytes": 6843470,
+          "sha256": "433a92643f07298cdfaa2217c1b8d1321d047fc5fa15857c402aed16f60ceeca",
+          "source": "pg36.docx"
         }
       ],
-      "replaces": [],
-      "pendingRemoval": [],
-      "verifiedAt": "2026-12-18T06:54:34.808Z"
+      "replaces": [
+        "press/zenodo-23589379/pa_genesis_r34.docx"
+      ],
+      "pendingRemoval": [
+        "press/zenodo-23589379/pa_genesis_r34.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:36:34.485Z",
+        "against": [
+          "pa_genesis_r34.docx"
+        ],
+        "findings": [
+          "pg36.docx vs pa_genesis_r34.docx: headings — 1 of 680 headings (chapters, sections, contents) not found",
+          "pg36.docx: refers to absent figure 12.8 — 189: …ses and original field names. Figures 12.8–12.10 are computed from those archive…"
+        ],
+        "accepted": "Inspected: 'R34 READER NAVIGATION' is renamed 'R36 READER NAVIGATION — ACTUAL PAGINATION'; the sentence citing 'Figures 12.8–12.10' is inherited unchanged from r33 and r34 (parent-manuscript numbering), not content lost in R36"
+      }
     },
     "zenodo-25032089": {
       "title": "Autonomous Operaexgenesis Category Theory and MS0–MS10 Multiscale Operational-Shape Practical Category Theory",
@@ -348,6 +385,317 @@
       "replaces": [],
       "pendingRemoval": [],
       "verifiedAt": "2026-12-18T10:55:40.553Z"
+    },
+    "zenodo-24521698": {
+      "title": "The Operational Shapes of Art",
+      "subtitle": "Functions in an AI Credit-Scoring Society — From Neo-Rationalism to AI Art",
+      "date": "2026-12-06",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-19T07:37:56.578Z",
+      "basis": "ChatGPT library revision series of 6 Dec 2026 (Revised → … → Extraction_and_Transplantation → Final(1) → Embodied_Generation, same title and author); Embodied_Generation is the last manuscript and contains the whole of Final(1)",
+      "files": [
+        {
+          "name": "The_Operational_Shapes_of_Art_Embodied_Generation.pdf",
+          "format": "pdf",
+          "bytes": 1762978,
+          "sha256": "9629e38c38f5e9d003c16d4fb93391bfa60f81c7c7c8af248f315a85bc058336",
+          "source": "The_Operational_Shapes_of_Art_Embodied_Generation.pdf"
+        },
+        {
+          "name": "The_Operational_Shapes_of_Art_Embodied_Generation.docx",
+          "format": "docx",
+          "bytes": 366939,
+          "sha256": "1ddb11e508c46be66ef5d293800c2e51183eea5f0069563f5ca9d2571cadcee3",
+          "source": "The_Operational_Shapes_of_Art_Embodied_Generation.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:37:38.996Z",
+        "against": [
+          "The_Operational_Shapes_of_Art_Final.pdf"
+        ],
+        "findings": [
+          "The_Operational_Shapes_of_Art_Embodied_Generation.pdf vs The_Operational_Shapes_of_Art_Final.pdf: text — 93.4% of the earlier text is in the candidate; 6 page(s) largely absent",
+          "The_Operational_Shapes_of_Art_Embodied_Generation.pdf vs The_Operational_Shapes_of_Art_Final.pdf: headings — 1 of 80 headings (chapters, sections, contents) not found",
+          "The_Operational_Shapes_of_Art_Embodied_Generation.pdf: refers to absent table 12 — 39: …authors’ table 12, giving each pattern equal weight. I comp…",
+          "The_Operational_Shapes_of_Art_Embodied_Generation.docx vs The_Operational_Shapes_of_Art_Final.pdf: text — 92.0% of the earlier text is in the candidate; 8 page(s) largely absent",
+          "The_Operational_Shapes_of_Art_Embodied_Generation.docx vs The_Operational_Shapes_of_Art_Final.pdf: headings — 1 of 80 headings (chapters, sections, contents) not found",
+          "The_Operational_Shapes_of_Art_Embodied_Generation.docx: refers to absent table 12 — 43: …pattern means in the authors’ table 12, giving each pattern equal weight. I comp…"
+        ],
+        "accepted": "Inspected: section 14 'Which operations recur across the works?' is moved into the later chapter with its text retained (Table 3 recaptioned 'Five recurring comparisons across historical cases'); the Python enumeration of Appendix G is retained; the closing passage on Reality as a Whole and the title page are reworded; 'authors' table 12' cites another study"
+      }
+    },
+    "zenodo-24576875": {
+      "title": "Complete Animism",
+      "subtitle": "Technological Recognition, Xenoscience, and Bodily Continuation",
+      "date": "2026-12-09",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-19T07:38:58.886Z",
+      "basis": "ChatGPT library series of 9 Dec 2026 (Integrated_2026 → Recognition_and_Continuation → Final_Publication, same title and author) succeeding the published Complete_Animism_Corrected (27 Nov); the Final_Publication PDF contains the whole of the published PDF; the 14 Dec uploads named Integrated_2026(1)/(2) are re-uploads of the earlier 9 Dec stage",
+      "files": [
+        {
+          "name": "Complete_Animism_Final_Publication.pdf",
+          "format": "pdf",
+          "bytes": 2758198,
+          "sha256": "ea16fac4db64a1068cd467b89d90ada82a13f7ff60fe366a9a6f64724b4e7647",
+          "source": "Complete_Animism_Final_Publication.pdf"
+        },
+        {
+          "name": "Complete_Animism_Final_Publication.docx",
+          "format": "docx",
+          "bytes": 1074531,
+          "sha256": "55c93cfdbecd930c2eb5504d412f036287c698515609084845121f6e25f3bc29",
+          "source": "Complete_Animism_Final_Publication.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24576875/Complete_Animism_Corrected.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24576875/Complete_Animism_Corrected.pdf"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:38:36.220Z",
+        "against": [
+          "Complete_Animism_Corrected.pdf"
+        ],
+        "findings": [
+          "Complete_Animism_Final_Publication.pdf: refers to absent appendix C — 21: …Operational Shape Realism, Appendix C.14–C.15, pp.…",
+          "Complete_Animism_Final_Publication.docx vs Complete_Animism_Corrected.pdf: text — 96.6% of the earlier text is in the candidate; 1 page(s) largely absent",
+          "Complete_Animism_Final_Publication.docx vs Complete_Animism_Corrected.pdf: headings — 10 of 1723 headings (chapters, sections, contents) not found"
+        ],
+        "accepted": "Inspected: the PDF has no finding against the published PDF; the DOCX-vs-PDF findings are equation fragments that pdftotext reads as headings (pp.187–189) and the page-40 passage, both present in the Final_Publication PDF; 'Appendix C.14–C.15' cites Operational Shape Realism, another work"
+      }
+    },
+    "zenodo-22293725": {
+      "title": "The Ziran System",
+      "subtitle": null,
+      "date": "2026-10-20",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-19T07:39:34.474Z",
+      "basis": "ChatGPT library series of 20 Oct 2026 (Representative_Final_Integrated → Publication_Bibliography_Corrected → Final_Publication_EN, same title and author) succeeding the registered Zenodo original; Final_Publication_EN is the last manuscript (contains the 1,024-record supplementary archive)",
+      "files": [
+        {
+          "name": "Ziran_System_Final_Publication_EN.docx",
+          "format": "docx",
+          "bytes": 587078,
+          "sha256": "6882f289890eef45c3ecf691a5aedd0d2e2f79048de72812f323a8bdd08c62b9",
+          "source": "Ziran_System_Final_Publication_EN.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-22293725/The_Ziran_System_Toward_an_Addressable_Reality.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-22293725/The_Ziran_System_Toward_an_Addressable_Reality.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:39:34.185Z",
+        "against": [
+          "The_Ziran_System_Toward_an_Addressable_Reality.docx"
+        ],
+        "findings": [
+          "Ziran_System_Final_Publication_EN.docx vs The_Ziran_System_Toward_an_Addressable_Reality.docx: text — 95.5% of the earlier text is in the candidate; 1 section(s) largely absent",
+          "Ziran_System_Final_Publication_EN.docx vs The_Ziran_System_Toward_an_Addressable_Reality.docx: headings — 3 of 74 headings (chapters, sections, contents) not found"
+        ],
+        "accepted": "Inspected: 'New Propositions' is renamed 'Core Propositions' with the same propositions; '14. Auditing NASA Life-Detection Frameworks' is renamed '14. Reconsidering NASA Life-Detection Frameworks' and expanded; the flagged section-3 passage is present"
+      }
+    },
+    "zenodo-22531747": {
+      "title": "After the Given: Configuration, Observation, and the Ziran System",
+      "subtitle": null,
+      "date": "2026-10-22",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-19T07:39:40.833Z",
+      "basis": "ChatGPT library manuscript of 22 Oct 2026, same title and author, succeeding the registered Zenodo original (After_the_Given.docx); its status note describes a major argumentative reconstruction preserving the research record, figures, table, case studies and experimental proposals",
+      "files": [
+        {
+          "name": "AFTER_THE_GIVEN_RECONSTRUCTED.docx",
+          "format": "docx",
+          "bytes": 8568547,
+          "sha256": "6cb34256e7a9c22d2f0c4deb25d59c9eb64022463fb99ee759ea148ecc7f7612",
+          "source": "AFTER_THE_GIVEN_RECONSTRUCTED.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-22531747/After_the_Given.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-22531747/After_the_Given.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:39:39.665Z",
+        "against": [
+          "After_the_Given.docx"
+        ],
+        "findings": [
+          "AFTER_THE_GIVEN_RECONSTRUCTED.docx vs After_the_Given.docx: text — 96.7% of the earlier text is in the candidate; 1 section(s) largely absent",
+          "AFTER_THE_GIVEN_RECONSTRUCTED.docx vs After_the_Given.docx: contents — the earlier manuscript has a table of contents; the candidate has none"
+        ],
+        "accepted": "Author's manuscript: 'This is a major argumentative reconstruction that preserves the original research record, figures, table, case studies and experimental proposals.' The automatic contents field is replaced by 'Outline of the Retained Research Corpus'; the title page is reworded"
+      }
+    },
+    "zenodo-22667768": {
+      "title": "Trigger Philosophy",
+      "subtitle": "Category-Conditioned Evidence Production, Material Operational Antecedence, and Scientific Self-Reconstruction",
+      "date": "2026-10-22",
+      "label": "V29",
+      "language": "en",
+      "registeredAt": "2026-12-19T07:39:45.620Z",
+      "basis": "ChatGPT library revision series V27–V29 of 22 Oct 2026 succeeding the registered Zenodo original (Trigger_Philosophy.docx); V29 'Twenty-ninth Causal-Criteria Revision' is the last manuscript and contains 95.5% of the original text with no section absent",
+      "files": [
+        {
+          "name": "TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx",
+          "format": "docx",
+          "bytes": 122917,
+          "sha256": "02905892fe92fc6553736dd3369be3676652ccc194b54fa55324826aed726b18",
+          "source": "TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-22667768/Trigger_Philosophy.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-22667768/Trigger_Philosophy.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:39:45.212Z",
+        "against": [
+          "Trigger_Philosophy.docx"
+        ],
+        "findings": [
+          "TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx vs Trigger_Philosophy.docx: text — 95.5% of the earlier text is in the candidate; 0 section(s) largely absent",
+          "TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx vs Trigger_Philosophy.docx: headings — 31 of 37 headings (chapters, sections, contents) not found"
+        ],
+        "accepted": "Author's manuscript: 'This article reconstructs Trigger Philosophy at a higher level rather than adding another parallel framework.' The original numbered sections are regrouped under new headings; their text is retained (e.g. the 360-degree perception section, the propositions P1–P10)"
+      }
+    },
+    "zenodo-22211692": {
+      "title": "Philosophy Begins in the Middle",
+      "subtitle": "Interval-Perspectival Philosophy, Generative Intervals, Total-Relational Configurations, and Nonhuman Thought",
+      "date": "2026-10-23",
+      "label": "2026 Critical Revision V3",
+      "language": "en",
+      "registeredAt": "2026-12-19T07:40:01.050Z",
+      "basis": "ChatGPT library revisions of 23 Oct 2026 (CRITICAL_REVISION → REVISION_V3, same title and author) succeeding the registered Zenodo original; V3 ‘Historical Research Monograph — 2026 Critical Revision V3’ is the last manuscript and contains the whole of the original",
+      "files": [
+        {
+          "name": "PHILOSOPHY_BEGINS_IN_THE_MIDDLE_2026_REVISION_V3.docx",
+          "format": "docx",
+          "bytes": 133282,
+          "sha256": "64277d99f8e19a5778e272ac1b4c4cdf16945f92c84c193c62e720e351a97737",
+          "source": "PHILOSOPHY_BEGINS_IN_THE_MIDDLE_2026_REVISION_V3.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-22211692/Philosophy_Begins_in_the_Middle.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-22211692/Philosophy_Begins_in_the_Middle.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:40:00.663Z",
+        "against": [
+          "Philosophy_Begins_in_the_Middle.docx"
+        ],
+        "findings": [],
+        "accepted": null
+      }
+    },
+    "zenodo-21026245": {
+      "title": "AI Score Society Is Not the End of Freedom",
+      "subtitle": "A Dialectical Audit of Freedom-Evolution Directional Validity and Ecological Division-of-Labor Validity",
+      "date": "2026-11-16",
+      "label": "Cumulative Author Research Edition",
+      "language": "en",
+      "registeredAt": "2026-12-19T07:40:05.912Z",
+      "basis": "ChatGPT library manuscript score_r1 (16 Nov 2026), same title and author; ‘Original twelve-chapter manuscript retained; materially bounded supplements integrated’; contains the whole of the registered Zenodo original (FINALCHECK manuscript)",
+      "files": [
+        {
+          "name": "score_r1.pdf",
+          "format": "pdf",
+          "bytes": 546109,
+          "sha256": "7ce50126e68392751f3da0dcc33db0ee6ba910a3a9eaaa683d18ad00b810809f",
+          "source": "score_r1.pdf"
+        },
+        {
+          "name": "score_r1.docx",
+          "format": "docx",
+          "bytes": 113411,
+          "sha256": "bb2df72aca110ff60887c8d42e15d301980eb476cd607b220704788c5de1193c",
+          "source": "score_r1.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-21026245/AI_Score_Society_Main_Manuscript_Anonymous_AI_and_Society_FINALCHECK.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-21026245/AI_Score_Society_Main_Manuscript_Anonymous_AI_and_Society_FINALCHECK.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:40:04.179Z",
+        "against": [
+          "AI_Score_Society_Main_Manuscript_Anonymous_AI_and_Society_FINALCHECK.docx"
+        ],
+        "findings": [],
+        "accepted": null
+      }
+    },
+    "zenodo-21555332": {
+      "title": "The Ghost-Workerization of AI Society",
+      "subtitle": "Human Capability Production, Class Formation, and Directional Legitimacy Audit",
+      "date": "2026-12-07",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-19T07:40:48.620Z",
+      "basis": "ChatGPT library manuscript 'Final' of 7 Dec 2026 (dated December 2026 on its title page), same title, subtitle and author, succeeding the registered Zenodo original (Final_Evidence_Audited); same chapter structure (1–11, 4.1–4.3, 8.1–8.3), rewritten and expanded",
+      "files": [
+        {
+          "name": "The_Ghost_Workerization_of_AI_Society_Final.pdf",
+          "format": "pdf",
+          "bytes": 369995,
+          "sha256": "247b5aa50a4447963761c423267e4f2bb60be9d0ccccb9aa27d0d92759ebcd47",
+          "source": "The_Ghost_Workerization_of_AI_Society_Final.pdf"
+        },
+        {
+          "name": "The_Ghost_Workerization_of_AI_Society_Final.docx",
+          "format": "docx",
+          "bytes": 80301,
+          "sha256": "edecbaaad7a577342a31cba0e37e4ac383b814501d5ed974a99108badc05915a",
+          "source": "The_Ghost_Workerization_of_AI_Society_Final.docx"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-19T07:40:47.371Z",
+        "against": [
+          "The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx"
+        ],
+        "findings": [
+          "The_Ghost_Workerization_of_AI_Society_Final.pdf vs The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx: text — 37.0% of the earlier text is in the candidate; 19 section(s) largely absent",
+          "The_Ghost_Workerization_of_AI_Society_Final.pdf vs The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx: headings — 11 of 50 headings (chapters, sections, contents) not found",
+          "The_Ghost_Workerization_of_AI_Society_Final.pdf vs The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx: references — 1 of 16 reference entries not found",
+          "The_Ghost_Workerization_of_AI_Society_Final.docx vs The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx: text — 37.8% of the earlier text is in the candidate; 19 section(s) largely absent",
+          "The_Ghost_Workerization_of_AI_Society_Final.docx vs The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx: headings — 11 of 50 headings (chapters, sections, contents) not found",
+          "The_Ghost_Workerization_of_AI_Society_Final.docx vs The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx: references — 1 of 16 reference entries not found"
+        ],
+        "accepted": "Inspected: the December manuscript keeps the chapter structure with retitled subsections (e.g. 4.2 'Platform-embedded unpaid data labour' → 'Organised Contributions Within Platform Use'); Rahman and Sultana is not dropped but updated from the 2025 arXiv preprint to the 2026 ACM COMPASS proceedings and cited twice; other differences are the author's rewriting"
+      }
     }
   }
 }

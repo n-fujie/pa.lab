@@ -31,7 +31,8 @@
  *                                                                    contents entry, appendix, caption, equation, table, raster or vector figure,
  *                                                                    reference or reported figure, or a cross-reference to content the file lacks,
  *                                                                    stops the registration. --accept only where the author's manuscript states the
- *                                                                    removal; the statement is recorded with the edition.
+ *                                                                    change, or where inspection (rendering the pages, locating the text) shows
+ *                                                                    the finding is not a loss; the statement is recorded with the edition.
  *   node scripts/press.mjs edition-verify <work id> [--base <url>]   download every file of the edition from the site and compare SHA-256;
  *                                                                    only then are the replaced files removed from the store
  *   node scripts/press.mjs packet <work id>                          registration texts for PhilPapers, PhilArchive, ORCID, GitHub, Substack
@@ -378,7 +379,7 @@ function edition(workId) {
     for (const a of r.against) for (const x of a.findings) integrity.findings.push(`${f.name} vs ${a.file}: ${x.kind} — ${x.detail}`);
     for (const d of r.dangling) integrity.findings.push(`${f.name}: refers to absent ${d}`);
   }
-  if (integrity.findings.length && !accept) die(`${integrity.findings.length} integrity finding(s); nothing registered. Hold the edition, or — only where the author's manuscript itself states the change — re-run with --accept "<that statement>"`);
+  if (integrity.findings.length && !accept) die(`${integrity.findings.length} integrity finding(s); nothing registered. Hold the edition, or — only where the author's manuscript states the change, or inspection shows a finding is not a loss — re-run with --accept "<that statement>"`);
   for (const f of files) {
     const dest = join(STORE, "press", workId, f.name);
     if (existsSync(dest) && sha256(readFileSync(dest)) !== f.sha256) die(`${dest} exists with different content`);

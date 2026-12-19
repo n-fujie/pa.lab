@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-18T10:56:34.621Z",
+ "checkedAt": "2026-12-19T07:40:51.891Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -454,7 +454,8 @@
    "sha256": "3c8a76532f84baa9303711b2dccbece608d1d56e698427c32701fe6dfff52750",
    "bytes": 1258472,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24523280/The_Archaeology_of_Disconnection_FINAL.pdf": {
    "kind": "deposit-pdf",
@@ -574,7 +575,8 @@
    "sha256": "e5e4b68e7f9a3b22ca5aa9192b789f0db678adf158635b0a341ee833b00c5768",
    "bytes": 2465219,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24578082/Turing_Operational_Shapes_100000_Final.pdf": {
    "kind": "deposit-pdf",
@@ -1801,7 +1803,8 @@
    "sha256": "51b0f23af851c908b6e86d732027480a98d2f978b51eb2dd50836d621678d3bc",
    "bytes": 103186,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-21032166/AI_Score_Society_Is_Not_the_End_of_Freedom.txt": {
    "kind": "original",
@@ -2665,7 +2668,8 @@
    "sha256": "8951bb5e2dcef5bb9764d7f0859e3e8a7c51173f853d4b7a46f21b506266a031",
    "bytes": 71661,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-21559301/Artificial_World_Constitution_Transcendental_Remainder_Reconstructed_Final.docx": {
    "kind": "original",
@@ -3681,7 +3685,8 @@
    "sha256": "445a7eb64cd25f43da2577c228fc44260d53e734de23db48e9cba0fc5c1d468c",
    "bytes": 122304,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-22235297/Biological_Category_Generation.docx": {
    "kind": "original",
@@ -3769,7 +3774,8 @@
    "sha256": "84e24490dd26396bdba91d9dd1c23995e4ab85c2800b1eb9d43ca79439e5b51d",
    "bytes": 63032,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-22300091/Debugging_Philosophy.docx": {
    "kind": "original",
@@ -3849,7 +3855,8 @@
    "sha256": "6f305ba723de5939d80bc2c3d28bd0f9c37fe2b45e40cc69e2ddbc2831d1abf0",
    "bytes": 8563662,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-22644854/Trigger_Philosophy.docx": {
    "kind": "original",
@@ -3905,7 +3912,8 @@
    "sha256": "f8637c94c42711a53911737117c2b849aa1704273a5652a2bbb88b6d7c313cab",
    "bytes": 78245,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-22668006/Ontology_After_Human_Extinction.docx": {
    "kind": "original",
@@ -7395,11 +7403,19 @@
    "stored": true,
    "served": true
   },
-  "press/zenodo-23592819/GoodEvil_EN.docx": {
+  "press/zenodo-23592819/OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf": {
    "kind": "edition",
    "id": "zenodo-23592819",
-   "sha256": "2e51dcde8da57ee26fa7002a8808f0964bae6243905240703cb2e6c030067eae",
-   "bytes": 269044,
+   "sha256": "d829a402b4587bf7efffa7ddbe171e196247522a1d05f9e7d082a7157cf57dee",
+   "bytes": 734579,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-23592819/OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx": {
+   "kind": "edition",
+   "id": "zenodo-23592819",
+   "sha256": "415504807f9c971bb209751be3c13e94632c48dd145ebadeca16880260d3e0a5",
+   "bytes": 284063,
    "stored": true,
    "served": true
   },
@@ -7491,11 +7507,11 @@
    "stored": true,
    "served": true
   },
-  "press/zenodo-23589379/pa_genesis_r34.docx": {
+  "press/zenodo-23589379/pg36.docx": {
    "kind": "edition",
    "id": "zenodo-23589379",
-   "sha256": "0b9c04f4360ee55a9ac442328332139e5a39dc4d75e814367551bd36b8017671",
-   "bytes": 6105597,
+   "sha256": "433a92643f07298cdfaa2217c1b8d1321d047fc5fa15857c402aed16f60ceeca",
+   "bytes": 6843470,
    "stored": true,
    "served": true
   },
@@ -7512,6 +7528,102 @@
    "id": "pp-FUJPFO-2",
    "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
    "bytes": 7794694,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24521698/The_Operational_Shapes_of_Art_Embodied_Generation.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24521698",
+   "sha256": "9629e38c38f5e9d003c16d4fb93391bfa60f81c7c7c8af248f315a85bc058336",
+   "bytes": 1762978,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24521698/The_Operational_Shapes_of_Art_Embodied_Generation.docx": {
+   "kind": "edition",
+   "id": "zenodo-24521698",
+   "sha256": "1ddb11e508c46be66ef5d293800c2e51183eea5f0069563f5ca9d2571cadcee3",
+   "bytes": 366939,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24576875/Complete_Animism_Final_Publication.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24576875",
+   "sha256": "ea16fac4db64a1068cd467b89d90ada82a13f7ff60fe366a9a6f64724b4e7647",
+   "bytes": 2758198,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24576875/Complete_Animism_Final_Publication.docx": {
+   "kind": "edition",
+   "id": "zenodo-24576875",
+   "sha256": "55c93cfdbecd930c2eb5504d412f036287c698515609084845121f6e25f3bc29",
+   "bytes": 1074531,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-22293725/Ziran_System_Final_Publication_EN.docx": {
+   "kind": "edition",
+   "id": "zenodo-22293725",
+   "sha256": "6882f289890eef45c3ecf691a5aedd0d2e2f79048de72812f323a8bdd08c62b9",
+   "bytes": 587078,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-22531747/AFTER_THE_GIVEN_RECONSTRUCTED.docx": {
+   "kind": "edition",
+   "id": "zenodo-22531747",
+   "sha256": "6cb34256e7a9c22d2f0c4deb25d59c9eb64022463fb99ee759ea148ecc7f7612",
+   "bytes": 8568547,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-22667768/TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx": {
+   "kind": "edition",
+   "id": "zenodo-22667768",
+   "sha256": "02905892fe92fc6553736dd3369be3676652ccc194b54fa55324826aed726b18",
+   "bytes": 122917,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-22211692/PHILOSOPHY_BEGINS_IN_THE_MIDDLE_2026_REVISION_V3.docx": {
+   "kind": "edition",
+   "id": "zenodo-22211692",
+   "sha256": "64277d99f8e19a5778e272ac1b4c4cdf16945f92c84c193c62e720e351a97737",
+   "bytes": 133282,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-21026245/score_r1.pdf": {
+   "kind": "edition",
+   "id": "zenodo-21026245",
+   "sha256": "7ce50126e68392751f3da0dcc33db0ee6ba910a3a9eaaa683d18ad00b810809f",
+   "bytes": 546109,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-21026245/score_r1.docx": {
+   "kind": "edition",
+   "id": "zenodo-21026245",
+   "sha256": "bb2df72aca110ff60887c8d42e15d301980eb476cd607b220704788c5de1193c",
+   "bytes": 113411,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final.pdf": {
+   "kind": "edition",
+   "id": "zenodo-21555332",
+   "sha256": "247b5aa50a4447963761c423267e4f2bb60be9d0ccccb9aa27d0d92759ebcd47",
+   "bytes": 369995,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final.docx": {
+   "kind": "edition",
+   "id": "zenodo-21555332",
+   "sha256": "edecbaaad7a577342a31cba0e37e4ac383b814501d5ed974a99108badc05915a",
+   "bytes": 80301,
    "stored": true,
    "served": true
   },
