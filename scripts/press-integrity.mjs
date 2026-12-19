@@ -98,7 +98,7 @@ function textFeatures(units) {
       if (!t) continue;
       if (/^(contents|table of contents|目次)$/i.test(t)) p.toc = true;
       const c = t.match(CAPTION);
-      if (c && t.length < 400) { p.captions.push({ key: capKey(c[1], c[2], c[3]), label: `${c[1]} ${c[2]}`, text: t.slice(0, 100), unit: u.unit }); p.defs.add(refId(c[1], c[2])); }
+      if (c && t.length < 1500) { p.captions.push({ key: capKey(c[1], c[2], c[3]), label: `${c[1]} ${c[2]}`, text: t.slice(0, 100), unit: u.unit }); p.defs.add(refId(c[1], c[2])); }
       else if (!inRefs) for (const m of t.matchAll(MENTION)) {
         const num = m[2] ?? m[3];
         const id = refId(m[1], num);
@@ -106,7 +106,7 @@ function textFeatures(units) {
         // of another work is cited with its author, year, edition (R5) or page (p. 80).
         if (m[3] && (!/^[A-Z]$/.test(m[3]) || !id.startsWith("appendix|"))) continue;
         const around = t.slice(Math.max(0, m.index - 60), m.index + m[0].length + 20);
-        if (/\b(1[5-9]|20)\d\d\b|\btheir\b|[’']s\s|\bR\d+\b|\bpp?\.\s*\d/i.test(around)) continue;
+        if (/\b(1[5-9]|20)\d\d\b|\b(their|its|his|her)\b|[’']s\s|\bR\d+\b|\bpp?\.\s*\d/i.test(around)) continue;
         if (!p.mentions.has(id)) p.mentions.set(id, `${u.unit}: …${t.slice(Math.max(0, m.index - 30), m.index + 50)}…`);
       }
       const anyLabel = t.match(/\((\d+(?:\.\d+)*[a-z]?)\)\s*$/) ?? t.match(/^\((\d+(?:\.\d+)*[a-z]?)\)\s+\S/);
@@ -414,7 +414,10 @@ export function compare(old, cand) {
   const lostToc = [...new Set(old.tocEntries)].filter((e) => !candToc.has(e) && !occurs(cand, e));
   if (lostToc.length) add("contents", `${lostToc.length} of ${old.tocEntries.length} table-of-contents entries not found in the candidate`, lostToc);
   const candCap = new Set(cand.captions.map((c) => c.key));
-  const lostCap = [...new Map(old.captions.map((c) => [c.key, c])).values()].filter((c) => !near(c.key, candCap) && !occurs(cand, c.key.split("|")[1]));
+  // A caption reworded under the same label is not a loss unless the candidate has fewer figures or tables of that kind.
+  const kindCount = (p, k) => new Set(p.captions.filter((c) => c.key.startsWith(k)).map((c) => c.label.toLowerCase())).size;
+  const candLabels = new Set(cand.captions.map((c) => c.label.toLowerCase()));
+  const lostCap = [...new Map(old.captions.map((c) => [c.key, c])).values()].filter((c) => !near(c.key, candCap) && !occurs(cand, c.key.split("|")[1]) && (!candLabels.has(c.label.toLowerCase()) || kindCount(cand, c.key.split("|")[0]) < kindCount(old, c.key.split("|")[0])));
   if (lostCap.length) add("captions", `${lostCap.length} figure/table caption(s) not found`, lostCap.map((c) => `${old.unitName} ${c.unit}: ${c.text}`));
   if (old.format === cand.format) {
     if (old.equations > 0 && cand.equations < old.equations * 0.95) add("equations", `equations ${old.equations} → ${cand.equations}`);
