@@ -22,13 +22,11 @@ type Plate = {
   source: L;
   scene: L;
   marx: L;
-  quote?: string;
   extension: L;
 };
 
 /** Each plate pairs one concept image with one concept of Capital, Volume I.
- *  Chapter numbers follow the English edition of Capital, Volume I (Penguin numbering).
- *  Quotations are from the 1887 Moore–Aveling translation (public domain). */
+ *  Chapter numbers follow the English edition of Capital, Volume I (Penguin numbering). */
 const plates: Plate[] = [
   {
     id: "machine",
@@ -45,7 +43,6 @@ const plates: Plate[] = [
       ja: "マルクスは、手工業では労働者が道具を使うが、工場では機械が労働者を使うと述べた。機械は過去の労働が対象化された「死んだ労働」であり、資本の形をとって「生きた労働」に向き合い、それを支配する。労働者は機械体系の意識ある付属物になる。",
       en: "Marx observes that in handicraft the worker uses a tool, while in the factory the machine uses the worker. The machine is past labour in objectified form — dead labour — and in the shape of capital it confronts and dominates living labour. The worker becomes a conscious appendage of the mechanical system.",
     },
-    quote: "In handicrafts and manufacture, the workman makes use of a tool, in the factory, the machine makes use of him.",
     extension: {
       ja: "画像では、監督そのものが機械の側へ移り、人間は代替計画（98.7%）が完了するまでの「最終確認」としてだけ残されている。",
       en: "In the image even supervision has passed to the machine side; the human remains only as the “final confirmation” until the replacement plan (98.7%) completes.",
@@ -86,7 +83,6 @@ const plates: Plate[] = [
       ja: "生産手段は休止している間も価値を失うため、資本は設備を昼夜連続で動かそうとし、労働者を交代で投入する（交代制）。労働日の長さは自然には決まらず、資本と労働者の間の闘争によって決まる。",
       en: "Because means of production lose value while idle, capital seeks to run them day and night and feeds workers to them in shifts — the relay system. The length of the working day is not fixed by nature but by struggle between capital and labour.",
     },
-    quote: "Capital is dead labour, that, vampire-like, only lives by sucking living labour, and lives the more, the more labour it sucks.",
     extension: {
       ja: "画像では、休息そのものが機械の横で、稼働を止めない形で取られている。",
       en: "In the image, rest itself is taken beside the machine, in a form that never stops the run.",
@@ -127,7 +123,6 @@ const plates: Plate[] = [
       ja: "労働力の価値は、労働者を労働者として維持し、次の日も同じ条件で働けるようにするための生活手段の価値で決まる。労働者の個人的消費は、工場の外で行われても、資本の生産と再生産の一契機である。",
       en: "The value of labour-power is determined by the value of the means of subsistence needed to maintain the worker as a worker and to let them work again the next day under the same conditions. The worker's individual consumption, even outside the workshop, is a moment of the production and reproduction of capital.",
     },
-    quote: "The individual consumption of the labourer … forms therefore a factor of the production and reproduction of capital.",
     extension: {
       ja: "画像では、食事が「作業負荷に応じた配給」として、生産設備の一部のように管理されている。",
       en: "In the image, meals are managed as “rations adjusted to workload”, like part of the plant.",
@@ -148,7 +143,6 @@ const plates: Plate[] = [
       ja: "資本主義の前提は、労働者が二重の意味で自由であることである。第一に、人格として自分の労働力を商品として売ることができ、第二に、労働力以外に売るものを持たず、生産手段から切り離されている。この分離は歴史的な過程（本源的蓄積）によって作られた。",
       en: "Capitalism presupposes a worker free in a double sense: free as a person to sell their labour-power as a commodity, and free of — separated from — any means of production, with nothing else to sell. This separation was produced historically (primitive accumulation).",
     },
-    quote: "free in the double sense …",
     extension: {
       ja: "画像では、働くための身体能力そのもの（義肢・神経接続）までが会社の所有物となり、住居・食料・移動が保守費の支払いに結びつけられている。",
       en: "In the image, even the bodily capacity to work (prostheses, neural links) is company property, and housing, food and movement are tied to paying for its maintenance.",
@@ -169,7 +163,6 @@ const plates: Plate[] = [
       ja: "賃金は「労働の価格」として現れるため、労働日のうち労働者が自分の労働力の価値を再生産する部分（必要労働）と、資本のための部分（剰余労働）との区別が見えなくなる。支払われていない労働も含めて、すべての労働が支払われた労働のように見える。",
       en: "Because the wage appears as the “price of labour”, the division of the working day into the part in which the worker reproduces the value of their labour-power (necessary labour) and the part worked for capital (surplus labour) disappears from view. All labour, the unpaid included, appears as paid labour.",
     },
-    quote: "The wage-form thus extinguishes every trace of the division of the working-day into necessary labour and surplus-labour, into paid and unpaid labour.",
     extension: {
       ja: "画像では、賃金は手元に届く前に保守費として差し引かれ、労働者は負債の残高として表示される。",
       en: "In the image, the wage is deducted as maintenance before it reaches the worker, who is displayed as a debt balance.",
@@ -216,7 +209,7 @@ export default async function CapitalPage({ params }: { params: Promise<{ locale
       <Section title={ja ? "図の読み方" : "How to read the plates"}>
         <ul className="list-dash max-w-[72ch] text-sm">
           <li>{ja ? "画像はすべてコンセプト画像であり、実在の施設・人物・装置の写真や記録ではない。画面上の数値・料金・識別番号は架空である。" : "All images are concept images, not photographs or records of real facilities, people or devices. Figures, fees and identifiers on the screens are fictional."}</li>
-          <li>{ja ? "「資本論」の欄は第1巻の内容の要約であり、章番号は英語版（Penguin版）の番号に従う。英文の引用は1887年のムーア＝エイヴリング訳による。" : "The “Capital” column summarises Volume I; chapter numbers follow the English (Penguin) edition. English quotations are from the 1887 Moore–Aveling translation."}</li>
+          <li>{ja ? "「資本論」の欄は第1巻の内容の要約であり、章番号は英語版（Penguin版）の番号に従う。" : "The “Capital” column summarises Volume I; chapter numbers follow the English (Penguin) edition."}</li>
           <li>{ja ? "「画像が示す延長」の欄は、マルクス自身の主張ではなく、画像の場面がその概念をどう押し広げているかの説明である。" : "The “Extension” column is not Marx's claim; it describes how the scene pushes the concept further."}</li>
         </ul>
       </Section>
@@ -235,7 +228,6 @@ export default async function CapitalPage({ params }: { params: Promise<{ locale
             <div>
               <p className="eyebrow mb-2">{ja ? "資本論" : "Capital"} · <span className="mono text-xs">{t(p.source)}</span></p>
               <p className="text-sm">{t(p.marx)}</p>
-              {p.quote && <blockquote lang="en" className="mt-3 border-l border-border pl-3 text-sm italic text-muted">“{p.quote}”</blockquote>}
             </div>
             <div>
               <p className="eyebrow mb-2">{ja ? "画像が示す延長" : "Extension"}</p>
