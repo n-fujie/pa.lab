@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/experiments",
     "/systems",
     "/essays",
+    "/capital",
     "/about",
     "/research-map",
     "/methods",
