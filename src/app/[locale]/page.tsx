@@ -21,8 +21,8 @@ export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  const meta = pageMetadata(locale, "", "P/A Institute — Transhumanism and Xenoneural Research", identity.description[0]);
-  return { ...meta, title: { absolute: "P/A Institute — Transhumanism and Xenoneural Research" } };
+  const meta = pageMetadata(locale, "", "P/A Institute — AI, Tech & Philosophy Lab", identity.description[0]);
+  return { ...meta, title: { absolute: "P/A Institute — AI, Tech & Philosophy Lab" } };
 }
 
 const heading = {
@@ -89,9 +89,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </section>
 
       <section aria-label={ja ? "ゼノサイエンスの図版" : "Xenoscience images"} className="mt-12">
-        <p className="eyebrow label-plus mb-4">Xenoscience</p>
+        <p className="eyebrow label-plus mb-4">{ja ? "研究のイメージ" : "Research in images"}</p>
         <ul className="grid grid-cols-1 gap-x-1 gap-y-4 md:grid-cols-2">
-          {Object.entries(publicationImages).flatMap(([id, ims]) => ims.filter((im) => !im.video).map((im) => ({ id, im }))).map(({ id, im }) => (
+          {Object.entries(publicationImages).flatMap(([id, ims]) => ims.filter((im) => !im.video).slice(0, 1).map((im) => ({ id, im }))).slice(0, 6).map(({ id, im }) => (
             <li key={im.src}>
               <Link href={l(`/publications/${id}`)} className="block text-foreground">
                 <Image src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 768px) 50vw, 100vw" className="block h-auto w-full" />
@@ -100,6 +100,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </li>
           ))}
         </ul>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/publications")}>{ja ? "すべての論文" : "All publications"}</ArrowLink></p>
       </section>
 
       <section id="featured-programme" className="mt-12 border border-border bg-surface p-6 md:p-10">

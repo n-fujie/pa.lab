@@ -256,15 +256,15 @@ export const traditionalFields: { en: string; ja: string; areas: ProgrammeId[] }
 
 export const identity = {
   name: "P/A Institute",
-  tagline: "Transhumanism, Heterogeneous Embodiment, Xenoscience, and Operational-Shape Research",
-  taglineJa: "トランスヒューマニズム・異種身体化・ゼノサイエンス・作動形状研究",
-  theme: "Methodological Operational-Shape Realism",
-  themeJa: "方法論的作動形状実在論",
+  tagline: "An independent research lab for the philosophy of AI, technology and the human body",
+  taglineJa: "AI・テクノロジー・身体の哲学を研究する独立研究所",
+  theme: "AI · Tech · Philosophy Lab",
+  themeJa: "AI・テクノロジー・哲学ラボ",
   description: [
-    "Independent research in bodily transformation, xenoneural engineering, autonomous science, the political economy of heterogeneous embodiment, and the material conditions of scientific and institutional change.",
+    "P/A Institute asks what AI, robots and body-augmenting technology change about work, science and being human — and tests the answers with papers, books, simulations and experiments.",
   ],
   descriptionJa: [
-    "P/A Instituteは、身体変容、ゼノ神経工学、自律科学、異種身体の政治経済学、そして科学と制度が変化するための物質的条件を研究する独立研究機関である。",
+    "P/A Instituteは、AI・ロボット・身体を拡張する技術が、労働・科学・人間であることをどう変えるのかを問い、その答えを論文・書籍・シミュレーション・実験で検証する独立研究所です。",
   ],
   founderRole: "Founder · Theorist · Philosophical Author",
   founderRoleJa: "創設者・理論家・哲学的著者",

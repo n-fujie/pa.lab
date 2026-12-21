@@ -14,12 +14,12 @@
   "entriesBeforeDedup": 1094,
   "works": 768,
   "byStatus": {
-   "pdf": 118,
-   "original-file": 389,
+   "pdf": 123,
+   "original-file": 386,
    "recovered-not-published": 0,
    "held": 0,
    "lost": 231,
-   "no-file-known": 30
+   "no-file-known": 28
   },
   "searched": [
    "the original Zenodo deposits: 733 records, 750 files, each checked against the MD5/SHA-256 the repository published",
@@ -60,8 +60,19 @@
     }
    ],
    "homepage": [],
-   "files": [],
-   "status": "no-file-known"
+   "files": [
+    {
+     "name": "Federa_Integrated.pdf",
+     "format": "pdf",
+     "bytes": 7794694,
+     "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/pp-FUJPFO-2/Federa_Integrated.pdf",
+     "version": "pp-FUJPFO-2"
+    }
+   ],
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:002054",
@@ -84,8 +95,19 @@
    ],
    "philpapers": [],
    "homepage": [],
-   "files": [],
-   "status": "no-file-known"
+   "files": [
+    {
+     "name": "AOECT_Integrated.pdf",
+     "format": "pdf",
+     "bytes": 5275931,
+     "sha256": "084dcf42296e782e73c73109ac92e5cc71eaf524d9c0bb4377832476e94f9294",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-25032089/AOECT_Integrated.pdf",
+     "version": "zenodo-25032089"
+    }
+   ],
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:002055",
@@ -1983,13 +2005,13 @@
      "version": "zenodo-24640445"
     },
     {
-     "name": "XENOSCIENCE_Final_EN.pdf",
+     "name": "Xenoscience_Recovery.pdf",
      "format": "pdf",
-     "bytes": 20681016,
-     "sha256": "cde2ab0ea3b1f04ac6aa26ef77f201706e0c487108ce5f51be8316a9f82ecd74",
+     "bytes": 23548368,
+     "sha256": "820624b0be8c258e7d7b97ae4c4df332ebb8faacef2d5c3d50cf66f0cb03cac6",
      "origin": "current edition registered by P/A Press",
      "state": "available",
-     "url": "https://www.painstitute.io/en/publications/zenodo-24640445/XENOSCIENCE_Final_EN.pdf",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24640445/Xenoscience_Recovery.pdf",
      "version": "zenodo-24640445"
     }
    ],
@@ -2304,6 +2326,26 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24576875/Complete_Animism_Corrected.pdf",
+     "version": "zenodo-24576875"
+    },
+    {
+     "name": "Complete_Animism_Final_Publication.pdf",
+     "format": "pdf",
+     "bytes": 2758198,
+     "sha256": "ea16fac4db64a1068cd467b89d90ada82a13f7ff60fe366a9a6f64724b4e7647",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24576875/Complete_Animism_Final_Publication.pdf",
+     "version": "zenodo-24576875"
+    },
+    {
+     "name": "Complete_Animism_Final_Publication.docx",
+     "format": "docx",
+     "bytes": 1074531,
+     "sha256": "55c93cfdbecd930c2eb5504d412f036287c698515609084845121f6e25f3bc29",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24576875/Complete_Animism_Final_Publication.docx",
      "version": "zenodo-24576875"
     }
    ],
@@ -3058,6 +3100,26 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf",
+     "version": "zenodo-24521698"
+    },
+    {
+     "name": "The_Operational_Shapes_of_Art_Embodied_Generation.pdf",
+     "format": "pdf",
+     "bytes": 1762978,
+     "sha256": "9629e38c38f5e9d003c16d4fb93391bfa60f81c7c7c8af248f315a85bc058336",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Embodied_Generation.pdf",
+     "version": "zenodo-24521698"
+    },
+    {
+     "name": "The_Operational_Shapes_of_Art_Embodied_Generation.docx",
+     "format": "docx",
+     "bytes": 366939,
+     "sha256": "1ddb11e508c46be66ef5d293800c2e51183eea5f0069563f5ca9d2571cadcee3",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Embodied_Generation.docx",
      "version": "zenodo-24521698"
     }
    ],
@@ -7244,13 +7306,13 @@
      "version": "zenodo-23589379"
     },
     {
-     "name": "pa_genesis_r34.docx",
+     "name": "pg36.docx",
      "format": "docx",
-     "bytes": 6105597,
-     "sha256": "0b9c04f4360ee55a9ac442328332139e5a39dc4d75e814367551bd36b8017671",
+     "bytes": 6843470,
+     "sha256": "433a92643f07298cdfaa2217c1b8d1321d047fc5fa15857c402aed16f60ceeca",
      "origin": "current edition registered by P/A Press",
      "state": "available",
-     "url": "https://www.painstitute.io/en/publications/zenodo-23589379/pa_genesis_r34.docx",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23589379/pg36.docx",
      "version": "zenodo-23589379"
     }
    ],
@@ -7398,17 +7460,27 @@
      "version": "zenodo-23592819"
     },
     {
-     "name": "GoodEvil_EN.docx",
-     "format": "docx",
-     "bytes": 269044,
-     "sha256": "2e51dcde8da57ee26fa7002a8808f0964bae6243905240703cb2e6c030067eae",
+     "name": "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf",
+     "format": "pdf",
+     "bytes": 734579,
+     "sha256": "d829a402b4587bf7efffa7ddbe171e196247522a1d05f9e7d082a7157cf57dee",
      "origin": "current edition registered by P/A Press",
      "state": "available",
-     "url": "https://www.painstitute.io/en/publications/zenodo-23592819/GoodEvil_EN.docx",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23592819/OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf",
+     "version": "zenodo-23592819"
+    },
+    {
+     "name": "OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx",
+     "format": "docx",
+     "bytes": 284063,
+     "sha256": "415504807f9c971bb209751be3c13e94632c48dd145ebadeca16880260d3e0a5",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-23592819/OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx",
      "version": "zenodo-23592819"
     }
    ],
-   "status": "original-file"
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:000129",
@@ -16896,6 +16968,16 @@
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-22667768/Trigger_Philosophy.docx",
      "version": "zenodo-22667768"
+    },
+    {
+     "name": "TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx",
+     "format": "docx",
+     "bytes": 122917,
+     "sha256": "02905892fe92fc6553736dd3369be3676652ccc194b54fa55324826aed726b18",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-22667768/TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx",
+     "version": "zenodo-22667768"
     }
    ],
    "status": "original-file"
@@ -17147,6 +17229,16 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-22531747/After_the_Given.docx",
+     "version": "zenodo-22531747"
+    },
+    {
+     "name": "AFTER_THE_GIVEN_RECONSTRUCTED.docx",
+     "format": "docx",
+     "bytes": 8568547,
+     "sha256": "6cb34256e7a9c22d2f0c4deb25d59c9eb64022463fb99ee759ea148ecc7f7612",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-22531747/AFTER_THE_GIVEN_RECONSTRUCTED.docx",
      "version": "zenodo-22531747"
     }
    ],
@@ -17485,6 +17577,16 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-22293725/The_Ziran_System_Toward_an_Addressable_Reality.docx",
+     "version": "zenodo-22293725"
+    },
+    {
+     "name": "Ziran_System_Final_Publication_EN.docx",
+     "format": "docx",
+     "bytes": 587078,
+     "sha256": "6882f289890eef45c3ecf691a5aedd0d2e2f79048de72812f323a8bdd08c62b9",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-22293725/Ziran_System_Final_Publication_EN.docx",
      "version": "zenodo-22293725"
     }
    ],
@@ -18010,6 +18112,16 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-22211692/Philosophy_Begins_in_the_Middle.docx",
+     "version": "zenodo-22211692"
+    },
+    {
+     "name": "PHILOSOPHY_BEGINS_IN_THE_MIDDLE_2026_REVISION_V3.docx",
+     "format": "docx",
+     "bytes": 133282,
+     "sha256": "64277d99f8e19a5778e272ac1b4c4cdf16945f92c84c193c62e720e351a97737",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-22211692/PHILOSOPHY_BEGINS_IN_THE_MIDDLE_2026_REVISION_V3.docx",
      "version": "zenodo-22211692"
     }
    ],
@@ -22516,9 +22628,29 @@
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx",
      "version": "zenodo-21555332"
+    },
+    {
+     "name": "The_Ghost_Workerization_of_AI_Society_Final.pdf",
+     "format": "pdf",
+     "bytes": 369995,
+     "sha256": "247b5aa50a4447963761c423267e4f2bb60be9d0ccccb9aa27d0d92759ebcd47",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final.pdf",
+     "version": "zenodo-21555332"
+    },
+    {
+     "name": "The_Ghost_Workerization_of_AI_Society_Final.docx",
+     "format": "docx",
+     "bytes": 80301,
+     "sha256": "edecbaaad7a577342a31cba0e37e4ac383b814501d5ed974a99108badc05915a",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final.docx",
+     "version": "zenodo-21555332"
     }
    ],
-   "status": "original-file"
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:000479",
@@ -26723,9 +26855,29 @@
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-21024827/AI_Score_Society_Is_Not_the_End_of_Freedom.txt",
      "version": "zenodo-21024827"
+    },
+    {
+     "name": "score_r1.pdf",
+     "format": "pdf",
+     "bytes": 546109,
+     "sha256": "7ce50126e68392751f3da0dcc33db0ee6ba910a3a9eaaa683d18ad00b810809f",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-21026245/score_r1.pdf",
+     "version": "zenodo-21026245"
+    },
+    {
+     "name": "score_r1.docx",
+     "format": "docx",
+     "bytes": 113411,
+     "sha256": "bb2df72aca110ff60887c8d42e15d301980eb476cd607b220704788c5de1193c",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-21026245/score_r1.docx",
+     "version": "zenodo-21026245"
     }
    ],
-   "status": "original-file"
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:000589",
