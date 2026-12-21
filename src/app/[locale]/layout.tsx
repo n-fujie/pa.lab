@@ -14,13 +14,14 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "P/A Institute — AI, Tech & Philosophy Lab", template: "%s — P/A Institute" },
-  description: "P/A Institute investigates the emergence, transformation, retention, and extinction of operational shapes across physical, biological, computational, technological, institutional, and historical configurations.",
+  title: { default: "P/A Institute — AI, Technology & Philosophy Lab", template: "%s — P/A Institute" },
+  description: "P/A Institute is an independent research lab exploring artificial intelligence, emerging technologies, human transformation, and the future of scientific inquiry: philosophical theories, computational systems, experimental methodologies, and critical investigations into the technological transformation of civilization.",
+  keywords: ["artificial intelligence", "technology", "philosophy", "scientific method", "autonomous science", "neurotechnology", "computational research", "philosophy of science", "political economy of AI"],
   applicationName: "P/A Institute",
-  openGraph: { siteName: "P/A Institute", type: "website" },
+  openGraph: { siteName: "P/A Institute", type: "website", images: [{ url: "/video/xenoscience-reel.jpg", width: 1280, height: 738, alt: "P/A Institute — AI, Technology & Philosophy Lab" }] },
 };
 
-export const viewport: Viewport = { themeColor: "#e8dccb", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#ffffff", width: "device-width", initialScale: 1 };
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

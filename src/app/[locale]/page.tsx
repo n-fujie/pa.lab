@@ -1,51 +1,46 @@
 import Image from "next/image";
-import { publicationImages } from "@/data/publication-images";
 import Link from "next/link";
 import { localeHref, localePrefix } from "@/lib/i18n/config";
 import { ArrowLink, Section } from "@/components/ui";
-import { BookItem, JsonLd, PubItem, PubLinks } from "@/components/catalog";
-import { bookById, books, records, recordById, researchInProgress, selectedWorks } from "@/lib/catalog";
+import { JsonLd, PubItem, PubLinks } from "@/components/catalog";
+import { bookById, books, records, recordById, selectedWorks } from "@/lib/catalog";
 import { recentPublications } from "@/lib/recent";
-import { featuredProgramme as fp } from "@/data/cross-programmes";
-import { identity, programmes, roleSeparation, traditionalFields, programmeById } from "@/data/programmes";
-import { xenoneuralStateLabel, xenoneuralStatus } from "@/data/xenoneural";
-import { experiments } from "@/data/experiments/experiments";
-import { evidenceClassLabel } from "@/types/experiment";
+import { identity } from "@/data/programmes";
+import { areas, areasOf } from "@/data/areas";
+import { theories } from "@/data/theories";
+import { STAGE, techSystems, apps } from "@/data/technology";
+import { byDivision, currentWorks, series } from "@/lib/press";
 import { site } from "@/lib/site";
-import { DotField } from "@/components/visualization/DotField";
-import { reviewBrand } from "@/data/review";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export const revalidate = 86400;
 
+const TITLE = "P/A Institute — AI, Technology & Philosophy Lab";
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  const meta = pageMetadata(locale, "", "P/A Institute — AI, Tech & Philosophy Lab", identity.description[0]);
-  return { ...meta, title: { absolute: "P/A Institute — AI, Tech & Philosophy Lab" } };
+  const meta = pageMetadata(locale, "", TITLE, identity.description.join(" "));
+  return { ...meta, title: { absolute: TITLE } };
 }
-
-const heading = {
-  en: { programmes: "Research Areas", selected: "Selected Works", recent: "Recent Publications", books: "Books", systems: "Experimental Systems", progress: "Research in Progress", recentResearch: "Recent Research", featured: "Featured Research Programme", all: "All research programmes", allPubs: (n: number) => `All ${n} publications`, allBooks: (n: number) => `All ${n} books` },
-  ja: { programmes: "研究領域", selected: "主要著作", recent: "最新の論文", books: "書籍", systems: "実験システム", progress: "進行中の研究", recentResearch: "最近の研究", featured: "注目の研究プログラム", all: "研究領域一覧", allPubs: (n: number) => `全${n}件の論文`, allBooks: (n: number) => `全${n}冊の書籍` },
-};
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
   const ja = locale === "ja";
-  const h = ja ? heading.ja : heading.en;
   const l = (p: string) => localeHref(locale, p);
   const recent = await recentPublications(8);
   const en = ja ? "en" : undefined;
+  const t = (e: string, j: string) => (ja ? j : e);
 
   const org = {
     "@context": "https://schema.org",
     "@type": "ResearchOrganization",
     name: identity.name,
-    alternateName: "P/A",
+    alternateName: ["P/A", "P/A Institute — AI, Technology & Philosophy Lab"],
     description: identity.description.join(" "),
     url: `${site.url}${localePrefix(locale)}`,
     logo: `${site.url}/images/pa-logo.png`,
+    knowsAbout: ["Artificial intelligence", "Autonomous science", "Technology", "Engineering", "Neurotechnology", "Philosophy", "Philosophy of science", "Scientific method", "Consciousness", "Political economy", "Computational research"],
     founder: {
       "@type": "Person",
       name: identity.person,
@@ -56,216 +51,148 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     sameAs: site.social.map((s) => s.url),
   };
 
-  const byClass = experiments.reduce<Record<string, number>>((acc, e) => ((acc[e.evidenceClass] = (acc[e.evidenceClass] ?? 0) + 1), acc), {});
+  const areaCount = (id: string) => records.filter((r) => areasOf(r.id).includes(id as never)).length;
+  const shownSystems = techSystems.filter((s) => s.stage !== "design").slice(0, 4);
+  const shownApps = apps.filter((a) => ["xzs-viewer", "xzs-ios", "on14"].includes(a.id));
 
   return (
     <>
       <JsonLd data={org} />
 
-      <section aria-label="Xenoscience" className="-mx-5 sm:-mx-6 lg:-mx-8">
-        <video src="/video/xenoscience-reel.mp4" poster="/video/xenoscience-reel.jpg" autoPlay muted loop playsInline preload="auto" width={1280} height={738} className="block h-auto w-full" />
+      {/* 1–2. Name, what the lab studies, and a short description */}
+      <section className="border-b border-border pb-12 pt-12 md:pb-16 md:pt-20">
+        <h1 className="display text-[48px] sm:text-[64px] lg:text-[88px]">P/A Institute</h1>
+        <p className="display mt-3 text-[24px] text-blue md:text-[32px]">{ja ? identity.taglineJa : identity.tagline}</p>
+        <div className="prose-block mt-8 max-w-[68ch] space-y-3 text-lg">
+          {(ja ? identity.descriptionJa : identity.description).map((p) => <p key={p}>{p}</p>)}
+        </div>
+        <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm" aria-label={t("Research areas", "研究領域")}>
+          {areas.map((a) => <li key={a.id}><Link href={l(`/research/areas/${a.id}`)}>{ja ? a.titleJa : a.title}</Link></li>)}
+        </ul>
+        <p className="nav-mono mt-8 text-muted">
+          {ja ? identity.founderRoleJa : identity.founderRole}: <Link href={l("/about")} lang="en">{identity.person}</Link>
+        </p>
       </section>
 
-      <section className="relative -mx-5 overflow-hidden border-b border-border px-5 pb-14 pt-14 sm:-mx-6 sm:px-6 md:pb-20 md:pt-24 lg:-mx-8 lg:px-8">
-        <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] md:block">
-          <div className="brackets absolute inset-8 lg:inset-12">
-            <DotField />
-          </div>
-        </div>
-        <div className="relative md:max-w-[58%]">
-          <p className="eyebrow label-plus mb-6">{ja ? identity.themeJa : identity.theme}</p>
-          <h1 className="display text-[48px] sm:text-[64px] lg:text-[96px]">P/A Institute</h1>
-          <p className="display mt-4 text-[22px] text-blue md:text-[28px] lg:text-[34px]">{ja ? identity.taglineJa : identity.tagline}</p>
-          <div className="brackets mt-8 h-40 md:hidden">
-            <DotField />
-          </div>
-          <div className="prose-block mt-8 space-y-3">
-            {(ja ? identity.descriptionJa : identity.description).map((p) => <p key={p}>{p}</p>)}
-          </div>
-          <p className="nav-mono caret mt-8 text-muted">
-            {ja ? identity.founderRoleJa : identity.founderRole}: <Link href={l("/about")} lang="en">{identity.person}</Link>
-          </p>
-        </div>
-      </section>
+      <figure className="mt-10">
+        <Image src="/video/xenoscience-reel.jpg" alt={t("A desert research installation of frames and transparent tubes (concept image from the Xenoscience programme)", "フレームと透明な管からなる砂漠の研究施設（ゼノサイエンス研究のコンセプト画像）")} width={1280} height={738} priority sizes="(min-width: 1280px) 1200px, 100vw" className="block h-auto w-full" />
+        <figcaption className="mt-2 text-xs text-muted">{t("Concept image from the Xenoscience programme. Not a photograph of an existing facility.", "ゼノサイエンス研究のコンセプト画像。実在する施設の写真ではありません。")}</figcaption>
+      </figure>
 
-      <section aria-label={ja ? "ゼノサイエンスの図版" : "Xenoscience images"} className="mt-12">
-        <p className="eyebrow label-plus mb-4">{ja ? "研究のイメージ" : "Research in images"}</p>
-        <ul className="grid grid-cols-1 gap-x-1 gap-y-4 md:grid-cols-2">
-          {Object.entries(publicationImages).flatMap(([id, ims]) => ims.filter((im) => !im.video).slice(0, 1).map((im) => ({ id, im }))).slice(0, 6).map(({ id, im }) => (
-            <li key={im.src}>
-              <Link href={l(`/publications/${id}`)} className="block text-foreground">
-                <Image src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 768px) 50vw, 100vw" className="block h-auto w-full" />
-                <span className="mt-1 block text-xs leading-snug text-muted" lang="en">{recordById.get(id)?.title}</span>
-              </Link>
+      {/* 3. Research areas */}
+      <Section id="areas" title={t("Research Areas", "研究領域")} note={t("Six entry points. Many works belong to more than one area; each work's page shows its areas and how they were assigned.", "6つの入口。複数の領域にまたがる研究も多く、各論文のページに所属領域と分類の根拠を示しています。")}>
+        <ul className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+          {areas.map((a) => (
+            <li key={a.id} className="bg-background p-6">
+              <h3 className="serif text-xl leading-snug"><Link href={l(`/research/areas/${a.id}`)} className="text-foreground">{ja ? a.titleJa : a.title}</Link></h3>
+              <p className="mt-2 text-sm text-muted">{a.summary[ja ? "ja" : "en"]}</p>
+              <p className="nav-mono mt-3 text-muted">{t(`${areaCount(a.id)} works`, `${areaCount(a.id)}件`)}</p>
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm"><ArrowLink href={l("/publications")}>{ja ? "すべての論文" : "All publications"}</ArrowLink></p>
-      </section>
-
-      <section id="featured-programme" className="mt-12 border border-border bg-surface p-6 md:p-10">
-        <p className="eyebrow label-plus mb-4">{h.featured}</p>
-        <h2 className="display text-[28px] leading-tight md:text-[40px]">
-          <Link href={l(`/research/programmes/${fp.id}`)} className="text-foreground">{ja ? fp.titleJa : fp.title}</Link>
-        </h2>
-        {ja && <p className="mt-1 text-sm text-muted" lang="en">{fp.title}</p>}
-        <p className="mt-2 text-blue" lang={en}>{fp.subtitle}</p>
-        <div className="prose-block mt-6 space-y-3" lang={en}>{fp.featured.map((t) => <p key={t}>{t}</p>)}</div>
-        <p className="display mt-6 max-w-[40ch] text-[22px] leading-snug md:text-[26px]" lang={en}>{fp.proposition}</p>
-        <p className="mt-6 text-sm"><ArrowLink href={l(`/research/programmes/${fp.id}`)}>{ja ? "研究プログラムの詳細" : "Read the programme"}</ArrowLink></p>
-      </section>
-
-      <Section id="programmes" title={h.programmes} note={ja ? "相互に関連する研究領域。閉じた哲学体系でも、段階的な発展の階層でもありません。" : "Interconnected programmes. They do not form a closed philosophical system or a developmental hierarchy."}>
-        <ol className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
-          {programmes.map((p, i) => {
-            const n = records.filter((r) => r.programmes.includes(p.id)).length;
-            return (
-              <li key={p.id} className="brackets brackets-hover bg-background p-6">
-                <p className="nav-mono text-blue">{String(i + 1).padStart(2, "0")} / {String(programmes.length).padStart(2, "0")}</p>
-                <h3 className="display mt-3 text-[22px] leading-tight tracking-tight"><Link href={l(`/research/programmes/${p.id}`)} className="text-foreground">{ja ? p.titleJa : p.title}</Link></h3>
-                {ja && <p className="mt-0.5 text-xs text-muted" lang="en">{p.title}</p>}
-                <p className="mt-2 text-sm text-muted">{p.summary[ja ? "ja" : "en"]}</p>
-                <p className="nav-mono mt-4 text-muted">{ja ? `${n}件の論文` : `${n} publications`}</p>
-              </li>
-            );
-          })}
-        </ol>
-        <div className="mt-6 max-w-[80ch]">
-          <h3 className="eyebrow mb-2">{ja ? "伝統的分野との接続" : "Connections to traditional fields"}</h3>
-          <dl className="space-y-1 text-sm">
-            {traditionalFields.map((f) => (
-              <div key={f.en}>
-                <dt className="inline font-medium">{ja ? f.ja : f.en}: </dt>
-                <dd className="inline text-muted">{f.areas.map((a) => { const p = programmeById.get(a)!; return ja ? p.titleJa : p.title; }).join(ja ? "、" : "; ")}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/research")}>{t("Research areas and programmes", "研究領域と研究プログラム")}</ArrowLink></p>
       </Section>
 
-      <Section
-        id="xenoneural"
-        title={ja ? "ゼノ神経研究の位置づけ" : "Xenoneural Research: What It Is and Where It Stands"}
-        note={
-          ja
-            ? "ゼノ神経研究は新しい独立体系ではなく、作動形状実在論・作動的ニヒリズム・異星センサー実在論・ゼノサイエンスを、神経生物物理学・SNN・ニューロモルフィック工学・異種物質基盤において実装し検証するものです。未実施の作業を実施済みとして示すことはありません。"
-            : "Xenoneural research is not a new standalone system. It implements and tests Operational-Shape Realism, Operational Nihilism, Alien Sensor Realism and Xenoscience in neurobiophysics, spiking neural networks, neuromorphic engineering and heterogeneous substrates. Work that has not been carried out is never shown as done."
-        }
-      >
-        <dl className="grid max-w-[90ch] gap-x-8 gap-y-4 md:grid-cols-2">
-          {xenoneuralStatus.map((x) => (
-            <div key={x.kind.en} className="border-t border-border pt-3">
-              <dt className="flex flex-wrap items-baseline justify-between gap-2">
-                <span className="font-medium">{x.kind[ja ? "ja" : "en"]}</span>
-                <span className={`nav-mono ${x.state === "done" ? "text-blue" : "text-muted"}`}>[ {xenoneuralStateLabel[x.state][ja ? "ja" : "en"]} ]</span>
-              </dt>
-              <dd className="mt-1 text-sm text-muted">
-                {x.text[ja ? "ja" : "en"]}
-                {x.sources.length > 0 && (
-                  <span className="mt-1 block text-xs" lang="en">
-                    {x.sources.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<Link href={l(`/publications/${id}`)}>{r.title}</Link></span> : null; })}
-                  </span>
-                )}
-              </dd>
-            </div>
-          ))}
-        </dl>
-        <div className="mt-8 max-w-[80ch] border-t border-border pt-4 text-sm">
-          <h3 className="eyebrow mb-2">{ja ? "役割の区分" : "Division of roles"}</h3>
-          <p>{roleSeparation.pa[ja ? "ja" : "en"]}</p>
-          <p className="mt-1">{roleSeparation.fujieDenko[ja ? "ja" : "en"]}</p>
-          <p className="mt-2 text-xs text-muted">{roleSeparation.note[ja ? "ja" : "en"]}</p>
-        </div>
-      </Section>
-
-      <Section id="review" title={ja ? "研究審査と編集" : "Research Review and Editorial"}>
-        <div className="grid gap-6 md:grid-cols-[1.2fr_1fr]" lang="en">
-          <div>
-            <p className="display text-[26px] md:text-[34px]">{reviewBrand.tagline}</p>
-            <p className="prose-block mt-4 text-muted">{reviewBrand.support}</p>
-          </div>
-          <ul className="space-y-3 self-end">
-            <li><Link href={l("/review")} className="text-foreground">P/A Research Review</Link><span className="block text-sm text-muted">Independent evaluation of frontier research.</span></li>
-            <li><Link href={l("/review/submit")} className="text-foreground">Submit Your Research</Link><span className="block text-sm text-muted">No affiliation, credentials, or DOI required.</span></li>
-            <li><Link href={l("/editorial")} className="text-foreground">P/A Editorial</Link><span className="block text-sm text-muted">Review, critique, cite, and circulate.</span></li>
-          </ul>
-        </div>
-      </Section>
-
-      <Section id="selected" title={h.selected} note={ja ? "8つの研究体系の代表作（公開記録を確認した最新の完成版）。題名から各論文のページが開きます。公開記録のない題名は「進行中の研究」に分けています。" : "The representative work of each research system, in its latest completed and publicly verified version. Each title opens the work's own page; titles with no public record are listed separately under Research in Progress."}>
+      {/* 4. Selected research */}
+      <Section id="selected" title={t("Selected Research", "主要研究")} note={t("The representative work of each research system, in its latest completed and publicly verified version.", "各研究体系の代表作（公開記録を確認した最新の完成版）。")}>
         <ol className="grid gap-x-10 md:grid-cols-2" lang={en}>
           {selectedWorks.map((w) => {
             const pub = w.refs.find((x) => x.kind === "pub");
             const book = w.refs.find((x) => x.kind === "book");
             const r = pub ? recordById.get(pub.id) : undefined;
             const b = book ? bookById.get(book.id) : undefined;
-            const href = b ? b.amazonUrl : r ? l(`/publications/${r.id}`) : null;
+            const href = r ? l(`/publications/${r.id}`) : b ? l(`/books/${b.id}`) : l("/publications");
             return (
               <li key={w.title} className="border-b border-border py-4">
                 {w.system && <p className="eyebrow mb-1">{w.system}</p>}
-                <h3 className="serif text-lg leading-snug">
-                  {href?.startsWith("http") ? <a href={href} rel="noopener noreferrer" className="text-foreground">{w.title}</a> : <Link href={href ?? l("/publications")} className="text-foreground">{w.title}</Link>}
-                </h3>
+                <h3 className="serif text-lg leading-snug"><Link href={href} className="text-foreground">{w.title}</Link></h3>
                 <p className="mono mt-1 text-xs text-muted">{r?.publicationDate ?? b?.date ?? b?.year ?? ""}</p>
                 {r && <PubLinks r={r} locale={locale} />}
-                {b && (
-                  <p className="mono mt-1 text-xs">
-                    <Link href={l(`/books/${b.id}`)}>{ja ? "書籍" : "Book"}</Link> · <a href={b.amazonUrl} rel="noopener noreferrer">Amazon</a>
-                  </p>
-                )}
+                {b && !r && <p className="mono mt-1 text-xs"><Link href={l(`/books/${b.id}`)}>{t("Book", "書籍")}</Link> · <a href={b.amazonUrl} rel="noopener noreferrer">Amazon</a></p>}
               </li>
             );
           })}
         </ol>
       </Section>
 
-      <Section id="recent" title={h.recent} note={ja ? "各記録の公開日順。" : "Sorted by each record's own publication date."}>
-        <ul>{recent.items.map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul>
-        <p className="mt-4 text-sm"><ArrowLink href={l("/publications")}>{h.allPubs(records.length)}</ArrowLink></p>
-      </Section>
-
-      <div className="grid gap-x-12 md:grid-cols-2">
-        <Section id="books" title={h.books}>
-          <ul>{books.slice(0, 4).map((b) => <BookItem key={b.id} b={b} locale={locale} />)}</ul>
-          <p className="mt-4 text-sm"><ArrowLink href={l("/books")}>{h.allBooks(books.length)}</ArrowLink></p>
-        </Section>
-        <Section id="systems" title={h.systems}>
-          <p className="text-sm text-muted">
-            {ja
-              ? `${experiments.length}件の実験記録を証拠の種類ごとに分類しています。否定的・条件付きの結果も記録に残しています。`
-              : `${experiments.length} experiment records, each classified by kind of evidence. Negative and conditional results are kept with the records.`}
-          </p>
-          <ul className="mono mt-3 text-xs text-muted">
-            {Object.entries(byClass).map(([k, n]) => <li key={k}>{evidenceClassLabel[k as keyof typeof evidenceClassLabel]} · {n}</li>)}
-          </ul>
-          <ul className="list-dash mt-4 text-sm" lang={en}>
-            {experiments.slice(0, 4).map((e) => <li key={e.id}><Link href={l(`/experiments#${e.id}`)}>{e.title}</Link></li>)}
-          </ul>
-          <p className="mt-4 text-sm"><ArrowLink href={l("/systems")}>{h.systems}</ArrowLink></p>
-        </Section>
-      </div>
-
-      <Section
-        id="recent-research"
-        title={h.recentResearch}
-        note={ja ? "著者が完成を伝えた原稿。日付は原稿の完成日で、公開日ではありません。公開記録・PDF・DOIはまだないため、リンクはありません。" : "Manuscripts the author reports as completed. Dates are manuscript completion dates, not publication dates. No public record, PDF or DOI exists yet, so none is linked."}
-      >
-        <ul className="text-sm" lang={en}>
-          {[...fp.manuscripts].sort((a, b) => b.completed.localeCompare(a.completed)).map((m) => (
-            <li key={m.id} className="border-b border-border py-3">
-              <p className="mono text-xs text-muted">Manuscript completed {m.completed} · not yet publicly available</p>
-              <p className="serif mt-1 text-base text-foreground">{m.title}</p>
-              {m.subtitle && <p className="text-muted">{m.subtitle}</p>}
+      {/* 5. Technology & engineering */}
+      <Section id="technology" title={t("Technology & Engineering", "テクノロジーと工学")} note={t("What exists and runs, kept apart from what is designed but not built.", "実在し動作するものと、設計段階でまだ作られていないものを区別して示します。")}>
+        <ul className="grid gap-x-10 md:grid-cols-2" lang={en}>
+          {shownSystems.map((s) => (
+            <li key={s.id} className="border-b border-border py-4">
+              <p className="nav-mono text-blue">{STAGE[s.stage][ja ? "ja" : "en"]}</p>
+              <h3 className="serif mt-1 text-lg leading-snug">{s.url ? <a href={s.url} rel="noopener noreferrer" className="text-foreground">{s.title}</a> : <Link href={l(`/technology#${s.id}`)} className="text-foreground">{s.title}</Link>}</h3>
+              <p className="mt-1 text-sm text-muted">{s.summary}</p>
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm"><ArrowLink href={l(`/research/programmes/${fp.id}#manuscripts`)}>{fp.title}</ArrowLink></p>
+        <ul className="mt-4 space-y-1 text-sm" lang={en}>
+          {shownApps.map((a) => <li key={a.id}><a href={a.url!} rel="noopener noreferrer">{a.title}</a> <span className="text-muted">— {a.state}</span></li>)}
+        </ul>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/technology")}>{t("All systems, apps and experiments", "システム・アプリ・実験の一覧")}</ArrowLink></p>
       </Section>
 
-      <Section id="in-progress" title={h.progress} note={ja ? "主要著作として名前が挙がっているが、公開記録が見つからない題名。記録が確認されるまで内容は掲載しません。" : "Titles named as priority works for which no public record was found. Nothing about them is published here until a record exists."}>
-        <ul className="list-dash text-sm" lang={en}>
-          {researchInProgress.map((w) => <li key={w.title}><span className="text-foreground">{w.title}</span> — <span className="text-muted">{w.note}</span></li>)}
-        </ul>
+      {/* 6. Major theories */}
+      <Section id="theories" title={t("Major Theories", "主要理論")} note={t("In order of first appearance in the catalogue.", "目録での初出順。")}>
+        <ol className="grid gap-x-10 md:grid-cols-2" lang={en}>
+          {theories.filter((x) => x.works.length >= 3).slice(0, 10).map((x) => (
+            <li key={x.id} className="flex gap-4 border-b border-border py-3">
+              <span className="mono w-20 shrink-0 text-xs text-muted">{x.first?.publicationDate?.slice(0, 7) ?? "—"}</span>
+              <span>
+                <Link href={l(`/theories#${x.id}`)} className="serif text-lg text-foreground">{x.title}</Link>
+                <span className="block text-xs text-muted">{x.works.length} {t("works", "件")}</span>
+              </span>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/theories")}>{t(`All ${theories.length} theories`, `全${theories.length}理論`)}</ArrowLink></p>
+      </Section>
+
+      {/* 7. Latest publications */}
+      <Section id="recent" title={t("Latest Publications", "最新の論文")} note={t("Sorted by each record's own publication date.", "各記録の公開日順。")}>
+        <ul>{recent.items.map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/publications")}>{t(`Search all ${records.length} publications`, `全${records.length}件の論文を検索`)}</ArrowLink></p>
+      </Section>
+
+      {/* 8. P/A Press */}
+      <Section id="press" title="P/A Press" note={t("The institute's publishing division: it registers each work's current edition, keeps every past edition, and records internal audits. An internal audit is not peer review.", "研究所の出版部門。各著作の現行版を登録し、過去の版をすべて保存し、内部監査を記録します。内部監査は査読ではありません。")}>
+        <dl className="mono grid gap-4 text-xs sm:grid-cols-2 lg:grid-cols-5">
+          {([
+            [t("Current works", "現行の著作"), currentWorks.length, "/publications"],
+            [t("Research monographs", "研究著作"), byDivision("monograph").length, "/monographs"],
+            [t("Research papers", "研究論文"), byDivision("paper").length, "/papers"],
+            [t("Technical publications", "技術文書"), byDivision("technical").length, "/technical"],
+            [t("Theory lineages", "理論系列"), series.length, "/series"],
+          ] as [string, number, string][]).map(([k, n, href]) => (
+            <div key={href}>
+              <dt className="text-muted"><Link href={l(`/press${href}`)}>{k}</Link></dt>
+              <dd className="text-xl">{n}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/press")}>P/A Press</ArrowLink> · <Link href={l("/books")}>{t(`Books (${books.length})`, `書籍（${books.length}冊）`)}</Link></p>
+      </Section>
+
+      {/* 9. About */}
+      <Section id="about" title={t("About the Institute", "研究所について")}>
+        <div className="grid gap-8 md:grid-cols-[1.3fr_1fr]">
+          <div className="prose-block text-sm">
+            <p>
+              {t(
+                `P/A Institute is an independent research lab founded by ${identity.person}, theorist and philosophical author. Its work is published on this site, with records on ORCID, PhilPapers and PhilArchive. Preprints and repository deposits listed here are not peer reviewed unless a record says otherwise.`,
+                `P/A Instituteは、理論家・哲学的著者の${identity.person}が設立した独立研究所です。研究成果は本サイトで公開し、ORCID・PhilPapers・PhilArchiveにも記録しています。ここに掲載するプレプリントやリポジトリ登録は、記録に明記がない限り査読を経ていません。`,
+              )}
+            </p>
+            <p className="mt-3"><ArrowLink href={l("/about")}>{t("About P/A Institute", "P/A Instituteについて")}</ArrowLink></p>
+          </div>
+          <ul className="space-y-2 text-sm">
+            <li><Link href={l("/review")}>P/A Research Review</Link> <span className="text-muted">— {t("independent evaluation of frontier research", "先端研究の独立審査")}</span></li>
+            <li><Link href={l("/review/submit")}>{t("Submit your research", "研究を投稿する")}</Link></li>
+            <li><Link href={l("/editorial")}>P/A Editorial</Link></li>
+            <li><Link href={l("/contact")}>{t("Contact", "連絡先")}</Link></li>
+            <li><a href={site.orcid} rel="noopener noreferrer">ORCID ↗</a> · <a href={site.philpapers} rel="noopener noreferrer">PhilPapers ↗</a> · <a href={site.github} rel="noopener noreferrer">GitHub ↗</a></li>
+          </ul>
+        </div>
       </Section>
     </>
   );

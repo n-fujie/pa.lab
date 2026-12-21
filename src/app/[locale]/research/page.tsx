@@ -3,14 +3,15 @@ import { localePrefix } from "@/lib/i18n/config";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { programmes, traditionalFields, programmeById } from "@/data/programmes";
 import { sections } from "@/data/research/sections";
-import { records } from "@/lib/catalog";
+import { records, researchInProgress } from "@/lib/catalog";
+import { areas, areasOf } from "@/data/areas";
 import { crossProgrammes } from "@/data/cross-programmes";
 import type { Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  return pageMetadata(locale, "/research", "Research");
+  return pageMetadata(locale, "/research", "Research", "Research areas of P/A Institute: artificial intelligence and autonomous science, technology and engineering, neurotechnology and embodied control, philosophy and scientific method, consciousness and intelligence, political economy and technological society.");
 }
 
 export default async function ResearchIndex({ params }: { params: Promise<{ locale: string }> }) {
@@ -23,18 +24,31 @@ export default async function ResearchIndex({ params }: { params: Promise<{ loca
         title={locale === "ja" ? "研究" : "Research"}
         lead={
           locale === "ja" ? (
-            <p>トランスヒューマニズムとゼノ神経研究を中心とする、相互に関連する9つの研究領域と、それらを横断する研究プログラム。閉じた哲学体系でも、必須の発展段階でもありません。各領域のページでは、哲学的仮説・研究計画・シミュレーション・実装済みシステム・実証結果を区別して示します。</p>
+            <p>入口となる6つの研究領域と、その背後にある9つの研究プログラム、それらを横断する研究プログラム。閉じた哲学体系でも、必須の発展段階でもありません。各ページでは、哲学理論・仮説と研究計画・シミュレーション・実装済みシステム・技術構想を区別して示します。</p>
           ) : (
             <p>
-              Nine interconnected research areas, centred on transhumanism and xenoneural research, and cross-disciplinary programmes that run across them. They are not a closed philosophical system and not a
-              mandatory developmental hierarchy. Each area page separates philosophical hypotheses, research plans, simulations, implemented systems and empirical results.
+              Six research areas as general entry points, the nine research programmes behind them, and cross-disciplinary programmes that run across them. They are not a closed
+              philosophical system and not a mandatory developmental hierarchy. Each page separates philosophical theory, hypotheses and research plans, simulations, implemented
+              systems and technology concepts that have not been built.
             </p>
           )
         }
       >
         <UntranslatedNotice locale={locale} />
       </PageHeader>
-      <ol className="mt-10 border-t border-border">
+      <Section id="areas" title={locale === "ja" ? "研究領域" : "Research Areas"} note={locale === "ja" ? "各著作の内容（要旨・本文）から判定した6つの入口。1つの著作が複数の領域に属することがあります。" : "Six entry points, assigned from each work's content (abstract and full text). A work may belong to several areas."}>
+        <ul className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+          {areas.map((a) => (
+            <li key={a.id} className="bg-background p-6">
+              <h3 className="serif text-xl leading-snug"><Link href={`${localePrefix(locale)}/research/areas/${a.id}`} className="text-foreground">{locale === "ja" ? a.titleJa : a.title}</Link></h3>
+              <p className="mt-2 text-sm text-muted">{a.summary[locale === "ja" ? "ja" : "en"]}</p>
+              <p className="mono mt-3 text-xs text-muted">{records.filter((r) => areasOf(r.id).includes(a.id)).length} {locale === "ja" ? "件" : "works"}</p>
+            </li>
+          ))}
+        </ul>
+      </Section>
+      <Section id="programmes" title={locale === "ja" ? "研究プログラム" : "Research Programmes"} note={locale === "ja" ? "研究領域の背後にある9つの研究プログラム。件数は題名のキーワードによる索引です。" : "The nine research programmes behind the areas. Counts use title keywords as an index aid."}>
+      <ol className="border-t border-border">
         {programmes.map((p, i) => {
           const n = records.filter((r) => r.programmes.includes(p.id)).length;
           return (
@@ -51,6 +65,7 @@ export default async function ResearchIndex({ params }: { params: Promise<{ loca
           );
         })}
       </ol>
+      </Section>
       <Section
         id="cross-disciplinary"
         title={locale === "ja" ? "分野横断研究プログラム" : "Cross-Disciplinary Research Programmes"}
@@ -81,6 +96,11 @@ export default async function ResearchIndex({ params }: { params: Promise<{ loca
             </div>
           ))}
         </dl>
+      </Section>
+      <Section id="in-progress" title={locale === "ja" ? "進行中の研究" : "Research in Progress"} note={locale === "ja" ? "主要著作として名前が挙がっているが、公開記録が見つからない題名。記録が確認されるまで内容は掲載しません。" : "Titles named as priority works for which no public record was found. Nothing about them is published here until a record exists."}>
+        <ul className="list-dash text-sm" lang={en}>
+          {researchInProgress.map((w) => <li key={w.title}><span className="text-foreground">{w.title}</span> — <span className="text-muted">{w.note}</span></li>)}
+        </ul>
       </Section>
       <Section id="earlier-areas" title={locale === "ja" ? "以前の研究区分（アーカイブ）" : "Earlier research areas (archive)"} note="The research areas from the first version of this site remain available with their recovered sources.">
         <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">

@@ -1,0 +1,1034 @@
+{
+ "schema": "pa-classification-overrides/1",
+ "note": "Corrections to scripts/classify.mjs, made after reading the work's title, abstract and opening text. Each gives the reason.",
+ "records": {
+  "zenodo-24640445": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Xenoscience: a philosophy of science of autonomous, non-human scientific operation."
+  },
+  "zenodo-24640250": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Xenophysics: autonomous physics by machine capture and replay of operational shapes."
+  },
+  "pp-FUJXAP": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Xenophysics: autonomous physics through operational-shape mapping."
+  },
+  "zenodo-22894432": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Asks whether autonomous science would construct gravity untaught."
+  },
+  "zenodo-22942402": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Asks whether autonomous science would construct the concept of inheritance."
+  },
+  "zenodo-22876556": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "On what autonomous physics makes autonomous."
+  },
+  "zenodo-23058424": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "When xenoscience abandons a law: failure discrimination in autonomous science."
+  },
+  "zenodo-23065414": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Self-generated variables and proofs in xenoscience."
+  },
+  "zenodo-23149114": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Operational death of xenoscience."
+  },
+  "zenodo-23255879": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Xenoscience beyond inherited epistemic architectures."
+  },
+  "zenodo-23214698": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Stellar operationalization of science; loss of human conceptual mediation."
+  },
+  "zenodo-23470487": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "reason": "Experimental construction of xenoscience."
+  },
+  "zenodo-23100681": {
+   "areas": [
+    "ai-autonomous-science",
+    "consciousness-intelligence"
+   ],
+   "reason": "Xenoscience of adaptive intelligence."
+  },
+  "zenodo-22885309": {
+   "areas": [
+    "ai-autonomous-science",
+    "political-economy-society"
+   ],
+   "reason": "Mutually unintelligible xeno-scientific machine civilizations."
+  },
+  "zenodo-23331472": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "reason": "Calibration in autonomous sensor science."
+  },
+  "zenodo-23331204": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Communication failure between heterogeneous autonomous sciences."
+  },
+  "zenodo-22832535": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Representation-free autonomous science."
+  },
+  "zenodo-22880096": {
+   "areas": [
+    "philosophy-scientific-method",
+    "ai-autonomous-science"
+   ],
+   "reason": "Thing-in-itself engineering and xenoscience."
+  },
+  "zenodo-23062895": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "type": "hypothesis-proposal",
+   "reason": "An interventional xenoscience benchmark with the Ziran System."
+  },
+  "zenodo-22293725": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Ziran System: a research architecture (design, not a deployed system)."
+  },
+  "zenodo-22265371": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Ziran System: distributed architecture (design)."
+  },
+  "zenodo-23190558": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Ziran System: distributed architecture for observation and reconfiguration (design)."
+  },
+  "zenodo-22911255": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "type": "technology-concept",
+   "reason": "Ziran System: deficit-triggered self-revision in autonomous science (design)."
+  },
+  "zenodo-22270340": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Transparent physical computing substrate: a design requirement and architecture."
+  },
+  "zenodo-24549661": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "type": "technology-concept",
+   "reason": "Planetary Ziran System: planetary-scale simultaneous observation (design)."
+  },
+  "zenodo-23830002": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Planetary Ziran System (design)."
+  },
+  "pp-FUJOPD": {
+   "areas": [
+    "philosophy-scientific-method",
+    "technology-engineering"
+   ],
+   "reason": "Ziran System as a general theory of operational-shape realism."
+  },
+  "zenodo-24687030": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science",
+    "consciousness-intelligence"
+   ],
+   "type": "technology-concept",
+   "reason": "Ziran System implementation plan for planetary-scale observation (design)."
+  },
+  "zenodo-23330323": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Ziran System–Xenoscience–ROSS: energy independence (design)."
+  },
+  "zenodo-22126276": {
+   "areas": [
+    "technology-engineering"
+   ],
+   "type": "hypothesis-proposal",
+   "reason": "A public research program for spatial computing infrastructure."
+  },
+  "zenodo-24576602": {
+   "areas": [
+    "technology-engineering"
+   ],
+   "reason": "Prestress and rapid redirection in a reduced tension network: an engineering study."
+  },
+  "zenodo-23613537": {
+   "areas": [
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Xenoscientific sensing system (design)."
+  },
+  "zenodo-24150936": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "technology-engineering",
+    "ai-autonomous-science"
+   ],
+   "type": "technology-concept",
+   "reason": "Embodied sensor–XenoSNN systems (design)."
+  },
+  "zenodo-23436093": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "technology-engineering"
+   ],
+   "reason": "XenoBody & XenoSNN: embodied neural reorganization."
+  },
+  "zenodo-24457270": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "technology-engineering"
+   ],
+   "reason": "Whole-body photon observation and embodied SNN."
+  },
+  "zenodo-24620364": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "technology-engineering"
+   ],
+   "reason": "Critical reconstruction of neural engineering beyond computational SNNs."
+  },
+  "zenodo-24621962": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Embodied spiking intelligence and the nine bodily practices."
+  },
+  "zenodo-24562364": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Subtractive neural development and sensorimotor plasticity."
+  },
+  "pp-FUJVEE": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Embodied spiking intelligence."
+  },
+  "pp-FUJXES": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "technology-engineering"
+   ],
+   "reason": "Xenoneural engineering."
+  },
+  "zenodo-22941249": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Electrophysiological bodies and sensorimotor reweighting."
+  },
+  "zenodo-22942451": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Local optimization of the present body and future bodily possibilities."
+  },
+  "zenodo-22885773": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Xeno-embodied askesis: bodily practice."
+  },
+  "zenodo-23851415": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "The body without commands: bodily practice."
+  },
+  "zenodo-24028675": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Body simulation toward the posthuman body."
+  },
+  "zenodo-23725247": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "technology-engineering"
+   ],
+   "reason": "Computational study of embodied interventions."
+  },
+  "zenodo-22878367": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "consciousness-intelligence"
+   ],
+   "reason": "Synthetic intervention on neural signalling and semantics."
+  },
+  "zenodo-22544462": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Interplanetary political economy: labour power, surveillance, ownership."
+  },
+  "zenodo-23471742": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "The Marx Machine: real abstraction and the transformation of material relations."
+  },
+  "zenodo-23344937": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Operational shapes of politics: state, capital, violence, credit scores."
+  },
+  "zenodo-22912174": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Penetration of local differences into institutions."
+  },
+  "zenodo-22921619": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Credit-score penetration cycles."
+  },
+  "zenodo-22942710": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Xeno-capital, housing and land."
+  },
+  "zenodo-22915952": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "Xeno-capital revising its own failure conditions."
+  },
+  "zenodo-23131150": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Taxation and autonomous capital."
+  },
+  "zenodo-23082388": {
+   "areas": [
+    "political-economy-society",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Reduction of economic theories to operational shapes."
+  },
+  "zenodo-23637747": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Hayek."
+  },
+  "zenodo-24409332": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Financialization of deferral."
+  },
+  "zenodo-24066725": {
+   "areas": [
+    "political-economy-society",
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Foucault: body, power, subjectivation."
+  },
+  "zenodo-23829317": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Operation without politics."
+  },
+  "zenodo-22751335": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "When capital becomes capital; AI credit scoring."
+  },
+  "zenodo-24185313": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "AI credit scoring and disabled subjects."
+  },
+  "zenodo-22932936": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Legal individuation before the subject."
+  },
+  "zenodo-23122300": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "Governance after AI."
+  },
+  "zenodo-22732254": {
+   "areas": [
+    "political-economy-society",
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Labour-power reformation and xenobodiment."
+  },
+  "pp-FUJTOS-6": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "Art functions in an AI credit-scoring society."
+  },
+  "zenodo-23135968": {
+   "areas": [
+    "consciousness-intelligence",
+    "technology-engineering"
+   ],
+   "reason": "Engineering value of understanding human consciousness."
+  },
+  "zenodo-23064569": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Operational reduction of consciousness."
+  },
+  "zenodo-22854237": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Decomposing mind, cognition and reason."
+  },
+  "zenodo-23462966": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Operational shapes of intelligence and knowledge."
+  },
+  "zenodo-23523914": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Limits of human functional rationality."
+  },
+  "zenodo-22959880": {
+   "areas": [
+    "consciousness-intelligence",
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Neural organization, intelligence and meaning."
+  },
+  "zenodo-23588173": {
+   "areas": [
+    "consciousness-intelligence",
+    "ai-autonomous-science"
+   ],
+   "reason": "The adjudication of intelligence."
+  },
+  "zenodo-24420083": {
+   "areas": [
+    "ai-autonomous-science",
+    "consciousness-intelligence"
+   ],
+   "reason": "Artificial intelligence before definition."
+  },
+  "zenodo-24079883": {
+   "areas": [
+    "ai-autonomous-science"
+   ],
+   "reason": "Internal operational shapes of AI."
+  },
+  "zenodo-22995022": {
+   "areas": [
+    "ai-autonomous-science"
+   ],
+   "reason": "World models and simulated RL (Qwen-AgentWorld)."
+  },
+  "zenodo-23239832": {
+   "areas": [
+    "ai-autonomous-science",
+    "neurotechnology-embodied-control"
+   ],
+   "type": "simulation-study",
+   "reason": "Experimentally delimiting active-inference conditions (computational)."
+  },
+  "zenodo-24026318": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "The ontological limits of world models."
+  },
+  "pp-FUJONT": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Operational nihilism: body engineering and bodily practice."
+  },
+  "zenodo-22921374": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Aesthetics: the concept of beauty."
+  },
+  "zenodo-23638575": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Bodily operations of sleep."
+  },
+  "zenodo-22893310": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "consciousness-intelligence"
+   ],
+   "reason": "Religious practice and DMT experience."
+  },
+  "zenodo-23686098": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "On philosophy itself."
+  },
+  "zenodo-24390499": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Psychosis: experience and exteriority."
+  },
+  "zenodo-23013438": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Libido and the collective unconscious."
+  },
+  "zenodo-23113562": {
+   "areas": [
+    "political-economy-society",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Justice and responsibility."
+  },
+  "zenodo-22893253": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Ethics: generating ethical weight."
+  },
+  "zenodo-23136188": {
+   "areas": [
+    "consciousness-intelligence",
+    "ai-autonomous-science"
+   ],
+   "reason": "Desire, klesha and liberation."
+  },
+  "zenodo-24150351": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Philosophy of mathematics."
+  },
+  "zenodo-23589201": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Dictionary of the author's philosophical vocabulary."
+  },
+  "zenodo-23201560": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "General statement of operational-shape philosophy."
+  },
+  "zenodo-22858046": {
+   "areas": [
+    "philosophy-scientific-method",
+    "consciousness-intelligence"
+   ],
+   "reason": "Analytic philosophy after the Pittsburgh School."
+  },
+  "zenodo-23552199": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Global expressivism."
+  },
+  "zenodo-23382395": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Poetry."
+  },
+  "zenodo-23361732": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Poetic operations."
+  },
+  "zenodo-23941216": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "David Roden and posthumanism."
+  },
+  "zenodo-23723750": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "David Roden and posthumanism."
+  },
+  "zenodo-23345798": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Transcendental synthesis."
+  },
+  "zenodo-23251803": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Naming and real operations."
+  },
+  "zenodo-23034908": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Self-generating work and necessity."
+  },
+  "zenodo-20608114": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "Environmental ethics and anti-AI arguments."
+  },
+  "zenodo-20639411": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Audit of philosophical work."
+  },
+  "zenodo-20656321": {
+   "areas": [
+    "consciousness-intelligence",
+    "ai-autonomous-science"
+   ],
+   "reason": "Theory of language before tokens."
+  },
+  "zenodo-20815004": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Intellectuals as a social position."
+  },
+  "zenodo-21052142": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Truth and finitude."
+  },
+  "zenodo-20391527": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Complete animism."
+  },
+  "zenodo-21132012": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Complete animism."
+  },
+  "zenodo-20372937": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Complete animism."
+  },
+  "zenodo-24576875": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Complete animism."
+  },
+  "zenodo-22335210": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Complete animism."
+  },
+  "zenodo-21847052": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Structures before human measurement."
+  },
+  "zenodo-24305609": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Operational shapes of philosophy."
+  },
+  "zenodo-23454884": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "reason": "Philosophical AI and robotics development."
+  },
+  "paid-2026-002013": {
+   "areas": [
+    "technology-engineering"
+   ],
+   "reason": "A non-human computer."
+  },
+  "zenodo-21280612": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "reason": "Public-source analysis of AI executives' metaphysics."
+  },
+  "zenodo-22645725": {
+   "areas": [
+    "technology-engineering",
+    "neurotechnology-embodied-control"
+   ],
+   "reason": "Interface engineering."
+  },
+  "zenodo-20711037": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Logical atomism."
+  },
+  "zenodo-20826880": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Robert Brandom."
+  },
+  "zenodo-21329749": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Psychoanalysis."
+  },
+  "zenodo-21430658": {
+   "areas": [
+    "philosophy-scientific-method",
+    "ai-autonomous-science"
+   ],
+   "reason": "Brian Cantwell Smith."
+  },
+  "zenodo-21882587": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Peter Wolfendale."
+  },
+  "zenodo-24441370": {
+   "areas": [
+    "philosophy-scientific-method",
+    "consciousness-intelligence"
+   ],
+   "reason": "Reasons."
+  },
+  "zenodo-23592819": {
+   "areas": [
+    "philosophy-scientific-method",
+    "political-economy-society"
+   ],
+   "reason": "Ethics: good and evil."
+  },
+  "zenodo-24156205": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Hegel."
+  },
+  "zenodo-24657838": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Ray Brassier."
+  },
+  "zenodo-22740558": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Limits of analysis."
+  },
+  "zenodo-20921145": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Self-critique."
+  },
+  "zenodo-21397616": {
+   "areas": [
+    "ai-autonomous-science",
+    "political-economy-society"
+   ],
+   "reason": "Nick Bostrom."
+  },
+  "zenodo-21402544": {
+   "areas": [
+    "ai-autonomous-science",
+    "consciousness-intelligence"
+   ],
+   "reason": "World models."
+  },
+  "zenodo-20987208": {
+   "areas": [
+    "philosophy-scientific-method",
+    "technology-engineering"
+   ],
+   "reason": "Philosophy of physics: quantum vocabulary."
+  },
+  "zenodo-20990229": {
+   "areas": [
+    "philosophy-scientific-method",
+    "technology-engineering"
+   ],
+   "reason": "Philosophy of physics: quantum vocabulary."
+  },
+  "zenodo-21338404": {
+   "areas": [
+    "philosophy-scientific-method",
+    "technology-engineering"
+   ],
+   "reason": "Philosophy of physics: quantum vocabulary."
+  },
+  "zenodo-22092624": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "reason": "Individuation of AI systems."
+  },
+  "zenodo-22127585": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "reason": "Individuation of AI systems."
+  },
+  "zenodo-22300091": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Philosophy and its consequences."
+  },
+  "zenodo-22685935": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Philosophy of mathematics."
+  },
+  "zenodo-22754649": {
+   "areas": [
+    "consciousness-intelligence",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Belief."
+  },
+  "zenodo-23467391": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Time and operational shapes."
+  },
+  "zenodo-24454617": {
+   "areas": [
+    "technology-engineering",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Cybernetics."
+  },
+  "zenodo-24691713": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "political-economy-society"
+   ],
+   "reason": "Transhumanist bodily augmentation."
+  },
+  "paid-2026-002004": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Kabbalah."
+  },
+  "pp-FUJCOQ": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Kabbalah."
+  },
+  "pp-FUJTCI-3": {
+   "areas": [
+    "consciousness-intelligence",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Transcendental dissolution."
+  },
+  "zenodo-24625306": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "reason": "Psychedelic experience."
+  },
+  "zenodo-22667768": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Trigger philosophy."
+  },
+  "zenodo-22708213": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Housing."
+  },
+  "zenodo-22679849": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "reason": "Education."
+  },
+  "zenodo-22708576": {
+   "areas": [
+    "political-economy-society",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Food."
+  },
+  "zenodo-22671746": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Magic."
+  },
+  "zenodo-24453907": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Science and conspiracy theory."
+  },
+  "zenodo-24517957": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "reason": "Possible and impossible worlds."
+  },
+  "zenodo-24518674": {
+   "areas": [
+    "philosophy-scientific-method",
+    "political-economy-society"
+   ],
+   "reason": "GAISHO."
+  },
+  "zenodo-24360373": {
+   "areas": [
+    "consciousness-intelligence",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Reza Negarestani."
+  },
+  "zenodo-24619788": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "reason": "Xenoscience."
+  },
+  "pp-FUJCAT-3": {
+   "areas": [
+    "philosophy-scientific-method",
+    "ai-autonomous-science"
+   ],
+   "reason": "Complete animism."
+  }
+ }
+}

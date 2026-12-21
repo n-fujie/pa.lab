@@ -17,8 +17,8 @@ export function Footer({ locale }: { locale: Locale }) {
           </p>
           <p className="mt-3 max-w-[48ch] text-xs text-muted">{t.footerNote}</p>
         </div>
-        <nav aria-label="Archive">
-          <p className="eyebrow mb-2">{locale === "ja" ? "アーカイブ" : "Archive"}</p>
+        <nav aria-label={locale === "ja" ? "その他のページ" : "More pages"}>
+          <p className="eyebrow mb-2">{locale === "ja" ? "その他のページ" : "More pages"}</p>
           <ul className="space-y-1">
             <li><Link href={l("/research-map")}>{t.nav.researchMap}</Link></li>
             <li><Link href={l("/experiments")}>{t.nav.experiments}</Link></li>
@@ -30,6 +30,9 @@ export function Footer({ locale }: { locale: Locale }) {
             <li><Link href={l("/institute")}>{t.nav.institute}</Link></li>
             <li><Link href={l("/contact")}>{t.nav.contact}</Link></li>
             <li><Link href={l("/review")}>{t.nav.review}</Link></li>
+            <li><Link href={l("/review/submit")}>{t.nav.submit}</Link></li>
+            <li><Link href={l("/systems")}>{t.nav.experimentalSystems}</Link></li>
+            <li><Link href={l("/capital")}>{locale === "ja" ? "資本論" : "Capital, Volume I"}</Link></li>
             <li><Link href={l("/editorial")}>{t.nav.editorial}</Link></li>
             <li><Link href={l("/infrastructure")}>{locale === "ja" ? "研究基盤" : "Infrastructure"}</Link></li>
             <li><Link href={l("/support")}>{t.nav.support}</Link></li>

@@ -5,16 +5,15 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { getDictionary, type Locale, localeHref, localePrefix } from "@/lib/i18n/config";
 
+// Primary navigation. Pages not listed here keep their URLs and are reached from these sections and the footer.
 const items = [
-  ["research", "research", []],
+  ["research", "research", ["research-map", "methods", "projects"]],
+  ["technology", "technology", ["systems", "experiments", "laboratory", "infrastructure"]],
+  ["theories", "theories", ["research-history", "capital", "essays"]],
   ["publications", "publications", []],
   ["books", "books", []],
   ["press", "press", []],
-  ["systems", "experimentalSystems", ["experiments", "laboratory"]],
-  ["review", "review", []],
-  ["review/submit", "submit", []],
-  ["editorial", "editorial", []],
-  ["about", "about", []],
+  ["about", "about", ["institute", "contact", "support", "review", "editorial", "policies"]],
 ] as const;
 
 export function Header({ locale }: { locale: Locale }) {

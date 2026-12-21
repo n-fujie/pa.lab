@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { areas } from "@/data/areas";
 import { site } from "@/lib/site";
 import { localePrefix, locales } from "@/lib/i18n/config";
 import { sections } from "@/data/research/sections";
@@ -35,6 +36,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/systems",
     "/essays",
     "/capital",
+    "/technology",
+    "/theories",
+    ...areas.map((a) => `/research/areas/${a.id}`),
     "/about",
     "/research-map",
     "/methods",

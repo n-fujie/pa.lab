@@ -3,6 +3,9 @@ import { localePrefix } from "@/lib/i18n/config";
 import { PublicationSearch, type SearchRow } from "@/components/PublicationSearch";
 import { catalog, publicationLinks, records } from "@/lib/catalog";
 import { programmes } from "@/data/programmes";
+import { areas, areasOf, typeOf, RESEARCH_TYPE } from "@/data/areas";
+import { theoriesOf } from "@/data/theories";
+import { authorName, fullTextLink, latestRevision } from "@/lib/research-index";
 import { fetchArchiveListing } from "@/lib/archive/client";
 import { site } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/config";
@@ -12,7 +15,7 @@ export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
-  return pageMetadata(locale, "/publications", "Publications", `Searchable database of ${records.length} publication records of P/A Institute (author: Naoto Fujie), with links to verified PhilPapers and PhilArchive records.`);
+  return pageMetadata(locale, "/publications", "Publications", `Searchable database of ${records.length} research publications of P/A Institute (author: Naoto Fujie) on artificial intelligence, autonomous science, technology, neurotechnology, philosophy of science, consciousness and political economy — filter by research area, type, author and date, with direct links to full texts.`);
 }
 
 export default async function Publications({ params }: { params: Promise<{ locale: string }> }) {
@@ -28,6 +31,12 @@ export default async function Publications({ params }: { params: Promise<{ local
     doi: r.doi,
     o: r.authorship === "orcid-claimed",
     l: publicationLinks(r).map((x) => [x.label, x.url, x.verified] as [string, string, boolean]),
+    a: areasOf(r.id),
+    ty: typeOf(r.id),
+    au: [...new Set(r.authors.map(authorName))],
+    rv: latestRevision(r),
+    f: fullTextLink(r),
+    th: theoriesOf(r).map((x) => [x.id, x.title] as [string, string]),
   }));
   const src = catalog.sources as { zenodo: { records: number }; orcid: { worksWithDoi: number }; authorSite: { philpapersAndPhilarchiveUrls: number } };
   const unverified = catalog.suppliedIdCheck.filter((s) => !s.authorshipVerified);
@@ -52,7 +61,13 @@ export default async function Publications({ params }: { params: Promise<{ local
         <a href={`${localePrefix(locale)}/publications/by-date`}>{locale === "ja" ? "全件を公開日順の一覧で見る →" : "Browse all works by date →"}</a> · <a href={`${localePrefix(locale)}/publications/pdf-status`}>{locale === "ja" ? "PDFの公開状況 →" : "PDF availability →"}</a>
       </p>
       <div className="mt-8">
-        <PublicationSearch rows={rows} programmes={programmes.map((p) => ({ id: p.id, title: p.title }))} locale={locale} />
+        <PublicationSearch
+          rows={rows}
+          programmes={programmes.map((p) => ({ id: p.id, title: p.title }))}
+          areas={areas.map((a) => ({ id: a.id, title: locale === "ja" ? a.titleJa : a.title }))}
+          types={Object.entries(RESEARCH_TYPE).map(([id, x]) => ({ id, title: locale === "ja" ? x.ja : x.en }))}
+          locale={locale}
+        />
       </div>
 
       <Section id="provenance" title="Sources and verification">
@@ -65,7 +80,7 @@ export default async function Publications({ params }: { params: Promise<{ local
         <ul className="list-dash mt-4 max-w-[80ch] text-sm text-muted">
           <li>Authorship is established by the ORCID record where the work is claimed there, otherwise by the creator name on Zenodo, or by the author&apos;s own website for PhilPapers-only records.</li>
           <li>Zenodo lists most of these deposits with the resource type “Dataset”; that type is shown as recorded and is not reinterpreted.</li>
-          <li>Programme assignment uses keywords in each title. It is an index aid, not the author&apos;s classification.</li>
+          <li>Research areas and research types are read from each work&apos;s abstract and full text (scripts/classify.mjs), with corrections made after reading the work; works with neither abstract nor full text on record are classified from the title only, and their pages say so. Programme assignment uses keywords in each title. Both are index aids, not the author&apos;s classification.</li>
           <li>{catalog.duplicateTitles.length} pairs of distinct Zenodo records share an identical title. They are kept as separate records, not merged.</li>
           <li>
             Each work&apos;s page on this site is its primary publication. PhilPapers and PhilArchive are secondary channels: their links are

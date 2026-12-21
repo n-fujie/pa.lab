@@ -18,6 +18,9 @@ import { DOI_STATUS_LABEL, versionPdfPath } from "@/lib/site-papers";
 import { editions, servedPdfPath } from "@/lib/pdf-store";
 import { DIVISION_BASIS_LABEL, DIVISION_LABEL, editionsOf, pressById, relatedWorks, seriesById } from "@/lib/press";
 import { Dl } from "@/components/press";
+import { areaById, areasOf, BASIS_LABEL, classificationOf, RESEARCH_TYPE, typeOf } from "@/data/areas";
+import { theoriesOf } from "@/data/theories";
+import { authorName, fullTextLink, latestRevision } from "@/lib/research-index";
 
 export const dynamicParams = false;
 
@@ -105,10 +108,18 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
   const rows: [string, React.ReactNode][] = [
     ...(r.paid ? ([["PAID", <span key="paid" className="mono">{r.paid} <a href={`/paid/${r.paid.slice(5).replace(":", "-")}`} className="text-muted">(permanent link)</a></span>]] as [string, React.ReactNode][]) : []),
     ["Permanent URL", <span key="url" className="mono break-all">{`${site.url}/publications/${r.id}`}</span>],
-    ["Author", r.authors.join("; ")],
+    ["Author", [...new Set(r.authors.map(authorName))].join("; ")],
     ["First publication date", sp ? sp.versions[0].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
-    ["Current version date", sp ? sp.versions[sp.versions.length - 1].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
-    ["Category", r.programmes.length ? r.programmes.map((x) => programmeById.get(x)?.title).filter(Boolean).join("; ") : "Not categorised"],
+    ["Latest revision", latestRevision(r) ?? "None recorded (first edition)"],
+    [
+      "Research area",
+      <span key="area">
+        {areasOf(r.id).map((a, i) => <span key={a}>{i ? "; " : ""}<Link href={`${localePrefix(locale)}/research/areas/${a}`}>{areaById.get(a)!.title}</Link></span>)}
+        {classificationOf(r.id) && <span className="block text-xs text-muted">{BASIS_LABEL[classificationOf(r.id)!.basis].en}{classificationOf(r.id)!.reviewed ? "; checked by reading the work" : ""}. An index aid, not the author&apos;s classification.</span>}
+      </span>,
+    ],
+    ["Research type", <span key="type">{RESEARCH_TYPE[typeOf(r.id)].en} <span className="text-xs text-muted">— {RESEARCH_TYPE[typeOf(r.id)].note.en}</span></span>],
+    ["Research programme", r.programmes.length ? r.programmes.map((x) => programmeById.get(x)?.title).filter(Boolean).join("; ") : "Not categorised"],
     ["Publication type", typeLabel(r)],
     ["Status", r.publicationStatus],
     ["Peer review", sp ? (ja ? "プレプリント・未査読 (Preprint, not peer reviewed)" : "Preprint — not peer reviewed") : r.peerReviewed === false ? "Not peer reviewed" : "Not stated"],
@@ -216,6 +227,11 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       <JsonLd data={jsonLd} />
       <PageHeader eyebrow={locale === "ja" ? "論文" : "Publication"} title={r.title}>
         {r.subtitle && <p className="serif mt-3 text-lg text-muted md:text-xl" lang={en}>{r.subtitle}</p>}
+        <p className="mono mt-4 text-xs text-muted">
+          {[...new Set(r.authors.map(authorName))].join("; ")} · {r.publicationDate ?? "Date not recorded"}
+          {latestRevision(r) ? ` · revised ${latestRevision(r)}` : ""} · {RESEARCH_TYPE[typeOf(r.id)].en}
+          {fullTextLink(r) && <> · <a href={fullTextLink(r)!.url} rel="noopener">{ja ? "本文" : "Full text"} ({fullTextLink(r)!.label})</a></>}
+        </p>
         {publicationLinks(r).length > 0 && (
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
             <span className="eyebrow self-center">{locale === "ja" ? "論文ページ" : "Open the work"}</span>
@@ -228,23 +244,31 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <UntranslatedNotice locale={locale} />
       </PageHeader>
       <div lang={en}>
-        {publicationImages[r.id] && (
-          <section aria-label={ja ? "図版" : "Images"} className="mb-10 flex flex-col gap-1">
-            {publicationImages[r.id].map((im) => im.video ? (
-              <video key={im.video} src={im.video} poster={im.src} aria-label={im.alt} autoPlay muted loop playsInline preload="metadata" width={im.width} height={im.height} className="block h-auto w-full max-w-[960px]" />
-            ) : (
-              <figure key={im.src} className="m-0 max-w-[960px]">
-                <Image src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 1024px) 960px, 100vw" className="block h-auto w-full" />
-                {im.caption && <figcaption className="text-muted mt-2 mb-4 text-sm leading-relaxed">{im.caption}</figcaption>}
-              </figure>
-            ))}
-          </section>
-        )}
         {r.abstract && (
           <Section title="Abstract" note={r.publicationType === "repository-deposit" ? "As given in the original repository deposit." : sp ? (ja ? "プレプリント・未査読。" : "Preprint, not peer reviewed.") : undefined}>
-            <p className="prose-block whitespace-pre-line">{r.abstract}</p>
+            {r.abstract.length > 900 ? (
+              <details className="prose-block">
+                <summary className="cursor-pointer">
+                  <span className="whitespace-pre-line">{r.abstract.slice(0, 600).replace(/\s+\S*$/, "")}…</span>{" "}
+                  <span className="text-sm text-blue underline">{ja ? "全文を表示" : "Show the full abstract"}</span>
+                </summary>
+                <p className="mt-3 whitespace-pre-line">{r.abstract}</p>
+              </details>
+            ) : (
+              <p className="prose-block whitespace-pre-line">{r.abstract}</p>
+            )}
           </Section>
         )}
+        {(() => {
+          // At most one image per work: the first still image chosen for it (figures inside the full text are untouched).
+          const im = publicationImages[r.id]?.find((x) => !x.video);
+          return im ? (
+            <figure className="mt-10 max-w-[960px]">
+              <Image src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 1024px) 960px, 100vw" className="block h-auto w-full" />
+              {im.caption && <figcaption className="mt-2 text-sm leading-relaxed text-muted">{im.caption}</figcaption>}
+            </figure>
+          ) : null;
+        })()}
         <Section title="Record">
           <dl className="grid grid-cols-[minmax(0,1fr)] max-w-[860px] gap-y-2 text-sm sm:grid-cols-[200px_minmax(0,1fr)]">
             {rows.map(([k, v]) => (
@@ -278,7 +302,6 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
           const pr = pressById.get(r.id)!;
           const L = localePrefix(locale);
           const eds = editionsOf(r.id);
-          const rel = relatedWorks(pr, 6);
           return (
             <Section title="P/A Press" note={ja ? "出版部門P/A Pressによる管理情報。内部監査は査読ではありません。" : "Managed by P/A Press, the publishing division of P/A Institute. An internal audit is not peer review."}>
               <Dl
@@ -294,9 +317,35 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
                   ["Peer review", pr.peerReview],
                   ["Internal audit", pr.audit ? `${pr.audit.decision} ${pr.audit.decidedAt.slice(0, 10)} · bound to SHA-256 ${pr.audit.sha256.slice(0, 16)}…` : "No P/A Press audit record (published before P/A Press audits were recorded)"],
                   ...(eds.length ? ([["Other editions", <span key="e">{eds.map((e) => <span key={e.id} className="block"><Link href={`${L}/publications/${e.id}`}>{e.publicationDate ?? e.id}</Link> <span className="text-xs text-muted">{e.paid ?? ""}</span></span>)}</span>]] as [string, React.ReactNode][]) : []),
-                  ...(rel.length ? ([["Related works", <span key="r">{rel.map((q) => <span key={q.id} className="block"><Link href={`${L}/publications/${q.id}`}>{fullTitle(q.record)}</Link></span>)}</span>]] as [string, React.ReactNode][]) : []),
                 ]}
               />
+            </Section>
+          );
+        })()}
+        {(() => {
+          const pr = pressById.get(r.id);
+          const rel = pr ? relatedWorks(pr, 6) : [];
+          const ths = theoriesOf(r);
+          if (!rel.length && !ths.length) return null;
+          const L = localePrefix(locale);
+          return (
+            <Section title={ja ? "関連研究" : "Related Research"}>
+              {ths.length > 0 && (
+                <p className="mb-3 text-sm">
+                  <span className="eyebrow mr-2">{ja ? "理論" : "Theories"}</span>
+                  {ths.map((x, i) => <span key={x.id}>{i ? " · " : ""}<Link href={`${L}/theories#${x.id}`}>{x.title}</Link></span>)}
+                </p>
+              )}
+              {rel.length > 0 && (
+                <ul className="text-sm">
+                  {rel.map((q) => (
+                    <li key={q.id} className="border-b border-border py-2">
+                      <span className="mono mr-3 text-xs text-muted">{q.record.publicationDate ?? "—"}</span>
+                      <Link href={`${L}/publications/${q.id}`}>{fullTitle(q.record)}</Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </Section>
           );
         })()}

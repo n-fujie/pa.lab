@@ -256,15 +256,17 @@ export const traditionalFields: { en: string; ja: string; areas: ProgrammeId[] }
 
 export const identity = {
   name: "P/A Institute",
-  tagline: "An independent research lab for the philosophy of AI, technology and the human body",
-  taglineJa: "AI・テクノロジー・身体の哲学を研究する独立研究所",
-  theme: "AI · Tech · Philosophy Lab",
-  themeJa: "AI・テクノロジー・哲学ラボ",
+  tagline: "AI, Technology & Philosophy Lab",
+  taglineJa: "AI・テクノロジー・哲学ラボ",
+  theme: "Independent research lab",
+  themeJa: "独立研究所",
   description: [
-    "P/A Institute asks what AI, robots and body-augmenting technology change about work, science and being human — and tests the answers with papers, books, simulations and experiments.",
+    "An independent research lab exploring artificial intelligence, emerging technologies, human transformation, and the future of scientific inquiry.",
+    "We develop philosophical theories, computational systems, experimental methodologies, and critical investigations into the technological transformation of civilization.",
   ],
   descriptionJa: [
-    "P/A Instituteは、AI・ロボット・身体を拡張する技術が、労働・科学・人間であることをどう変えるのかを問い、その答えを論文・書籍・シミュレーション・実験で検証する独立研究所です。",
+    "人工知能、新興技術、人間の変容、そして科学的探究の未来を研究する独立研究所です。",
+    "哲学理論、計算システム、実験方法論を開発し、文明の技術的変容を批判的に研究しています。",
   ],
   founderRole: "Founder · Theorist · Philosophical Author",
   founderRoleJa: "創設者・理論家・哲学的著者",
