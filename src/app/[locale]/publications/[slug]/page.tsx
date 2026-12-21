@@ -311,7 +311,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
                   ["Theory lineage", pr.series.length ? <span key="s">{pr.series.map((x, i) => <span key={x}>{i ? " · " : ""}<Link href={`${L}/press/series/${x}`}>{seriesById.get(x)?.title}</Link></span>)}</span> : "None assigned"],
                   ["Identifier", r.paid ? `${r.paid} · ${site.url}/publications/${r.id}` : `${site.url}/publications/${r.id}`],
                   ["First published", pr.firstPublished ?? "Not recorded"],
-                  ["Latest revision", pr.latestRevision ?? "None (first edition)"],
+                  ["Latest revision", latestRevision(r) ?? "None (first edition)"],
                   ["Edition", pr.edition ? `Version ${pr.edition}` : pr.editions > 1 ? `One of ${pr.editions} records of this work` : "Single edition"],
                   ...(pr.epub ? ([["EPUB", `${pr.epub.name} · SHA-256 ${pr.epub.sha256}`]] as [string, React.ReactNode][]) : []),
                   ["Peer review", pr.peerReview],
