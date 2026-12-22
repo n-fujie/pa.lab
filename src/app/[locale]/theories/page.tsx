@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/catalog";
 import Link from "next/link";
 import { ArrowLink, PageHeader, Section } from "@/components/ui";
 import { localeHref, type Locale } from "@/lib/i18n/config";
@@ -62,9 +63,9 @@ export default async function Theories({ params }: { params: Promise<{ locale: s
           const prog = x.programme ? programmeById.get(x.programme) : null;
           const ser = x.series ? seriesById.get(x.series) : null;
           const rows: [string, React.ReactNode][] = [
-            [t("First appearance", "初出"), x.first ? <span key="f">{x.first.publicationDate} — <Link href={l(`/publications/${x.first.id}`)}>{fullTitle(x.first)}</Link></span> : t("No dated work in the catalogue", "日付のある著作なし")],
+            [t("First appearance", "初出"), x.first ? <span key="f">{x.first.publicationDate} — <WorkLink id={x.first.id} locale={locale}>{fullTitle(x.first)}</WorkLink></span> : t("No dated work in the catalogue", "日付のある著作なし")],
             [t("Order", "成立順"), t(`${x.order} of ${theories.length}, by first appearance`, `初出順で${theories.length}中${x.order}番目`)],
-            [t("Latest work", "最新の著作"), x.latest && x.latest.id !== x.first?.id ? <span key="la">{x.latest.publicationDate} — <Link href={l(`/publications/${x.latest.id}`)}>{fullTitle(x.latest)}</Link></span> : "—"],
+            [t("Latest work", "最新の著作"), x.latest && x.latest.id !== x.first?.id ? <span key="la">{x.latest.publicationDate} — <WorkLink id={x.latest.id} locale={locale}>{fullTitle(x.latest)}</WorkLink></span> : "—"],
             [
               t("Core proposition", "基本命題"),
               x.proposition ? (
@@ -72,7 +73,7 @@ export default async function Theories({ params }: { params: Promise<{ locale: s
                   <span className="block">{x.proposition.text}</span>
                   <span className="block text-xs text-muted">
                     {x.proposition.source}
-                    {x.proposition.sourceWork && <> <Link href={l(`/publications/${x.proposition.sourceWork.id}`)}>{fullTitle(x.proposition.sourceWork)}</Link></>}
+                    {x.proposition.sourceWork && <> <WorkLink id={x.proposition.sourceWork.id} locale={locale}>{fullTitle(x.proposition.sourceWork)}</WorkLink></>}
                   </span>
                 </span>
               ) : (
@@ -94,7 +95,7 @@ export default async function Theories({ params }: { params: Promise<{ locale: s
                 {x.works.length} {t("works", "件")}
                 {ser && <> · <Link href={l(`/press/series/${ser.id}`)}>{t("all works in the P/A Press lineage", "P/A Press 理論系列の全著作")}</Link></>}
                 <span className="mt-1 block">
-                  {[...x.works].reverse().slice(0, 5).map((r) => <span key={r.id} className="block text-xs"><span className="mono text-muted">{r.publicationDate ?? "—"}</span> <Link href={l(`/publications/${r.id}`)}>{fullTitle(r)}</Link></span>)}
+                  {[...x.works].reverse().slice(0, 5).map((r) => <span key={r.id} className="block text-xs"><span className="mono text-muted">{r.publicationDate ?? "—"}</span> <WorkLink id={r.id} locale={locale}>{fullTitle(r)}</WorkLink></span>)}
                 </span>
               </span>,
             ],

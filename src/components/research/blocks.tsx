@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/catalog";
 import Link from "next/link";
 import { localePrefix } from "@/lib/i18n/config";
 import { nodeById } from "@/data/research/nodes";
@@ -164,7 +165,7 @@ export function ExperimentCard({ e, locale }: { e: ExperimentalResult; locale: L
       {e.paperIds && e.paperIds.length > 0 && (
         <p className="mt-3 text-sm">
           Reported in:{" "}
-          {e.paperIds.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<Link href={`${localePrefix(locale)}/publications/${id}`}>{r.title}</Link></span> : null; })}
+          {e.paperIds.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<WorkLink id={id} locale={locale}>{r.title}</WorkLink></span> : null; })}
         </p>
       )}
       <SourceList ids={e.evidenceReferences} locale={locale} />
@@ -179,7 +180,7 @@ export function PublicationRow({ p, locale }: { p: Publication; locale: Locale }
         {p.publicationDate ?? "Date not recorded"} · {p.venue} · {p.publicationType === "preprint" ? "Not peer reviewed" : "Peer review: not applicable / not stated"} · DOI: none recorded
       </p>
       <h3 className="serif text-lg leading-snug" lang={locale === "ja" ? "en" : undefined}>
-        <Link href={`${localePrefix(locale)}/publications/${p.id}`} className="text-foreground">{p.title}</Link>
+        <WorkLink id={p.id} locale={locale} className="text-foreground">{p.title}</WorkLink>
       </h3>
       {p.abstract && <p className="mt-1 max-w-[72ch] text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{p.abstract}</p>}
     </li>

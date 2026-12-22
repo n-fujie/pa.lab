@@ -3,7 +3,7 @@ import Image from "next/image";
 import { publicationImages } from "@/data/publication-images";
 import { notFound, permanentRedirect } from "next/navigation";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
-import { JsonLd } from "@/components/catalog";
+import { JsonLd, WorkLink } from "@/components/catalog";
 import { PhilPapersCopy } from "@/components/PhilPapersCopy";
 import { verifiedExternal, authorshipLabel, bookById, citationName, citationText, fullTitle, recordById, records, typeLabel, publicationLinks, isLegacyZenodoDoi, fullTextElsewhere, philarchiveCheckedAt, recordKeywords } from "@/lib/catalog";
 import { legacyPublicationTargets } from "@/lib/legacy";
@@ -20,7 +20,7 @@ import { DIVISION_BASIS_LABEL, DIVISION_LABEL, editionsOf, pressById, relatedWor
 import { Dl } from "@/components/press";
 import { areaById, areasOf, BASIS_LABEL, classificationOf, RESEARCH_TYPE, typeOf } from "@/data/areas";
 import { theoriesOf } from "@/data/theories";
-import { authorName, fullTextLink, latestRevision } from "@/lib/research-index";
+import { authorName, fullTextLink, hasReadingPage, latestRevision, readingPath } from "@/lib/research-index";
 
 export const dynamicParams = false;
 
@@ -55,6 +55,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     other.citation_pdf_url = r.hostedPdfs.map((f) => `${site.url}${servedPdfPath(r.id, f.name, locale === "ja" ? "ja" : "en")}`);
   } else if (r.pdf) other.citation_pdf_url = r.pdf;
   if (!r.sitePaper && recordKeywords(r).length) other.citation_keywords = recordKeywords(r).join("; ");
+  const reading = r.originalFiles?.findIndex(hasReadingPage) ?? -1;
+  if (reading >= 0) other.citation_fulltext_html_url = `${site.url}${readingPath(r.id, reading)}`;
   other.citation_abstract_html_url = `${site.url}/publications/${r.id}`;
   // Per-publication share card (Open Graph / X), readable without JavaScript.
   const image = { url: cardPath(r.id), width: CARD_WIDTH, height: CARD_HEIGHT, alt: fullTitle(r) };
@@ -183,7 +185,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
           <span className="block text-xs text-muted">{ja ? "この作品はPDFではなくDOCX・TXTで登録されました。閲覧用に、原本ファイルの本文をそのままPDFに組版したものです（内容の変更なし）。原本ファイルは下記。" : "This work was deposited as DOCX or TXT, not as PDF. This PDF is the text of the original file laid out for reading, without changes to its content. The original file is below."}</span>
         </span>
       ) : r.originalFiles?.length ? (
-        ja ? "PDFはありません。原本ファイル（下記）を公開しています。" : "No PDF. The original deposited file is available below."
+        ja ? "PDFはありません。本文はオンラインで読めます（下記）。" : "No PDF. The full text can be read online; the original file is below."
       ) : fullTextElsewhere(r.id) ? (
         <span key="phil">
           <a href={fullTextElsewhere(r.id)!.url} rel="noopener noreferrer">
@@ -202,8 +204,9 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       ? ([[
           ja ? "原本ファイル" : "Original file",
           <span key="orig">
-            {r.originalFiles.map((f) => (
+            {r.originalFiles.map((f, i) => (
               <span key={f.name} className="block">
+                {hasReadingPage(f) && <><a href={readingPath(r.id, i)}>{ja ? "オンラインで読む" : "Read online"}</a> · </>}
                 <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} {...(f.format === "txt" ? { target: "_blank", rel: "noopener" } : { download: f.originalName })}>{f.originalName}</a>{" "}
                 <span className="text-muted">· {f.format.toUpperCase()} · {(f.bytes / 1048576).toFixed(2)} MB</span>
                 <span className="mono block break-all text-xs text-muted">SHA-256 {f.sha256}</span>
@@ -230,11 +233,20 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <p className="mono mt-4 text-xs text-muted">
           {[...new Set(r.authors.map(authorName))].join("; ")} · {r.publicationDate ?? "Date not recorded"}
           {latestRevision(r) ? ` · revised ${latestRevision(r)}` : ""} · {RESEARCH_TYPE[typeOf(r.id)].en}
-          {fullTextLink(r) && <> · <a href={fullTextLink(r)!.url} rel="noopener">{ja ? "本文" : "Full text"} ({fullTextLink(r)!.label})</a></>}
         </p>
+        {fullTextLink(r) ? (
+          <p className="mt-6"><a href={fullTextLink(r)!.url} rel="noopener" className="inline-flex min-h-11 items-center border border-blue px-5 text-base">{ja ? "本文を読む" : "Read the paper"} ({fullTextLink(r)!.label}) →</a></p>
+        ) : (
+          <p className="mt-6 max-w-[68ch] border border-border bg-surface px-4 py-3 text-sm">
+            {ja ? "この著作の本文は現在公開されていません。このページは書誌情報のみです。" : "The full text of this work is not currently published. This page is its record."}
+            {editionsOf(r.id).filter((e) => recordById.get(e.id) && fullTextLink(recordById.get(e.id)!)).map((e) => (
+              <span key={e.id} className="block"><a href={fullTextLink(recordById.get(e.id)!)!.url} rel="noopener">{ja ? "同じ著作の別の版を読む" : "Read another edition of this work"} ({e.publicationDate ?? e.id})</a></span>
+            ))}
+          </p>
+        )}
         {publicationLinks(r).length > 0 && (
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
-            <span className="eyebrow self-center">{locale === "ja" ? "論文ページ" : "Open the work"}</span>
+            <span className="eyebrow self-center">{ja ? "外部の記録" : "External records"}</span>
             {publicationLinks(r).map((x) => <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label} ↗</a>)}
           </p>
         )}
@@ -259,6 +271,12 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
             )}
           </Section>
         )}
+        {publicationImages[r.id]?.filter((im) => im.video).map((im) => (
+          <figure key={im.video} className="mt-10 max-w-[960px]">
+            <video src={im.video} poster={im.src} aria-label={im.alt} autoPlay muted loop playsInline preload="metadata" width={im.width} height={im.height} className="block h-auto w-full" />
+            {im.caption && <figcaption className="mt-2 text-sm leading-relaxed text-muted">{im.caption}</figcaption>}
+          </figure>
+        ))}
         {(() => {
           // At most one image per work: the first still image chosen for it (figures inside the full text are untouched).
           const im = publicationImages[r.id]?.find((x) => !x.video);
@@ -341,7 +359,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
                   {rel.map((q) => (
                     <li key={q.id} className="border-b border-border py-2">
                       <span className="mono mr-3 text-xs text-muted">{q.record.publicationDate ?? "—"}</span>
-                      <Link href={`${L}/publications/${q.id}`}>{fullTitle(q.record)}</Link>
+                      <WorkLink id={q.id} locale={locale}>{fullTitle(q.record)}</WorkLink>
                     </li>
                   ))}
                 </ul>

@@ -1,6 +1,6 @@
+import { WorkLink } from "@/components/catalog";
 import Image from "next/image";
-import Link from "next/link";
-import { localePrefix, type Locale } from "@/lib/i18n/config";
+import { type Locale } from "@/lib/i18n/config";
 import { PageHeader, Section, Tag } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import publications from "@/data/catalog/publications.json";
@@ -240,7 +240,7 @@ export default async function CapitalPage({ params }: { params: Promise<{ locale
         <ul className="list-dash text-sm">
           {related.map((id) => {
             const r = recs.get(id);
-            return r ? <li key={id}><Link href={`${localePrefix(locale)}/publications/${id}`}>{r.title}</Link> <span className="mono text-xs text-muted">{r.publicationDate ?? ""}</span></li> : null;
+            return r ? <li key={id}><WorkLink id={id} locale={locale}>{r.title}</WorkLink> <span className="mono text-xs text-muted">{r.publicationDate ?? ""}</span></li> : null;
           })}
         </ul>
       </Section>

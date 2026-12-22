@@ -50,7 +50,9 @@ const ui = {
     of: (a: number, b: number) => `${a} of ${b} records`,
     noDate: "Date not recorded",
     revisedOn: "revised",
-    details: "Record",
+    details: "Details",
+    read: "Read",
+    noText: "Full text not published",
     more: (n: number) => `Show ${n} more`,
     reset: "Clear filters",
   },
@@ -77,6 +79,8 @@ const ui = {
     noDate: "日付記録なし",
     revisedOn: "改訂",
     details: "書誌情報",
+    read: "本文",
+    noText: "本文未公開",
     more: (n: number) => `さらに ${n} 件表示`,
     reset: "条件をクリア",
   },
@@ -210,13 +214,13 @@ export function PublicationSearch({ rows, programmes, areas, types, locale }: { 
               {r.a.length ? ` · ${r.a.map((x) => areaTitle.get(x)).join("; ")}` : ""}
             </p>
             <p lang={locale === "ja" ? "en" : undefined}>
-              <Link href={`${L}/publications/${r.id}`} className="serif text-base text-foreground">{r.t}</Link>
+              {r.f ? <a href={r.f.url} rel="noopener" className="serif text-base text-foreground">{r.t}</a> : <Link href={`${L}/publications/${r.id}`} className="serif text-base text-foreground">{r.t}</Link>}
               {r.s && <span className="text-sm text-muted"> — {r.s}</span>}
             </p>
             <p className="mono mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs">
-              {r.f && <a href={r.f.url} rel="noopener">{r.f.label}</a>}
+              {r.f ? <a href={r.f.url} rel="noopener">{t.read} ({r.f.label})</a> : <span className="text-muted">{t.noText}</span>}
               {r.doi && <span className="text-muted">DOI {r.doi}</span>}
-              {r.l.map(([label, url]) => <a key={label} href={url} rel="noopener noreferrer">{label}</a>)}
+              {r.l.filter(([, url]) => url !== r.f?.url).map(([label, url]) => <a key={label} href={url} rel="noopener noreferrer">{label}</a>)}
               {r.th.map(([id, title]) => <Link key={id} href={`${L}/theories#${id}`} className="text-muted">{title}</Link>)}
               <Link href={`${L}/publications/${r.id}`}>{t.details}</Link>
             </p>

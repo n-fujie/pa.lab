@@ -1,8 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { localeHref, localePrefix } from "@/lib/i18n/config";
 import { ArrowLink, Section } from "@/components/ui";
-import { JsonLd, PubItem, PubLinks } from "@/components/catalog";
+import { JsonLd, PubItem, PubLinks, WorkLink } from "@/components/catalog";
 import { bookById, books, records, recordById, selectedWorks } from "@/lib/catalog";
 import { recentPublications } from "@/lib/recent";
 import { identity } from "@/data/programmes";
@@ -75,8 +74,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </section>
 
       <figure className="mt-10">
-        <Image src="/video/xenoscience-reel.jpg" alt={t("A desert research installation of frames and transparent tubes (concept image from the Xenoscience programme)", "フレームと透明な管からなる砂漠の研究施設（ゼノサイエンス研究のコンセプト画像）")} width={1280} height={738} priority sizes="(min-width: 1280px) 1200px, 100vw" className="block h-auto w-full" />
-        <figcaption className="mt-2 text-xs text-muted">{t("Concept image from the Xenoscience programme. Not a photograph of an existing facility.", "ゼノサイエンス研究のコンセプト画像。実在する施設の写真ではありません。")}</figcaption>
+        <video src="/video/xenoscience-reel.mp4" poster="/video/xenoscience-reel.jpg" aria-label={t("A desert research installation of frames and transparent tubes (concept image from the Xenoscience programme)", "フレームと透明な管からなる砂漠の研究施設（ゼノサイエンス研究のコンセプト画像）")} autoPlay muted loop playsInline preload="auto" width={1280} height={738} className="block h-auto w-full" />
+        <figcaption className="mt-2 text-xs text-muted">{t("Concept video from the Xenoscience programme. Not footage of an existing facility.", "ゼノサイエンス研究のコンセプト映像。実在する施設の映像ではありません。")}</figcaption>
       </figure>
 
       {/* 3. Research areas */}
@@ -101,11 +100,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             const book = w.refs.find((x) => x.kind === "book");
             const r = pub ? recordById.get(pub.id) : undefined;
             const b = book ? bookById.get(book.id) : undefined;
-            const href = r ? l(`/publications/${r.id}`) : b ? l(`/books/${b.id}`) : l("/publications");
+            const href = b ? l(`/books/${b.id}`) : l("/publications");
             return (
               <li key={w.title} className="border-b border-border py-4">
                 {w.system && <p className="eyebrow mb-1">{w.system}</p>}
-                <h3 className="serif text-lg leading-snug"><Link href={href} className="text-foreground">{w.title}</Link></h3>
+                <h3 className="serif text-lg leading-snug">{r ? <WorkLink id={r.id} locale={locale} className="text-foreground" details={false}>{w.title}</WorkLink> : <Link href={href} className="text-foreground">{w.title}</Link>}</h3>
                 <p className="mono mt-1 text-xs text-muted">{r?.publicationDate ?? b?.date ?? b?.year ?? ""}</p>
                 {r && <PubLinks r={r} locale={locale} />}
                 {b && !r && <p className="mono mt-1 text-xs"><Link href={l(`/books/${b.id}`)}>{t("Book", "書籍")}</Link> · <a href={b.amazonUrl} rel="noopener noreferrer">Amazon</a></p>}

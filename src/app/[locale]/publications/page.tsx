@@ -49,8 +49,8 @@ export default async function Publications({ params }: { params: Promise<{ local
         lead={
           <p>
             {locale === "ja"
-              ? `Zenodo・ORCID・著者のPhilPapers / PhilArchive一覧から集めた${records.length}件（DOIと題名で重複を除去）。題名をクリックすると本サイトの論文ページが開きます。リポジトリやPhilArchiveへの登録は査読付き出版ではありません。`
-              : `${records.length} records from Zenodo, ORCID and the author's PhilPapers / PhilArchive list, deduplicated by DOI and title. Each title opens the work's page on this site. A repository or PhilArchive deposit is not peer-reviewed publication; no record here is marked as peer reviewed.`}
+              ? `Zenodo・ORCID・著者のPhilPapers / PhilArchive一覧から集めた${records.length}件（DOIと題名で重複を除去）。題名をクリックすると本文が開きます。リポジトリやPhilArchiveへの登録は査読付き出版ではありません。`
+              : `${records.length} records from Zenodo, ORCID and the author's PhilPapers / PhilArchive list, deduplicated by DOI and title. Each title opens the paper itself; Details opens its record. Works whose full text is not published are marked. A repository or PhilArchive deposit is not peer-reviewed publication; no record here is marked as peer reviewed.`}
           </p>
         }
       >

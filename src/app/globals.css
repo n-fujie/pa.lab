@@ -1,17 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  /* P/A Institute palette. White ground (22 December 2026, information-architecture revision) with the identity's
-     ink black and blue-grey accent; the warm surface and borders keep a trace of the earlier aged-paper ground.
-     --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
-  --background: #ffffff;
-  --surface: #f6f4f0;
-  --foreground: #1f1d1a;
-  --institutional-blue: #2f5266;
+  /* P/A Institute palette (author's specification, 2 December 2026): aged-paper beige, ink black, blue-grey accent.
+     Variable names kept from the first version; --institutional-blue is the link/accent colour. Colour never carries meaning alone. */
+  --background: #e8dccb;
+  --surface: #efe6d9;
+  --foreground: #24211d;
+  --institutional-blue: #39576b;
   --deep-red: #851826;
   --dark-brown: #57401f;
-  --border: #dcd6cc;
-  --muted: #57524a;
+  --border: #c4b6a3;
+  --muted: #59534b;
   color-scheme: light;
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;

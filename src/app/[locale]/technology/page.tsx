@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/catalog";
 import Link from "next/link";
 import { ArrowLink, PageHeader, Section } from "@/components/ui";
 import { localeHref, type Locale } from "@/lib/i18n/config";
@@ -100,7 +101,7 @@ export default async function Technology({ params }: { params: Promise<{ locale:
                 {x.text[ja ? "ja" : "en"]}
                 {x.sources.length > 0 && (
                   <span className="mt-1 block text-xs" lang="en">
-                    {x.sources.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<Link href={l(`/publications/${id}`)}>{r.title}</Link></span> : null; })}
+                    {x.sources.map((id, i) => { const r = recordById.get(id); return r ? <span key={id}>{i > 0 ? " · " : ""}<WorkLink id={id} locale={locale}>{r.title}</WorkLink></span> : null; })}
                   </span>
                 )}
               </dd>
@@ -124,7 +125,7 @@ export default async function Technology({ params }: { params: Promise<{ locale:
               {list.map((r) => (
                 <li key={r.id} className="border-b border-border py-2 text-sm">
                   <span className="mono mr-3 text-xs text-muted">{r.publicationDate ?? "—"}</span>
-                  <Link href={l(`/publications/${r.id}`)} className="text-foreground">{fullTitle(r)}</Link>
+                  <WorkLink id={r.id} locale={locale} className="text-foreground">{fullTitle(r)}</WorkLink>
                 </li>
               ))}
             </ul>

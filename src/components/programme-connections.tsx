@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/catalog";
 import Link from "next/link";
 import { localePrefix, type Locale } from "@/lib/i18n/config";
 import { recordById } from "@/lib/catalog";
@@ -117,7 +118,7 @@ export function ProgrammeConnectionList({ programme, locale }: { programme: Cros
                     })}
                     {c.records?.map((r) => {
                       const rec = recordById.get(r);
-                      return rec ? <li key={r}>Publication: <Link href={`${p}/publications/${r}`}>{rec.title}</Link> ({rec.publicationDate ?? "date not recorded"})</li> : null;
+                      return rec ? <li key={r}>Publication: <WorkLink id={r} locale={locale}>{rec.title}</WorkLink> ({rec.publicationDate ?? "date not recorded"})</li> : null;
                     })}
                     {c.manuscripts?.map((m) => (
                       <li key={m} className="text-muted">Manuscript, not yet public: {manuscript.get(m)?.title}</li>

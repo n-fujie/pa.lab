@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/catalog";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { localePrefix, type Locale } from "@/lib/i18n/config";
@@ -50,7 +51,7 @@ export function PressItem({ p, locale, showDivision = true }: { p: PressRecord; 
     <li className="border-b border-border py-3">
       <p className="mono mb-1 text-xs text-muted">{meta.join(" · ")}</p>
       <p className="serif text-base leading-snug md:text-lg" lang="en">
-        <Link href={`${localePrefix(locale)}/publications/${r.id}`} className="text-foreground">{fullTitle(r)}</Link>
+        <WorkLink id={r.id} locale={locale} className="text-foreground">{fullTitle(r)}</WorkLink>
       </p>
       {p.series.length > 0 && (
         <p className="mono mt-1 flex flex-wrap gap-x-3 text-xs">

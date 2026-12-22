@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/catalog";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLink, PageHeader, Section } from "@/components/ui";
@@ -66,7 +67,7 @@ export default async function AreaPage({ params }: { params: Promise<{ locale: s
           {works.slice(0, 40).map((r) => (
             <li key={r.id} className="border-b border-border py-2 text-sm">
               <span className="mono mr-3 text-xs text-muted">{r.publicationDate ?? "—"}</span>
-              <Link href={l(`/publications/${r.id}`)} className="text-foreground">{fullTitle(r)}</Link>
+              <WorkLink id={r.id} locale={locale} className="text-foreground">{fullTitle(r)}</WorkLink>
               <span className="ml-2 text-xs text-muted">· {RESEARCH_TYPE[typeOf(r.id)][ja ? "ja" : "en"]}</span>
             </li>
           ))}

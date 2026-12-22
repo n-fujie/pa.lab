@@ -84,6 +84,24 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
   console.log(`static-pages: ${files} stored files copied from the P/A Press store; ${bucketed} served from object storage; ${redirects.length} redirects from replaced files`);
 }
 
+// Reading pages (/publications/<id>/read) of the DOCX and TXT originals, then a check that every link to one resolves.
+{
+  const { execFileSync } = await import("node:child_process");
+  execFileSync("python3", ["-I", "scripts/reading-pages.py", ".", to], { stdio: "inherit" });
+  const linked = new Set();
+  const scan = (dir) => {
+    for (const name of readdirSync(dir)) {
+      const p = join(dir, name);
+      if (statSync(p).isDirectory()) scan(p);
+      else if (name.endsWith(".html")) for (const m of readFileSync(p, "utf8").matchAll(/\/publications\/[\w-]+\/read(?:-\d+)?(?=["\\])/g)) linked.add(m[0]);
+    }
+  };
+  scan(from);
+  const dead = [...linked].filter((u) => !existsSync(join(to, `${u}.html`)));
+  if (dead.length) { console.error(`static-pages: ✗ ${dead.length} links to missing reading pages: ${dead.slice(0, 5).join(", ")}`); process.exit(1); }
+  console.log(`static-pages: ${linked.size} linked reading pages, all present`);
+}
+
 // Same security headers as next.config.ts for the static pages (CSP etc.). PDFs keep their own rules in the Worker.
 const csp = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
 // Header rules match URL paths (/about), not file names. PDFs (/papers/...) may be framed by the homepage.

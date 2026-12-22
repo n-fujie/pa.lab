@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { localePrefix } from "@/lib/i18n/config";
-import { bookCover, publicationLinks, type Book, type CatalogRecord } from "@/lib/catalog";
+import { bookCover, publicationLinks, recordById, type Book, type CatalogRecord } from "@/lib/catalog";
+import { fullTextLink } from "@/lib/research-index";
 import type { Locale } from "@/lib/i18n/config";
 
 export function JsonLd({ data }: { data: unknown }) {
@@ -9,27 +10,49 @@ export function JsonLd({ data }: { data: unknown }) {
 
 type PubLike = Pick<CatalogRecord, "id" | "title" | "subtitle" | "publicationDate" | "doi" | "philpapersRecord" | "philarchiveRecord" | "zenodoRecord"> & { inCatalog?: boolean };
 
+/**
+ * A work's title in a list. It opens the paper itself (PDF, reading page, or PhilArchive copy); the record page is a separate
+ * "Details" link. A work whose full text is not published opens its record page and says so.
+ */
+export function WorkLink({ id, locale, children, className, details = true }: { id: string; locale: Locale; children: React.ReactNode; className?: string; details?: boolean }) {
+  const r = recordById.get(id);
+  const text = r ? fullTextLink(r) : null;
+  const record = `${localePrefix(locale)}/publications/${id}`;
+  const ja = locale === "ja";
+  return (
+    <>
+      {text ? <a href={text.url} rel="noopener" className={className}>{children}</a> : <Link href={record} className={className}>{children}</Link>}
+      {details && (
+        <span className="mono whitespace-nowrap text-xs text-muted">
+          {" "}{text ? <Link href={record} className="text-muted">{ja ? "書誌" : "Details"}</Link> : ja ? "（本文未公開）" : "(record only)"}
+        </span>
+      )}
+    </>
+  );
+}
+
 /** Source links for one work, as plain anchors. */
 export function PubLinks({ r, locale, details = true }: { r: PubLike; locale: Locale; details?: boolean }) {
   const links = publicationLinks(r);
+  const rec = recordById.get(r.id);
+  const text = rec ? fullTextLink(rec) : null;
   return (
     <p className="mono mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs">
-      {links.map((x) => (
+      {text ? <a href={text.url} rel="noopener">{locale === "ja" ? "本文を読む" : "Read the paper"}</a> : <span className="text-muted">{locale === "ja" ? "本文未公開" : "Full text not published"}</span>}
+      {links.filter((x) => x.url !== text?.url).map((x) => (
         <a key={x.label} href={x.url} rel="noopener noreferrer">
           {x.label}
         </a>
       ))}
       {details && r.inCatalog !== false && (
-        <Link href={`${localePrefix(locale)}/publications/${r.id}`}>{locale === "ja" ? "書誌情報" : "Record details"}</Link>
+        <Link href={`${localePrefix(locale)}/publications/${r.id}`}>{locale === "ja" ? "書誌情報" : "Details"}</Link>
       )}
     </p>
   );
 }
 
-/** One line in a publication list. The title opens the work's page on this site; DOI and PhilPapers links are listed under it. */
+/** One line in a publication list. The title opens the paper itself; DOI and PhilPapers links are listed under it. */
 export function PubItem({ r, locale, note }: { r: PubLike; locale: Locale; note?: string }) {
-  const href = `${localePrefix(locale)}/publications/${r.id}`;
-  const external = href.startsWith("http");
   return (
     <li className="border-b border-border py-4">
       <p className="mono mb-1 text-xs text-muted">
@@ -38,11 +61,7 @@ export function PubItem({ r, locale, note }: { r: PubLike; locale: Locale; note?
         {note ? ` · ${note}` : ""}
       </p>
       <h3 className="serif text-lg leading-snug" lang={locale === "ja" ? "en" : undefined}>
-        {external ? (
-          <a href={href} rel="noopener noreferrer" className="text-foreground">{r.title}</a>
-        ) : (
-          <Link href={href} className="text-foreground">{r.title}</Link>
-        )}
+        <WorkLink id={r.id} locale={locale} className="text-foreground" details={false}>{r.title}</WorkLink>
       </h3>
       {r.subtitle && <p className="mt-0.5 text-sm text-muted" lang={locale === "ja" ? "en" : undefined}>{r.subtitle}</p>}
       <PubLinks r={r} locale={locale} />
