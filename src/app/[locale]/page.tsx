@@ -178,7 +178,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <div className="prose-block text-sm">
             <p>
               {t(
-                `P/A Institute is an independent research lab founded by ${identity.person}, theorist and philosophical author. Its work is published on this site, with records on ORCID, PhilPapers and PhilArchive. Preprints and repository deposits listed here are not peer reviewed unless a record says otherwise.`,
+                `P/A Institute is an independent research lab founded by ${identity.person}, researcher, developer and theorist. Its work is published on this site, with records on ORCID, PhilPapers and PhilArchive. Preprints and repository deposits listed here are not peer reviewed unless a record says otherwise.`,
                 `P/A Instituteは、理論家・哲学的著者の${identity.person}が設立した独立研究所です。研究成果は本サイトで公開し、ORCID・PhilPapers・PhilArchiveにも記録しています。ここに掲載するプレプリントやリポジトリ登録は、記録に明記がない限り査読を経ていません。`,
               )}
             </p>

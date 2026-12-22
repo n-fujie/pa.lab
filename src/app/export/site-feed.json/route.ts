@@ -1,5 +1,6 @@
-import { fullTextElsewhere, recordById, recordUrl, type CatalogRecord } from "@/lib/catalog";
+import { checkedFullText, fullTextElsewhere, recordById, recordUrl, type CatalogRecord } from "@/lib/catalog";
 import { servedPdfPath } from "@/lib/pdf-store";
+import { hasReadingPage, readingPath } from "@/lib/research-index";
 import { versionPdfPath } from "@/lib/site-papers";
 import { site } from "@/lib/site";
 import ledgerJson from "@/data/catalog/ledger.json";
@@ -60,6 +61,8 @@ function filesOf(w: LedgerWork) {
   }[] = [];
   /** PDFs laid out from a DOCX/TXT original for reading (content unchanged); never the deposited PDF. */
   const renderings: { url: string; bytes: number | null; from: string }[] = [];
+  /** Pages that show the text of a DOCX/TXT original in the browser (scripts/reading-pages.py), newest version first. */
+  const readings: { url: string; from: string }[] = [];
   const many = w.records.length > 1;
   for (const rec of [...w.records].reverse()) {
     const r = recordById.get(rec.id);
@@ -95,6 +98,9 @@ function filesOf(w: LedgerWork) {
           name: f.originalName,
           bytes: f.bytes,
         });
+    r?.originalFiles?.forEach((f, n) => {
+      if (hasReadingPage(f)) readings.push({ url: `${site.url}${readingPath(r.id, n)}`, from: f.format });
+    });
     if (r?.renderedPdfs)
       for (const f of r.renderedPdfs)
         renderings.push({
@@ -108,7 +114,7 @@ function filesOf(w: LedgerWork) {
     for (const f of w.files)
       if (f.state === "homepage-only" && f.url)
         pdfs.push({ url: f.url, bytes: f.bytes, label: "PDF" });
-  return { pdfs, originals, renderings };
+  return { pdfs, originals, renderings, readings };
 }
 
 export function GET() {
@@ -124,14 +130,18 @@ export function GET() {
         : (latest?.id ?? w.id).toLowerCase());
     while (used.has(slug)) slug = `${slug}-2`;
     used.add(slug);
-    const { pdfs, originals, renderings } = filesOf(w);
+    const { pdfs, originals, renderings, readings } = filesOf(w);
     /** PhilArchive page of a full text that was opened and checked; PhilPapers alone is a bibliographic record. */
-    const elsewhere = w.records.map((x) => fullTextElsewhere(x.id)).find(Boolean) ?? null;
+    const elsewhere =
+      w.records.map((x) => fullTextElsewhere(x.id)).find(Boolean) ??
+      // A work listed on PhilPapers that has no record page on this site.
+      w.philpapers.map((p) => checkedFullText(p.url.split("/rec/")[1] ?? "")).find(Boolean) ??
+      null;
     const philarchive = elsewhere?.url ?? null;
     return {
       slug,
       /** Other homepage URLs of the same work (entries merged into it); the homepage redirects them here. */
-      aliases: w.homepage.slice(1).map((x) => x.slug).filter((x) => x !== slug),
+      aliases: [...w.homepage.slice(1).map((x) => x.slug), ...w.records.map((x) => x.paid?.replace(/^PAID:(\d{4}):(\d+)$/, "paid-$1-$2")).filter((x): x is string => !!x)].filter((x) => x !== slug),
       paid: latest?.paid ?? null,
       title: w.title,
       subtitle: w.subtitle,
@@ -165,6 +175,7 @@ export function GET() {
       philarchiveFormat: elsewhere?.format ?? null,
       pdfs,
       renderings,
+      readings,
       originals,
       philpapers:
         w.philpapers

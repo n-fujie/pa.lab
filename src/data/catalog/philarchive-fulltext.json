@@ -2,9 +2,9 @@
  "checkedAt": "2026-12-05",
  "method": "Each PhilPapers/PhilArchive record opened in a browser on philarchive.org/rec/<id>; full text = the record's Download file fetched from philarchive.org/archive/<id> (HTTP 200, PDF or DOCX by its first bytes).",
  "summary": {
-  "fullTextPdf": 58,
-  "fullTextDocx": 59,
-  "bibliographicOnly": 16,
+  "fullTextPdf": 61,
+  "fullTextDocx": 230,
+  "bibliographicOnly": 19,
   "notChecked": 0
  },
  "records": {
@@ -824,6 +824,1247 @@
    "format": "docx",
    "page": "https://philarchive.org/rec/FUJPTW",
    "title": "P/A — THE DICTIONARY OF OPERATIONAL PHILOSOPHY Reality, Ontology, Knowledge, Concepts, Science, Artificial Intelligence, and the Operational Genesis of Philosophical Distinctions"
+  },
+  "FUJTPO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTPO-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJOSA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOSA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTAO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTAO-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXOW": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXOW",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCGE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCGE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJABI-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJABI-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHRI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHRI",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJOAO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOAO-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXOT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXOT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXOM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXOM",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCTO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCTO-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTTE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTTE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJPAI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPAI",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJPOS-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPOS-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXXK": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXXK",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHDR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHDR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCSE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCSE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWBW": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWBW",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCXA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCXA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHCM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHCM",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTTO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTTO-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJROO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJROO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDR-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDR-4",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDR-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDR-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJNOS-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJNOS-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJROS-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJROS-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJROS-2": {
+   "fullText": false,
+   "format": null,
+   "title": null,
+   "reason": "no file linked on the PhilPapers record",
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTOO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOO-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDT-5": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDT-5",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJZSR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJZSR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJESO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJESO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJROB": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJROB",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTMO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTMO-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJAII": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJAII",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHHL": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJHHL",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTCA-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTCA-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJIOT-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJIOT-4",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJSOS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJSOS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXIT": {
+   "fullText": false,
+   "format": null,
+   "title": null,
+   "reason": "no file linked on the PhilPapers record",
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHDT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHDT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTOM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOM",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDN": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDN",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDT-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDT-4",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXEM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXEM",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJPED": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPED",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTOS-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOS-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDT-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDT-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCPP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCPP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCTB": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCTB",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJDPP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDPP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHFP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHFP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJPEO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPEO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTSO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTSO-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWCT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWCT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWIE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWIE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWIR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWIR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWRO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWRO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDT-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDT-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJMIN": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJMIN",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTOD-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOD-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTPA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTPA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJAHO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJAHO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHDW": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHDW",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJORA-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJORA-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJPAT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPAT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTEV": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTEV",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTFI-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTFI-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTOS-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOS-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTQQ": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTQQ",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJBFF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJBFF",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJBTC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJBTC",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCST": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCST",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJGAA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJGAA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJJDN": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJJDN",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJORA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJORA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXOA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXOA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHAI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHAI",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJOWO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOWO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJRET": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJRET",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXPF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXPF",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCAS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCAS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJDXR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDXR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJMAI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJMAI",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJDCH": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDCH",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWRW": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWRW",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDX-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDX-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJDPL": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDPL",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHMS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHMS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJIWC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJIWC",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJIWO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJIWO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJOEA-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOEA-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTEO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTEO-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJLBF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJLBF",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTOH-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTOH-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDF",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOOSP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOOSP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTES": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTES",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDA-4": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDA-4",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOXOL": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOXOL",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXOS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXOS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXOS-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXOS-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOCOD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOCOD",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOHFC-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOHFC-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJIAF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJIAF",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOODI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOODI",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOQTA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOQTA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWDD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWDD",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOHIT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOHIT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOTWD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOTWD",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWDM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWDM",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOFPS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOFPS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOCTE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOCTE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOXBP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOXBP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOHFC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOHFC",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOHME": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOHME",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOIII": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOIII",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOOAP-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOOAP-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOODR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOODR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWDL": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWDL",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWCI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWCI",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOXXQ": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOXXQ",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOXHC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOXHC",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOXHO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOXHO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOCXR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOCXR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOCOP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOCOP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOHDO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOHDO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOPOP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOPOP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAORTB": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAORTB",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWDT-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWDT-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWDT-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWDT-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOZSD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOZSD",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAODWE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAODWE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOIGI": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOIGI",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOOMC": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOOMC",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOTVP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOTVP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWCT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWCT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOHDE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOHDE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJIAT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJIAT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOTEA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOTEA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDA-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDA-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWDS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWDS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOAAT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOAAT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOBOA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOBOA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWOS": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWOS",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOXFT": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOXFT",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJQEN": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJQEN",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCOT-5": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCOT-5",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJDSN": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDSN",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJOTO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOTO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDR-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDR-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDE-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDE-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXFM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXFM",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTHA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTHA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWAO-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWAO-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJOSE": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJOSE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOOAP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOOAP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJOPT-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJOPT-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJORR": {
+   "fullText": false,
+   "format": null,
+   "title": null,
+   "reason": "no file linked on the PhilPapers record",
+   "checkedAt": "2026-12-23"
+  },
+  "FUJRWP": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJRWP",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTMM": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTMM",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTPE-2": {
+   "fullText": true,
+   "format": "pdf",
+   "page": "https://philarchive.org/rec/FUJTPE-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJTZS-2": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJTZS-2",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJWDA-5": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJWDA-5",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "NAOWOR": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/NAOWOR",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXCF": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXCF",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJHCA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJHCA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJACO": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJACO",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJXCZ": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJXCZ",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJDTD": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJDTD",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJPTA": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJPTA",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCBE": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCBE",
+   "title": null,
+   "checkedAt": "2026-12-23"
+  },
+  "FUJCPO-3": {
+   "fullText": true,
+   "format": "docx",
+   "page": "https://philarchive.org/rec/FUJCPO-3",
+   "title": null,
+   "checkedAt": "2026-12-23"
   }
- }
+ },
+ "recheckedAt": "2026-12-23",
+ "recheck": "2026-12-23: 178 works listed on the author's PhilPapers page but shown here without text. Each record page opened on philpapers.org; full text = the record links philpapers.org/archive/<id>.<ext> and that file answers 200 as DOCX or PDF; titles compared with the catalogue. 167 have a full text, 11 do not. Eleven more were found in the author's own works list on PhilPapers (422 entries) by full title."
 }

@@ -278,12 +278,17 @@ const philarchiveFullText = philarchiveFullTextJson as unknown as {
   records: Record<string, { fullText: boolean; format: string | null; page: string | null }>;
 };
 export const philarchiveCheckedAt = philarchiveFullText.checkedAt;
+/** The checked full text of one PhilPapers/PhilArchive record, by its id (FUJXES). */
+export function checkedFullText(remoteId: string): { url: string; format: string } | null {
+  const f = philarchiveFullText.records[remoteId];
+  return f?.fullText && f.page && f.format ? { url: f.page, format: f.format } : null;
+}
 /** Where the full text of a work can be opened (PhilArchive, or its PhilPapers page when PhilArchive has no record page), and its file format. */
 export function fullTextElsewhere(id: string): { url: string; format: string } | null {
   for (const svc of ["philarchive", "philpapers"] as const) {
     const l = externalLinks[`${id}|${svc}`];
-    const f = l && SHOWN_STATUS.has(l.status) ? philarchiveFullText.records[l.remoteId] : undefined;
-    if (f?.fullText && f.page && f.format) return { url: f.page, format: f.format };
+    const f = l && SHOWN_STATUS.has(l.status) ? checkedFullText(l.remoteId) : null;
+    if (f) return f;
   }
   return null;
 }

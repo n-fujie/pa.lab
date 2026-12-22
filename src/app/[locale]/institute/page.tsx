@@ -44,7 +44,7 @@ export default async function Institute({ params }: { params: Promise<{ locale: 
               Xenoscience, ANESCIRE, and related philosophical and experimental programmes.
             </p>
             <p>
-              Naoto Fujie is a theorist and philosophical author. There is no current institutional affiliation with a university or academic department.
+              Naoto Fujie is a researcher, developer and theorist. There is no current institutional affiliation with a university or academic department.
               The research is self-directed and self-funded. Institutional affiliations, academic degrees, appointments, or awards are not claimed beyond
               what is verifiable. The work is conducted through P/A Institute and Plato Design.
             </p>

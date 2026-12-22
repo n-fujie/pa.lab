@@ -268,10 +268,10 @@ export const identity = {
     "人工知能、新興技術、人間の変容、そして科学的探究の未来を研究する独立研究所です。",
     "哲学理論、計算システム、実験方法論を開発し、文明の技術的変容を批判的に研究しています。",
   ],
-  founderRole: "Founder · Theorist · Philosophical Author",
-  founderRoleJa: "創設者・理論家・哲学的著者",
+  founderRole: "Founder · Researcher · Developer · Theorist",
+  founderRoleJa: "創設者・研究者・開発者・理論家",
   person: "Naoto Fujie",
-  role: "Theorist · Philosophical Author",
+  role: "Researcher · Developer · Theorist",
   /** Former identity text, kept for the About page. */
   formerName: "p/A — Philosophical AI",
   formerTagline: "Independent Research in Philosophy, Science, and Technology",

@@ -9,17 +9,17 @@
    "zenodoFiles": 750,
    "homepageEntries": 321,
    "homepagePdfs": 19,
-   "verifiedPhilPapersLinks": 134
+   "verifiedPhilPapersLinks": 304
   },
   "entriesBeforeDedup": 1094,
-  "works": 768,
+  "works": 764,
   "byStatus": {
    "pdf": 123,
    "original-file": 386,
    "recovered-not-published": 0,
    "held": 0,
    "lost": 231,
-   "no-file-known": 28
+   "no-file-known": 24
   },
   "searched": [
    "the original Zenodo deposits: 733 records, 750 files, each checked against the MD5/SHA-256 the repository published",
@@ -28,8 +28,8 @@
    "the full Git history of 73 local and GitHub repositories (11,888 document blobs in every commit, by size and MD5)",
    "P/A storage, existing backups (pa-backups) and the static files of the personal homepage"
   ],
-  "homepageMatched": 310,
-  "homepageUnmatched": 11
+  "homepageMatched": 314,
+  "homepageUnmatched": 7
  },
  "works": [
   {
@@ -6063,22 +6063,12 @@
      "id": "FUJCPO-4",
      "url": "https://philpapers.org/rec/FUJCPO-4",
      "match": "exact"
-    },
-    {
-     "service": "philpapers",
-     "id": "FUJCPO-3",
-     "url": "https://philpapers.org/rec/FUJCPO-3",
-     "match": "listed on the author's PhilPapers page"
     }
    ],
    "homepage": [
     {
      "slug": "fujcpo-4",
      "match": "verified PhilPapers link"
-    },
-    {
-     "slug": "fujcpo-3",
-     "match": "same title, author and year"
     }
    ],
    "files": [
@@ -6348,13 +6338,13 @@
      "service": "philpapers",
      "id": "FUJTPO-3",
      "url": "https://philpapers.org/rec/FUJTPO-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtpo-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7140,13 +7130,13 @@
      "service": "philpapers",
      "id": "FUJOSA",
      "url": "https://philpapers.org/rec/FUJOSA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujosa",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7236,13 +7226,13 @@
      "service": "philpapers",
      "id": "FUJTAO-2",
      "url": "https://philpapers.org/rec/FUJTAO-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtao-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7506,13 +7496,13 @@
      "service": "philpapers",
      "id": "FUJXOW",
      "url": "https://philpapers.org/rec/FUJXOW",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxow",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7602,13 +7592,13 @@
      "service": "philpapers",
      "id": "FUJCGE",
      "url": "https://philpapers.org/rec/FUJCGE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcge",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7650,13 +7640,13 @@
      "service": "philpapers",
      "id": "FUJABI-2",
      "url": "https://philpapers.org/rec/FUJABI-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujabi-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7698,13 +7688,13 @@
      "service": "philpapers",
      "id": "FUJHRI",
      "url": "https://philpapers.org/rec/FUJHRI",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhri",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7746,13 +7736,13 @@
      "service": "philpapers",
      "id": "FUJOAO-3",
      "url": "https://philpapers.org/rec/FUJOAO-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujoao-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7794,13 +7784,13 @@
      "service": "philpapers",
      "id": "FUJXOT",
      "url": "https://philpapers.org/rec/FUJXOT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxot",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7842,13 +7832,13 @@
      "service": "philpapers",
      "id": "FUJXOM",
      "url": "https://philpapers.org/rec/FUJXOM",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxom",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -7890,13 +7880,13 @@
      "service": "philpapers",
      "id": "FUJCTO-2",
      "url": "https://philpapers.org/rec/FUJCTO-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcto-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8001,8 +7991,20 @@
      "page": "https://www.painstitute.io/publications/zenodo-23462966"
     }
    ],
-   "philpapers": [],
-   "homepage": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJRWP",
+     "url": "https://philpapers.org/rec/FUJRWP",
+     "match": "exact"
+    }
+   ],
+   "homepage": [
+    {
+     "slug": "fujrwp",
+     "match": "verified PhilPapers link"
+    }
+   ],
    "files": [
     {
      "name": "Reality_Without_Passing_Through_Intelligence_PA_Bibliography_Reproduction_Integrated_EN.docx",
@@ -8078,13 +8080,13 @@
      "service": "philpapers",
      "id": "FUJTTE",
      "url": "https://philpapers.org/rec/FUJTTE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtte",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8184,13 +8186,13 @@
      "service": "philpapers",
      "id": "FUJPAI",
      "url": "https://philpapers.org/rec/FUJPAI",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujpai",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8232,13 +8234,13 @@
      "service": "philpapers",
      "id": "FUJPOS-2",
      "url": "https://philpapers.org/rec/FUJPOS-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujpos-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8280,13 +8282,13 @@
      "service": "philpapers",
      "id": "FUJXXK",
      "url": "https://philpapers.org/rec/FUJXXK",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxxk",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8323,8 +8325,20 @@
      "page": "https://www.painstitute.io/publications/zenodo-23429467"
     }
    ],
-   "philpapers": [],
-   "homepage": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJXCF",
+     "url": "https://philpapers.org/rec/FUJXCF",
+     "match": "exact"
+    }
+   ],
+   "homepage": [
+    {
+     "slug": "fujxcf",
+     "match": "verified PhilPapers link"
+    }
+   ],
    "files": [
     {
      "name": "Xenoscience_City_Urban_Philosophy_Publication_Final_2026-10-17.docx",
@@ -8364,13 +8378,13 @@
      "service": "philpapers",
      "id": "FUJHDR",
      "url": "https://philpapers.org/rec/FUJHDR",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhdr",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8412,13 +8426,13 @@
      "service": "philpapers",
      "id": "FUJCSE",
      "url": "https://philpapers.org/rec/FUJCSE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcse",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8460,13 +8474,13 @@
      "service": "philpapers",
      "id": "FUJWBW",
      "url": "https://philpapers.org/rec/FUJWBW",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwbw",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8508,13 +8522,13 @@
      "service": "philpapers",
      "id": "FUJCXA",
      "url": "https://philpapers.org/rec/FUJCXA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcxa",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8556,13 +8570,13 @@
      "service": "philpapers",
      "id": "FUJHCM",
      "url": "https://philpapers.org/rec/FUJHCM",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhcm",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8604,13 +8618,13 @@
      "service": "philpapers",
      "id": "FUJTTO-2",
      "url": "https://philpapers.org/rec/FUJTTO-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtto-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8652,13 +8666,13 @@
      "service": "philpapers",
      "id": "FUJROO",
      "url": "https://philpapers.org/rec/FUJROO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujroo",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8700,13 +8714,13 @@
      "service": "philpapers",
      "id": "FUJWDR-4",
      "url": "https://philpapers.org/rec/FUJWDR-4",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdr-4",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8748,13 +8762,13 @@
      "service": "philpapers",
      "id": "FUJWDR-3",
      "url": "https://philpapers.org/rec/FUJWDR-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdr-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -8839,8 +8853,20 @@
      "page": "https://www.painstitute.io/publications/zenodo-23333621"
     }
    ],
-   "philpapers": [],
-   "homepage": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJCPO-3",
+     "url": "https://philpapers.org/rec/FUJCPO-3",
+     "match": "exact"
+    }
+   ],
+   "homepage": [
+    {
+     "slug": "fujcpo-3",
+     "match": "verified PhilPapers link"
+    }
+   ],
    "files": [
     {
      "name": "Critical_Points_of_Science_and_Nonscience_FINAL_INDEPENDENT_ARTICLE.docx",
@@ -8923,7 +8949,14 @@
      "page": "https://www.painstitute.io/publications/zenodo-23331472"
     }
    ],
-   "philpapers": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJHCA",
+     "url": "https://philpapers.org/rec/FUJHCA",
+     "match": "exact"
+    }
+   ],
    "homepage": [],
    "files": [
     {
@@ -8964,13 +8997,13 @@
      "service": "philpapers",
      "id": "FUJNOS-2",
      "url": "https://philpapers.org/rec/FUJNOS-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujnos-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9012,13 +9045,13 @@
      "service": "philpapers",
      "id": "FUJROS-3",
      "url": "https://philpapers.org/rec/FUJROS-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujros-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9060,13 +9093,13 @@
      "service": "philpapers",
      "id": "FUJROS-2",
      "url": "https://philpapers.org/rec/FUJROS-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujros-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9108,13 +9141,13 @@
      "service": "philpapers",
      "id": "FUJTOO-2",
      "url": "https://philpapers.org/rec/FUJTOO-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtoo-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9156,13 +9189,13 @@
      "service": "philpapers",
      "id": "FUJWDT-5",
      "url": "https://philpapers.org/rec/FUJWDT-5",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdt-5",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9204,13 +9237,13 @@
      "service": "philpapers",
      "id": "FUJZSR",
      "url": "https://philpapers.org/rec/FUJZSR",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujzsr",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9252,13 +9285,13 @@
      "service": "philpapers",
      "id": "FUJESO",
      "url": "https://philpapers.org/rec/FUJESO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujeso",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9300,13 +9333,13 @@
      "service": "philpapers",
      "id": "FUJROB",
      "url": "https://philpapers.org/rec/FUJROB",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujrob",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9348,13 +9381,13 @@
      "service": "philpapers",
      "id": "FUJTMO-3",
      "url": "https://philpapers.org/rec/FUJTMO-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtmo-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9396,13 +9429,13 @@
      "service": "philpapers",
      "id": "FUJAII",
      "url": "https://philpapers.org/rec/FUJAII",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujaii",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9452,13 +9485,13 @@
      "service": "philpapers",
      "id": "FUJHHL",
      "url": "https://philpapers.org/rec/FUJHHL",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhhl",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9511,13 +9544,13 @@
      "service": "philpapers",
      "id": "FUJTCA-3",
      "url": "https://philpapers.org/rec/FUJTCA-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtca-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9554,8 +9587,20 @@
      "page": "https://www.painstitute.io/publications/zenodo-23291195"
     }
    ],
-   "philpapers": [],
-   "homepage": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJWDA-5",
+     "url": "https://philpapers.org/rec/FUJWDA-5",
+     "match": "exact"
+    }
+   ],
+   "homepage": [
+    {
+     "slug": "fujwda-5",
+     "match": "verified PhilPapers link"
+    }
+   ],
    "files": [
     {
      "name": "Autonomous_Scientific_Reality_Publication_Corrections.docx",
@@ -9595,13 +9640,13 @@
      "service": "philpapers",
      "id": "FUJIOT-4",
      "url": "https://philpapers.org/rec/FUJIOT-4",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujiot-4",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9643,13 +9688,13 @@
      "service": "philpapers",
      "id": "FUJSOS",
      "url": "https://philpapers.org/rec/FUJSOS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujsos",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9691,13 +9736,13 @@
      "service": "philpapers",
      "id": "FUJWDS",
      "url": "https://philpapers.org/rec/FUJWDS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwds",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9739,13 +9784,13 @@
      "service": "philpapers",
      "id": "FUJXIT",
      "url": "https://philpapers.org/rec/FUJXIT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxit",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9787,13 +9832,13 @@
      "service": "philpapers",
      "id": "FUJHDT",
      "url": "https://philpapers.org/rec/FUJHDT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhdt",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9835,13 +9880,13 @@
      "service": "philpapers",
      "id": "FUJTOM",
      "url": "https://philpapers.org/rec/FUJTOM",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtom",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9883,13 +9928,13 @@
      "service": "philpapers",
      "id": "FUJWDN",
      "url": "https://philpapers.org/rec/FUJWDN",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdn",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9931,13 +9976,13 @@
      "service": "philpapers",
      "id": "FUJWDT-4",
      "url": "https://philpapers.org/rec/FUJWDT-4",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdt-4",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -9979,13 +10024,13 @@
      "service": "philpapers",
      "id": "FUJXEM",
      "url": "https://philpapers.org/rec/FUJXEM",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxem",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10027,13 +10072,13 @@
      "service": "philpapers",
      "id": "FUJPED",
      "url": "https://philpapers.org/rec/FUJPED",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujped",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10075,13 +10120,13 @@
      "service": "philpapers",
      "id": "FUJTOS-3",
      "url": "https://philpapers.org/rec/FUJTOS-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtos-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10123,13 +10168,13 @@
      "service": "philpapers",
      "id": "FUJWDT-3",
      "url": "https://philpapers.org/rec/FUJWDT-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdt-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10171,13 +10216,13 @@
      "service": "philpapers",
      "id": "FUJCPP",
      "url": "https://philpapers.org/rec/FUJCPP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcpp",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10219,13 +10264,13 @@
      "service": "philpapers",
      "id": "FUJCTB",
      "url": "https://philpapers.org/rec/FUJCTB",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujctb",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10267,13 +10312,13 @@
      "service": "philpapers",
      "id": "FUJDPP",
      "url": "https://philpapers.org/rec/FUJDPP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujdpp",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10315,13 +10360,13 @@
      "service": "philpapers",
      "id": "FUJHFP",
      "url": "https://philpapers.org/rec/FUJHFP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhfp",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10411,13 +10456,13 @@
      "service": "philpapers",
      "id": "FUJPEO",
      "url": "https://philpapers.org/rec/FUJPEO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujpeo",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10459,13 +10504,13 @@
      "service": "philpapers",
      "id": "FUJTSO-3",
      "url": "https://philpapers.org/rec/FUJTSO-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtso-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10507,13 +10552,13 @@
      "service": "philpapers",
      "id": "FUJWCT",
      "url": "https://philpapers.org/rec/FUJWCT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwct",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10555,13 +10600,13 @@
      "service": "philpapers",
      "id": "FUJWIE",
      "url": "https://philpapers.org/rec/FUJWIE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwie",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10603,13 +10648,13 @@
      "service": "philpapers",
      "id": "FUJWIR",
      "url": "https://philpapers.org/rec/FUJWIR",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwir",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10651,13 +10696,13 @@
      "service": "philpapers",
      "id": "FUJWRO",
      "url": "https://philpapers.org/rec/FUJWRO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwro",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10699,13 +10744,13 @@
      "service": "philpapers",
      "id": "FUJWDT-2",
      "url": "https://philpapers.org/rec/FUJWDT-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdt-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10795,13 +10840,13 @@
      "service": "philpapers",
      "id": "FUJMIN",
      "url": "https://philpapers.org/rec/FUJMIN",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujmin",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10843,13 +10888,13 @@
      "service": "philpapers",
      "id": "FUJTOD-2",
      "url": "https://philpapers.org/rec/FUJTOD-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtod-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10891,13 +10936,13 @@
      "service": "philpapers",
      "id": "FUJTPA",
      "url": "https://philpapers.org/rec/FUJTPA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtpa",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10939,13 +10984,13 @@
      "service": "philpapers",
      "id": "FUJAHO",
      "url": "https://philpapers.org/rec/FUJAHO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujaho",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -10987,13 +11032,13 @@
      "service": "philpapers",
      "id": "FUJHDW",
      "url": "https://philpapers.org/rec/FUJHDW",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhdw",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11035,13 +11080,13 @@
      "service": "philpapers",
      "id": "FUJORA-2",
      "url": "https://philpapers.org/rec/FUJORA-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujora-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11083,13 +11128,13 @@
      "service": "philpapers",
      "id": "FUJPAT",
      "url": "https://philpapers.org/rec/FUJPAT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujpat",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11131,13 +11176,13 @@
      "service": "philpapers",
      "id": "FUJTEV",
      "url": "https://philpapers.org/rec/FUJTEV",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtev",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11179,13 +11224,13 @@
      "service": "philpapers",
      "id": "FUJTFI-2",
      "url": "https://philpapers.org/rec/FUJTFI-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtfi-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11227,13 +11272,13 @@
      "service": "philpapers",
      "id": "FUJTOS-2",
      "url": "https://philpapers.org/rec/FUJTOS-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtos-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11275,13 +11320,13 @@
      "service": "philpapers",
      "id": "FUJTQQ",
      "url": "https://philpapers.org/rec/FUJTQQ",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtqq",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11323,13 +11368,13 @@
      "service": "philpapers",
      "id": "FUJBFF",
      "url": "https://philpapers.org/rec/FUJBFF",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujbff",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11371,13 +11416,13 @@
      "service": "philpapers",
      "id": "FUJBTC",
      "url": "https://philpapers.org/rec/FUJBTC",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujbtc",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11419,13 +11464,13 @@
      "service": "philpapers",
      "id": "FUJCST",
      "url": "https://philpapers.org/rec/FUJCST",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcst",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11467,13 +11512,13 @@
      "service": "philpapers",
      "id": "FUJGAA",
      "url": "https://philpapers.org/rec/FUJGAA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujgaa",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11515,13 +11560,13 @@
      "service": "philpapers",
      "id": "FUJJDN",
      "url": "https://philpapers.org/rec/FUJJDN",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujjdn",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11563,13 +11608,13 @@
      "service": "philpapers",
      "id": "FUJWDT",
      "url": "https://philpapers.org/rec/FUJWDT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdt",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11611,13 +11656,13 @@
      "service": "philpapers",
      "id": "FUJORA",
      "url": "https://philpapers.org/rec/FUJORA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujora",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11659,13 +11704,13 @@
      "service": "philpapers",
      "id": "FUJXOA",
      "url": "https://philpapers.org/rec/FUJXOA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxoa",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11707,13 +11752,13 @@
      "service": "philpapers",
      "id": "FUJHAI",
      "url": "https://philpapers.org/rec/FUJHAI",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhai",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11755,13 +11800,13 @@
      "service": "philpapers",
      "id": "FUJOWO",
      "url": "https://philpapers.org/rec/FUJOWO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujowo",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11803,13 +11848,13 @@
      "service": "philpapers",
      "id": "FUJRET",
      "url": "https://philpapers.org/rec/FUJRET",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujret",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11851,13 +11896,13 @@
      "service": "philpapers",
      "id": "FUJXPF",
      "url": "https://philpapers.org/rec/FUJXPF",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxpf",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11899,13 +11944,13 @@
      "service": "philpapers",
      "id": "FUJCAS",
      "url": "https://philpapers.org/rec/FUJCAS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcas",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11947,13 +11992,13 @@
      "service": "philpapers",
      "id": "FUJDXR",
      "url": "https://philpapers.org/rec/FUJDXR",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujdxr",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -11995,13 +12040,13 @@
      "service": "philpapers",
      "id": "FUJMAI",
      "url": "https://philpapers.org/rec/FUJMAI",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujmai",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12043,13 +12088,13 @@
      "service": "philpapers",
      "id": "FUJDCH",
      "url": "https://philpapers.org/rec/FUJDCH",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujdch",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12091,13 +12136,13 @@
      "service": "philpapers",
      "id": "FUJWRW",
      "url": "https://philpapers.org/rec/FUJWRW",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwrw",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12139,13 +12184,13 @@
      "service": "philpapers",
      "id": "FUJWDX-2",
      "url": "https://philpapers.org/rec/FUJWDX-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdx-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12187,13 +12232,13 @@
      "service": "philpapers",
      "id": "FUJDPL",
      "url": "https://philpapers.org/rec/FUJDPL",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujdpl",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12235,13 +12280,13 @@
      "service": "philpapers",
      "id": "FUJHMS",
      "url": "https://philpapers.org/rec/FUJHMS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujhms",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12283,13 +12328,13 @@
      "service": "philpapers",
      "id": "FUJIWC",
      "url": "https://philpapers.org/rec/FUJIWC",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujiwc",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12331,13 +12376,13 @@
      "service": "philpapers",
      "id": "FUJIWO",
      "url": "https://philpapers.org/rec/FUJIWO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujiwo",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12379,13 +12424,13 @@
      "service": "philpapers",
      "id": "FUJOEA-2",
      "url": "https://philpapers.org/rec/FUJOEA-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujoea-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12427,13 +12472,13 @@
      "service": "philpapers",
      "id": "FUJTEO-2",
      "url": "https://philpapers.org/rec/FUJTEO-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujteo-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12475,13 +12520,13 @@
      "service": "philpapers",
      "id": "FUJLBF",
      "url": "https://philpapers.org/rec/FUJLBF",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujlbf",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12523,13 +12568,13 @@
      "service": "philpapers",
      "id": "FUJTOH-2",
      "url": "https://philpapers.org/rec/FUJTOH-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtoh-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12571,13 +12616,13 @@
      "service": "philpapers",
      "id": "FUJWDF",
      "url": "https://philpapers.org/rec/FUJWDF",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdf",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12655,13 +12700,13 @@
      "service": "philpapers",
      "id": "NAOOSP",
      "url": "https://philpapers.org/rec/NAOOSP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoosp",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12698,8 +12743,20 @@
      "page": "https://www.painstitute.io/publications/zenodo-22996245"
     }
    ],
-   "philpapers": [],
-   "homepage": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJOPT-2",
+     "url": "https://philpapers.org/rec/FUJOPT-2",
+     "match": "exact"
+    }
+   ],
+   "homepage": [
+    {
+     "slug": "fujopt-2",
+     "match": "verified PhilPapers link"
+    }
+   ],
    "files": [
     {
      "name": "victory_defeat_locked.docx",
@@ -12739,13 +12796,13 @@
      "service": "philpapers",
      "id": "FUJTES",
      "url": "https://philpapers.org/rec/FUJTES",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtes",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12787,13 +12844,13 @@
      "service": "philpapers",
      "id": "FUJWDA-4",
      "url": "https://philpapers.org/rec/FUJWDA-4",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwda-4",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12835,13 +12892,13 @@
      "service": "philpapers",
      "id": "NAOXOL",
      "url": "https://philpapers.org/rec/NAOXOL",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoxol",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12883,13 +12940,13 @@
      "service": "philpapers",
      "id": "FUJXOS",
      "url": "https://philpapers.org/rec/FUJXOS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxos",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12931,13 +12988,13 @@
      "service": "philpapers",
      "id": "FUJXOS-2",
      "url": "https://philpapers.org/rec/FUJXOS-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxos-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -12979,13 +13036,13 @@
      "service": "philpapers",
      "id": "NAOCOD",
      "url": "https://philpapers.org/rec/NAOCOD",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naocod",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13027,13 +13084,13 @@
      "service": "philpapers",
      "id": "NAOHFC-2",
      "url": "https://philpapers.org/rec/NAOHFC-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naohfc-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13075,13 +13132,13 @@
      "service": "philpapers",
      "id": "FUJIAF",
      "url": "https://philpapers.org/rec/FUJIAF",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujiaf",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13123,13 +13180,13 @@
      "service": "philpapers",
      "id": "NAOODI",
      "url": "https://philpapers.org/rec/NAOODI",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoodi",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13171,13 +13228,13 @@
      "service": "philpapers",
      "id": "NAOQTA",
      "url": "https://philpapers.org/rec/NAOQTA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoqta",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13219,13 +13276,13 @@
      "service": "philpapers",
      "id": "NAOWDD",
      "url": "https://philpapers.org/rec/NAOWDD",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowdd",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13303,13 +13360,13 @@
      "service": "philpapers",
      "id": "NAOHIT",
      "url": "https://philpapers.org/rec/NAOHIT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naohit",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13359,13 +13416,13 @@
      "service": "philpapers",
      "id": "NAOTWD",
      "url": "https://philpapers.org/rec/NAOTWD",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naotwd",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13418,13 +13475,13 @@
      "service": "philpapers",
      "id": "NAOWDM",
      "url": "https://philpapers.org/rec/NAOWDM",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowdm",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13466,13 +13523,13 @@
      "service": "philpapers",
      "id": "NAOFPS",
      "url": "https://philpapers.org/rec/NAOFPS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naofps",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13514,13 +13571,13 @@
      "service": "philpapers",
      "id": "NAOCTE",
      "url": "https://philpapers.org/rec/NAOCTE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naocte",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13562,13 +13619,13 @@
      "service": "philpapers",
      "id": "NAOXBP",
      "url": "https://philpapers.org/rec/NAOXBP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoxbp",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13610,13 +13667,13 @@
      "service": "philpapers",
      "id": "NAOHFC",
      "url": "https://philpapers.org/rec/NAOHFC",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naohfc",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13658,13 +13715,13 @@
      "service": "philpapers",
      "id": "NAOHME",
      "url": "https://philpapers.org/rec/NAOHME",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naohme",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13706,13 +13763,13 @@
      "service": "philpapers",
      "id": "NAOIII",
      "url": "https://philpapers.org/rec/NAOIII",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoiii",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13762,13 +13819,13 @@
      "service": "philpapers",
      "id": "NAOOAP-2",
      "url": "https://philpapers.org/rec/NAOOAP-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naooap-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13821,13 +13878,13 @@
      "service": "philpapers",
      "id": "NAOODR",
      "url": "https://philpapers.org/rec/NAOODR",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoodr",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13869,13 +13926,13 @@
      "service": "philpapers",
      "id": "NAOWDL",
      "url": "https://philpapers.org/rec/NAOWDL",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowdl",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13917,13 +13974,13 @@
      "service": "philpapers",
      "id": "NAOWCI",
      "url": "https://philpapers.org/rec/NAOWCI",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowci",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -13965,13 +14022,13 @@
      "service": "philpapers",
      "id": "NAOXXQ",
      "url": "https://philpapers.org/rec/NAOXXQ",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoxxq",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14013,13 +14070,13 @@
      "service": "philpapers",
      "id": "NAOXHC",
      "url": "https://philpapers.org/rec/NAOXHC",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoxhc",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14061,13 +14118,13 @@
      "service": "philpapers",
      "id": "NAOXHO",
      "url": "https://philpapers.org/rec/NAOXHO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoxho",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14109,13 +14166,13 @@
      "service": "philpapers",
      "id": "NAOCXR",
      "url": "https://philpapers.org/rec/NAOCXR",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naocxr",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14157,13 +14214,13 @@
      "service": "philpapers",
      "id": "NAOCOP",
      "url": "https://philpapers.org/rec/NAOCOP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naocop",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14205,13 +14262,13 @@
      "service": "philpapers",
      "id": "NAOHDO",
      "url": "https://philpapers.org/rec/NAOHDO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naohdo",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14253,13 +14310,13 @@
      "service": "philpapers",
      "id": "NAOPOP",
      "url": "https://philpapers.org/rec/NAOPOP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naopop",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14301,13 +14358,13 @@
      "service": "philpapers",
      "id": "NAORTB",
      "url": "https://philpapers.org/rec/NAORTB",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naortb",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14349,13 +14406,13 @@
      "service": "philpapers",
      "id": "NAOWDT-3",
      "url": "https://philpapers.org/rec/NAOWDT-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowdt-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14397,13 +14454,13 @@
      "service": "philpapers",
      "id": "NAOWDT-2",
      "url": "https://philpapers.org/rec/NAOWDT-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowdt-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14445,13 +14502,13 @@
      "service": "philpapers",
      "id": "NAOZSD",
      "url": "https://philpapers.org/rec/NAOZSD",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naozsd",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14493,13 +14550,13 @@
      "service": "philpapers",
      "id": "NAODWE",
      "url": "https://philpapers.org/rec/NAODWE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naodwe",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14541,13 +14598,13 @@
      "service": "philpapers",
      "id": "NAOIGI",
      "url": "https://philpapers.org/rec/NAOIGI",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoigi",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14625,13 +14682,13 @@
      "service": "philpapers",
      "id": "NAOOMC",
      "url": "https://philpapers.org/rec/NAOOMC",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoomc",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14728,13 +14785,13 @@
      "service": "philpapers",
      "id": "NAOTVP",
      "url": "https://philpapers.org/rec/NAOTVP",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naotvp",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14776,13 +14833,13 @@
      "service": "philpapers",
      "id": "NAOWCT",
      "url": "https://philpapers.org/rec/NAOWCT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowct",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14824,13 +14881,13 @@
      "service": "philpapers",
      "id": "NAOHDE",
      "url": "https://philpapers.org/rec/NAOHDE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naohde",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14872,13 +14929,13 @@
      "service": "philpapers",
      "id": "FUJIAT",
      "url": "https://philpapers.org/rec/FUJIAT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujiat",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14920,13 +14977,13 @@
      "service": "philpapers",
      "id": "NAOTEA",
      "url": "https://philpapers.org/rec/NAOTEA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naotea",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -14968,13 +15025,13 @@
      "service": "philpapers",
      "id": "FUJWDA-3",
      "url": "https://philpapers.org/rec/FUJWDA-3",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwda-3",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15016,13 +15073,13 @@
      "service": "philpapers",
      "id": "NAOWDS",
      "url": "https://philpapers.org/rec/NAOWDS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowds",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15064,13 +15121,13 @@
      "service": "philpapers",
      "id": "NAOAAT",
      "url": "https://philpapers.org/rec/NAOAAT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoaat",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15112,13 +15169,13 @@
      "service": "philpapers",
      "id": "NAOBOA",
      "url": "https://philpapers.org/rec/NAOBOA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoboa",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15160,13 +15217,13 @@
      "service": "philpapers",
      "id": "NAOWOS",
      "url": "https://philpapers.org/rec/NAOWOS",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naowos",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15208,13 +15265,13 @@
      "service": "philpapers",
      "id": "NAOXFT",
      "url": "https://philpapers.org/rec/NAOXFT",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "naoxft",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15256,13 +15313,13 @@
      "service": "philpapers",
      "id": "FUJQEN",
      "url": "https://philpapers.org/rec/FUJQEN",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujqen",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15304,13 +15361,13 @@
      "service": "philpapers",
      "id": "FUJCOT-5",
      "url": "https://philpapers.org/rec/FUJCOT-5",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujcot-5",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15352,13 +15409,13 @@
      "service": "philpapers",
      "id": "FUJDSN",
      "url": "https://philpapers.org/rec/FUJDSN",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujdsn",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15436,13 +15493,13 @@
      "service": "philpapers",
      "id": "FUJOTO",
      "url": "https://philpapers.org/rec/FUJOTO",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujoto",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15484,13 +15541,13 @@
      "service": "philpapers",
      "id": "FUJWDR-2",
      "url": "https://philpapers.org/rec/FUJWDR-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdr-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15527,7 +15584,14 @@
      "page": "https://www.painstitute.io/publications/zenodo-22766576"
     }
    ],
-   "philpapers": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJACO",
+     "url": "https://philpapers.org/rec/FUJACO",
+     "match": "exact"
+    }
+   ],
    "homepage": [],
    "files": [
     {
@@ -15568,13 +15632,13 @@
      "service": "philpapers",
      "id": "FUJWDE-2",
      "url": "https://philpapers.org/rec/FUJWDE-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwde-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15616,13 +15680,13 @@
      "service": "philpapers",
      "id": "FUJWDR",
      "url": "https://philpapers.org/rec/FUJWDR",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwdr",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15664,13 +15728,13 @@
      "service": "philpapers",
      "id": "FUJXFM",
      "url": "https://philpapers.org/rec/FUJXFM",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujxfm",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15808,13 +15872,13 @@
      "service": "philpapers",
      "id": "FUJWDA",
      "url": "https://philpapers.org/rec/FUJWDA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwda",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -15988,13 +16052,13 @@
      "service": "philpapers",
      "id": "FUJTHA",
      "url": "https://philpapers.org/rec/FUJTHA",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujtha",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -16036,13 +16100,13 @@
      "service": "philpapers",
      "id": "FUJWAO-2",
      "url": "https://philpapers.org/rec/FUJWAO-2",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwao-2",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -16084,13 +16148,13 @@
      "service": "philpapers",
      "id": "FUJWDE",
      "url": "https://philpapers.org/rec/FUJWDE",
-     "match": "listed on the author's PhilPapers page"
+     "match": "exact"
     }
    ],
    "homepage": [
     {
      "slug": "fujwde",
-     "match": "same title, author and year"
+     "match": "verified PhilPapers link"
     }
    ],
    "files": [
@@ -16307,7 +16371,14 @@
      "page": "https://www.painstitute.io/publications/zenodo-22718180"
     }
    ],
-   "philpapers": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJXCZ",
+     "url": "https://philpapers.org/rec/FUJXCZ",
+     "match": "exact"
+    }
+   ],
    "homepage": [],
    "files": [
     {
@@ -16559,7 +16630,14 @@
      "page": "https://www.painstitute.io/publications/zenodo-22686242"
     }
    ],
-   "philpapers": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJDTD",
+     "url": "https://philpapers.org/rec/FUJDTD",
+     "match": "exact"
+    }
+   ],
    "homepage": [],
    "files": [
     {
@@ -16883,7 +16961,14 @@
      "page": "https://www.painstitute.io/publications/zenodo-22674298"
     }
    ],
-   "philpapers": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJPTA",
+     "url": "https://philpapers.org/rec/FUJPTA",
+     "match": "exact"
+    }
+   ],
    "homepage": [],
    "files": [
     {
@@ -17263,7 +17348,14 @@
      "page": "https://www.painstitute.io/publications/zenodo-22544462"
     }
    ],
-   "philpapers": [],
+   "philpapers": [
+    {
+     "service": "philpapers",
+     "id": "FUJCBE",
+     "url": "https://philpapers.org/rec/FUJCBE",
+     "match": "exact"
+    }
+   ],
    "homepage": [],
    "files": [
     {
@@ -31412,33 +31504,6 @@
    "status": "no-file-known"
   },
   {
-   "id": "homepage:fujopt-2",
-   "title": "Operational-Shape Penetration-Circulation Theory of Victory and Defeat: How Victory and Defeat Ignite, Reallocate Resources, and Transform Evolution, Persistence, and Extinction",
-   "subtitle": null,
-   "authors": [
-    "Fujie, Naoto"
-   ],
-   "firstDate": null,
-   "latestDate": null,
-   "records": [],
-   "philpapers": [
-    {
-     "service": "philpapers",
-     "id": "FUJOPT-2",
-     "url": "https://philpapers.org/rec/FUJOPT-2",
-     "match": "listed on the author's PhilPapers page"
-    }
-   ],
-   "homepage": [
-    {
-     "slug": "fujopt-2",
-     "match": "no work with this title"
-    }
-   ],
-   "files": [],
-   "status": "no-file-known"
-  },
-  {
    "id": "homepage:fujorr",
    "title": "Operational-Shape Realism: Reality as a Whole, Heterogeneous Embodiment, Xenoscience, and the Political Economy of Intervention",
    "subtitle": null,
@@ -31459,33 +31524,6 @@
    "homepage": [
     {
      "slug": "fujorr",
-     "match": "no work with this title"
-    }
-   ],
-   "files": [],
-   "status": "no-file-known"
-  },
-  {
-   "id": "homepage:fujrwp",
-   "title": "Reality Without Passing Through Intelligence: Operational Shapes of Intelligence, Knowledge, Memory, and Data—Deep Functionalism, Autonomous Robotics, and Xeno-Operational Reality",
-   "subtitle": null,
-   "authors": [
-    "Fujie, Naoto"
-   ],
-   "firstDate": null,
-   "latestDate": null,
-   "records": [],
-   "philpapers": [
-    {
-     "service": "philpapers",
-     "id": "FUJRWP",
-     "url": "https://philpapers.org/rec/FUJRWP",
-     "match": "listed on the author's PhilPapers page"
-    }
-   ],
-   "homepage": [
-    {
-     "slug": "fujrwp",
      "match": "no work with this title"
     }
    ],
@@ -31718,33 +31756,6 @@
    "status": "no-file-known"
   },
   {
-   "id": "homepage:fujwda-5",
-   "title": "What Do Autonomous Sensibility-Related, Understanding-Related, and Judgment-Related Operations Do to Scientific Reality? Autonomous Science, Operational Shapes, Transcendental Conditions, Real Effects, and Xenoscience",
-   "subtitle": null,
-   "authors": [
-    "Fujie, Naoto"
-   ],
-   "firstDate": null,
-   "latestDate": null,
-   "records": [],
-   "philpapers": [
-    {
-     "service": "philpapers",
-     "id": "FUJWDA-5",
-     "url": "https://philpapers.org/rec/FUJWDA-5",
-     "match": "listed on the author's PhilPapers page"
-    }
-   ],
-   "homepage": [
-    {
-     "slug": "fujwda-5",
-     "match": "no work with this title"
-    }
-   ],
-   "files": [],
-   "status": "no-file-known"
-  },
-  {
    "id": "homepage:naowor",
    "title": "When Only Research Objectives That Survive the Disappearance of Life-Concept Ignition Are Retained, How Are Scientific Priorities Reorganized? If Research Resources Are Allocated Not by \"Human Benefit\" but by \"the Generation of Non-Redundant Access to Reality as a Whole,\" Do the Boundaries of Medicine, Biology, and Physics Remain Necessary?",
    "subtitle": null,
@@ -31828,33 +31839,6 @@
    ],
    "philpapers": [],
    "homepage": [],
-   "files": [],
-   "status": "no-file-known"
-  },
-  {
-   "id": "homepage:fujxcf",
-   "title": "Xenoscience City From Operational Shapes Inside AI Chips to the City. An Inquiry and Simulation of Urban Computation, Inference-Coupled Power Generation, Communication Ignition, and Energy Systems Through Heterogeneous Physical Operations",
-   "subtitle": null,
-   "authors": [
-    "Fujie, Naoto"
-   ],
-   "firstDate": null,
-   "latestDate": null,
-   "records": [],
-   "philpapers": [
-    {
-     "service": "philpapers",
-     "id": "FUJXCF",
-     "url": "https://philpapers.org/rec/FUJXCF",
-     "match": "listed on the author's PhilPapers page"
-    }
-   ],
-   "homepage": [
-    {
-     "slug": "fujxcf",
-     "match": "no work with this title"
-    }
-   ],
    "files": [],
    "status": "no-file-known"
   },

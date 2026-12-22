@@ -19,7 +19,7 @@ export const site = {
   contactEmail: "philaicontact@icloud.com",
   orcid: "https://orcid.org/0009-0003-0435-181X",
   github: "https://github.com/n-fujie",
-  philpapers: "https://philpapers.org/profile/240588",
+  philpapers: "https://philpeople.org/profiles/naoto-fujie",
   /** Social links supplied by the author. */
   social: [
     { label: "X / @painstitute_org", url: "https://x.com/painstitute_org" },

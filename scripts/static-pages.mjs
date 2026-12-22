@@ -104,7 +104,9 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
 
 // Same security headers as next.config.ts for the static pages (CSP etc.). PDFs keep their own rules in the Worker.
 const csp = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
-// Header rules match URL paths (/about), not file names. PDFs (/papers/...) may be framed by the homepage.
+// Header rules match URL paths (/about), not file names. The papers themselves (PDFs under /papers and
+// /en/publications, reading pages at /publications/<id>/read) may be framed by the author's homepage; nothing else may.
+const framers = "frame-ancestors 'self' https://nfujie.painstitute.io https://www.platodesignlab.com https://platodesignlab.com";
 writeFileSync(join(to, "_headers"), `/*
   Content-Security-Policy: ${csp}
   X-Frame-Options: DENY
@@ -116,6 +118,16 @@ writeFileSync(join(to, "_headers"), `/*
 /papers/*
   ! Content-Security-Policy
   ! X-Frame-Options
-  Content-Security-Policy: frame-ancestors 'self' https://nfujie.painstitute.io https://www.platodesignlab.com https://platodesignlab.com
+  Content-Security-Policy: ${framers}
+
+/en/publications/*
+  ! Content-Security-Policy
+  ! X-Frame-Options
+  Content-Security-Policy: ${framers}
+
+/publications/:id/:file
+  ! Content-Security-Policy
+  ! X-Frame-Options
+  Content-Security-Policy: ${csp.replace("frame-ancestors 'none'", framers)}
 `);
 console.log(`static-pages: ${n} prerendered pages copied to static assets`);
