@@ -1,0 +1,286 @@
+{
+ "schema": "pa-representative-works/1",
+ "note": "The one list of representative and independent works, shared by P/A Institute and the author's site (through /export/site-feed.json). Files, PhilPapers links and DOIs are never typed here: they are read from the work's catalogue record, so both sites always show the same edition. A work whose record has no public file is shown without file links. \"edition\" describes the public file named in it, read from that file.",
+ "works": [
+  {
+   "id": "operational-shape-realism",
+   "tier": "representative",
+   "order": 1,
+   "title": "Operational-Shape Realism",
+   "subtitle": null,
+   "record": null,
+   "book": "operational-shape-realism",
+   "edition": null
+  },
+  {
+   "id": "gaisho",
+   "tier": "representative",
+   "order": 2,
+   "title": "GAISHO — Operational Shape Realism",
+   "subtitle": null,
+   "record": "zenodo-24518674",
+   "book": "gaisho-operational-shape-realism",
+   "edition": null
+  },
+  {
+   "id": "xenoscience",
+   "tier": "representative",
+   "order": 3,
+   "title": "XENOSCIENCE",
+   "subtitle": "A Philosophy of Science of Reality as a Whole",
+   "record": "zenodo-24640445",
+   "book": "xenoscience-research-monograph-cumulative-representative-rev",
+   "edition": {
+    "file": "Xenoscience_Recovery.pdf",
+    "date": "2026-12-18",
+    "label": null,
+    "pages": 901,
+    "embeddedFiles": 50
+   }
+  },
+  {
+   "id": "aoect",
+   "tier": "representative",
+   "order": 4,
+   "title": "Autonomous Operaexgenesis Category Theory",
+   "subtitle": "The Formation, Transformation, Autonomous Opening, and Expiration of Operational Possibilities",
+   "record": "zenodo-25032089",
+   "book": null,
+   "edition": {
+    "file": "AOECT_Integrated.pdf",
+    "date": "2026-12-18",
+    "label": null,
+    "pages": 405,
+    "embeddedFiles": 5
+   }
+  },
+  {
+   "id": "operaexengineering",
+   "tier": "representative",
+   "order": 5,
+   "title": "OPERAEXENGINEERING",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "planetary-ziran-system",
+   "tier": "representative",
+   "order": 6,
+   "title": "PLANETARY ZIRAN SYSTEM",
+   "subtitle": null,
+   "record": "zenodo-24549661",
+   "book": null,
+   "edition": {
+    "file": "Planetary_Ziran_System.pdf",
+    "date": "2026-11-26",
+    "label": null,
+    "pages": 397,
+    "embeddedFiles": 4
+   }
+  },
+  {
+   "id": "operagear",
+   "tier": "representative",
+   "order": 7,
+   "title": "Operagear",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "operational-nihilism",
+   "tier": "representative",
+   "order": 8,
+   "title": "Operational Nihilism",
+   "subtitle": "The Non-Guaranteed Life",
+   "record": "zenodo-25001133",
+   "book": "operational-nihilism",
+   "edition": null
+  },
+  {
+   "id": "capital",
+   "tier": "representative",
+   "order": 9,
+   "title": "CAPITAL — In the Age of Transhumanism and AI Credit Scoring",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "federa",
+   "tier": "representative",
+   "order": 10,
+   "title": "Project Federa Operaexgenesis",
+   "subtitle": "The Operaexgenesis of Freedom-Generative Operational Shapes and the Methodological Audit of Directional Legitimacy Rates",
+   "record": "pp-FUJPFO-2",
+   "book": "project-federa-operaexgenesis",
+   "edition": {
+    "file": "Federa_Integrated.pdf",
+    "date": "2026-12-18",
+    "label": "R14",
+    "pages": 321,
+    "embeddedFiles": 18
+   }
+  },
+  {
+   "id": "xenophysics",
+   "tier": "independent",
+   "order": 1,
+   "title": "XENOPHYSICS",
+   "subtitle": "The Nonhuman Transformation of Physics within Xenoscience",
+   "record": "zenodo-24640250",
+   "book": null,
+   "edition": {
+    "file": "Xenophysics_Final_Publication.pdf",
+    "date": "2026-11-29",
+    "label": null,
+    "pages": 215,
+    "embeddedFiles": 3
+   }
+  },
+  {
+   "id": "alien-sensor-realism",
+   "tier": "independent",
+   "order": 2,
+   "title": "Alien Sensor Realism",
+   "subtitle": "From Human Ocular Observation Discriminator–Centered Science to Xenoscience",
+   "record": "zenodo-24718726",
+   "book": null,
+   "edition": {
+    "file": "Alien_Sensor_Realism_Final.pdf",
+    "date": "2026-12-01",
+    "label": null,
+    "pages": 27,
+    "embeddedFiles": 0
+   }
+  },
+  {
+   "id": "xeno-computer",
+   "tier": "independent",
+   "order": 3,
+   "title": "Xeno-Computer",
+   "subtitle": "Beyond Laruelle’s Transcendental Computer",
+   "record": "paid-2026-002013",
+   "book": null,
+   "edition": {
+    "file": "v1.pdf",
+    "date": null,
+    "label": "v1",
+    "pages": 20,
+    "embeddedFiles": 0
+   }
+  },
+  {
+   "id": "xeno-lamarck",
+   "tier": "independent",
+   "order": 4,
+   "title": "Xeno-Lamarck",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "rodenian",
+   "tier": "independent",
+   "order": 5,
+   "title": "RODENIAN",
+   "subtitle": "Wide Human, Disconnection and Posthuman Cybernetics",
+   "record": "zenodo-23723750",
+   "book": null,
+   "edition": {
+    "file": null,
+    "date": "2026-10-28",
+    "label": null,
+    "pages": null,
+    "embeddedFiles": 0
+   }
+  },
+  {
+   "id": "cscs-2",
+   "tier": "independent",
+   "order": 6,
+   "title": "CSCS 2",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "complete-animism",
+   "tier": "independent",
+   "order": 7,
+   "title": "Complete Animism",
+   "subtitle": "Technological Recognition, Xenoscience, and Bodily Continuation",
+   "record": "zenodo-24576875",
+   "book": "complete-animism",
+   "edition": {
+    "file": "Complete_Animism_Final_Publication.pdf",
+    "date": "2026-12-09",
+    "label": null,
+    "pages": 221,
+    "embeddedFiles": 0
+   }
+  },
+  {
+   "id": "ethical-operational-shapes",
+   "tier": "independent",
+   "order": 8,
+   "title": "Ethical Operational Shapes",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "xenotrophy",
+   "tier": "independent",
+   "order": 9,
+   "title": "XENOTROPHY",
+   "subtitle": null,
+   "record": "zenodo-22708576",
+   "book": null,
+   "edition": {
+    "file": null,
+    "date": "2026-09-11",
+    "label": null,
+    "pages": null,
+    "embeddedFiles": 0
+   }
+  },
+  {
+   "id": "cultural-operaexgenesis",
+   "tier": "independent",
+   "order": 10,
+   "title": "Cultural Operaexgenesis",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "neutral-operational-intervals",
+   "tier": "independent",
+   "order": 11,
+   "title": "Neutral Operational Intervals",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
+   "id": "interval-differentiation",
+   "tier": "independent",
+   "order": 12,
+   "title": "Philosophical Operational-Interval Differentiation Theory",
+   "subtitle": null,
+   "record": null,
+   "book": null,
+   "edition": null
+  }
+ ]
+}

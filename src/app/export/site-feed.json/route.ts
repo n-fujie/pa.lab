@@ -3,6 +3,8 @@ import { servedPdfPath } from "@/lib/pdf-store";
 import { hasReadingPage, readingPath } from "@/lib/research-index";
 import { versionPdfPath } from "@/lib/site-papers";
 import { site } from "@/lib/site";
+import { representativeWorks } from "@/lib/representative";
+import { apps, STAGE, techSystems } from "@/data/technology";
 import ledgerJson from "@/data/catalog/ledger.json";
 import homepageJson from "../../../../data-sources/homepage-papers-2026-12-05.json";
 
@@ -140,6 +142,8 @@ export function GET() {
     const philarchive = elsewhere?.url ?? null;
     return {
       slug,
+      /** Catalogue records merged into this work (ties it to "representative" below). */
+      records: w.records.map((x) => x.id),
       /** Other homepage URLs of the same work (entries merged into it); the homepage redirects them here. */
       aliases: [...w.homepage.slice(1).map((x) => x.slug), ...w.records.map((x) => x.paid?.replace(/^PAID:(\d{4}):(\d+)$/, "paid-$1-$2")).filter((x): x is string => !!x)].filter((x) => x !== slug),
       paid: latest?.paid ?? null,
@@ -188,6 +192,11 @@ export function GET() {
       schema: "pa-site-feed/1",
       source: `${site.url}/export/site-feed.json`,
       count: works.length,
+      /** The ten representative and twelve independent works (lib/representative.ts). Every other work is the research archive. */
+      representative: representativeWorks,
+      /** Systems and apps with how far each exists; the author's site shows the same statements. */
+      systems: techSystems.map((s) => ({ id: s.id, title: s.title, summary: s.summary, stage: STAGE[s.stage].en, url: s.url, code: s.code })),
+      apps: apps.map((a) => ({ id: a.id, title: a.title, url: a.url, state: a.state })),
       works,
     },
     { headers: { "cache-control": "public, max-age=600" } },

@@ -59,7 +59,7 @@ export type CatalogRecord = {
   /** PDFs published on this site for a work first deposited elsewhere (see lib/pdf-store.ts). */
   hostedPdfs?: { name: string; originalName: string; bytes: number; sha256: string; source: string }[];
   /** Files of the original deposit that are not PDFs (DOCX, TXT), recovered and served unchanged. */
-  originalFiles?: { name: string; originalName: string; format: string; bytes: number; sha256: string }[];
+  originalFiles?: { name: string; originalName: string; format: string; bytes: number; sha256: string; source?: "philarchive" }[];
   /** Reading PDFs laid out from those originals (content unchanged), labelled as renderings. */
   renderedPdfs?: { name: string; source: string; bytes: number; sha256: string }[];
   /** The same PDF as served by the author's homepage, linked while object storage is offline. */
@@ -154,7 +154,7 @@ export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
     ],
     ...(onHomepage.length ? { homepagePdfs: onHomepage.map(({ name, url, bytes, sha256 }) => ({ name, url, bytes, sha256 })) } : {}),
     ...(hosted.length ? { hostedPdfs: hosted.map(({ name, originalName, bytes, sha256, source }) => ({ name, originalName, bytes, sha256, source })) } : {}),
-    ...(originals.length ? { originalFiles: originals.map(({ name, originalName, format, bytes, sha256 }) => ({ name, originalName, format, bytes, sha256 })) } : {}),
+    ...(originals.length ? { originalFiles: originals.map(({ name, originalName, format, bytes, sha256, source }) => ({ name, originalName, format, bytes, sha256, ...(source ? { source } : {}) })) } : {}),
     ...(rendered.length ? { renderedPdfs: rendered.map(({ name, source, bytes, sha256 }) => ({ name, source, bytes, sha256 })) } : {}),
     publicationStatus: r.publicationStatus.replace(/^Deposited on Zenodo/, "Repository deposit"),
   };

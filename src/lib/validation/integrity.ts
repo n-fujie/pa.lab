@@ -36,7 +36,7 @@ export function checkIntegrity(): IntegrityIssue[] {
   unique("publications", publications.map((p) => p.id));
 
   for (const s of sources) {
-    if (s.kind !== "author-supplied" && !/^https:\/\//.test(s.url)) push(`source ${s.id}`, "url must be https");
+    if (s.url && s.kind !== "author-supplied" && !/^https:\/\//.test(s.url)) push(`source ${s.id}`, "url must be https");
     if (!/^\d{4}-\d{2}-\d{2}$/.test(s.retrieved)) push(`source ${s.id}`, "retrieved must be an ISO date");
   }
 

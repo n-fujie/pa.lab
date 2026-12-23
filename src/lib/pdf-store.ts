@@ -28,11 +28,14 @@ export type StoredPdf = {
   blobPath: string;
   bytes: number;
   sha256: string;
-  source: "zenodo-deposit" | "site-paper" | "homepage" | "press-edition";
+  source: "zenodo-deposit" | "site-paper" | "homepage" | "philarchive" | "press-edition";
 };
 
-/** A non-PDF file of an original deposit (DOCX, TXT), recovered and checksum-verified, served unchanged. */
-export type OriginalFile = { id: string; name: string; originalName: string; format: string; blobPath: string; bytes: number; sha256: string; md5: string };
+/**
+ * A non-PDF file of a work (DOCX, TXT), served unchanged: recovered from the original deposit and checksum-verified,
+ * or, with source "philarchive", the file the author published on PhilArchive.
+ */
+export type OriginalFile = { id: string; name: string; originalName: string; format: string; blobPath: string; bytes: number; sha256: string; md5: string; source?: "philarchive" };
 export const originalStore = originals as { schema: string; provider: string; baseUrl: string; files: OriginalFile[] };
 export const originalFiles = new Map<string, OriginalFile[]>();
 for (const f of originalStore.files) if (servedOnSite(f.blobPath)) originalFiles.set(f.id, [...(originalFiles.get(f.id) ?? []), f]);

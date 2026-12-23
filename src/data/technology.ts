@@ -26,10 +26,17 @@ const systemStages: [string, Stage, string | null][] = [
   ["robotics", "design", null],
 ];
 
+/** Public source code of a system (repositories opened 23 December 2026). */
+const sourceCode: Record<string, string> = {
+  "xz-runtime": "https://github.com/n-fujie/xeno-ziran-runtime",
+  "xz-simulator": "https://github.com/n-fujie/ziran-xeno-simulator",
+  tii: "https://github.com/n-fujie/TII",
+};
+
 export const techSystems = systemStages.map(([id, stage, dep]) => {
   const n = nodeById.get(id)!;
   const d = dep ? deployments.find((x) => x.id === dep) : undefined;
-  return { id, stage, title: n.title, subtitle: n.subtitle ?? null, summary: n.summary, status: n.status ?? null, notClaimed: n.notClaimed ?? [], url: d?.url ?? null };
+  return { id, stage, title: n.title, subtitle: n.subtitle ?? null, summary: n.summary, status: n.status ?? null, notClaimed: n.notClaimed ?? [], url: d?.url ?? null, code: sourceCode[id] ?? null };
 });
 
 /** Public apps and deployments (data/laboratory.ts), with their recorded state. */

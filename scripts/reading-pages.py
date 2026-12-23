@@ -128,7 +128,9 @@ class Docx:
                 self.notes_used.append((kind, c.get(W + "id")))
                 n = len(self.notes_used)
                 out += f'<sup><a href="#n{n}" id="r{n}">{n}</a></sup>'
-            elif c.tag in (W + "pict", W + "object"): raise ValueError("unsupported picture object")
+            elif c.tag in (W + "pict", W + "object"):
+                if c.find(f".//{W}txbxContent") is not None: raise ValueError("unsupported text box")
+                out += "".join(self.picture(x.get(R + "id"), x.get("{urn:schemas-microsoft-com:office:office}title") or "") for x in c.iter("{urn:schemas-microsoft-com:vml}imagedata"))
         if out.strip():
             v = self.val(pr, "vertAlign")
             if v == "superscript": out = f"<sup>{out}</sup>"
@@ -141,15 +143,19 @@ class Docx:
         out = ""
         doc = d.find(f".//{WP}docPr")
         alt = (doc.get("descr") or "") if doc is not None else ""
-        for b in d.iter(A + "blip"):
-            target = self.rel[b.get(R + "embed")].lstrip("/")
-            name = target if target.startswith("word/") else "word/" + target
-            base = os.path.basename(name)
-            if not re.fullmatch(r"[\w.-]+\.(png|jpe?g|gif)", base, re.I): raise ValueError(f"unsupported image {base}")
-            os.makedirs(self.media_dir, exist_ok=True)
-            open(os.path.join(self.media_dir, base), "wb").write(self.z.read(name))
-            out += f'<img src="{self.media_url}/{base}" alt="{esc(alt or "Figure from the original file")}" loading="lazy">'
+        for b in d.iter(A + "blip"): out += self.picture(b.get(R + "embed"), alt)
         return out
+
+    def picture(self, rid, alt):
+        """One picture of the file. If a browser cannot show it, or the file refers to a picture it does not contain, the page says so."""
+        target = (self.rel.get(rid) or "").lstrip("/")
+        name = target if target.startswith("word/") else "word/" + target
+        base = os.path.basename(name)
+        if not target or name not in self.names: return "<small>[Figure: the picture is missing from the original file]</small>"
+        if not re.fullmatch(r"[\w.-]+\.(png|jpe?g|gif)", base, re.I): return f"<small>[Figure in a format browsers cannot show ({esc(base.rsplit('.', 1)[-1].upper())}): see the original file]</small>"
+        os.makedirs(self.media_dir, exist_ok=True)
+        open(os.path.join(self.media_dir, base), "wb").write(self.z.read(name))
+        return f'<img src="{self.media_url}/{base}" alt="{esc(alt or "Figure from the original file")}" loading="lazy">'
 
     # ---- equations (Office Math to MathML) ----
     def math(self, e):

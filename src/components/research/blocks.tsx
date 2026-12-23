@@ -72,7 +72,7 @@ export function RelationTable({ locale, items = relations }: { locale: Locale; i
                     {r.sources.map((s, i) => (
                       <span key={s}>
                         {i > 0 && " · "}
-                        <a href={sourceById.get(s)?.url} rel="noopener noreferrer">{sourceById.get(s)?.title}</a>
+                        <a href={sourceById.get(s)?.url ?? undefined} rel="noopener noreferrer">{sourceById.get(s)?.title}</a>
                       </span>
                     ))}
                   </span>

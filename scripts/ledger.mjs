@@ -81,6 +81,10 @@ export function buildLedger() {
         state, url: s ? `https://www.painstitute.io/en/publications/${s.id}/${s.name}` : o ? `https://www.painstitute.io/en/publications/${o.id}/${o.name}` : null,
       };
     });
+    // Files the author published on PhilArchive, held and served here (source "philarchive").
+    for (const f of [...store.files, ...original])
+      if (f.id === r.id && f.source === "philarchive" && !files.some((x) => x.sha256 === f.sha256))
+        files.push({ name: f.name, format: f.format ?? "pdf", bytes: f.bytes, md5: f.md5 ?? null, sha256: f.sha256, origin: "published on PhilArchive", state: "available", url: `https://www.painstitute.io/en/publications/${f.id}/${f.name}` });
     versions.push({ key: r.id, recordId: r.id, paid: paids[r.id]?.paid ?? null, title: r.title, subtitle: r.subtitle ?? null, date: r.publicationDate, version: null, legacyDoi: r.doi ?? null, files });
   }
 

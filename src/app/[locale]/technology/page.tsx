@@ -47,6 +47,7 @@ export default async function Technology({ params }: { params: Promise<{ locale:
                 <h3 className="serif text-xl leading-snug">{s.url ? <a href={s.url} rel="noopener noreferrer" className="text-foreground">{s.title} ↗</a> : s.title}</h3>
                 {s.subtitle && <p className="text-sm text-muted">{s.subtitle}</p>}
                 <p className="mt-2 max-w-[80ch] text-sm">{s.summary}</p>
+                {s.code && <p className="mono mt-2 text-xs"><a href={s.code} rel="noopener noreferrer">{t("Source code", "ソースコード")} ↗</a></p>}
                 {s.status && <p className="mono mt-2 text-xs text-muted">{t("Recorded status", "記録上の状態")}: {s.status}</p>}
                 {s.notClaimed.length > 0 && (
                   <ul className="list-dash mt-2 max-w-[80ch] text-xs text-muted">

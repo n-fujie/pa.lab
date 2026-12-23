@@ -18,7 +18,8 @@ export type Source = {
   kind: SourceKind;
   title: string;
   /** Empty for material handed over directly by the author. */
-  url: string;
+  /** Null when the page no longer answers. */
+  url: string | null;
   retrieved: string; // ISO date
   /** What exactly was read: whole page, README, title only, etc. */
   scope: string;

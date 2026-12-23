@@ -43,7 +43,7 @@ export default async function ResearchHistory({ params }: { params: Promise<{ lo
                   ),
                 )}
                 {h.sources.map((s) => (
-                  <a key={s} href={sourceById.get(s)?.url} rel="noopener noreferrer" className="mr-3">source ↗</a>
+                  <a key={s} href={sourceById.get(s)?.url ?? undefined} rel="noopener noreferrer" className="mr-3">source ↗</a>
                 ))}
               </p>
             </li>

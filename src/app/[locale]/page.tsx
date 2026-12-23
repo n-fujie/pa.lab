@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { localeHref, localePrefix } from "@/lib/i18n/config";
 import { ArrowLink, Section } from "@/components/ui";
-import { JsonLd, PubItem, PubLinks, WorkLink } from "@/components/catalog";
-import { bookById, books, records, recordById, selectedWorks } from "@/lib/catalog";
-import { recentPublications } from "@/lib/recent";
+import { JsonLd } from "@/components/catalog";
+import { WorkList } from "@/components/works";
+import { books, records } from "@/lib/catalog";
+import { worksOfTier } from "@/lib/representative";
 import { identity } from "@/data/programmes";
 import { areas, areasOf } from "@/data/areas";
-import { theories } from "@/data/theories";
 import { STAGE, techSystems, apps } from "@/data/technology";
 import { byDivision, currentWorks, series } from "@/lib/press";
 import { site } from "@/lib/site";
@@ -27,7 +27,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const locale = (await params).locale as Locale;
   const ja = locale === "ja";
   const l = (p: string) => localeHref(locale, p);
-  const recent = await recentPublications(8);
   const en = ja ? "en" : undefined;
   const t = (e: string, j: string) => (ja ? j : e);
 
@@ -52,7 +51,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   const areaCount = (id: string) => records.filter((r) => areasOf(r.id).includes(id as never)).length;
   const shownSystems = techSystems.filter((s) => s.stage !== "design").slice(0, 4);
-  const shownApps = apps.filter((a) => ["xzs-viewer", "xzs-ios", "on14"].includes(a.id));
+  const shownApps = apps.filter((a) => ["xzs-ios", "on14"].includes(a.id));
 
   return (
     <>
@@ -73,12 +72,23 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </p>
       </section>
 
+
+      {/* 3. Representative works: each opens its manuscript directly */}
+      <Section id="works" title={t("Representative Works", "代表著作")} note={t("Each entry opens its public edition directly. Where a text is not public yet, that is stated.", "各著作の公開版を直接開けます。本文を公開していない著作は、その旨を記しています。")}>
+        <WorkList works={worksOfTier("representative")} locale={locale} />
+      </Section>
+
+      <Section id="independent" title={t("Independent Research Works", "独立研究作品")}>
+        <WorkList works={worksOfTier("independent")} locale={locale} />
+        <p className="mt-4 text-sm"><ArrowLink href={l("/publications")}>{t(`Research archive: all ${records.length} publication records, with derived papers and earlier versions`, `研究アーカイブ：派生論文と旧版を含む全${records.length}件`)}</ArrowLink></p>
+      </Section>
+
       <figure className="mt-10">
         <video src="/video/xenoscience-reel.mp4" poster="/video/xenoscience-reel.jpg" aria-label={t("A desert research installation of frames and transparent tubes (concept image from the Xenoscience programme)", "フレームと透明な管からなる砂漠の研究施設（ゼノサイエンス研究のコンセプト画像）")} autoPlay muted loop playsInline preload="auto" width={1280} height={738} className="block h-auto w-full" />
         <figcaption className="mt-2 text-xs text-muted">{t("Concept video from the Xenoscience programme. Not footage of an existing facility.", "ゼノサイエンス研究のコンセプト映像。実在する施設の映像ではありません。")}</figcaption>
       </figure>
 
-      {/* 3. Research areas */}
+      {/* 4. Research areas */}
       <Section id="areas" title={t("Research Areas", "研究領域")} note={t("Six entry points. Many works belong to more than one area; each work's page shows its areas and how they were assigned.", "6つの入口。複数の領域にまたがる研究も多く、各論文のページに所属領域と分類の根拠を示しています。")}>
         <ul className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {areas.map((a) => (
@@ -89,29 +99,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm"><ArrowLink href={l("/research")}>{t("Research areas and programmes", "研究領域と研究プログラム")}</ArrowLink></p>
-      </Section>
-
-      {/* 4. Selected research */}
-      <Section id="selected" title={t("Selected Research", "主要研究")} note={t("The representative work of each research system, in its latest completed and publicly verified version.", "各研究体系の代表作（公開記録を確認した最新の完成版）。")}>
-        <ol className="grid gap-x-10 md:grid-cols-2" lang={en}>
-          {selectedWorks.map((w) => {
-            const pub = w.refs.find((x) => x.kind === "pub");
-            const book = w.refs.find((x) => x.kind === "book");
-            const r = pub ? recordById.get(pub.id) : undefined;
-            const b = book ? bookById.get(book.id) : undefined;
-            const href = b ? l(`/books/${b.id}`) : l("/publications");
-            return (
-              <li key={w.title} className="border-b border-border py-4">
-                {w.system && <p className="eyebrow mb-1">{w.system}</p>}
-                <h3 className="serif text-lg leading-snug">{r ? <WorkLink id={r.id} locale={locale} className="text-foreground" details={false}>{w.title}</WorkLink> : <Link href={href} className="text-foreground">{w.title}</Link>}</h3>
-                <p className="mono mt-1 text-xs text-muted">{r?.publicationDate ?? b?.date ?? b?.year ?? ""}</p>
-                {r && <PubLinks r={r} locale={locale} />}
-                {b && !r && <p className="mono mt-1 text-xs"><Link href={l(`/books/${b.id}`)}>{t("Book", "書籍")}</Link> · <a href={b.amazonUrl} rel="noopener noreferrer">Amazon</a></p>}
-              </li>
-            );
-          })}
-        </ol>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/research")}>{t("Research areas and programmes", "研究領域と研究プログラム")}</ArrowLink> · <Link href={l("/theories")}>{t("Theories", "理論")}</Link></p>
       </Section>
 
       {/* 5. Technology & engineering */}
@@ -120,7 +108,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           {shownSystems.map((s) => (
             <li key={s.id} className="border-b border-border py-4">
               <p className="nav-mono text-blue">{STAGE[s.stage][ja ? "ja" : "en"]}</p>
-              <h3 className="serif mt-1 text-lg leading-snug">{s.url ? <a href={s.url} rel="noopener noreferrer" className="text-foreground">{s.title}</a> : <Link href={l(`/technology#${s.id}`)} className="text-foreground">{s.title}</Link>}</h3>
+              <h3 className="serif mt-1 text-lg leading-snug">{s.url ?? s.code ? <a href={(s.url ?? s.code)!} rel="noopener noreferrer" className="text-foreground">{s.title}</a> : <Link href={l(`/technology#${s.id}`)} className="text-foreground">{s.title}</Link>}</h3>
               <p className="mt-1 text-sm text-muted">{s.summary}</p>
             </li>
           ))}
@@ -129,28 +117,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           {shownApps.map((a) => <li key={a.id}><a href={a.url!} rel="noopener noreferrer">{a.title}</a> <span className="text-muted">— {a.state}</span></li>)}
         </ul>
         <p className="mt-4 text-sm"><ArrowLink href={l("/technology")}>{t("All systems, apps and experiments", "システム・アプリ・実験の一覧")}</ArrowLink></p>
-      </Section>
-
-      {/* 6. Major theories */}
-      <Section id="theories" title={t("Major Theories", "主要理論")} note={t("In order of first appearance in the catalogue.", "目録での初出順。")}>
-        <ol className="grid gap-x-10 md:grid-cols-2" lang={en}>
-          {theories.filter((x) => x.works.length >= 3).slice(0, 10).map((x) => (
-            <li key={x.id} className="flex gap-4 border-b border-border py-3">
-              <span className="mono w-20 shrink-0 text-xs text-muted">{x.first?.publicationDate?.slice(0, 7) ?? "—"}</span>
-              <span>
-                <Link href={l(`/theories#${x.id}`)} className="serif text-lg text-foreground">{x.title}</Link>
-                <span className="block text-xs text-muted">{x.works.length} {t("works", "件")}</span>
-              </span>
-            </li>
-          ))}
-        </ol>
-        <p className="mt-4 text-sm"><ArrowLink href={l("/theories")}>{t(`All ${theories.length} theories`, `全${theories.length}理論`)}</ArrowLink></p>
-      </Section>
-
-      {/* 7. Latest publications */}
-      <Section id="recent" title={t("Latest Publications", "最新の論文")} note={t("Sorted by each record's own publication date.", "各記録の公開日順。")}>
-        <ul>{recent.items.map((r) => <PubItem key={r.id} r={r} locale={locale} />)}</ul>
-        <p className="mt-4 text-sm"><ArrowLink href={l("/publications")}>{t(`Search all ${records.length} publications`, `全${records.length}件の論文を検索`)}</ArrowLink></p>
       </Section>
 
       {/* 8. P/A Press */}
