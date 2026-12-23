@@ -1,10 +1,11 @@
-// painstitute.io without www: send every address to the same path on www.painstitute.io.
-export default {
+// painstitute.io without www goes to www.painstitute.io; plain http on www and nfujie goes to https. Path and query are kept.
+const worker = {
   fetch(request) {
     const url = new URL(request.url);
     url.protocol = "https:";
     url.port = "";
-    url.hostname = "www.painstitute.io";
+    if (url.hostname === "painstitute.io") url.hostname = "www.painstitute.io";
     return Response.redirect(url.href, 301);
   },
 };
+export default worker;

@@ -4,5 +4,10 @@
   "main": "index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
-  "routes": [{ "pattern": "painstitute.io/*", "zone_name": "painstitute.io" }]
+  "routes": [
+    { "pattern": "painstitute.io/*", "zone_name": "painstitute.io" },
+    // http only: an https route here would redirect to itself for ever.
+    { "pattern": "http://www.painstitute.io/*", "zone_name": "painstitute.io" },
+    { "pattern": "http://nfujie.painstitute.io/*", "zone_name": "painstitute.io" }
+  ]
 }
