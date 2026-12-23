@@ -175,19 +175,9 @@
    }
   },
   {
-   "id": "xeno-lamarck",
-   "tier": "independent",
-   "order": 4,
-   "title": "Xeno-Lamarck",
-   "subtitle": null,
-   "record": null,
-   "book": null,
-   "edition": null
-  },
-  {
    "id": "rodenian",
    "tier": "independent",
-   "order": 5,
+   "order": 4,
    "title": "RODENIAN",
    "subtitle": "Wide Human, Disconnection and Posthuman Cybernetics",
    "record": "zenodo-23723750",
@@ -203,7 +193,7 @@
   {
    "id": "cscs-2",
    "tier": "independent",
-   "order": 6,
+   "order": 5,
    "title": "CSCS 2",
    "subtitle": null,
    "record": null,
@@ -213,7 +203,7 @@
   {
    "id": "complete-animism",
    "tier": "independent",
-   "order": 7,
+   "order": 6,
    "title": "Complete Animism",
    "subtitle": "Technological Recognition, Xenoscience, and Bodily Continuation",
    "record": "zenodo-24576875",
@@ -229,7 +219,7 @@
   {
    "id": "ethical-operational-shapes",
    "tier": "independent",
-   "order": 8,
+   "order": 7,
    "title": "Ethical Operational Shapes",
    "subtitle": null,
    "record": null,
@@ -239,7 +229,7 @@
   {
    "id": "xenotrophy",
    "tier": "independent",
-   "order": 9,
+   "order": 8,
    "title": "XENOTROPHY",
    "subtitle": "The Functional Dissolution and Cthulhuoid Opening of Nutritional and Eating Operational Shapes",
    "record": "zenodo-22708576",
@@ -255,7 +245,7 @@
   {
    "id": "cultural-operaexgenesis",
    "tier": "independent",
-   "order": 10,
+   "order": 9,
    "title": "Cultural Operaexgenesis",
    "subtitle": null,
    "record": null,
@@ -265,7 +255,7 @@
   {
    "id": "neutral-operational-intervals",
    "tier": "independent",
-   "order": 11,
+   "order": 10,
    "title": "Neutral Operational Intervals",
    "subtitle": null,
    "record": null,
@@ -275,7 +265,7 @@
   {
    "id": "interval-differentiation",
    "tier": "independent",
-   "order": 12,
+   "order": 11,
    "title": "Philosophical Operational-Interval Differentiation Theory",
    "subtitle": null,
    "record": null,

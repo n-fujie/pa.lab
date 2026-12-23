@@ -6,10 +6,10 @@ import { recordById } from "@/lib/catalog";
 import { representativeWorks, worksOfTier } from "@/lib/representative";
 
 describe("representative works", () => {
-  it("lists ten representative and twelve independent works, each once", () => {
+  it("lists ten representative and eleven independent works, each once", () => {
     expect(worksOfTier("representative").map((w) => w.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
-    expect(worksOfTier("independent").map((w) => w.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
-    expect(new Set(representativeWorks.map((w) => w.id)).size).toBe(22);
+    expect(worksOfTier("independent").map((w) => w.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+    expect(new Set(representativeWorks.map((w) => w.id)).size).toBe(21);
     const recs = representativeWorks.flatMap((w) => (w.record ? [w.record] : []));
     expect(new Set(recs).size).toBe(recs.length);
   });
