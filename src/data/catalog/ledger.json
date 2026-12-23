@@ -14,8 +14,8 @@
   "entriesBeforeDedup": 1094,
   "works": 764,
   "byStatus": {
-   "pdf": 123,
-   "original-file": 386,
+   "pdf": 124,
+   "original-file": 385,
    "recovered-not-published": 0,
    "held": 0,
    "lost": 231,
@@ -16571,9 +16571,19 @@
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-22708576/Xenotrophy_When_Does_Food_Ignite_FINAL_SUBMISSION_READY_V8_ANON.docx",
      "version": "zenodo-22708576"
+    },
+    {
+     "name": "XENOTROPHY_V11_EN.pdf",
+     "format": "pdf",
+     "bytes": 683232,
+     "sha256": "54f19acee4236e98dcf544bf3282a4bc4a7f784de93705265138094b818aadea",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-22708576/XENOTROPHY_V11_EN.pdf",
+     "version": "zenodo-22708576"
     }
    ],
-   "status": "original-file"
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:000315",

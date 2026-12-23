@@ -686,6 +686,41 @@
         "accepted": "Inspected: the December manuscript keeps the chapter structure with retitled subsections (e.g. 4.2 'Platform-embedded unpaid data labour' → 'Organised Contributions Within Platform Use'); Rahman and Sultana is not dropped but updated from the 2025 arXiv preprint to the 2026 ACM COMPASS proceedings and cited twice; other differences are the author's rewriting"
       },
       "verifiedAt": "2026-12-19T08:05:52.850Z"
+    },
+    "zenodo-22708576": {
+      "title": "XENOTROPHY",
+      "subtitle": "The Functional Dissolution and Cthulhuoid Opening of Nutritional and Eating Operational Shapes",
+      "date": "2026-12-21",
+      "label": "V11",
+      "language": "en",
+      "registeredAt": "2026-12-23T02:00:22.664Z",
+      "basis": "Same work and author; the title page says Eleventh research edition (V11), 21 December 2026, and the abstract says the V8 synthetic comparison is retained. Part I of V11 carries the V8 text.",
+      "files": [
+        {
+          "name": "XENOTROPHY_V11_EN.pdf",
+          "format": "pdf",
+          "bytes": 683232,
+          "sha256": "54f19acee4236e98dcf544bf3282a4bc4a7f784de93705265138094b818aadea",
+          "source": "XENOTROPHY_V11_EN.pdf"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-22708576/Xenotrophy_When_Does_Food_Ignite_FINAL_SUBMISSION_READY_V8_ANON.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-22708576/Xenotrophy_When_Does_Food_Ignite_FINAL_SUBMISSION_READY_V8_ANON.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-23T02:00:20.123Z",
+        "against": [
+          "Xenotrophy_When_Does_Food_Ignite_FINAL_SUBMISSION_READY_V8_ANON.docx"
+        ],
+        "findings": [
+          "XENOTROPHY_V11_EN.pdf vs Xenotrophy_When_Does_Food_Ignite_FINAL_SUBMISSION_READY_V8_ANON.docx: text — 96.6% of the earlier text is in the candidate; 1 section(s) largely absent",
+          "XENOTROPHY_V11_EN.pdf: refers to absent table 3 — 81: …# NASA BVAD Rev2 Table 3-31, nominal crew-day mass arithmetic only.…"
+        ],
+        "accepted": "Inspection of 23 December 2026: every decimal, fraction, DOI and heading of V8 is in V11. The one section reported absent is the closing data-availability statement, rewritten because the reproduction code is now Appendix A and an attached file whose recorded output reproduces the V8 values. 'Table 3-31' is a table of the cited NASA source, not of this manuscript."
+      }
     }
   }
 }

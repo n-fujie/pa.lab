@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-19T07:40:51.891Z",
+ "checkedAt": "2026-12-23T02:00:25.363Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -4017,7 +4017,8 @@
    "sha256": "0fbc3ae15dbeaec9043fd24f419a1287ad8cd197b6272b056f888106fc4dc3fe",
    "bytes": 71962,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-22711141/The_Temporal_Structure_of_Reality_Directed_Scientific_Evolution_XENOSCIENCE_LOCKED_FINAL_V8.docx": {
    "kind": "original",
@@ -7624,6 +7625,14 @@
    "id": "zenodo-21555332",
    "sha256": "edecbaaad7a577342a31cba0e37e4ac383b814501d5ed974a99108badc05915a",
    "bytes": 80301,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-22708576/XENOTROPHY_V11_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-22708576",
+   "sha256": "54f19acee4236e98dcf544bf3282a4bc4a7f784de93705265138094b818aadea",
+   "bytes": 683232,
    "stored": true,
    "served": true
   },

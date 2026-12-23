@@ -241,15 +241,15 @@
    "tier": "independent",
    "order": 9,
    "title": "XENOTROPHY",
-   "subtitle": null,
+   "subtitle": "The Functional Dissolution and Cthulhuoid Opening of Nutritional and Eating Operational Shapes",
    "record": "zenodo-22708576",
    "book": null,
    "edition": {
-    "file": null,
-    "date": "2026-09-11",
-    "label": null,
-    "pages": null,
-    "embeddedFiles": 0
+    "file": "XENOTROPHY_V11_EN.pdf",
+    "date": "2026-12-21",
+    "label": "V11",
+    "pages": 87,
+    "embeddedFiles": 8
    }
   },
   {
