@@ -1,0 +1,8 @@
+{
+  // Deploy: npx wrangler deploy -c workers/apex-redirect/wrangler.jsonc
+  "name": "painstitute-apex-redirect",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "painstitute.io/*", "zone_name": "painstitute.io" }]
+}
