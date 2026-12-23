@@ -16,7 +16,7 @@ export const site = {
   urlConfigured: true,
   archiveUrl: process.env.NEXT_PUBLIC_ARCHIVE_URL || "https://archive.platodesignlab.com",
   personalUrl: process.env.NEXT_PUBLIC_PERSONAL_URL || "https://nfujie.painstitute.io",
-  contactEmail: "philaicontact@icloud.com",
+  contactEmail: "contact@painstitute.io",
   orcid: "https://orcid.org/0009-0003-0435-181X",
   github: "https://github.com/n-fujie",
   philpapers: "https://philpeople.org/profiles/naoto-fujie",
