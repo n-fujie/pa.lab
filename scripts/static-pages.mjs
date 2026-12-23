@@ -5,7 +5,7 @@
 // Workers Free plan (10 ms CPU per request) rendering pages in the Worker failed with error 1102 once the
 // isolate had rendered a few hundred pages (2026-12-18). Requests without a matching file (redirects,
 // 404s, PDFs from object storage, OG images, /en/... and /ja/... redirects) still go to the Worker.
-import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { appendFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 
 const from = ".next/server/app/en";
@@ -98,6 +98,13 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
   };
   scan(from);
   const dead = [...linked].filter((u) => !existsSync(join(to, `${u}.html`)));
+  // A work whose DOCX was replaced by a PDF has no reading page any more: its old URL leads to the current PDF.
+  if (existsSync("src/data/press/editions.json"))
+    for (const [id, e] of Object.entries(JSON.parse(readFileSync("src/data/press/editions.json", "utf8")).works)) {
+      const pdf = e.files.find((f) => /\.pdf$/i.test(f.name));
+      if (pdf && (e.replaces ?? []).some((o) => /\.(docx|txt)$/i.test(o)) && !existsSync(join(to, `publications/${id}/read.html`)))
+        appendFileSync(join(to, "_redirects"), `/publications/${id}/read /en/publications/${id}/${encodeURI(pdf.name)} 301\n`);
+    }
   if (dead.length) { console.error(`static-pages: ✗ ${dead.length} links to missing reading pages: ${dead.slice(0, 5).join(", ")}`); process.exit(1); }
   console.log(`static-pages: ${linked.size} linked reading pages, all present`);
 }
