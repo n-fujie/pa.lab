@@ -200,7 +200,7 @@ export function GET() {
       schema: "pa-site-feed/1",
       source: `${site.url}/export/site-feed.json`,
       count: works.length,
-      /** The ten representative and eleven independent works (lib/representative.ts). Every other work is the research archive. */
+      /** The eleven representative and eleven independent works (lib/representative.ts). Every other work is the research archive. */
       representative: representativeWorks,
       /** Systems and apps with how far each exists; the author's site shows the same statements. */
       systems: techSystems.map((s) => ({ id: s.id, title: s.title, summary: s.summary, stage: STAGE[s.stage].en, url: s.url, code: s.code })),

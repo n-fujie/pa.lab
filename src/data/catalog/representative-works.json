@@ -127,6 +127,16 @@
    }
   },
   {
+   "id": "the-death-of-the-sun",
+   "tier": "representative",
+   "order": 11,
+   "title": "The Death of the Sun",
+   "subtitle": "Bodily Transformation and Reality as a Whole",
+   "record": null,
+   "book": null,
+   "edition": null
+  },
+  {
    "id": "xenophysics",
    "tier": "independent",
    "order": 1,
