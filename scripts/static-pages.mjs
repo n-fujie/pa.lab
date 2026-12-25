@@ -102,8 +102,13 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
   if (existsSync("src/data/press/editions.json"))
     for (const [id, e] of Object.entries(JSON.parse(readFileSync("src/data/press/editions.json", "utf8")).works)) {
       const pdf = e.files.find((f) => /\.pdf$/i.test(f.name));
-      if (pdf && (e.replaces ?? []).some((o) => /\.(docx|txt)$/i.test(o)) && !existsSync(join(to, `publications/${id}/read.html`)))
-        appendFileSync(join(to, "_redirects"), `/publications/${id}/read /en/publications/${id}/${encodeURI(pdf.name)} 301\n`);
+      if (!pdf) continue;
+      // One reading page per replaced original: read, read-2, read-3, …
+      (e.replaces ?? []).filter((o) => /\.(docx|txt)$/i.test(o)).forEach((_, n) => {
+        const page = n ? `read-${n + 1}` : "read";
+        if (!existsSync(join(to, `publications/${id}/${page}.html`)))
+          appendFileSync(join(to, "_redirects"), `/publications/${id}/${page} /en/publications/${id}/${encodeURI(pdf.name)} 301\n`);
+      });
     }
   if (dead.length) { console.error(`static-pages: ✗ ${dead.length} links to missing reading pages: ${dead.slice(0, 5).join(", ")}`); process.exit(1); }
   console.log(`static-pages: ${linked.size} linked reading pages, all present`);
