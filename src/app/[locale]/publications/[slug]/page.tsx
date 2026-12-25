@@ -106,6 +106,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
   };
 
   const sp = r.sitePaper;
+  const editionRights = editions.get(r.id)?.rights ?? null;
   const ja = locale === "ja";
   const rows: [string, React.ReactNode][] = [
     ...(r.paid ? ([["PAID", <span key="paid" className="mono">{r.paid} <a href={`/paid/${r.paid.slice(5).replace(":", "-")}`} className="text-muted">(permanent link)</a></span>]] as [string, React.ReactNode][]) : []),
@@ -220,7 +221,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ["Associated source code", r.associatedSourceCode ?? "None recorded"],
     ["Version relationship", r.versionRelationship ?? "None recorded"],
     ["Related book", book ? <a href={book.amazonUrl} rel="noopener noreferrer">{book.title}</a> : "None recorded"],
-    ["Licence", r.license ?? "Not recorded"],
+    ["Licence", editionRights ? <span key="licence">Current edition: {editionRights}{r.depositLicense ? <span className="block text-xs text-muted">The version deposited on {r.publicationDate} was released under {r.depositLicense}.</span> : null}</span> : r.license ?? "Not recorded"],
     ["Copyright", `© ${r.publicationDate?.slice(0, 4) ?? ""} ${r.authors.join("; ")}`.replace("©  ", "© ")],
     ["Authorship basis", authorshipLabel[r.authorship]],
   ];
@@ -257,7 +258,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       </PageHeader>
       <div lang={en}>
         {r.abstract && (
-          <Section title="Abstract" note={r.publicationType === "repository-deposit" ? "As given in the original repository deposit." : sp ? (ja ? "プレプリント・未査読。" : "Preprint, not peer reviewed.") : undefined}>
+          <Section title="Abstract" note={editions.get(r.id)?.abstract ? "As printed in the current edition." : r.publicationType === "repository-deposit" ? "As given in the original repository deposit." : sp ? (ja ? "プレプリント・未査読。" : "Preprint, not peer reviewed.") : undefined}>
             {r.abstract.length > 900 ? (
               <details className="prose-block">
                 <summary className="cursor-pointer">

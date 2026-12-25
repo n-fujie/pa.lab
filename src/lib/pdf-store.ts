@@ -75,7 +75,9 @@ for (const f of (homeCopies as { files: (HomepageCopy & { available?: boolean })
 
 /** Current editions (src/data/press/editions.json, written by scripts/press.mjs edition). */
 export type EditionFile = { name: string; format: string; bytes: number; sha256: string; source: string };
-export type Edition = { title: string; subtitle: string | null; date: string | null; label: string | null; language: string | null; registeredAt: string; basis: string; files: EditionFile[]; replaces: string[] };
+export type Edition = { title: string; subtitle: string | null; date: string | null; label: string | null; language: string | null; registeredAt: string; basis: string; files: EditionFile[]; replaces: string[];
+  /** Rights statement and abstract printed in the edition, where they differ from those of the original deposit. */
+  rights?: string | null; abstract?: string | null };
 export const editions = new Map(Object.entries((editionsJson as unknown as { works: Record<string, Edition> }).works));
 for (const [id, e] of editions) {
   const served = e.files.filter((f) => servedOnSite(`press/${id}/${f.name}`));

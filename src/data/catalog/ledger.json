@@ -14,8 +14,8 @@
   "entriesBeforeDedup": 1094,
   "works": 764,
   "byStatus": {
-   "pdf": 124,
-   "original-file": 385,
+   "pdf": 125,
+   "original-file": 384,
    "recovered-not-published": 0,
    "held": 0,
    "lost": 231,
@@ -23395,9 +23395,19 @@
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx",
      "version": "zenodo-21473708"
+    },
+    {
+     "name": "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf",
+     "format": "pdf",
+     "bytes": 1225449,
+     "sha256": "9e7474f1fbe3ff5258761b37a1c4112e3e4a70a92c99499882f978c4a2b96dd1",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-21473708/The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf",
+     "version": "zenodo-21473708"
     }
    ],
-   "status": "original-file"
+   "status": "pdf"
   },
   {
    "id": "PAID:2026:000494",

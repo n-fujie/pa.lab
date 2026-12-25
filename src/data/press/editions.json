@@ -756,6 +756,61 @@
         ],
         "accepted": "Inspected 25 December 2026: the only text largely absent is the abstract on page 1, which the author rewrote; the vector drawing reported on page 13 is the ruling of Table 4, which the new edition contains with the same caption."
       }
+    },
+    "zenodo-21473708": {
+      "title": "The Dialectical Rate of Civilizational Collapse",
+      "subtitle": "FED-DLR, Institutional Self-Transformation, and the Directional Legitimacy of Free Evolution. Revised Complete Edition",
+      "date": "2026-12-15",
+      "label": null,
+      "language": "en",
+      "rights": "Copyright © 2026 Naoto Fujie. All rights reserved.",
+      "abstract": "This book develops FED-DLR as a framework for comparing the capacity of institutional relation fields to transform contradictions into changes in rules, purposes, divisions of labour, technical arrangements, and material conditions. Dialectical Rate (DR) denotes a distributed profile of effective capacities, delays, and failures; it is not a probability or speed of civilizational collapse. Directional Legitimacy Rate (DLR) separately evaluates what a transformation does to future openness, capabilities, responsibility, ecological conditions, temporal horizons, and counter-auditability. Institutions can reconstruct their operations effectively while directing that capacity toward domination. Five qualitative comparisons examine Western Roman transformation, Terminal Classic Maya reorganization, Soviet dissolution, Robodebt, and the 2020 A-level grading crisis. The cases distinguish documented events, interpretive mechanism claims, unresolved evidence, and proposed causal tests. The Principle of Parallel Inquiry into Differences from Reality as a Whole (RAW) connects each extraction to inquiry into its exclusions, the operation that produced them, and possible changes of criteria and reference relations. Bounded truncation measures require declared denominators and do not quantify all reality. Twelve audit modules, a common codebook, evidence registers, BOMI, ten differentiated generative-rate families, and sector protocols make the framework usable without a total score. The book offers a comparative philosophical and methodological research programme, not an empirically calibrated law of collapse or a validated software system.",
+      "registeredAt": "2026-12-25T05:17:32.894Z",
+      "basis": "Same title, subtitle and author; title page: Revised Complete Edition, final corrected version, 15 December 2026. The manuscript states that it integrates the four parts of the earlier complete edition (July 2026), the four volumes of this record. Publication approved by the author on 25 December 2026.",
+      "files": [
+        {
+          "name": "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf",
+          "format": "pdf",
+          "bytes": 1225449,
+          "sha256": "9e7474f1fbe3ff5258761b37a1c4112e3e4a70a92c99499882f978c4a2b96dd1",
+          "source": "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf"
+        }
+      ],
+      "replaces": [
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx",
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx",
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx",
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx"
+      ],
+      "pendingRemoval": [
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx",
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx",
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx",
+        "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-25T05:17:22.555Z",
+        "against": [
+          "FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx",
+          "FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx",
+          "FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx",
+          "FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx"
+        ],
+        "findings": [
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx: text — 62.4% of the earlier text is in the candidate; 5 section(s) largely absent",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx: headings — 2 of 81 headings (chapters, sections, contents) not found",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx: appendices — 1 appendix heading(s) not found",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx: text — 45.4% of the earlier text is in the candidate; 13 section(s) largely absent",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx: headings — 8 of 86 headings (chapters, sections, contents) not found",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx: references — 1 of 24 reference entries not found",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx: text — 66.4% of the earlier text is in the candidate; 3 section(s) largely absent",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx: headings — 5 of 123 headings (chapters, sections, contents) not found",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx: appendices — 2 appendix heading(s) not found",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx: text — 61.4% of the earlier text is in the candidate; 7 section(s) largely absent",
+          "The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf vs FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx: headings — 5 of 49 headings (chapters, sections, contents) not found"
+        ],
+        "accepted": "The manuscript states the change: 'This revised edition integrates the four parts of the earlier complete edition. It preserves the comparative cases and operational protocols while revising definitions, source attributions, evidence classifications, and the conditions for theoretical and empirical claims.' Inspected 25 December 2026: the headings, appendices and reference entries reported absent are present under revised wording; the four author notes are one closing section."
+      }
     }
   }
 }

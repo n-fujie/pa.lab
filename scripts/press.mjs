@@ -24,6 +24,7 @@
  *   node scripts/press.mjs verify <job> [--base <url>]               8 post-publication verification
  *   node scripts/press.mjs archive <job>                             9 archival
  *   node scripts/press.mjs edition <work id> --file <f> [--file <f>…] --title "…" [--subtitle "…"] [--date YYYY-MM-DD] [--label R7] --basis "…"
+ *                              [--rights "<as printed>"] [--abstract-file <txt>]   only where they differ from the original deposit
  *                              [--against <earlier manuscript> …] [--accept "<the author's own statement of the change>"]
  *                                                                    current edition of an existing work (all formats); files are moved into the store,
  *                                                                    unchanged. Before that, every file is checked against the files it replaces and
@@ -394,6 +395,8 @@ function edition(workId) {
     date: arg("date") ?? null,
     label: arg("label") ?? null,
     language: arg("language") ?? null,
+    ...(arg("rights") ? { rights: arg("rights") } : {}),
+    ...(arg("abstract-file") ? { abstract: readFileSync(resolve(arg("abstract-file")), "utf8").trim() } : {}),
     registeredAt: now(),
     basis,
     files: files.map(({ name, format, bytes, sha256: h, source }) => ({ name, format, bytes, sha256: h, source })),

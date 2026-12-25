@@ -7,7 +7,7 @@ import externalLinksJson from "@/data/catalog/external-links.json";
 import philarchiveFullTextJson from "@/data/catalog/philarchive-fulltext.json";
 import { currentVersion, publicDoi, sitePapers, versionPdfPath, type DoiStatus, type SitePaper } from "@/lib/site-papers";
 import { site } from "@/lib/site";
-import { depositedPdfs, homepageCopies, OBJECT_STORE_ONLINE, originalFiles, renderedPdfs, servedPdfPath } from "@/lib/pdf-store";
+import { depositedPdfs, editions, homepageCopies, OBJECT_STORE_ONLINE, originalFiles, renderedPdfs, servedPdfPath } from "@/lib/pdf-store";
 
 export type ProgrammeId =
   | "transhumanism-posthumanism"
@@ -50,6 +50,8 @@ export type CatalogRecord = {
   versionRelationship: string | null;
   relatedBook: string | null;
   license: string | null;
+  /** Licence of the original deposit, where the current edition prints other terms (license is then null: no licence is claimed for the edition). */
+  depositLicense?: string | null;
   authorship: "orcid-claimed" | "zenodo-creator-name" | "author-site";
   sources: string[];
   /** Permanent internal identifier (PAID:YYYY:NNNNNN); see paid-registry.json and site-papers.json. */
@@ -156,6 +158,8 @@ export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
     ...(hosted.length ? { hostedPdfs: hosted.map(({ name, originalName, bytes, sha256, source }) => ({ name, originalName, bytes, sha256, source })) } : {}),
     ...(originals.length ? { originalFiles: originals.map(({ name, originalName, format, bytes, sha256, source }) => ({ name, originalName, format, bytes, sha256, ...(source ? { source } : {}) })) } : {}),
     ...(rendered.length ? { renderedPdfs: rendered.map(({ name, source, bytes, sha256 }) => ({ name, source, bytes, sha256 })) } : {}),
+    ...(hosted.length && editions.get(r.id)?.rights ? { license: null, depositLicense: r.license } : {}),
+    ...(hosted.length && editions.get(r.id)?.abstract ? { abstract: editions.get(r.id)!.abstract! } : {}),
     publicationStatus: r.publicationStatus.replace(/^Deposited on Zenodo/, "Repository deposit"),
   };
 }

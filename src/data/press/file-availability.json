@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-25T03:39:52.113Z",
+ "checkedAt": "2026-12-25T05:17:36.123Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -2493,7 +2493,8 @@
    "sha256": "8bc9b4f74503ae7b3d859b51f30ad2840e09059a6867ac2ff0b97bae55352a2f",
    "bytes": 59928,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx": {
    "kind": "original",
@@ -2501,7 +2502,8 @@
    "sha256": "ea70ff1bc84f712a7cfff7ec4256d139fe965f5afa467a6ee988b3627c9a5320",
    "bytes": 69749,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx": {
    "kind": "original",
@@ -2509,7 +2511,8 @@
    "sha256": "f22d98740ebc2205a2ce5c2eda070a2d8436a211c7f038f89779465af99242f9",
    "bytes": 56191,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx": {
    "kind": "original",
@@ -2517,7 +2520,8 @@
    "sha256": "06c806cdcebcd0264d40cdbcc35c8b4878d6809b29297247592f88231acd1001",
    "bytes": 64877,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/originals/zenodo-21476657/The_System_of_Audit_Philosophy_2.docx": {
    "kind": "original",
@@ -7642,6 +7646,14 @@
    "id": "zenodo-24687030",
    "sha256": "2252d14152cdadfb4d893c74da1348cf40873f01113f87a5fd24433ffef011b6",
    "bytes": 592085,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-21473708/The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf": {
+   "kind": "edition",
+   "id": "zenodo-21473708",
+   "sha256": "9e7474f1fbe3ff5258761b37a1c4112e3e4a70a92c99499882f978c4a2b96dd1",
+   "bytes": 1225449,
    "stored": true,
    "served": true
   },
