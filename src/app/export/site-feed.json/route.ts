@@ -47,7 +47,15 @@ type HomepageEntry = {
   status?: string;
 };
 
-const ledger = ledgerJson as unknown as { works: LedgerWork[] };
+// The ledger lists every version of a site paper under the same record id; here a record counts once.
+const ledger = {
+  works: (ledgerJson as unknown as { works: LedgerWork[] }).works.map((w) => ({
+    ...w,
+    records: w.records.filter(
+      (r, i) => w.records.findIndex((x) => x.id === r.id) === i,
+    ),
+  })),
+};
 const homepage = new Map(
   (homepageJson as HomepageEntry[]).map((h) => [h.slug, h]),
 );
