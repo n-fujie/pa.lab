@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-23T02:00:25.363Z",
+ "checkedAt": "2026-12-25T03:33:21.928Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -729,7 +729,8 @@
    "sha256": "6420c4c4e09b7817d5d48b82c2e591d82619301875ba129e274733317571b2f0",
    "bytes": 384556,
    "stored": true,
-   "served": true
+   "served": false,
+   "replaced": true
   },
   "pa-lab/publications/zenodo-24691713/Victory-and-Defeat.pdf": {
    "kind": "deposit-pdf",
@@ -7633,6 +7634,14 @@
    "id": "zenodo-22708576",
    "sha256": "54f19acee4236e98dcf544bf3282a4bc4a7f784de93705265138094b818aadea",
    "bytes": 683232,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24687030/Zero_Truncation_Publication.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24687030",
+   "sha256": "2252d14152cdadfb4d893c74da1348cf40873f01113f87a5fd24433ffef011b6",
+   "bytes": 592085,
    "stored": true,
    "served": true
   },

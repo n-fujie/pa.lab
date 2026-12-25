@@ -721,6 +721,41 @@
         ],
         "accepted": "Inspection of 23 December 2026: every decimal, fraction, DOI and heading of V8 is in V11. The one section reported absent is the closing data-availability statement, rewritten because the reproduction code is now Appendix A and an attached file whose recorded output reproduces the V8 values. 'Table 3-31' is a table of the cited NASA source, not of this manuscript."
       }
+    },
+    "zenodo-24687030": {
+      "title": "Zero Truncation",
+      "subtitle": "Ziran System Implementation of Planetary-Scale Total Observation, Multiscale Replay, Non-Isolation of Local Domains in AI Consciousness Research, and the Inconvenience of Consciousness Beyond Earth",
+      "date": "2026-12-19",
+      "label": null,
+      "language": null,
+      "registeredAt": "2026-12-25T03:33:18.814Z",
+      "basis": "Same title, subtitle and author as the published edition of 30 November 2026; title page dated 19 December 2026. Last manuscript of the author's 19 December series (Integrated, 38 pp. → Integrated, 53 pp. → Publication, 54 pp.), each containing the one before.",
+      "files": [
+        {
+          "name": "Zero_Truncation_Publication.pdf",
+          "format": "pdf",
+          "bytes": 592085,
+          "sha256": "2252d14152cdadfb4d893c74da1348cf40873f01113f87a5fd24433ffef011b6",
+          "source": "Zero_Truncation_Publication.pdf"
+        }
+      ],
+      "replaces": [
+        "pa-lab/publications/zenodo-24687030/Zero_Truncation_FINAL.pdf"
+      ],
+      "pendingRemoval": [
+        "pa-lab/publications/zenodo-24687030/Zero_Truncation_FINAL.pdf"
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-25T03:33:16.026Z",
+        "against": [
+          "Zero_Truncation_FINAL.pdf"
+        ],
+        "findings": [
+          "Zero_Truncation_Publication.pdf vs Zero_Truncation_FINAL.pdf: text — 95.1% of the earlier text is in the candidate; 1 page(s) largely absent",
+          "Zero_Truncation_Publication.pdf vs Zero_Truncation_FINAL.pdf: vector — 1 of 9 vector drawing page(s) without a matching drawing (vector total 2412 → 2700)"
+        ],
+        "accepted": "Inspected 25 December 2026: the only text largely absent is the abstract on page 1, which the author rewrote; the vector drawing reported on page 13 is the ruling of Table 4, which the new edition contains with the same caption."
+      }
     }
   }
 }

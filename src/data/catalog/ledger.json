@@ -721,6 +721,14 @@
      "version": "v1",
      "legacyDoi": null,
      "page": "https://www.painstitute.io/publications/paid-2026-002011"
+    },
+    {
+     "id": "paid-2026-002011",
+     "paid": "PAID:2026:002011",
+     "date": "2026-12-04",
+     "version": "v2",
+     "legacyDoi": null,
+     "page": "https://www.painstitute.io/publications/paid-2026-002011"
     }
    ],
    "philpapers": [
@@ -746,6 +754,16 @@
      "origin": "published on P/A Institute",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/paid-2026-002011/v1.pdf",
+     "version": "paid-2026-002011"
+    },
+    {
+     "name": "v2.pdf",
+     "format": "pdf",
+     "bytes": 416787,
+     "sha256": "2479c3ddb249cd654d91b63575e004f50159a1affee7c19433e423d0c7de16e6",
+     "origin": "published on P/A Institute",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/paid-2026-002011/v2.pdf",
      "version": "paid-2026-002011"
     }
    ],
@@ -1602,6 +1620,16 @@
      "origin": "original repository deposit",
      "state": "available",
      "url": "https://www.painstitute.io/en/publications/zenodo-24687030/Zero_Truncation_FINAL.pdf",
+     "version": "zenodo-24687030"
+    },
+    {
+     "name": "Zero_Truncation_Publication.pdf",
+     "format": "pdf",
+     "bytes": 592085,
+     "sha256": "2252d14152cdadfb4d893c74da1348cf40873f01113f87a5fd24433ffef011b6",
+     "origin": "current edition registered by P/A Press",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/zenodo-24687030/Zero_Truncation_Publication.pdf",
      "version": "zenodo-24687030"
     }
    ],
