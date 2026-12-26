@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { joinMessage, joinQuestions, SESSION_ID, SESSION_MESSAGE_LIMIT, type JoinAnswers } from "@/data/community";
+import { joinMessage, joinQuestions, SESSION_ID, SESSION_IOS_LINK, SESSION_MESSAGE_LIMIT, type JoinAnswers } from "@/data/community";
 
 const button = "min-h-11 border border-foreground px-5 py-2 text-sm hover:bg-foreground hover:text-background";
 
@@ -33,6 +33,9 @@ export function SessionId() {
     <div>
       <p className="mono select-all break-all border border-border bg-surface px-4 py-3 text-sm" data-testid="session-id">{SESSION_ID}</p>
       <div className="mt-3"><CopyButton text={SESSION_ID} label="Copy Session ID" /></div>
+      <p className="mt-3 text-sm">
+        <a href={SESSION_IOS_LINK}>On iPhone with Session installed: open a message to P/A</a>
+      </p>
     </div>
   );
 }

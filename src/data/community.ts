@@ -10,6 +10,8 @@
 
 /** Public address of P/A in the Session messenger. It is not a secret; a wrong character sends applicants to a stranger. */
 export const SESSION_ID = "051b38090a549e50375a0aa493ebb72a205629cbd0b5e5049ec4e46f8e7a06b34a";
+/** The iPhone app's own link for a new message to an ID (session-ios 2.15.10, AppDelegate). Android and desktop register none. */
+export const SESSION_IOS_LINK = `sessionmessenger://DM?sessionID=${SESSION_ID}`;
 /** Longest message the free version of Session sends (libsession-util, STANDARD_CHARACTER_LIMIT; read 27 December 2026). */
 export const SESSION_MESSAGE_LIMIT = 2000;
 export const SESSION_DOWNLOAD = "https://getsession.org/download";
