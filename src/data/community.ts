@@ -28,7 +28,7 @@ export const community = {
     { title: "Independent Reproduction", text: "What is learned here should be able to continue elsewhere, without the founder and without P/A." },
   ],
   programmes: [
-    { n: "I", title: "Haupt Operation", text: "The extraction, transplantation, reconstruction, and pioneering of educational and creative operational shapes.", href: null },
+    { n: "I", title: "Haupt Operation", text: "The extraction, transplantation, reconstruction, and pioneering of educational and creative operational shapes.", href: "https://xenoantiphilosophy.substack.com/p/haupt-operation" },
     { n: "II", title: "The End of Disciplinary Science", text: "The formation, preservation, subtraction, and removal of disciplinary truncations and the pioneering of new research intervals.", href: null },
     { n: "III", title: "Operational Nihilism", text: "The formation, repetition, disengagement, and reconstruction of bodily operational shapes, including ON10.", href: "/research/programmes/operational-nihilism" },
     { n: "IV", title: "Philosophical Subject Formation", text: "Critical investigation of Negarestanian philosophical programs, the functional constitution of mind and spirit, and subject formation.", href: null },

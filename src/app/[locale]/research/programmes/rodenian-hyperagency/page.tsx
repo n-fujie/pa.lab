@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { PageHeader, Section, UntranslatedNotice } from "@/components/ui";
 import { JsonLd } from "@/components/catalog";
-import { hyperagency as h } from "@/data/hyperagency";
+import { HAUPT_URL, hyperagency as h } from "@/data/hyperagency";
 import { crossProgrammeById } from "@/data/cross-programmes";
 import { programmeById } from "@/data/programmes";
 import { localeHref, localePrefix, locales, type Locale } from "@/lib/i18n/config";
@@ -74,7 +74,7 @@ export default async function HyperagencyPage({ params }: { params: Promise<{ lo
 
       <Section id="haupt-operation" title={h.haupt.title}>
         <p className="max-w-[72ch]">{h.haupt[k]}</p>
-        <p className="mt-3 text-sm"><Link href={l("/community")}>{t("The P/A community and its programmes", "P/Aの共同体とプログラム")} →</Link> · <Link href={l("/join")}>Join P/A →</Link></p>
+        <p className="mt-3 text-sm"><a href={HAUPT_URL} rel="noopener">{t("Read Haupt Operation on Substack ↗", "Haupt OperationをSubstackで読む ↗")}</a> · <Link href={l("/community")}>{t("The P/A community and its programmes", "P/Aの共同体とプログラム")} →</Link> · <Link href={l("/join")}>Join P/A →</Link></p>
       </Section>
 
       <Section id="runs-across" title={t("Connected Research Programmes", "接続する研究プログラム")}>
@@ -97,7 +97,7 @@ export default async function HyperagencyPage({ params }: { params: Promise<{ lo
             {h.works.map((w, i) => (
               <span key={w.title}>
                 {i > 0 && "; "}
-                {w.record ? <Link href={l(`/publications/${w.record}`)}><cite>{w.title}</cite></Link> : <><cite>{w.title}</cite> <span className="text-muted">(text not yet public)</span></>}
+                {w.record ? <Link href={l(`/publications/${w.record}`)}><cite>{w.title}</cite></Link> : w.url ? <><a href={w.url} rel="noopener"><cite>{w.title}</cite> ↗</a> <span className="text-muted">(Substack, for subscribers)</span></> : <><cite>{w.title}</cite> <span className="text-muted">(text not yet public)</span></>}
               </span>
             ))}
             .

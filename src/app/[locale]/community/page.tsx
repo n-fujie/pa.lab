@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { PageHeader, Section } from "@/components/ui";
 import { community as c } from "@/data/community";
-import { hyperagency } from "@/data/hyperagency";
+import { HAUPT_URL, hyperagency } from "@/data/hyperagency";
 import { localeHref, locales, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -42,9 +42,9 @@ export default async function Community({ params }: { params: Promise<{ locale: 
       <Section id="foundation" title="From practice to long-term research">
         <div className="grid gap-8 md:grid-cols-2">
           <div>
-            <h3 className="serif text-xl">Haupt Operation</h3>
+            <h3 className="serif text-xl"><a href={HAUPT_URL} rel="noopener" className="text-foreground">Haupt Operation ↗</a></h3>
             <p className="mt-2">The basis of the community&apos;s teaching and organization: forming, transplanting and opening up educational operational shapes.</p>
-            <p className="mt-2 text-sm text-muted">Naoto Fujie, 2026. Text not yet public.</p>
+            <p className="mt-2 text-sm text-muted">Naoto Fujie, 2026. Published on Substack; the full text is for subscribers.</p>
           </div>
           <div>
             <h3 className="serif text-xl"><Link href={l(`/research/programmes/${hyperagency.id}`)} className="text-foreground">Rodenian Hyperagency</Link></h3>
@@ -68,7 +68,7 @@ export default async function Community({ params }: { params: Promise<{ locale: 
             </li>
           ))}
         </ol>
-        <p className="mt-3 text-xs text-muted">Programme descriptions: Naoto Fujie, Haupt Operation (2026), section 34.</p>
+        <p className="mt-3 text-xs text-muted">Programme descriptions: Naoto Fujie, <a href={HAUPT_URL} rel="noopener">Haupt Operation</a> (2026), section 34.</p>
       </Section>
 
       <Section id="conditions" title="Taking part">
