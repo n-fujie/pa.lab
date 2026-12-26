@@ -4,17 +4,17 @@
  "summary": {
   "sources": {
    "piCatalogRecords": 760,
-   "piSitePapers": 13,
+   "piSitePapers": 14,
    "zenodoDeposits": 735,
    "zenodoFiles": 750,
    "homepageEntries": 321,
    "homepagePdfs": 19,
    "verifiedPhilPapersLinks": 304
   },
-  "entriesBeforeDedup": 1094,
-  "works": 764,
+  "entriesBeforeDedup": 1095,
+  "works": 765,
   "byStatus": {
-   "pdf": 125,
+   "pdf": 126,
    "original-file": 384,
    "recovered-not-published": 0,
    "held": 0,
@@ -32,6 +32,41 @@
   "homepageUnmatched": 7
  },
  "works": [
+  {
+   "id": "PAID:2026:002057",
+   "title": "The Death of the Sun",
+   "subtitle": "Bodily Transformation and Reality as a Whole",
+   "authors": [
+    "Fujie, Naoto"
+   ],
+   "firstDate": "2026-12-26",
+   "latestDate": "2026-12-26",
+   "records": [
+    {
+     "id": "paid-2026-002057",
+     "paid": "PAID:2026:002057",
+     "date": "2026-12-26",
+     "version": "v1",
+     "legacyDoi": null,
+     "page": "https://www.painstitute.io/publications/paid-2026-002057"
+    }
+   ],
+   "philpapers": [],
+   "homepage": [],
+   "files": [
+    {
+     "name": "v1.pdf",
+     "format": "pdf",
+     "bytes": 25035736,
+     "sha256": "8c02c250f56e0fe5486ec819b2a601d44fad6a21a7e5aef05e37b4cfbed1cabe",
+     "origin": "published on P/A Institute",
+     "state": "available",
+     "url": "https://www.painstitute.io/en/publications/paid-2026-002057/v1.pdf",
+     "version": "paid-2026-002057"
+    }
+   ],
+   "status": "pdf"
+  },
   {
    "id": "PAID:2026:002056",
    "title": "Project Federa Operaexgenesis",

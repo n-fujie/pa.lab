@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-25T05:17:36.123Z",
+ "checkedAt": "2026-12-26T07:34:57.492Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -7766,6 +7766,14 @@
    "id": "paid-2026-002013",
    "sha256": "590cffcb84601fe6097f1d37fa844194d0b0779565314bc6e308470f5154217d",
    "bytes": 6139659,
+   "stored": true,
+   "served": true
+  },
+  "pa-lab/papers/paid-2026-002057/v1.pdf": {
+   "kind": "site-paper",
+   "id": "paid-2026-002057",
+   "sha256": "8c02c250f56e0fe5486ec819b2a601d44fad6a21a7e5aef05e37b4cfbed1cabe",
+   "bytes": 25035736,
    "stored": true,
    "served": true
   }

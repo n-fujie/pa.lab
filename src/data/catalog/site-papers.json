@@ -519,6 +519,43 @@
           "note": null
         }
       ]
+    },
+    {
+      "id": "paid-2026-002057",
+      "paid": "PAID:2026:002057",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-26T07:34:54.459Z",
+          "title": "The Death of the Sun",
+          "subtitle": "Bodily Transformation and Reality as a Whole",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "The Death of the Sun names the construction of successor forms of bodily and industrial operation whose continued existence no longer requires ongoing stellar inputs. The destruction of the stellar object and the expiry of its necessity are distinct events: a new dependency topology can be produced before a star dies, while an actual stellar extinction may destroy architectures that have not undergone such a transformation. The programme reconstructs solar-mediated timing, endocrine regulation, reproduction, food and carbon conversion, energy conversion, heat rejection, capital circulation and the manufacture of successor apparatuses. It moves from local separation to the generation of radically different viable bodies and production systems. Historical origin is not the same as ongoing dependence: elemental provenance is not erased by ending a supply connection. No design removes the need for usable material gradients and heat management. The inherited chronobiological, thermodynamic, economic and reproductive comparisons are retained. New studies compare online material-route selection in 768 cases and six equal-initial-capital renewal architectures in 1,152 cases over 60 ticks. Their finite heat reservoirs, decay inventories, heat rejection, tool wear, recycling losses and replacement stocks are separately tracked. A mutually repairing cell achieves continuous service and late peer repair in 93 cases; a whole-tool replacement arm sustains continuous service in 43 cases but none combines this with late whole-tool replacement. The result identifies an unresolved industrial closure problem, not an endpoint of stellar independence. Research after the Sun includes the independent reconstruction of controllers, sensors, verifiers and research mechanisms. The companion study of the death of libidinal necessity extends the same challenge to the bodily originator of creative inquiry. A successor ecology is not defined by keeping its founder at work, but by making formation, maintenance, correction and voluntary withdrawal operationally possible.",
+          "keywords": [
+            "stellar dependence",
+            "non-solar operational intervals",
+            "heat engines",
+            "industrial reproduction",
+            "endocrine reconfiguration",
+            "Operaexgenesis",
+            "autonomous science",
+            "extended bodies"
+          ],
+          "license": "No licence stated in the manuscript",
+          "publicationDate": "2026-12-26",
+          "pdf": "/papers/paid-2026-002057/v1.pdf",
+          "sha256": "8c02c250f56e0fe5486ec819b2a601d44fad6a21a7e5aef05e37b4cfbed1cabe",
+          "bytes": 25035736,
+          "note": null
+        }
+      ]
     }
   ]
 }

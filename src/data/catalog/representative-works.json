@@ -132,9 +132,15 @@
    "order": 11,
    "title": "The Death of the Sun",
    "subtitle": "Bodily Transformation and Reality as a Whole",
-   "record": null,
+   "record": "paid-2026-002057",
    "book": null,
-   "edition": null
+   "edition": {
+    "file": "v1.pdf",
+    "date": "2026-12-24",
+    "label": "v1",
+    "pages": 206,
+    "embeddedFiles": 116
+   }
   },
   {
    "id": "xenophysics",
