@@ -1,4 +1,5 @@
 import type { ProgrammeId } from "@/lib/catalog";
+import { hyperagency } from "@/data/hyperagency";
 
 /**
  * Cross-disciplinary research programmes: programmes that run across several of the nine research areas
@@ -327,7 +328,26 @@ const tpehe: CrossProgramme = {
   source: directive,
 };
 
-export const crossProgrammes: CrossProgramme[] = [tpehe];
+/** Its page is written from src/data/hyperagency.ts; this entry places it in the programme lists, area pages and sitemap. */
+const rodenianHyperagency: CrossProgramme = {
+  id: hyperagency.id,
+  title: hyperagency.title,
+  titleJa: hyperagency.titleJa,
+  subtitle: hyperagency.subtitle,
+  proposition: hyperagency.statement[1],
+  description: hyperagency.statement,
+  featured: [],
+  questions: [],
+  areas: ["transhumanism-posthumanism", "operational-nihilism", "ethics-intelligence", "embodied-intelligence", "xenoscience"],
+  connections: [],
+  status: [hyperagency.status.en],
+  records: hyperagency.works.flatMap((w) => (w.record ? [w.record] : [])),
+  books: [],
+  manuscripts: [],
+  source: hyperagency.source,
+};
+
+export const crossProgrammes: CrossProgramme[] = [rodenianHyperagency, tpehe];
 export const featuredProgramme = tpehe;
 export const crossProgrammeById = new Map(crossProgrammes.map((p) => [p.id, p]));
 /** Cross-disciplinary programmes reached from a given research area. */

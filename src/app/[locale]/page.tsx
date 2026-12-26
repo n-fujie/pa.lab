@@ -7,6 +7,7 @@ import { books, records } from "@/lib/catalog";
 import { worksOfTier } from "@/lib/representative";
 import { identity } from "@/data/programmes";
 import { areas, areasOf } from "@/data/areas";
+import { hyperagency } from "@/data/hyperagency";
 import { STAGE, techSystems, apps } from "@/data/technology";
 import { byDivision, currentWorks, series } from "@/lib/press";
 import { site } from "@/lib/site";
@@ -100,6 +101,16 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           ))}
         </ul>
         <p className="mt-4 text-sm"><ArrowLink href={l("/research")}>{t("Research areas and programmes", "研究領域と研究プログラム")}</ArrowLink> · <Link href={l("/theories")}>{t("Theories", "理論")}</Link></p>
+      </Section>
+
+      {/* Long-term research direction */}
+      <Section id="hyperagency" title={t("Long-Term Research Direction", "長期的な研究方向")}>
+        <h3 className="serif text-2xl leading-snug" lang="en"><Link href={l(`/research/programmes/${hyperagency.id}`)} className="text-foreground">{hyperagency.title}</Link></h3>
+        <p className="mt-1 text-muted">{ja ? hyperagency.subtitleJa : hyperagency.subtitle}</p>
+        <p className="mt-4 max-w-[72ch]" lang={en}>{hyperagency.statement[0]}</p>
+        <p className="mt-3 max-w-[72ch] text-sm text-muted">{hyperagency.haupt[ja ? "ja" : "en"]}</p>
+        <p className="mt-3 max-w-[72ch] text-sm text-muted">{hyperagency.status[ja ? "ja" : "en"]}</p>
+        <p className="mt-4 text-sm"><ArrowLink href={l(`/research/programmes/${hyperagency.id}`)}>{t("Research areas, indicators and references", "研究領域・指標・参考文献")}</ArrowLink></p>
       </Section>
 
       {/* 5. Technology & engineering */}
