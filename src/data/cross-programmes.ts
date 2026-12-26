@@ -65,6 +65,8 @@ export type Manuscript = {
   /** Completion date as stated by the author. Not a publication date. */
   completed: string;
   note?: string;
+  /** The author's own public record, matched by title. Absent: none identified. */
+  publicAt?: { url: string; label: string };
 };
 
 export type CrossProgramme = {
@@ -283,6 +285,7 @@ const tpehe: CrossProgramme = {
   manuscripts: [
     {
       id: "factory-that-optimizes-the-body",
+      publicAt: { url: "https://xenoantiphilosophy.substack.com/p/the-factory-that-optimizes-the-body", label: "Substack, for free subscribers" },
       title: "The Factory That Optimizes the Body",
       subtitle: "ON, Factory Labour Category Theory, the Political Economy of Productivity, Bodily Refusal, and the Conditions of Coercive Bodily Discipline",
       completed: "2026-12-08",
@@ -290,18 +293,21 @@ const tpehe: CrossProgramme = {
     },
     {
       id: "comparative-operational-economics-on",
+      publicAt: { url: "https://philarchive.org/rec/FUJTCO-3", label: "PhilArchive" },
       title: "The Comparative Operational Economics of the ON Bodily Operating System",
       subtitle: "Bodily Formation, Operational Subtraction, Research Utilization, Labour Productivity, and Heterogeneous Embodied Possibilities Across Twelve Body–Environment–Technology–Capital Configurations",
       completed: "2026-12-08",
     },
     {
       id: "political-economy-of-xenoscience",
+      publicAt: { url: "https://philarchive.org/rec/FUJTPE-3", label: "PhilArchive" },
       title: "The Political Economy of Xenoscience",
       subtitle: "Researcher-Body Capital, Autonomous Scientific Production, Human Labour, the Researcher Discard Threshold, and the Self-Revision of Non-Anthropocentrism",
       completed: "2026-12-08",
     },
     {
       id: "invariance-of-capitalist-operational-shapes",
+      publicAt: { url: "https://philarchive.org/rec/FUJTIO-4", label: "PhilArchive" },
       title: "The Invariance of Capitalist Operational Shapes in the Quantum Age",
       subtitle: "MS0–MS10 Feature-Pattern Extraction, Cross-Substrate Transplantation, Cogito-Free Accumulation, and the Conditions of Capital Expiration",
       completed: "2026-12-07",
@@ -314,12 +320,14 @@ const tpehe: CrossProgramme = {
     },
     {
       id: "capital-discard-threshold",
+      publicAt: { url: "https://philarchive.org/rec/FUJTCD", label: "PhilArchive" },
       title: "The Capital Discard Threshold",
       subtitle: "The Political Economy of Cogito-Free Research, Extended Bodies, and the Self-Revision of Scientific Production",
       completed: "2026-12-07",
     },
     {
       id: "researcher-discard-threshold",
+      publicAt: { url: "https://xenoantiphilosophy.substack.com/p/the-researcher-discard-threshold", label: "Substack, for free subscribers" },
       title: "The Researcher Discard Threshold",
       subtitle: null,
       completed: "2026-12-07",

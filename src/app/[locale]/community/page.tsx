@@ -44,7 +44,7 @@ export default async function Community({ params }: { params: Promise<{ locale: 
           <div>
             <h3 className="serif text-xl"><a href={HAUPT_URL} rel="noopener" className="text-foreground">Haupt Operation ↗</a></h3>
             <p className="mt-2">The basis of the community&apos;s teaching and organization: forming, transplanting and opening up educational operational shapes.</p>
-            <p className="mt-2 text-sm text-muted">Naoto Fujie, 2026. Published on Substack; the full text is for subscribers.</p>
+            <p className="mt-2 text-sm text-muted">Naoto Fujie, 2026. Published on Substack; the full text is for free subscribers.</p>
           </div>
           <div>
             <h3 className="serif text-xl"><Link href={l(`/research/programmes/${hyperagency.id}`)} className="text-foreground">Rodenian Hyperagency</Link></h3>

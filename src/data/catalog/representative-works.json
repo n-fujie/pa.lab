@@ -1,6 +1,6 @@
 {
  "schema": "pa-representative-works/1",
- "note": "The one list of representative and independent works, shared by P/A Institute and the author's site (through /export/site-feed.json). Files, PhilPapers links and DOIs are never typed here: they are read from the work's catalogue record, so both sites always show the same edition. A work whose record has no public file is shown without file links. \"edition\" describes the public file named in it, read from that file.",
+ "note": "The one list of representative and independent works, shared by P/A Institute and the author's site (through /export/site-feed.json). Files, PhilPapers links and DOIs are never typed here: they are read from the work's catalogue record, so both sites always show the same edition. A work whose record has no public file is shown without file links. \"edition\" describes the public file named in it, read from that file. \"elsewhere\" is a public text by the author that this catalogue does not serve, matched by title and by the author's own repository account; a repository DOI is shown as a number, not as a link. The absence of both does not mean that a work is unpublished.",
  "works": [
   {
    "id": "operational-shape-realism",
@@ -10,7 +10,8 @@
    "subtitle": null,
    "record": null,
    "book": "operational-shape-realism",
-   "edition": null
+   "edition": null,
+   "elsewhere": {"date": "2026-12-23", "doi": "10.5281/zenodo.25554489", "url": null, "label": null}
   },
   {
    "id": "gaisho",
@@ -20,7 +21,8 @@
    "subtitle": null,
    "record": "zenodo-24518674",
    "book": "gaisho-operational-shape-realism",
-   "edition": null
+   "edition": null,
+   "elsewhere": {"date": "2026-12-22", "doi": "10.5281/zenodo.25513472", "url": null, "label": null}
   },
   {
    "id": "xenoscience",
@@ -88,7 +90,8 @@
    "subtitle": null,
    "record": null,
    "book": null,
-   "edition": null
+   "edition": null,
+   "elsewhere": {"date": null, "doi": null, "url": "https://philarchive.org/rec/FUJOAI", "label": "PhilArchive"}
   },
   {
    "id": "operational-nihilism",
@@ -98,7 +101,8 @@
    "subtitle": "The Non-Guaranteed Life",
    "record": "zenodo-25001133",
    "book": "operational-nihilism",
-   "edition": null
+   "edition": null,
+   "elsewhere": {"date": "2026-12-26", "doi": "10.5281/zenodo.25653390", "url": null, "label": null}
   },
   {
    "id": "capital",
@@ -108,7 +112,8 @@
    "subtitle": null,
    "record": null,
    "book": null,
-   "edition": null
+   "edition": null,
+   "elsewhere": {"date": "2026-12-25", "doi": "10.5281/zenodo.25629971", "url": null, "label": null}
   },
   {
    "id": "federa",

@@ -1,10 +1,11 @@
+import Link from "next/link";
 import { PageHeader, Section, SourceList, Tag, UntranslatedNotice } from "@/components/ui";
 import { nodes } from "@/data/research/nodes";
 import { sections } from "@/data/research/sections";
 import { sources } from "@/data/sources";
 import { relations } from "@/data/relations/relations";
 import { site } from "@/lib/site";
-import type { Locale } from "@/lib/i18n/config";
+import { localeHref, type Locale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -65,8 +66,8 @@ export default async function Institute({ params }: { params: Promise<{ locale: 
             </li>
             <li className="panel p-5">
               <p className="eyebrow mb-2">P/A Archive</p>
-              <p><a href={site.archiveUrl} rel="noopener">{site.archiveUrl.replace("https://", "")} ↗</a></p>
-              <p className="mt-2 text-muted">Research journal, publication records, corrections and retractions. Read via public API only.</p>
+              <p><Link href={localeHref(locale, "/publications")}>Publications on this site</Link></p>
+              <p className="mt-2 text-muted">Publication records and files are kept here. The separate archive site, for the research journal, corrections and retractions, is offline (checked 27 December 2026).</p>
             </li>
             <li className="panel p-5">
               <p className="eyebrow mb-2">P/A Institute (this site)</p>

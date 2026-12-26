@@ -81,7 +81,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
 
       {/* 3. Representative works: each opens its manuscript directly */}
-      <Section id="works" title={t("Representative Works", "代表著作")} note={t("Each entry opens its public edition directly. Where a text is not public yet, that is stated.", "各著作の公開版を直接開けます。本文を公開していない著作は、その旨を記しています。")}>
+      <Section id="works" title={t("Representative Works", "代表著作")} note={t("Each entry opens its public edition directly. Where no public text has been identified, that is stated.", "各著作の公開版を直接開けます。公開本文を確認できていない著作は、その旨を記しています。")}>
         <WorkList works={worksOfTier("representative")} locale={locale} />
       </Section>
 

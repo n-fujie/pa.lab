@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { joinMessage, joinQuestions, SESSION_ID, type JoinAnswers } from "@/data/community";
+import { joinMessage, joinQuestions, SESSION_ID, SESSION_MESSAGE_LIMIT, type JoinAnswers } from "@/data/community";
 
 const button = "min-h-11 border border-foreground px-5 py-2 text-sm hover:bg-foreground hover:text-background";
 
@@ -68,7 +68,11 @@ export function JoinForm() {
         <div>
           <p className="font-medium">Your message</p>
           <pre className="mt-2 select-all whitespace-pre-wrap break-words border border-border bg-surface px-4 py-3 text-sm" data-testid="join-message">{message}</pre>
-          <p className="mt-1 text-xs text-muted">{message.length} characters. If Session does not accept a long message, send it in parts.</p>
+          <p className={`mt-1 text-sm ${message.length > SESSION_MESSAGE_LIMIT ? "text-red" : "text-muted"}`} data-testid="join-length">
+            {message.length > SESSION_MESSAGE_LIMIT
+              ? `${message.length} characters. The free version of Session sends up to ${SESSION_MESSAGE_LIMIT} at a time: shorten it, or send it in parts.`
+              : `${message.length} of ${SESSION_MESSAGE_LIMIT} characters.`}
+          </p>
         </div>
       )}
       <div>

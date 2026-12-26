@@ -47,7 +47,7 @@ export function Footer({ locale }: { locale: Locale }) {
           <li><a href={site.github} rel="noopener noreferrer">GitHub ↗</a></li>
           <li><a href={site.personalUrl} rel="noopener">{t.personalSite} ↗</a></li>
           <li><a href="https://cscs.painstitute.io/" rel="noopener">CSCS ↗</a></li>
-          <li><a href={site.archiveUrl} rel="noopener">{t.archive} ↗</a></li>
+          <li><Link href={l("/publications")}>{t.archive}</Link></li>
           {site.social.map((s) => (
             <li key={s.url}><a href={s.url} rel="noopener noreferrer">{s.label} ↗</a></li>
           ))}

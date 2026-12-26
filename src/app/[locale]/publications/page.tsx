@@ -97,8 +97,8 @@ export default async function Publications({ params }: { params: Promise<{ local
 
       <Section id="archive" title="P/A Archive">
         <p className="text-sm text-muted">
-          {archive.ok ? `${archive.total} public records at last fetch.` : `Archive listing unavailable (${archive.error}).`}{" "}
-          <a href={site.archiveUrl} rel="noopener">Open the Archive ↗</a>
+          {archive.ok ? `${archive.total} public records at last fetch.` : "The separate archive site is offline at present. The papers and files listed on this page are kept and served here."}
+          {archive.ok && <>{" "}<a href={site.archiveUrl} rel="noopener">Open the Archive ↗</a></>}
         </p>
       </Section>
     </>

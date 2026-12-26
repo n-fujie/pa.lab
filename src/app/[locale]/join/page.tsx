@@ -37,7 +37,7 @@ export default async function Join({ params }: { params: Promise<{ locale: strin
             <p className="mb-2 font-medium">Session ID of P/A</p>
             <SessionId />
             <ol className="mt-6 max-w-[62ch] list-decimal space-y-1 pl-6">
-              <li>In Session, start a new message.</li>
+              <li>In Session, press the plus (+) button and choose New Message.</li>
               <li>Paste the Session ID above, or scan the code.</li>
               <li>Paste your message and send it.</li>
             </ol>

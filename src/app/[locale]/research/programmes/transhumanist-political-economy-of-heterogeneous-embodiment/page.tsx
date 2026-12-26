@@ -94,14 +94,14 @@ export default async function CrossProgrammePage({ params }: { params: Promise<{
 
         <Section
           id="manuscripts"
-          title={`Completed Manuscripts, Not Yet Public (${p.manuscripts.length})`}
-          note="Titles as given by the author. The date is the manuscript completion date stated by the author, not a publication date. No public record, PDF or DOI exists yet, so none is linked."
+          title={`Completed Manuscripts (${p.manuscripts.length})`}
+          note="Titles as given by the author. The date is the manuscript completion date stated by the author, not a publication date. Where the author has made the text public, its title opens that record."
         >
           <ul>
             {p.manuscripts.map((m) => (
               <li key={m.id} className="border-b border-border py-4">
-                <p className="mono mb-1 text-xs text-muted">Manuscript completed {m.completed} · not yet publicly available</p>
-                <h3 className="serif text-lg leading-snug">{m.title}</h3>
+                <p className="mono mb-1 text-xs text-muted">Manuscript completed {m.completed} · {m.publicAt ? `public on ${m.publicAt.label}` : "no public record identified yet"}</p>
+                <h3 className="serif text-lg leading-snug">{m.publicAt ? <a href={m.publicAt.url} rel="noopener noreferrer" className="text-foreground">{m.title} ↗</a> : m.title}</h3>
                 {m.subtitle && <p className="mt-0.5 text-sm text-muted">{m.subtitle}</p>}
                 {m.note && <p className="mt-1 text-xs text-muted">{m.note}</p>}
               </li>

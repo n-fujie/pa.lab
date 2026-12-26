@@ -11,6 +11,7 @@ import { site } from "@/lib/site";
  * author's site. Links are read from the work's catalogue record; a link that does not exist is absent, never guessed.
  */
 export type WorkTier = "representative" | "independent";
+export type Elsewhere = { date: string | null; doi: string | null; url: string | null; label: string | null };
 type Source = {
   id: string;
   tier: WorkTier;
@@ -19,6 +20,8 @@ type Source = {
   subtitle: string | null;
   record: string | null;
   book: string | null;
+  /** A public text by the author outside this catalogue, checked on 27 December 2026. */
+  elsewhere?: Elsewhere;
   edition: { file: string | null; date: string | null; label: string | null; pages: number | null; embeddedFiles: number } | null;
 };
 
@@ -28,8 +31,10 @@ export type RepresentativeWork = {
   order: number;
   title: string;
   subtitle: string | null;
-  /** The public edition the links below open. Null when no text of the work is public. */
+  /** The public edition the links below open. Null when this site opens none. */
   edition: { date: string | null; label: string | null; pages: number | null; bytes: number | null; embeddedFiles: number } | null;
+  /** Public text outside this catalogue. The DOI is a number, not a link. */
+  elsewhere: Elsewhere | null;
   record: string | null;
   page: string | null;
   read: { url: string; label: "Read PDF" | "Read online" } | null;
@@ -99,6 +104,7 @@ function resolve(s: Source): RepresentativeWork {
             embeddedFiles: s.edition?.embeddedFiles ?? 0,
           }
         : null,
+    elsewhere: s.elsewhere ?? null,
     record: s.record,
     page: r ? recordUrl(r) : null,
     read,

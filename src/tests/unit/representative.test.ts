@@ -27,6 +27,15 @@ describe("representative works", () => {
     for (const w of representativeWorks) if (!w.read && !w.philarchive) expect(w.edition, w.id).toBeNull();
     expect(JSON.stringify(representativeWorks)).not.toMatch(/zenodo\.org/);
   });
+  it("states a public text outside the catalogue without linking its repository DOI", () => {
+    const og = representativeWorks.find((w) => w.id === "operagear")!;
+    expect(og.elsewhere?.url).toBe("https://philarchive.org/rec/FUJOAI");
+    for (const w of representativeWorks) {
+      if (!w.elsewhere) continue;
+      expect(w.edition, w.id).toBeNull();
+      expect(Boolean(w.elsewhere.url) !== Boolean(w.elsewhere.doi), w.id).toBe(true);
+    }
+  });
   it("names the file that is the registered current edition", () => {
     const editions = JSON.parse(readFileSync("src/data/press/editions.json", "utf8")).works as Record<string, { files: { name: string }[]; date: string | null }>;
     for (const s of data.works) {

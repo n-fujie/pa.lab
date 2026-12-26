@@ -54,14 +54,14 @@ export const hyperagency = {
     { authors: "David Roden", year: "2025", title: "The Good, The Bad and the Grimdark: Why Technological Mastery Precludes Collective Self-Mastery", where: "Technophany 4 (1)", href: "https://doi.org/10.54195/technophany.23513" },
     { authors: "Zhang, J., Zhao, B., Yang, W., Foerster, J., Clune, J., Jiang, M., Devlin, S., Shavrina, T.", year: "2026", title: "Hyperagents", where: "arXiv:2603.19461", href: "https://arxiv.org/abs/2603.19461" },
   ],
-  /** The author's works named as references. `record: null` without a `url` means no public text exists yet. */
+  /** The author's works named as references. `record: null` without a `url` means no public text has been identified. */
   works: [
     { title: "RODENIAN", record: "zenodo-23723750" },
     { title: "Operational Nihilism", record: "zenodo-25001133" },
     { title: "Xenoscience", record: "zenodo-24640445" },
-    { title: "Operagear", record: null },
-    { title: "Haupt Operation", record: null, url: HAUPT_URL },
+    { title: "Operagear", record: null, url: "https://philarchive.org/rec/FUJOAI", where: "PhilArchive" },
+    { title: "Haupt Operation", record: null, url: HAUPT_URL, where: "Substack, for free subscribers" },
     { title: "Project Federa", record: "pp-FUJPFO-2" },
-  ] as { title: string; record: string | null; url?: string }[],
+  ] as { title: string; record: string | null; url?: string; where?: string }[],
   source: "Author's directive, 26 December 2026",
 };

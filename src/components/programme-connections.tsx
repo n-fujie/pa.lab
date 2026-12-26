@@ -121,7 +121,7 @@ export function ProgrammeConnectionList({ programme, locale }: { programme: Cros
                       return rec ? <li key={r}>Publication: <WorkLink id={r} locale={locale}>{rec.title}</WorkLink> ({rec.publicationDate ?? "date not recorded"})</li> : null;
                     })}
                     {c.manuscripts?.map((m) => (
-                      <li key={m} className="text-muted">Manuscript, not yet public: {manuscript.get(m)?.title}</li>
+                      <li key={m} className="text-muted">Manuscript: {manuscript.get(m)?.publicAt ? <a href={manuscript.get(m)!.publicAt!.url} rel="noopener noreferrer">{manuscript.get(m)!.title} ↗</a> : <>{manuscript.get(m)?.title} (no public record identified yet)</>}</li>
                     ))}
                     <li className="text-muted">Basis: {c.basis}</li>
                   </ul>

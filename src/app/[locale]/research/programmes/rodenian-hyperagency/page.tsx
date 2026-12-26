@@ -97,7 +97,7 @@ export default async function HyperagencyPage({ params }: { params: Promise<{ lo
             {h.works.map((w, i) => (
               <span key={w.title}>
                 {i > 0 && "; "}
-                {w.record ? <Link href={l(`/publications/${w.record}`)}><cite>{w.title}</cite></Link> : w.url ? <><a href={w.url} rel="noopener"><cite>{w.title}</cite> ↗</a> <span className="text-muted">(Substack, for subscribers)</span></> : <><cite>{w.title}</cite> <span className="text-muted">(text not yet public)</span></>}
+                {w.record ? <Link href={l(`/publications/${w.record}`)}><cite>{w.title}</cite></Link> : w.url ? <><a href={w.url} rel="noopener"><cite>{w.title}</cite> ↗</a> <span className="text-muted">({w.where})</span></> : <><cite>{w.title}</cite> <span className="text-muted">(no public text identified yet)</span></>}
               </span>
             ))}
             .

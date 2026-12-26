@@ -16,7 +16,7 @@ export type Unit = {
 
 export const units: Unit[] = [
   { id: "institute", name: "P/A Institute", role: "Philosophical, Scientific, and Experimental Research", status: "active", statusText: "Publishing research and experiment records on this site.", path: "/research" },
-  { id: "archive", name: "P/A Archive", role: "Research Preservation and Publication", status: "active", statusText: "Online as an open research repository.", url: "https://archive.platodesignlab.com" },
+  { id: "archive", name: "P/A Archive", role: "Research Preservation and Publication", status: "active", statusText: "Papers and original files are kept and served on this site. The separate archive site is offline (checked 27 December 2026).", path: "/publications" },
   { id: "review", name: "P/A Research Review", role: "Independent Research Auditing", status: "accepting-enquiries", statusText: "Accepting quotation requests by email. No review has been completed or published yet. No payment or manuscript upload is connected.", path: "/review" },
   { id: "editorial", name: "P/A Editorial", role: "Editorial and Scholarly Dissemination Support", status: "described", statusText: "Policies published. No editorial feature has been published yet.", path: "/editorial" },
   { id: "cscs", name: "CSCS", role: "Collective Research Credit and Evidence Infrastructure", status: "planned", statusText: "A research and pilot-development project. Record structures are prepared on this site; no connection is running and it provides no financial or credit service.", url: "https://cscs.painstitute.io" },
