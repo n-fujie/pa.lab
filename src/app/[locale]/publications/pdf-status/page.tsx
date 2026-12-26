@@ -35,7 +35,7 @@ export default async function FullTextStatus({ params }: { params: Promise<{ loc
   // What can be opened right now: everything held while storage serves; otherwise site papers, homepage PDFs and PhilArchive full texts.
   const readableNow = (w: LedgerWork) => w.records.some((x) => { const r = recordById.get(x.id); return Boolean(r?.sitePaper || r?.hostedPdfs?.length || r?.originalFiles?.length || r?.homepagePdfs?.length || philarchiveFullTextUrl(x.id)); });
   const readable = works.filter(readableNow).length;
-  const href = (w: LedgerWork) => (w.records.length ? `${localePrefix(locale)}/publications/${w.records.at(-1)!.id}` : `https://www.platodesignlab.com/papers/${w.homepage[0]?.slug}`);
+  const href = (w: LedgerWork) => (w.records.length ? `${localePrefix(locale)}/publications/${w.records.at(-1)!.id}` : `https://nfujie.painstitute.io/papers/${w.homepage[0]?.slug}`);
   return (
     <>
       <PageHeader eyebrow={ja ? "出版物" : "Publications"} title={ja ? "全文の公開状況" : "Full-text availability"}>
