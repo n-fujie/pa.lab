@@ -31,7 +31,7 @@ export default async function Contact({ params }: { params: Promise<{ locale: st
         </Section>
         <Section title="Privacy">
           <p className="prose-block text-sm text-muted">
-            This site has no contact form, sets no cookies, and runs no analytics. Correspondence goes directly to the address above through your own
+            This site receives no messages: the Join P/A page writes a message in your own browser, and you send it yourself on Session. The site sets no cookies, and runs no analytics. Correspondence goes directly to the address above through your own
             mail client; this site does not receive or store it.
           </p>
         </Section>

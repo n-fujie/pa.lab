@@ -80,8 +80,8 @@ export default async function Support({ params }: { params: Promise<{ locale: st
       <Section title={ja ? "独立性" : "Independence"}>
         <p className="prose-block">
           {ja
-            ? "支援は任意です。支援の有無や金額によって、研究の内容や結論、論文を公開するかどうかの判断が左右されることはありません。"
-            : "Support is entirely voluntary. Whether or how much anyone contributes has no influence on the content or conclusions of the research, or on decisions about what is published."}
+            ? "支援は任意です。P/Aの活動への参加とは別のもので、支援しなくても参加でき、支援によって参加者になることもありません。支援の有無や金額によって、研究の内容や結論、論文を公開するかどうかの判断が左右されることはありません。"
+            : "Support is entirely voluntary. It is separate from taking part in P/A: you can join without giving, and giving does not make anyone a participant. Whether or how much anyone contributes has no influence on the content or conclusions of the research, or on decisions about what is published."}
         </p>
       </Section>
 

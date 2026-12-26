@@ -11,7 +11,7 @@ export function pageMetadata(locale: Locale, path: string, title: string, given?
     title,
     description,
     alternates: { canonical: localeHref(locale, path), languages: { ...languages, "x-default": localeHref("en", path) } },
-    openGraph: { title, description, url: localeHref(locale, path), siteName: "P/A Institute", type: "website", locale: locale === "ja" ? "ja_JP" : "en_GB", images: [{ url: "/video/xenoscience-reel.jpg", width: 1280, height: 738, alt: "P/A Institute — AI, Technology & Philosophy Lab" }] },
+    openGraph: { title, description, url: localeHref(locale, path), siteName: "P/A Institute", type: "website", locale: locale === "ja" ? "ja_JP" : "en_GB", images: [{ url: "/video/xenoscience-reel.jpg", width: 1280, height: 738, alt: "P/A Institute — Praxis / Agency" }] },
     robots: site.urlConfigured ? undefined : { index: false, follow: false },
   };
 }

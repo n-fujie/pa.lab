@@ -74,6 +74,7 @@ export default async function HyperagencyPage({ params }: { params: Promise<{ lo
 
       <Section id="haupt-operation" title={h.haupt.title}>
         <p className="max-w-[72ch]">{h.haupt[k]}</p>
+        <p className="mt-3 text-sm"><Link href={l("/community")}>{t("The P/A community and its programmes", "P/Aの共同体とプログラム")} →</Link> · <Link href={l("/join")}>Join P/A →</Link></p>
       </Section>
 
       <Section id="runs-across" title={t("Connected Research Programmes", "接続する研究プログラム")}>

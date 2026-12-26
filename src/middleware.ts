@@ -8,7 +8,7 @@ import { CANONICAL_ORIGIN, RETIRED_HOSTS } from "@/lib/site";
  * so links and citations made before 6 December 2026 keep working.
  */
 const SECTIONS = new Set([
-  "about", "books", "contact", "essays", "experiments", "institute", "laboratory", "methods", "policies",
+  "about", "books", "community", "join", "contact", "essays", "experiments", "institute", "laboratory", "methods", "policies",
   "press", "projects", "publications", "research", "research-history", "research-map", "support", "systems", "technology", "theories", "capital", "review", "editorial", "infrastructure",
 ]);
 

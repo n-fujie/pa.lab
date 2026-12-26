@@ -7,6 +7,7 @@ import { getDictionary, type Locale, localeHref, localePrefix } from "@/lib/i18n
 
 // Primary navigation. Pages not listed here keep their URLs and are reached from these sections and the footer.
 const items = [
+  ["community", "community", ["join"]],
   ["research", "research", ["research-map", "methods", "projects"]],
   ["technology", "technology", ["systems", "experiments", "laboratory", "infrastructure"]],
   ["theories", "theories", ["research-history", "capital", "essays"]],
@@ -34,6 +35,9 @@ export function Header({ locale }: { locale: Locale }) {
           <span className="serif text-base tracking-wide">Institute</span>
         </Link>
         <div className="flex items-center gap-3">
+          <Link href={localeHref(locale, "/join")} className="inline-flex min-h-11 items-center border border-foreground bg-foreground px-4 text-sm text-background no-underline hover:opacity-85" onClick={() => setOpen(false)}>
+            {t.nav.join}
+          </Link>
           <button
             type="button"
             className="mono min-h-11 border border-border px-3 text-xs xl:hidden"

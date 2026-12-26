@@ -10,7 +10,7 @@ export function Footer({ locale }: { locale: Locale }) {
     <footer className="mt-24 border-t border-border">
       <div className="wrap grid gap-8 py-10 text-sm md:grid-cols-4">
         <div className="md:col-span-2">
-          <p className="serif mb-1 text-lg">P/A Institute</p>
+          <p className="serif mb-1 text-lg">P/A Institute — {identity.expansion}</p>
           <p className="max-w-[48ch] text-muted">{locale === "ja" ? identity.taglineJa : identity.tagline}</p>
           <p className="mt-2 max-w-[48ch] text-muted">
             {locale === "ja" ? identity.founderRoleJa : identity.founderRole}: <span lang="en">{identity.person}</span>
@@ -20,6 +20,8 @@ export function Footer({ locale }: { locale: Locale }) {
         <nav aria-label={locale === "ja" ? "その他のページ" : "More pages"}>
           <p className="eyebrow mb-2">{locale === "ja" ? "その他のページ" : "More pages"}</p>
           <ul className="space-y-1">
+            <li><Link href={l("/community")}>{t.nav.community}</Link></li>
+            <li><Link href={l("/join")}>{t.nav.join}</Link></li>
             <li><Link href={l("/research-map")}>{t.nav.researchMap}</Link></li>
             <li><Link href={l("/experiments")}>{t.nav.experiments}</Link></li>
             <li><Link href={l("/essays")}>{t.nav.essays}</Link></li>
@@ -44,6 +46,7 @@ export function Footer({ locale }: { locale: Locale }) {
           <li><a href={site.philpapers} rel="noopener noreferrer">PhilPapers ↗</a></li>
           <li><a href={site.github} rel="noopener noreferrer">GitHub ↗</a></li>
           <li><a href={site.personalUrl} rel="noopener">{t.personalSite} ↗</a></li>
+          <li><a href="https://cscs.painstitute.io/" rel="noopener">CSCS ↗</a></li>
           <li><a href={site.archiveUrl} rel="noopener">{t.archive} ↗</a></li>
           {site.social.map((s) => (
             <li key={s.url}><a href={s.url} rel="noopener noreferrer">{s.label} ↗</a></li>

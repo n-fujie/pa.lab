@@ -8,6 +8,7 @@ import { worksOfTier } from "@/lib/representative";
 import { identity } from "@/data/programmes";
 import { areas, areasOf } from "@/data/areas";
 import { hyperagency } from "@/data/hyperagency";
+import { community } from "@/data/community";
 import { STAGE, techSystems, apps } from "@/data/technology";
 import { byDivision, currentWorks, series } from "@/lib/press";
 import { site } from "@/lib/site";
@@ -16,7 +17,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const revalidate = 86400;
 
-const TITLE = "P/A Institute — AI, Technology & Philosophy Lab";
+const TITLE = "P/A Institute — Praxis / Agency";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;
@@ -35,7 +36,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     "@context": "https://schema.org",
     "@type": "ResearchOrganization",
     name: identity.name,
-    alternateName: ["P/A", "P/A Institute — AI, Technology & Philosophy Lab"],
+    alternateName: ["P/A", "P/A Institute — Praxis / Agency"],
     description: identity.description.join(" "),
     url: `${site.url}${localePrefix(locale)}`,
     logo: `${site.url}/images/pa-logo.png`,
@@ -61,10 +62,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       {/* 1–2. Name, what the lab studies, and a short description */}
       <section className="border-b border-border pb-12 pt-12 md:pb-16 md:pt-20">
         <h1 className="display text-[48px] sm:text-[64px] lg:text-[88px]">P/A Institute</h1>
-        <p className="display mt-3 text-[24px] text-blue md:text-[32px]">{ja ? identity.taglineJa : identity.tagline}</p>
+        <p className="display mt-3 text-[24px] text-blue md:text-[32px]">{identity.expansion}</p>
+        <p className="mt-2 text-muted">{ja ? identity.taglineJa : identity.tagline}</p>
         <div className="prose-block mt-8 max-w-[68ch] space-y-3 text-lg">
           {(ja ? identity.descriptionJa : identity.description).map((p) => <p key={p}>{p}</p>)}
         </div>
+        <p className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <Link href={l("/join")} className="inline-block border border-foreground bg-foreground px-6 py-3 text-background no-underline hover:opacity-85">Join P/A</Link>
+          <Link href={l("/community")} className="text-sm">{t("What the community works on", "共同体の活動")}</Link>
+        </p>
         <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm" aria-label={t("Research areas", "研究領域")}>
           {areas.map((a) => <li key={a.id}><Link href={l(`/research/areas/${a.id}`)}>{ja ? a.titleJa : a.title}</Link></li>)}
         </ul>
@@ -101,6 +107,18 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           ))}
         </ul>
         <p className="mt-4 text-sm"><ArrowLink href={l("/research")}>{t("Research areas and programmes", "研究領域と研究プログラム")}</ArrowLink> · <Link href={l("/theories")}>{t("Theories", "理論")}</Link></p>
+      </Section>
+
+      {/* Community: what people do together here */}
+      <Section id="community" title={t("Research and Practice Together", "共同の研究と実践")} note={community.programmesNote}>
+        <ol className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3" lang={en}>
+          {community.programmes.map((p) => (
+            <li key={p.n} className="bg-background px-5 py-4">
+              <span className="mono mr-3 text-xs text-muted">{p.n}</span>{p.title}
+            </li>
+          ))}
+        </ol>
+        <p className="mt-4 text-sm"><ArrowLink href={l("/community")}>{t("Directions, programmes and conditions", "研究方向・プログラム・参加条件")}</ArrowLink></p>
       </Section>
 
       {/* Long-term research direction */}

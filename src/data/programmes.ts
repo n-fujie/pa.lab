@@ -256,15 +256,19 @@ export const traditionalFields: { en: string; ja: string; areas: ProgrammeId[] }
 
 export const identity = {
   name: "P/A Institute",
+  /** What P/A stands for (author's directive, 26 December 2026). */
+  expansion: "Praxis / Agency",
   tagline: "AI, Technology & Philosophy Lab",
   taglineJa: "AI・テクノロジー・哲学ラボ",
   theme: "Independent research lab",
   themeJa: "独立研究所",
   description: [
+    "A community for research, education, engineering, bodily practice and organizational experiment.",
     "An independent research lab exploring artificial intelligence, emerging technologies, human transformation, and the future of scientific inquiry.",
     "We develop philosophical theories, computational systems, experimental methodologies, and critical investigations into the technological transformation of civilization.",
   ],
   descriptionJa: [
+    "研究、教育、技術開発、身体実践、組織実験を行う共同体です。",
     "人工知能、新興技術、人間の変容、そして科学的探究の未来を研究する独立研究所です。",
     "哲学理論、計算システム、実験方法論を開発し、文明の技術的変容を批判的に研究しています。",
   ],

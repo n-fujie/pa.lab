@@ -16,6 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "",
     "/research",
+    "/community",
+    "/join",
     ...sections.map((s) => `/research/${s.id}`),
     "/projects",
     ...projectNodes.map((n) => `/projects/${n.id}`),

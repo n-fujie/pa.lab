@@ -14,11 +14,11 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "P/A Institute — AI, Technology & Philosophy Lab", template: "%s — P/A Institute" },
-  description: "P/A Institute is an independent research lab exploring artificial intelligence, emerging technologies, human transformation, and the future of scientific inquiry: philosophical theories, computational systems, experimental methodologies, and critical investigations into the technological transformation of civilization.",
+  title: { default: "P/A Institute — Praxis / Agency", template: "%s — P/A Institute" },
+  description: "P/A Institute — Praxis / Agency is an independent community for research, education, engineering, bodily practice and organizational experiment, exploring artificial intelligence, emerging technologies, human transformation, and the future of scientific inquiry: philosophical theories, computational systems, experimental methodologies, and critical investigations into the technological transformation of civilization.",
   keywords: ["artificial intelligence", "technology", "philosophy", "scientific method", "autonomous science", "neurotechnology", "computational research", "philosophy of science", "political economy of AI"],
   applicationName: "P/A Institute",
-  openGraph: { siteName: "P/A Institute", type: "website", images: [{ url: "/video/xenoscience-reel.jpg", width: 1280, height: 738, alt: "P/A Institute — AI, Technology & Philosophy Lab" }] },
+  openGraph: { siteName: "P/A Institute", type: "website", images: [{ url: "/video/xenoscience-reel.jpg", width: 1280, height: 738, alt: "P/A Institute — Praxis / Agency" }] },
 };
 
 export const viewport: Viewport = { themeColor: "#e8dccb", width: "device-width", initialScale: 1 };

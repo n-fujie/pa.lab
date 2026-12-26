@@ -22,6 +22,8 @@ const en = {
   skip: "Skip to content",
   nav: {
     home: "Home",
+    community: "Community",
+    join: "Join P/A",
     books: "Books",
     press: "P/A Press",
     experiments: "Experiments",
@@ -72,6 +74,8 @@ const ja: Dict = {
   skip: "本文へ移動",
   nav: {
     home: "ホーム",
+    community: "共同体",
+    join: "P/Aに参加",
     books: "書籍",
     press: "P/A Press",
     experiments: "実験",
