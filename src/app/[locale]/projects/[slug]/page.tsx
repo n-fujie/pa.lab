@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale: rawLocale, slug } = await params;
   const locale = rawLocale as Locale;
   const n = nodeById.get(slug);
-  return pageMetadata(locale, `/projects/${slug}`, n?.title ?? "Project", n?.summary || undefined);
+  return pageMetadata(locale, `/projects/${slug}`, n ? `${n.title} (Project)` : "Project", n?.summary || undefined);
 }
 
 const repoFor: Record<string, string> = {

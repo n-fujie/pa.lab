@@ -20,6 +20,7 @@ import { DIVISION_BASIS_LABEL, DIVISION_LABEL, editionsOf, pressById, relatedWor
 import { Dl } from "@/components/press";
 import { areaById, areasOf, BASIS_LABEL, classificationOf, RESEARCH_TYPE, typeOf } from "@/data/areas";
 import { theoriesOf } from "@/data/theories";
+import { searchDescription, searchTitle } from "@/lib/search-meta";
 import { authorName, fullTextLink, hasReadingPage, latestRevision, readingPath } from "@/lib/research-index";
 
 export const dynamicParams = false;
@@ -60,11 +61,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   other.citation_abstract_html_url = `${site.url}/publications/${r.id}`;
   // Per-publication share card (Open Graph / X), readable without JavaScript.
   const image = { url: cardPath(r.id), width: CARD_WIDTH, height: CARD_HEIGHT, alt: fullTitle(r) };
-  const description = `${reviewText(r)}. ${r.abstract ?? ""}`.trim().slice(0, 300);
+  const description = searchDescription(r);
   // One canonical URL per work (the page is not translated): /publications/<id>, in English.
   const canonical = `/publications/${r.id}`;
   return {
     ...base,
+    title: searchTitle(r),
     alternates: { ...base.alternates, canonical },
     description,
     openGraph: { ...base.openGraph, url: canonical, description, type: "article", images: [image] },

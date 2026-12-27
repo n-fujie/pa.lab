@@ -14,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; id: string }> }) {
   const { locale, id } = await params;
   const b = bookById.get(id);
-  return pageMetadata(locale as Locale, `/books/${id}`, b?.title ?? "Book", b?.subtitle ?? undefined);
+  return pageMetadata(locale as Locale, `/books/${id}`, b ? `${b.title} (Book)` : "Book", b?.subtitle ?? undefined);
 }
 
 export default async function BookPage({ params }: { params: Promise<{ locale: string; id: string }> }) {

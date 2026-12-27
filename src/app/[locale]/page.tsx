@@ -58,6 +58,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <JsonLd data={org} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: "P/A Institute", alternateName: "Praxis / Agency", url: site.url, inLanguage: "en" }} />
 
       {/* 1–2. Name, what the lab studies, and a short description */}
       <section className="border-b border-border pb-12 pt-12 md:pb-16 md:pt-20">
