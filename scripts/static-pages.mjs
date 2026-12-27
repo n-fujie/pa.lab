@@ -13,11 +13,16 @@ const to = ".open-next/assets";
 if (!existsSync(from) || !existsSync(to)) { console.error("static-pages: run opennextjs-cloudflare build first"); process.exit(1); }
 
 let n = 0;
+// A prerendered redirect (an old slug, a renamed programme) is an empty page answering 200 when copied as a file:
+// it becomes a real 301 in _redirects instead.
+const moved = [];
 const walk = (dir) => {
   for (const name of readdirSync(dir)) {
     const p = join(dir, name);
     if (statSync(p).isDirectory()) walk(p);
     else if (name.endsWith(".html")) {
+      const target = readFileSync(p, "utf8").match(/NEXT_REDIRECT;\w+;([^;"\\]+);30\d;/)?.[1];
+      if (target) { moved.push(`/${relative(from, p).replace(/\.html$/, "")} ${target} 301`); continue; }
       const out = join(to, relative(from, p));
       mkdirSync(dirname(out), { recursive: true });
       cpSync(p, out);
@@ -64,6 +69,7 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
       if (o && now && o.name !== now.name) redirects.push(`/en/publications/${id}/${encodeURI(o.name)} /en/publications/${id}/${encodeURI(now.name)} 301`);
     }
   writeFileSync(join(to, "_redirects"), redirects.join("\n") + (redirects.length ? "\n" : ""));
+  if (moved.length) appendFileSync(join(to, "_redirects"), moved.join("\n") + "\n");
   let files = 0, missing = 0, bucketed = 0;
   for (const t of targets) {
     if (!avail[t.path]?.served) continue;
@@ -142,4 +148,4 @@ writeFileSync(join(to, "_headers"), `/*
   ! X-Frame-Options
   Content-Security-Policy: ${csp.replace("frame-ancestors 'none'", framers)}
 `);
-console.log(`static-pages: ${n} prerendered pages copied to static assets`);
+console.log(`static-pages: ${n} prerendered pages copied to static assets; ${moved.length} moved pages answer 301`);
