@@ -312,6 +312,9 @@ def main():
     for wid, e in editions.items():
         for f in e["files"]:
             if f["format"] != "pdf": works.setdefault(wid, []).append({**f, "path": f"press/{wid}/{f['name']}"})
+        for x in e.get("earlier", []):
+            for f in x["files"]:
+                if f["format"] != "pdf": works.setdefault(wid, []).append({**f, "path": f"press/{wid}/{f['name']}", "edition": x})
     for f in load("src/data/catalog/original-files.json")["files"]:
         works.setdefault(f["id"], []).append({**f, "path": f["blobPath"]})
     records = {r["id"]: r for r in load("src/data/catalog/publications.json")["records"]}
@@ -346,7 +349,7 @@ def work(task):
             errors.append(f"{wid} {f['name']}: {type(ex).__name__} {ex}")
             continue
         if len(letters(text)) < 500: short.append((wid, len(letters(text))))
-        e = edition if f["path"].startswith("press/") else {}
+        e = f.get("edition") or (edition if f["path"].startswith("press/") else {})
         title = e.get("title") or r.get("title") or f["name"]
         sub = e.get("subtitle") if e else r.get("subtitle")
         full = f"{title}: {sub}" if sub else title
