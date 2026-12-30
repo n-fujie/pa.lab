@@ -45,7 +45,7 @@
    "edition": {
     "file": "Xenoscience_Integrated_FINAL_EN.pdf",
     "date": "2026-12-25",
-    "label": "Research edition",
+    "label": null,
     "pages": 2702,
     "embeddedFiles": 243
    }
@@ -113,7 +113,7 @@
    "edition": {
     "file": "Operational_Nihilism_FINAL_EN.pdf",
     "date": "2026-12-26",
-    "label": "Integrated Research Edition",
+    "label": null,
     "pages": 1785,
     "embeddedFiles": 157
    }

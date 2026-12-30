@@ -506,7 +506,8 @@
         "checkedAt": "2026-12-30T01:30:18.000Z",
         "method": "six-word sequences of the earlier text found in the new text",
         "retained": "96.8% of the 6 December edition"
-      }
+      },
+      "rights": "No licence stated in the edition"
     },
     "zenodo-24576875": {
       "title": "Complete Animism",
@@ -967,7 +968,8 @@
         "checkedAt": "2026-12-30T01:30:18.000Z",
         "method": "six-word sequences of the earlier text found in the new text",
         "retained": "100% of the R37 deposit; 87.2% of the PDF first deposited, which stays available"
-      }
+      },
+      "rights": "No licence stated in the edition"
     },
     "zenodo-23723750": {
       "title": "RODENIAN",
@@ -1094,7 +1096,8 @@
         }
       ],
       "replaces": [],
-      "pendingRemoval": []
+      "pendingRemoval": [],
+      "rights": "No licence stated in the edition"
     },
     "zenodo-25590052": {
       "title": "Transcendental Segment Extension and Expansion",
@@ -1178,7 +1181,8 @@
         }
       ],
       "replaces": [],
-      "pendingRemoval": []
+      "pendingRemoval": [],
+      "rights": "No licence stated in the edition"
     },
     "zenodo-25527783": {
       "title": "From the Disconnection Thesis to the Operaexgenesis Thesis",
@@ -1346,7 +1350,8 @@
         }
       ],
       "replaces": [],
-      "pendingRemoval": []
+      "pendingRemoval": [],
+      "rights": "No licence stated in the edition"
     },
     "zenodo-25629971": {
       "title": "Capital",
@@ -1367,7 +1372,8 @@
         }
       ],
       "replaces": [],
-      "pendingRemoval": []
+      "pendingRemoval": [],
+      "rights": "No licence stated in the edition"
     },
     "pp-FUJTQO": {
       "title": "The Quantification of Philosophical Concepts and Automated Philosophical Operations",
