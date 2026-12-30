@@ -147,7 +147,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ["Affiliation", "P/A Institute"],
     ...(r.firstTitle ? ([["First published as", r.firstTitle]] as [string, React.ReactNode][]) : []),
     ["First publication date", sp ? sp.versions[0].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
-    ["Current edition date", (sp ? sp.versions.at(-1)!.publicationDate : edition?.date ?? latestRevision(r) ?? r.publicationDate) ?? "Not recorded"],
+    ["Current edition date", (sp ? sp.versions.at(-1)!.publishedAt.slice(0, 10) : edition?.date ?? latestRevision(r) ?? r.publicationDate) ?? "Not recorded"],
     ["Edition / revision", edition?.label ?? (sp ? `Version ${sp.versions.at(-1)!.version}` : latestRevision(r) ? "Revised edition" : "First edition")],
     ...(mainFacts?.pages ? ([["Pages", String(mainFacts.pages)]] as [string, React.ReactNode][]) : []),
     ...(mainFacts?.language ? ([["Language", mainFacts.language === "ja" ? "Japanese" : "English"]] as [string, React.ReactNode][]) : []),
