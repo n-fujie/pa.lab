@@ -190,7 +190,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
           ))}
           {editions.get(r.id) ? (
             <span className="block text-xs text-muted">
-              Current edition: {editions.get(r.id)!.title}{editions.get(r.id)!.subtitle ? `: ${editions.get(r.id)!.subtitle}` : ""}{editions.get(r.id)!.date ? ` (${editions.get(r.id)!.date})` : ""}. {editions.get(r.id)!.replaces.length ? "It replaces the file first published with this record" : "Files published earlier with this record are kept at their own addresses"}{r.doi ? `; the DOI ${r.doi} identifies the version deposited on ${r.publicationDate ?? "the record date"}` : ""}.
+              Current edition: {editions.get(r.id)!.title}{editions.get(r.id)!.subtitle ? `: ${editions.get(r.id)!.subtitle}` : ""}{editions.get(r.id)!.date ? ` (${editions.get(r.id)!.date})` : ""}. {editions.get(r.id)!.replaces.length ? "It replaces the file first published with this record" : "Files published earlier with this record are kept at their own addresses"}{r.doi ? `; the DOI ${r.doi} identifies the version deposited in the repository` : ""}.
             </span>
           ) : (
             <span className="block text-xs text-muted">{r.hostedPdfs.every((f) => f.source === "philarchive") ? (ja ? "著者がPhilArchiveで公開しているPDFと同じファイルです。" : "The same PDF file the author published on PhilArchive.") : ja ? "原リポジトリ登録時のPDF（チェックサム照合済み）を本サイトで公開しています。" : "The PDF as originally deposited, checked against the repository checksum, published on this site."}</span>
@@ -258,7 +258,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     ["Associated source code", r.associatedSourceCode ?? "None recorded"],
     ["Version relationship", r.versionRelationship ?? "None recorded"],
     ["Related book", book ? <a href={book.amazonUrl} rel="noopener noreferrer">{book.title}</a> : "None recorded"],
-    ["Licence", editionRights ? <span key="licence">Current edition: {editionRights}{r.depositLicense ? <span className="block text-xs text-muted">The version deposited on {r.publicationDate} was released under {r.depositLicense}.</span> : null}</span> : r.license ?? "Not recorded"],
+    ["Licence", editionRights ? <span key="licence">Current edition: {editionRights}{r.depositLicense ? <span className="block text-xs text-muted">The version deposited in the repository was released under {r.depositLicense}.</span> : null}</span> : r.license ?? "Not recorded"],
     ["Copyright", `© ${r.publicationDate?.slice(0, 4) ?? ""} ${r.authors.join("; ")}`.replace("©  ", "© ")],
     ["Authorship basis", authorshipLabel[r.authorship]],
   ];
