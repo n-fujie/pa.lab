@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-26T07:34:57.492Z",
+ "checkedAt": "2026-12-30T01:55:03.128Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -445,7 +445,7 @@
    "sha256": "532c53b7fcb5729666289a0c1d8551d5501dbdca4d0e6a9fee79a6ecec296c0d",
    "bytes": 36192377,
    "stored": true,
-   "served": false,
+   "served": true,
    "delivery": "object-storage"
   },
   "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf": {
@@ -778,7 +778,7 @@
    "sha256": "00ffbd3fdb42e343d95c6951ac2b8af0db77e51a9c70b4ee0046a81ab61195c1",
    "bytes": 74340628,
    "stored": true,
-   "served": false,
+   "served": true,
    "delivery": "object-storage"
   },
   "pa-lab/publications/zenodo-24737831/From_Operational_Shape_Realist_Abstraction_to_Historical_Concreteness_Publication.pdf": {
@@ -7353,6 +7353,15 @@
    "stored": false,
    "served": false
   },
+  "press/zenodo-24640445/Xenoscience_Integrated_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24640445",
+   "sha256": "70a143d31d35b2d747a8e535bd7c0c5558f0b8ed402dcc44970c161854dccc45",
+   "bytes": 261820958,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
   "press/zenodo-24640445/Xenoscience_Recovery.pdf": {
    "kind": "edition",
    "id": "zenodo-24640445",
@@ -7366,6 +7375,14 @@
    "id": "pp-FUJCSC",
    "sha256": "b92b13a82c580a232bf5a9d563bf4afa986fbb134fb9ebaecc97afcb731cc1bf",
    "bytes": 443184,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24360373/Herr_Negarestani_NASM5_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24360373",
+   "sha256": "a20475daeff26237e9d7bc1c6832f3a2f17e14f5bb0ad62db74407ea0ff90a68",
+   "bytes": 4589049,
    "stored": true,
    "served": true
   },
@@ -7529,11 +7546,28 @@
    "stored": true,
    "served": true
   },
+  "press/pp-FUJPFO-2/Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJPFO-2",
+   "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+   "bytes": 50768715,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
   "press/pp-FUJPFO-2/Federa_Integrated.pdf": {
    "kind": "edition",
    "id": "pp-FUJPFO-2",
    "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
    "bytes": 7794694,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-24521698/The_Operational_Shapes_of_Art_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24521698",
+   "sha256": "a356199084a98e777731d84c29681c976e6d5abadcf9448ab9eb3052e2edf196",
+   "bytes": 3944100,
    "stored": true,
    "served": true
   },
@@ -7657,6 +7691,376 @@
    "stored": true,
    "served": true
   },
+  "press/zenodo-24549661/Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24549661",
+   "sha256": "1d85c01d27ece041e7332a30cda6d865ad3e1ff10880497b652752c94d6dd493",
+   "bytes": 90140747,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-25001133/Operational_Nihilism_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25001133",
+   "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+   "bytes": 180913351,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-24518674/GAISHO_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-24518674",
+   "sha256": "b5c7aa7d95c59fd02e2799d148f6250370526642ce37af4c6339a27deb0be64a",
+   "bytes": 88249570,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-23723750/RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-23723750",
+   "sha256": "236416a955d64af01ece6b81aacab5830e0a21b2ab728d0408765fcdc1cb526b",
+   "bytes": 38070592,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-21831986/The_Marx_Machine_R7_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-21831986",
+   "sha256": "5a7f703da3a48f1008acd6d35bddf7fd3390a17a4ebec8d2b6c31da422dbcafb",
+   "bytes": 12794855,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25757840/Fujie_Paradoxes_First_Edition_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25757840",
+   "sha256": "cc358f754567cfb248acac19b48a2e400fc0e7318fc6eb91f4cae605edcc6b5b",
+   "bytes": 1403199,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25757840/Fujie_Paradoxes_First_Edition_EN.docx": {
+   "kind": "edition",
+   "id": "zenodo-25757840",
+   "sha256": "d11fb930afda476ef69fc3dc8d32570892020f4ecbb926fdff8dadd17d2c30b8",
+   "bytes": 206015,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25757840/Fujie_Paradoxes_First_Edition_Reproduction.zip": {
+   "kind": "edition",
+   "id": "zenodo-25757840",
+   "sha256": "8b46c7fc587e1663ea4b39e8716c41ff5ddedc10cd406291048779fadec9f64a",
+   "bytes": 2582024,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25686445/The_Silent_Enlightenment_Neo_China_and_Industrial_Operational_Shapes_Carrier_Transfer_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25686445",
+   "sha256": "2ca126f023e2d004015f51db1c3bc1ff8c473d17b8152cbc76b0d1a2493a8614",
+   "bytes": 6196131,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25647015/Herr_Land_Extinction_Operational_Qualification_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25647015",
+   "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+   "bytes": 44448184,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-25590052/Transcendental_Segment_Extension_and_Expansion_R4_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25590052",
+   "sha256": "e0647cb77b8359e1771b2fc1d42139bb1c785eb18a30cf7200db9c0fd38fee86",
+   "bytes": 2943942,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25574122/Disconnection_Contract_Theory_R7_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25574122",
+   "sha256": "b826871afc2effd7167d251a9576890a202f7725534fb002e337bd39bcf349dc",
+   "bytes": 773265,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25523285/Functional_Dissolution_Time_Intelligence_Purpose_Ego_Consciousness_Understanding_R6_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25523285",
+   "sha256": "bd5848656fb4031b75ab5dff1396b1273f4a0d7b49c728717a94663d825535dd",
+   "bytes": 142177134,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-25554489/Operational_Shape_Realism_Integrated_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25554489",
+   "sha256": "cb19501c90222e54ff8f7296d44f20f9159d941f4f068d9a94f89c79327853a8",
+   "bytes": 176662437,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-25527783/From_the_Disconnection_Thesis_to_the_Operaexgenesis_Thesis_R7_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25527783",
+   "sha256": "476293ebfd9de2a5266bba09abbef294e076c7ca7d86a8e8d165ad8dc007ccb4",
+   "bytes": 31804483,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-25513367/Functional_Dissolution_of_Exteriority_and_Heterogeneous_Worlds_R7_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25513367",
+   "sha256": "2e16fa2b5d7e857e223b352ecedcafcd599f11fd70be1b8e282c01b32d72f589",
+   "bytes": 3655365,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25439124/Conceptual_Operational_Interval_Dissolution_and_Cthulhuoid_Opening_EN_R4_Final.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25439124",
+   "sha256": "52453ca87fed2326e3fe8a8cb0cf4a7d609722569441302783304cffc8aa4eb8",
+   "bytes": 1996536,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25144369/Xenotic_Laozi_in_Extreme_Environments.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25144369",
+   "sha256": "b427d20b69881ba9ce41bfa45d0edfa85b1b2776deb4cbdb1b0a59064aea2649",
+   "bytes": 1195447,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25092716/Cthulhuoid_Methodological_Operational_Shape_Realism_Integrated_Complete.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25092716",
+   "sha256": "23e4987ee7903be4da274d0ac50ec2351ad0db5eafb9dedba494aa1200f40c1d",
+   "bytes": 3565990,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25077959/RAW_Principle_Final.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25077959",
+   "sha256": "ba250759ca5adc98cd9622759a4835b8c7043b92d7dc7b63f28c30ecddc2ff26",
+   "bytes": 691060,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25599472/Operation_Without_Politics_Complete_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25599472",
+   "sha256": "7d5de5de2b811d1168dbcbacf705b1d1feaaab31b176c52acb23620ca2e33fb6",
+   "bytes": 1511296,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25655178/Philosophical_Operational_Shapes_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25655178",
+   "sha256": "8bf8986b8f4750e68c32b4736903303bbf1f7c7690e9302ec76b8d0dc53c3787",
+   "bytes": 65958769,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/zenodo-25629971/Capital_Complete_Five_Book_Edition_R59.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25629971",
+   "sha256": "0e30c976c902d6af07c6eb80981938ad3ce866896418f938b97cb9e1c64245f2",
+   "bytes": 70978401,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "press/pp-FUJTQO/The_Quantification_of_Philosophical_Concepts_and_Automated_Philosophical_Operati.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTQO",
+   "sha256": "ad70eacd1decbe57df65b5f4d00372c7a328bf94b876ba5c9f264d0ead339b92",
+   "bytes": 1465858,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJORO/Operational_Shape_Realism_of_Human_Dependency_Rates.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJORO",
+   "sha256": "9c41e1f3ca3568dc7f107e395f8dae80ae7400adb895f2d68dfaeeba49a0a40f",
+   "bytes": 1668140,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTXH/Xenotic_Hegelian_Thermodynamics.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTXH",
+   "sha256": "45d31786128f662bb571ca0b94e6dc30ac6e2653cfed17972733ca565f24fc59",
+   "bytes": 18902123,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJCSC-2/Credit_Score_Communism_in_the_Age_of_AI.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJCSC-2",
+   "sha256": "c44123326818f3ed30cd17547559b1e65ce18ef53b4d0200d68777f8c37b0303",
+   "bytes": 817998,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTPE-4/The_Political_Economy_of_Clothing_and_Functional_Textile_Materials.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTPE-4",
+   "sha256": "dfb91689dfecadcd2a4967349e3820df518e6a47c62e0a43578d6943d7970c42",
+   "bytes": 453368,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJWSR/When_Successor_Robots_Inherit_the_Test.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJWSR",
+   "sha256": "42ba01aa31ae40536bb5ae53a799ca735fed94a2919cf325acb9e96e3d9d14b2",
+   "bytes": 767926,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTOR/The_Operational_Shape_Realism_of_Responsibility.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTOR",
+   "sha256": "215c3745d4f730f8d60b5b2cbedf15c8a3be67a13f176f98fd254f38aeaae930",
+   "bytes": 1315265,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJCSC-3/Credit_Score_Communism_in_the_Age_of_Autonomous_Production.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJCSC-3",
+   "sha256": "7fc1845268ee543a39a6d7412d49be8272be600d80f2afa2ddec9c85f4dfba66",
+   "bytes": 1229685,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTPE-5/The_Political_Economy_of_Martian_Labour_and_Capital.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTPE-5",
+   "sha256": "c885021dda4d2a41014cf0027a9914f254c76c304a5efe32e56e464cb7942a9a",
+   "bytes": 401925,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTCD/The_Capital_Discard_Threshold.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTCD",
+   "sha256": "2d3d41709c3c201c9284233f1ecfa9d0cd921a8c3f72855113a3f9366bd17349",
+   "bytes": 418143,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTDO-6/The_Dissolution_of_the_Political_Cogito_and_Body_Extensional_Transcendental_Diss.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTDO-6",
+   "sha256": "70fc26aa4e1e711398084d6d9e7ae38076c02c6f2b5b8032dc148c2d2e41df91",
+   "bytes": 2919108,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJCSC-4/Cthulhuoid_Shared_Credit_System.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJCSC-4",
+   "sha256": "104331ae22b2495752399ae340394524b2aa25e6dfc22bc123d1e8e2ea93881f",
+   "bytes": 10903289,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTPE-6/The_Political_Economy_of_Bodily_Harm_in_Automated_Labour.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTPE-6",
+   "sha256": "6be0bd3e800f108ea8227c57d36057af3ca308b188cc1653c4e87212d715a550",
+   "bytes": 706753,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJIOS/Intervention_Resistant_Operational_Shapes.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJIOS",
+   "sha256": "db2cb791a0eb26e25f4d3ee3851349f41a3159b7533368a593ad2c6c98aa3806",
+   "bytes": 690117,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJRAA/Reality_as_a_Whole_and_Truncation_Rates.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJRAA",
+   "sha256": "8784c1d0c1f00634f315dc3d7de5c1b052be988a883df98d1e3043c7d2723f9c",
+   "bytes": 1366703,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJCOR-2/Cthulhuoid_Operational_Shape_Realism_of_Belief_and_Dynamic_Risk_Management_Theor.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJCOR-2",
+   "sha256": "a29d32b2e0bd1879e86c2032765458285e668b2d5c05987812c7bb2083e5ed7f",
+   "bytes": 2363708,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJSAT/Operational_Shapeism.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJSAT",
+   "sha256": "84a87327af7916a50c8f511a84e59948ff144ababd2d179d11cf42cdeb9b3003",
+   "bytes": 852653,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJTPE-7/The_Political_Economy_of_Extended_Body_Charging.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJTPE-7",
+   "sha256": "d538d9e19b9db5d54417a6210db9f2e0240ddf8f12a21582478bd32a836d9c06",
+   "bytes": 312613,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJSHB/Scientific_Hyperagency_Integrated_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJSHB",
+   "sha256": "72e4a9976cb2ab877bb332770e9d3d0c0573696684f5a0ab5c82bbf9c543893b",
+   "bytes": 3276477,
+   "stored": true,
+   "served": true
+  },
+  "press/pp-FUJYCB/Y_Combinator_2030.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJYCB",
+   "sha256": "e02b9b40656fa7e4e16eb30082bb5f700470ac267cbcf4847a24f61bf7bd9f8b",
+   "bytes": 1961631,
+   "stored": true,
+   "served": true
+  },
+  "press/paid-2026-002117/Herr_Bakker_Final_EN.docx": {
+   "kind": "edition",
+   "id": "paid-2026-002117",
+   "sha256": "7e71b7c1a7c8bfa6b62a9f5a4687af731a5b1c034ca1b64dbd40418a03c0045f",
+   "bytes": 83399,
+   "stored": true,
+   "served": true
+  },
+  "press/paid-2026-002117/Herr_Bakker_Final_Reproduction.zip": {
+   "kind": "edition",
+   "id": "paid-2026-002117",
+   "sha256": "9f3cf0bbe0c0094cc0d1cdc1e6eedc2d2781f1b48198796e034d3080e5893bfe",
+   "bytes": 49196,
+   "stored": true,
+   "served": true
+  },
   "pa-lab/papers/paid-2026-002001/v1.pdf": {
    "kind": "site-paper",
    "id": "paid-2026-002001",
@@ -7774,6 +8178,23 @@
    "id": "paid-2026-002057",
    "sha256": "8c02c250f56e0fe5486ec819b2a601d44fad6a21a7e5aef05e37b4cfbed1cabe",
    "bytes": 25035736,
+   "stored": true,
+   "served": true
+  },
+  "pa-lab/papers/paid-2026-002057/v2.pdf": {
+   "kind": "site-paper",
+   "id": "paid-2026-002057",
+   "sha256": "631290301563e73a7322fb3a8fda18106a69e63f6ea3c30e53bb15ffb72f2daf",
+   "bytes": 29995136,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
+  "pa-lab/papers/paid-2026-002117/v1.pdf": {
+   "kind": "site-paper",
+   "id": "paid-2026-002117",
+   "sha256": "b1b0ce88f5248d53856aafeae1846b629aef48d8e8c42a1874367982b45760d7",
+   "bytes": 326545,
    "stored": true,
    "served": true
   }

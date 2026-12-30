@@ -1,8 +1,8 @@
 import { execFileSync } from "node:child_process";
-import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { homedir, tmpdir } from "node:os";
 import { join } from "node:path";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, onTestFinished } from "vitest";
 import { paidRegistry, records, recordById, citationText } from "@/lib/catalog";
 import { sitePapers } from "@/lib/site-papers";
 import { GET as paidGET } from "@/app/paid/[paid]/route";
@@ -69,16 +69,11 @@ describe("bulk export, backup and restore", () => {
 
   it("export → verify → detects damage → restores byte-identical data into a clean checkout", () => {
     const tmp = mkdtempSync(join(tmpdir(), "pa-export-"));
+    onTestFinished(() => rmSync(tmp, { recursive: true, force: true }));
     const run = (...a: string[]) => execFileSync("node", ["scripts/export.mjs", ...a], { encoding: "utf8", cwd: process.cwd() });
     expect(run("export", "--out", tmp)).toMatch(/verified/);
     const bundle = join(tmp, readdirSync(tmp)[0]);
     expect(run("verify", bundle)).toMatch(/match/);
-
-    // A damaged copy is detected and nothing is restored from it.
-    const damaged = join(tmp, "damaged");
-    cpSync(bundle, damaged, { recursive: true });
-    writeFileSync(join(damaged, "data/site-papers.json"), "{}");
-    expect(() => run("verify", damaged)).toThrow();
 
     // Restore into an empty checkout skeleton and compare with the repository byte for byte.
     const into = join(tmp, "restored");
@@ -88,7 +83,14 @@ describe("bulk export, backup and restore", () => {
     for (const f of ["site-papers.json", "paid-registry.json", "publications.json", "books.json"])
       expect(readFileSync(join(into, "src/data/catalog", f)).equals(readFileSync(join(process.cwd(), "src/data/catalog", f)))).toBe(true);
     for (const p of sitePapers)
-      for (const v of p.versions) expect(readFileSync(join(into, "public", v.pdf)).equals(readFileSync(join(process.cwd(), "public", v.pdf)))).toBe(true);
-    rmSync(tmp, { recursive: true, force: true });
-  }, 60000);
+      for (const v of p.versions) expect(readFileSync(join(into, "public", v.pdf)).equals(readFileSync(existsSync(join(process.cwd(), "public", v.pdf)) ? join(process.cwd(), "public", v.pdf) : join(homedir(), "PA-Press/store/pa-lab", v.pdf)))).toBe(true);
+
+    // Damage is detected and nothing is restored from a damaged bundle (the bundle itself is damaged last: a copy would need its size again).
+    writeFileSync(join(bundle, "data/site-papers.json"), "{}");
+    expect(() => run("verify", bundle)).toThrow();
+    const none = join(tmp, "none");
+    mkdirSync(join(none, "src/data/catalog"), { recursive: true });
+    expect(() => run("restore", bundle, "--into", none)).toThrow();
+    expect(readdirSync(join(none, "src/data/catalog"))).toEqual([]);
+  }, 240000);
 });

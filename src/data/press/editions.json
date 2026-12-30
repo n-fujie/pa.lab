@@ -3,20 +3,21 @@
   "note": "The current edition of a work, when it replaces or adds to the files first published with the record. Written by scripts/press.mjs edition. The record keeps its PAID, URL and first publication date; a DOI identifies the version it was registered for.",
   "works": {
     "zenodo-24640445": {
-      "title": "XENOSCIENCE",
-      "subtitle": "A Philosophy of Science of Reality as a Whole — The Functional Dissolution of Scientific Operational Shapes, RAW Truncation Rates, and the Automated Cthulhuoid Operaexgenesis of the Conditions of Observation",
-      "date": "2026-12-18",
-      "label": null,
+      "title": "Xenoscience",
+      "subtitle": "A Philosophy of Science of Reality as a Whole",
+      "date": "2026-12-25",
+      "label": "Research edition",
       "language": "en",
-      "registeredAt": "2026-12-18T10:56:26.095Z",
-      "basis": "Same title, subtitle, author and abstract as the current edition (December 2026). Dated 18 December 2026 on the title page. Chain checked by comparing texts: the current edition → 17 December manuscript (adds 443 lines) → 18 December 'ROPP' (887 pp.) → this 18 December manuscript (901 pp.), which contains the ROPP text (reflowed) with additions to the abstract and body.",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25686718, 2026-12-27); title page read; file checked against the MD5 the repository publishes. Same concept of work as the record.",
       "files": [
         {
-          "name": "Xenoscience_Recovery.pdf",
+          "name": "Xenoscience_Integrated_FINAL_EN.pdf",
           "format": "pdf",
-          "bytes": 23548368,
-          "sha256": "820624b0be8c258e7d7b97ae4c4df332ebb8faacef2d5c3d50cf66f0cb03cac6",
-          "source": "Xenoscience_Recovery.pdf"
+          "bytes": 261820958,
+          "sha256": "70a143d31d35b2d747a8e535bd7c0c5558f0b8ed402dcc44970c161854dccc45",
+          "source": "Xenoscience_Integrated_FINAL_EN.pdf",
+          "pages": 2702
         }
       ],
       "replaces": [
@@ -24,7 +25,30 @@
         "press/zenodo-24640445/XENOSCIENCE_Final_EN.pdf"
       ],
       "pendingRemoval": [],
-      "verifiedAt": "2026-12-18T11:10:09.256Z"
+      "abstract": "Xenoscience investigates the conditions under which science itself emerges, operates, transforms, reproduces, and potentially expires within Reality as a Whole. Rather than presupposing fixed scientific objects, variables, observational interfaces, temporal structures, dimensional frameworks, or rational capacities, it examines their material formation and the possibility of their autonomous reconstitution.\n\nGrounded in Operational-Shape Realism, Zero Truncation, Alien Sensor Realism, and the MS0–MS10 Multiscale Operational-Shape Index, this work develops a research architecture extending from elementary physical processes and heterogeneous transcendental intervals to biological bodies, artificial intelligence, autonomous laboratories, scientific institutions, and interplanetary research configurations.\n\nAutonomous Operaexgenesis Category Theory provides a methodological framework for the generation, composition, transplantation, subtraction, expiration, and reconstitution of scientific operations. Its recursive extension investigates the reproduction of seven distinct capacities: scientific production, equipment renewal, operational holdings, operation formation, independent validation, error correction, and methodological revision.\n\nThe book integrates Xenophysics, Complete Animism, Xeno-Taylorism, Operational Nihilism, Xeno-Time, philosophical concept quantification, heterogeneous embodiment, Russian cosmism, and the political economy of scientific production. Particular attention is devoted to disaster resilience, the material regeneration of scientific infrastructures, intergenerational cost transfer, and the monetary and nonmonetary conditions of autonomous scientific reproduction. Conditional engineering configurations and illustrative research budgets extend the theoretical investigation toward planetary-scale implementation.\n\nFormal constructions, reproducible computational countermodels, comparative experiments, and negative controls distinguish physical survival from scientific continuity, operational novelty from warranted discovery, and technological autonomy from material and institutional independence. These investigations establish bounded methodological results rather than the physical realization of strong Xenoscience or unrestricted autonomous discovery.\n\nXenoscience does not posit humanity, artificial intelligence, rationality, or science itself as the necessary destination of reality. Its ultimate research object is the formation and transformation of the conditions through which previously inaccessible operations become observable, executable, and independently testable—including operations that may render the inherited conditions of science unnecessary.",
+      "earlier": [
+        {
+          "title": "XENOSCIENCE",
+          "subtitle": "A Philosophy of Science of Reality as a Whole — The Functional Dissolution of Scientific Operational Shapes, RAW Truncation Rates, and the Automated Cthulhuoid Operaexgenesis of the Conditions of Observation",
+          "date": "2026-12-18",
+          "label": null,
+          "files": [
+            {
+              "name": "Xenoscience_Recovery.pdf",
+              "format": "pdf",
+              "bytes": 23548368,
+              "sha256": "820624b0be8c258e7d7b97ae4c4df332ebb8faacef2d5c3d50cf66f0cb03cac6",
+              "source": "Xenoscience_Recovery.pdf"
+            }
+          ]
+        }
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "99.8% of the 18 December edition"
+      },
+      "doi": "10.5281/zenodo.25686718"
     },
     "pp-FUJCSC": {
       "title": "Credit Score Communism System (CSCS)",
@@ -50,39 +74,63 @@
     "zenodo-24360373": {
       "title": "Herr Negarestani",
       "subtitle": "Intelligence, Rationality, World Engineering, the Non-Identity of Corrigibility and Freedom, and the Conditions of Philosophical Expiration",
-      "date": "2026-12-07",
-      "label": null,
+      "date": "2026-12-26",
+      "label": "NASM5",
       "language": "en",
-      "registeredAt": "2026-12-18T06:37:19.826Z",
-      "basis": "Same title and author (Naoto Fujie, P/A Institute); title page dated 7 December 2026, later than the published R7 of 19 November 2026; subtitle extended. PDF, DOCX and EPUB of the same 'Final' edition, uploaded together (ChatGPT library, 2026-12-07).",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25651029, 2026-12-26); title page read; file checked against the MD5 the repository publishes.",
       "files": [
         {
-          "name": "Herr_Negarestani_Final.pdf",
+          "name": "Herr_Negarestani_NASM5_FINAL_EN.pdf",
           "format": "pdf",
-          "bytes": 471972,
-          "sha256": "521d7583680bfae924d73c190fb291de152a94844e68f5904128206742616304",
-          "source": "Herr_Negarestani_Final.pdf"
-        },
-        {
-          "name": "Herr_Negarestani_Final.docx",
-          "format": "docx",
-          "bytes": 86313,
-          "sha256": "1e6cbfea16084918a80c0fc51167a140159aaa98ae742caa54b24e39c47a3ed5",
-          "source": "Herr_Negarestani_Final.docx"
-        },
-        {
-          "name": "Herr_Negarestani_Final.epub",
-          "format": "epub",
-          "bytes": 119331,
-          "sha256": "f289921e5f14b1059516e7071d66346b9f85fa6ac21da2b8b375354a24475d7e",
-          "source": "Herr_Negarestani_Final.epub"
+          "bytes": 4589049,
+          "sha256": "a20475daeff26237e9d7bc1c6832f3a2f17e14f5bb0ad62db74407ea0ff90a68",
+          "source": "Herr_Negarestani_NASM5_FINAL_EN.pdf",
+          "pages": 104
         }
       ],
       "replaces": [
         "pa-lab/publications/zenodo-24360373/HERR_NEGARESTANI_R7.pdf"
       ],
       "pendingRemoval": [],
-      "verifiedAt": "2026-12-18T06:52:20.226Z"
+      "abstract": "This monograph develops a systematic critique and constructive extension of Reza Negarestani’s rational inhumanism, philosophy of intelligence, and programme of world engineering through Operational Shape Realism, Xenoscience, Operagear, and Philosophical Operational Shapes.\n\nDrawing on Negarestani’s published writings and documented seminar materials, the investigation reconstructs the relations among intelligence, mind, spirit, rational agency, Enlightenment, tektology, cognitive insolvency, distributed reflexivity, reconstruction traces, and constitutive asymmetry. Its central proposition is that intelligent functioning, rational participation, corrigibility, effective freedom, and independent reproductive capacity constitute distinct operational achievements whose relations require separate qualification.\n\nThe critique extends to the privileged position of rationality and philosophical activity themselves. Through Cartesian subtraction, Cogito Dissolution, Alien Sensor Realism, Transcendental Clues, heterogeneous embodiment, and transcendental jailbreak, the work investigates the material conditions under which philosophical categories and operations become available, undergo transformation, or cease to be indispensable.\n\nThe constructive programme develops the extraction, repetition, transplantation, and formation of philosophical operational shapes across heterogeneous bodies, computational architectures, and institutions. It introduces the Philosophical Operational Shape Repetition and Subject Formation Program and the Automatic Negarestani Machine as executable research architectures for examining rule acquisition, commitment revision, subject formation, independent qualification, and successor reproduction.\n\nMathematical countermodels, comparisons with Hyperagents and POET, and the shared HL-HN-1 and PSF-1 computational studies distinguish procedural self-modification from target revision, corrective capacity from legitimate authority, and successful operation from independently qualified renewal. PSF-1 comprises 64 formation histories, 18,432 constructed worlds, and 73,728 policy-world evaluations. Its results demonstrate that additional corrective mechanisms can improve particular operations while reducing independently qualified renewal under resource constraints.\n\nThe political-economic analysis further distinguishes the Researcher Discard Threshold from the Capital Discard Threshold and examines the institutional conditions of autonomous inquiry, protected refusal, material access, and effective contestation.\n\nThe ultimate objective is the Operaexgenesis of philosophical operational shapes: the investigation and construction of previously unavailable configurations of inquiry, including those in which inherited rational categories, philosophical subjects, and methods become dispensable. The executable models establish bounded operational results, not the realization of general autonomous philosophy or phenomenal subjectivity.",
+      "earlier": [
+        {
+          "title": "Herr Negarestani",
+          "subtitle": "Intelligence, Rationality, World Engineering, the Non-Identity of Corrigibility and Freedom, and the Conditions of Philosophical Expiration",
+          "date": "2026-12-07",
+          "label": null,
+          "files": [
+            {
+              "name": "Herr_Negarestani_Final.pdf",
+              "format": "pdf",
+              "bytes": 471972,
+              "sha256": "521d7583680bfae924d73c190fb291de152a94844e68f5904128206742616304",
+              "source": "Herr_Negarestani_Final.pdf"
+            },
+            {
+              "name": "Herr_Negarestani_Final.docx",
+              "format": "docx",
+              "bytes": 86313,
+              "sha256": "1e6cbfea16084918a80c0fc51167a140159aaa98ae742caa54b24e39c47a3ed5",
+              "source": "Herr_Negarestani_Final.docx"
+            },
+            {
+              "name": "Herr_Negarestani_Final.epub",
+              "format": "epub",
+              "bytes": 119331,
+              "sha256": "f289921e5f14b1059516e7071d66346b9f85fa6ac21da2b8b375354a24475d7e",
+              "source": "Herr_Negarestani_Final.epub"
+            }
+          ]
+        }
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "96.1% of the 7 December edition"
+      },
+      "doi": "10.5281/zenodo.25651029"
     },
     "zenodo-24415863": {
       "title": "The Extinction Circuit",
@@ -364,70 +412,101 @@
       "verifiedAt": "2026-12-18T10:48:26.549Z"
     },
     "pp-FUJPFO-2": {
-      "title": "Project Federa Operaexgenesis",
-      "subtitle": "The Operaexgenesis of Freedom-Generative Operational Shapes and the Methodological Audit of Directional Legitimacy Rates — Integration with the Ziran System, Xenoscience, and Operational Nihilism",
-      "date": "2026-12-18",
-      "label": "R14",
+      "title": "Project Federa",
+      "subtitle": "Operaexgenesis of Freedom-Generative Operational Shapes",
+      "date": "2026-12-27",
+      "label": "Integrated Research Edition",
       "language": "en",
-      "registeredAt": "2026-12-18T10:31:46.022Z",
-      "basis": "Same author and work (Project Federa Operaexgenesis; the record's directional-legitimacy-rate audit, RAW and Operaexgenesis Category Theory are its chapters 1–6). Research edition R14 dated 18 December 2026 (record: 15 December 2026; R13 of the same day is earlier). Of two R14 manuscripts, this one (321 pp.) contains the full text of the other (Federa_ROPP, 311 pp.) with additions; checked by comparing their texts.",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25689385, 2026-12-27); title page read; file checked against the MD5 the repository publishes. Same concept record as the site record.",
       "files": [
         {
-          "name": "Federa_Integrated.pdf",
+          "name": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
           "format": "pdf",
-          "bytes": 7794694,
-          "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
-          "source": "Federa_Integrated.pdf"
+          "bytes": 50768715,
+          "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+          "source": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+          "pages": 1261
         }
       ],
       "replaces": [],
       "pendingRemoval": [],
-      "verifiedAt": "2026-12-18T10:55:40.553Z"
+      "abstract": "Project Federa Operaexgenesis investigates the formation, transformation, transmission, and renewal of freedom-generative operational shapes: materially and institutionally supported configurations through which bodies, instruments, and collectives acquire effective powers to act, interrupt, refuse, correct, and restore. It distinguishes the formation of these configurations, the exercise and distribution of their powers, and the justification of their direction. Each requires its own evidence. Freedom remains a practical aim whose conditions and commitments can themselves be revised.\n\nGrounded in operational-shape realism, the framework retains ten distinct families of generative rates and requires parallel inquiry into extracted and unextracted differences from Reality as a Whole (RAW). Methodological and ontological truncation are separately recorded, alongside changes in discrimination criteria and reference relations. The research programme connects Xenoscience, the planetary Ziran System, Operational Nihilism and ON10 embodied control engineering, Operagear, the Xenotic Bogdanov System, and finite contractual arrangements for collective direction. These interfaces address bodily formation, observational conditions, multiscale transmission, organizational dependence, and the political economy of heterogeneous embodiment and technically released time.\n\nThe investigation combines formal propositions, exhaustive finite comparisons, and analyses of public observational and collective-performance records. Eight constructed studies examine 33,200 configurations across distinct panels. Results distinguish material change from revised evidence, organizational survival from independently exercisable powers, and preserved information from the means of using it. Further propositions specify conditions for retaining distinctions, determining task answers, and implementing actions within compatible resource, timing, and authorization constraints. Matched comparisons show how gains in discrimination can coexist with losses of protected accomplishments.\n\nEngagements with pragmatist epistemology, selective pluralism, and chemical organization clarify the relations among knowledge, selection, effective capacity, and authority. Acquiring data about a body does not by itself authorize control over that body. The framework develops conditional routes through which new capabilities can support justified transitions when their benefits, burdens, protections, and powers of contestation are independently established. Its contribution is a revisable programme for generating new possibilities while preserving effective refusal, correction, restoration, and renewed inquiry, including the capacity to transform the conditions of evaluation itself. Formal findings remain bounded by their declared models and contracts.",
+      "earlier": [
+        {
+          "title": "Project Federa Operaexgenesis",
+          "subtitle": "The Operaexgenesis of Freedom-Generative Operational Shapes and the Methodological Audit of Directional Legitimacy Rates — Integration with the Ziran System, Xenoscience, and Operational Nihilism",
+          "date": "2026-12-18",
+          "label": "R14",
+          "files": [
+            {
+              "name": "Federa_Integrated.pdf",
+              "format": "pdf",
+              "bytes": 7794694,
+              "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
+              "source": "Federa_Integrated.pdf"
+            }
+          ]
+        }
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "100% of the 18 December edition"
+      },
+      "doi": "10.5281/zenodo.25689385"
     },
     "zenodo-24521698": {
       "title": "The Operational Shapes of Art",
       "subtitle": "Functions in an AI Credit-Scoring Society — From Neo-Rationalism to AI Art",
-      "date": "2026-12-06",
-      "label": null,
+      "date": "2026-12-28",
+      "label": "Final",
       "language": "en",
-      "registeredAt": "2026-12-19T07:37:56.578Z",
-      "basis": "ChatGPT library revision series of 6 Dec 2026 (Revised → … → Extraction_and_Transplantation → Final(1) → Embodied_Generation, same title and author); Embodied_Generation is the last manuscript and contains the whole of Final(1)",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Author's final file (203 pages); same title, subtitle and author as the 6 December edition, which it extends.",
       "files": [
         {
-          "name": "The_Operational_Shapes_of_Art_Embodied_Generation.pdf",
+          "name": "The_Operational_Shapes_of_Art_FINAL_EN.pdf",
           "format": "pdf",
-          "bytes": 1762978,
-          "sha256": "9629e38c38f5e9d003c16d4fb93391bfa60f81c7c7c8af248f315a85bc058336",
-          "source": "The_Operational_Shapes_of_Art_Embodied_Generation.pdf"
-        },
-        {
-          "name": "The_Operational_Shapes_of_Art_Embodied_Generation.docx",
-          "format": "docx",
-          "bytes": 366939,
-          "sha256": "1ddb11e508c46be66ef5d293800c2e51183eea5f0069563f5ca9d2571cadcee3",
-          "source": "The_Operational_Shapes_of_Art_Embodied_Generation.docx"
+          "bytes": 3944100,
+          "sha256": "a356199084a98e777731d84c29681c976e6d5abadcf9448ab9eb3052e2edf196",
+          "source": "The_Operational_Shapes_of_Art_FINAL_EN.pdf",
+          "pages": 203
         }
       ],
       "replaces": [
         "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf"
       ],
       "pendingRemoval": [],
+      "earlier": [
+        {
+          "title": "The Operational Shapes of Art",
+          "subtitle": "Functions in an AI Credit-Scoring Society — From Neo-Rationalism to AI Art",
+          "date": "2026-12-06",
+          "label": null,
+          "files": [
+            {
+              "name": "The_Operational_Shapes_of_Art_Embodied_Generation.pdf",
+              "format": "pdf",
+              "bytes": 1762978,
+              "sha256": "9629e38c38f5e9d003c16d4fb93391bfa60f81c7c7c8af248f315a85bc058336",
+              "source": "The_Operational_Shapes_of_Art_Embodied_Generation.pdf"
+            },
+            {
+              "name": "The_Operational_Shapes_of_Art_Embodied_Generation.docx",
+              "format": "docx",
+              "bytes": 366939,
+              "sha256": "1ddb11e508c46be66ef5d293800c2e51183eea5f0069563f5ca9d2571cadcee3",
+              "source": "The_Operational_Shapes_of_Art_Embodied_Generation.docx"
+            }
+          ]
+        }
+      ],
       "integrity": {
-        "checkedAt": "2026-12-19T07:37:38.996Z",
-        "against": [
-          "The_Operational_Shapes_of_Art_Final.pdf"
-        ],
-        "findings": [
-          "The_Operational_Shapes_of_Art_Embodied_Generation.pdf vs The_Operational_Shapes_of_Art_Final.pdf: text — 93.4% of the earlier text is in the candidate; 6 page(s) largely absent",
-          "The_Operational_Shapes_of_Art_Embodied_Generation.pdf vs The_Operational_Shapes_of_Art_Final.pdf: headings — 1 of 80 headings (chapters, sections, contents) not found",
-          "The_Operational_Shapes_of_Art_Embodied_Generation.pdf: refers to absent table 12 — 39: …authors’ table 12, giving each pattern equal weight. I comp…",
-          "The_Operational_Shapes_of_Art_Embodied_Generation.docx vs The_Operational_Shapes_of_Art_Final.pdf: text — 92.0% of the earlier text is in the candidate; 8 page(s) largely absent",
-          "The_Operational_Shapes_of_Art_Embodied_Generation.docx vs The_Operational_Shapes_of_Art_Final.pdf: headings — 1 of 80 headings (chapters, sections, contents) not found",
-          "The_Operational_Shapes_of_Art_Embodied_Generation.docx: refers to absent table 12 — 43: …pattern means in the authors’ table 12, giving each pattern equal weight. I comp…"
-        ],
-        "accepted": "Inspected: section 14 'Which operations recur across the works?' is moved into the later chapter with its text retained (Table 3 recaptioned 'Five recurring comparisons across historical cases'); the Python enumeration of Appendix G is retained; the closing passage on Reality as a Whole and the title page are reworded; 'authors' table 12' cites another study"
-      },
-      "verifiedAt": "2026-12-19T08:02:08.145Z"
+        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "96.8% of the 6 December edition"
+      }
     },
     "zenodo-24576875": {
       "title": "Complete Animism",
@@ -811,6 +890,931 @@
         ],
         "accepted": "The manuscript states the change: 'This revised edition integrates the four parts of the earlier complete edition. It preserves the comparative cases and operational protocols while revising definitions, source attributions, evidence classifications, and the conditions for theoretical and empirical claims.' Inspected 25 December 2026: the headings, appendices and reference entries reported absent are present under revised wording; the four author notes are one closing section."
       }
+    },
+    "zenodo-24549661": {
+      "title": "Planetary Ziran System",
+      "subtitle": "Total Relational Observation, Non-Teleological Pioneering, and the Reproduction of Experimental Reach",
+      "date": "2026-12-26",
+      "label": "R9",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25659387, 2026-12-26); title page read; file checked against the MD5 the repository publishes. The title page still carries the R8 date of 23 December.",
+      "files": [
+        {
+          "name": "Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf",
+          "format": "pdf",
+          "bytes": 90140747,
+          "sha256": "1d85c01d27ece041e7332a30cda6d865ad3e1ff10880497b652752c94d6dd493",
+          "source": "Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf",
+          "pages": 758
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "abstract": "This book develops the Planetary Ziran System as a scientific and engineering architecture for the recursive formation, transformation, and reproduction of the material conditions of scientific inquiry. Grounded in Operational Shape Realism, it distinguishes Reality as a Whole (RAW) from every historically and technologically constituted regime of observation, representation, and intervention. Planetary-scale observation is formulated not as exhaustive access to reality or an absolute simultaneous present, but as the qualified coordination of distributed operational intervals under finite energetic, temporal, computational, and material constraints.\n\nThe central problem is the reproduction of experimental reach: the capacity of a scientific system to generate, calibrate, replace, and independently verify its own means of observation and intervention without subordinating future inquiry to a predetermined teleological order. This process is developed through Operaexgenesis, generative and neutral operational intervals, distributed measurement, local representational loss, and the reconstruction of scientific instruments and disciplinary boundaries.\n\nThe theoretical architecture is examined through mathematical analysis, synthetic experiments, documentary reanalysis, and executable software verification. An equal-budget redundancy comparison across 665 archived records increases rank retention from 43.83% to 70.37%, while reducing local representational pair loss. A resource-ledger experiment verifies 40,000 transitions, and subsequent transport experiments distinguish command authorization, communication, execution, material expenditure, and scientific qualification under interruption and recovery.\n\nThese investigations establish bounded mathematical and computational results rather than planetary-scale empirical validation. Physical instrumentation, autonomous generative-rule discovery, and independent material verification remain open experimental requirements.\n\nIn conjunction with Operational Shape Realism, Xenoscience, Operagear, Operational Nihilism, and Project Federa, the Planetary Ziran System formulates a research programme in which scientific autonomy consists not in the accumulation of observations, but in the materially reproducible capacity to reconstruct the conditions under which previously inaccessible differences become scientifically investigable.",
+      "integrity": {
+        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "97.7% of the deposited PDF"
+      },
+      "doi": "10.5281/zenodo.25659387"
+    },
+    "zenodo-25001133": {
+      "title": "Operational Nihilism",
+      "subtitle": "The Non-Guaranteed Life: Embodied Control Engineering and Extended Bodily Operations",
+      "date": "2026-12-26",
+      "label": "Integrated Research Edition",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25653390, 2026-12-26); title page read; file checked against the MD5 the repository publishes. Same Zenodo concept as the record.",
+      "files": [
+        {
+          "name": "Operational_Nihilism_FINAL_EN.pdf",
+          "format": "pdf",
+          "bytes": 180913351,
+          "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+          "source": "Operational_Nihilism_FINAL_EN.pdf",
+          "pages": 1785
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "abstract": "Operational Nihilism develops a practical philosophy of the non-guaranteed life through the integration of methodological naturalism, pragmatism, multiscale operational functionalism, and mechanical neo-rationalist body engineering. Rejecting the presupposition of an ultimate purpose, privileged ontology, or definitive bodily form, it investigates the formation, preservation, transformation, subtraction, and expiration of operational shapes across Reality as a Whole.\n\nThe book establishes ten bodily practices (ON10) as a revisable methodology for sensory differentiation, bodily coordination, selective attention, operational subtraction, voluntary interruption, and capability formation. Drawing upon contemporary physics, neuroscience, neuromorphic engineering, heterogeneous phenomenology, practical category theory, and alien sensor realism, it extends these investigations toward heterogeneous embodiment and posthuman enlightenment.\n\nIts political-economic analysis examines autonomous scientific production, self-proliferating manufacturing systems, artificial intelligence, researcher-body capital, technological unemployment, AI credit-scoring societies, and extraterrestrial infrastructures. Particular attention is given to the distinction between bodily augmentation and freedom, operational efficiency and disposable time, technical replaceability and institutional exclusion, and autonomous production and the expiration of capital.\n\nThrough MS0–MS10 multiscale analysis, Rupture-and-Extension Category Theory, constructed computational models, and proposed empirical protocols, the book investigates the conditions under which novel bodily, cognitive, ethical, and institutional operations can emerge without subordinating their bearers to compulsory optimization. Formal results, empirical evidence, and prospective hypotheses remain explicitly differentiated.\n\nOperational Nihilism ultimately proposes neither human preservation nor posthuman transformation as an unconditional imperative. Non-anthropocentrism, rationality, philosophy, and Operational Nihilism itself must remain susceptible to observational correction, functional replacement, and methodological expiration. Its governing ambition is the continuous reconstruction of a scientifically accountable, practically executable, and self-revising way of life without metaphysical guarantees.",
+      "doi": "10.5281/zenodo.25653390"
+    },
+    "zenodo-24518674": {
+      "title": "Gaisho",
+      "subtitle": "Operational Shape Realism",
+      "date": "2026-12-22",
+      "label": "R37",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Author's final file (958 pages, 28 December), containing the whole R37 deposit of 22 December (Zenodo 25513472, 863 pages) with two added parts (pp. 872-957).",
+      "files": [
+        {
+          "name": "GAISHO_FINAL_EN.pdf",
+          "format": "pdf",
+          "bytes": 88249570,
+          "sha256": "b5c7aa7d95c59fd02e2799d148f6250370526642ce37af4c6339a27deb0be64a",
+          "source": "GAISHO_FINAL_EN.pdf",
+          "pages": 958
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "abstract": "This monograph develops Operational Shape Realism as a philosophical and methodological framework for investigating the generation, maintenance, transformation, dissolution, and regeneration of operational shapes within reality. Gaisho (概象) is defined as a defeasible attribution to an episode of thought-related orientation, rather than a universal constituent of reality or a necessary condition of intelligence.\n\nThrough the Principle of Parallel Inquiry into Differences from Reality as a Whole (RAW), multiscale reference addresses (MS0–MS10), Five-S comparison fields, and Operaexgenesis Category Theory, the monograph examines how discrimination criteria, referential relations, and their material conditions can themselves become objects of recursive operaexgenesis. It distinguishes methodological from ontological truncation, material occurrence from philosophical attribution, and representational adequacy from operational efficacy.\n\nThe framework integrates cogito dissolution, philosophical and dialectical operational shapes, Xenoscience, embodied control engineering, cognitive and neural divisions of labor, institutional transformation, non-sacrificial dialectics, and the political economy of heterogeneous technological systems.\n\nFormal computational studies and analyses of archived manufacturing records investigate the relationships between truncation rates, referential validity, discriminatory performance, material feasibility, and operational regeneration. A reanalysis of 38 NIST manufacturing records demonstrates that additional representational detail can reduce local truncation without improving classification performance under the specified decoder.\n\nThe monograph also develops encyclopedic registers of philosophical, methodological, and dialectical operational shapes, accompanied by mathematical formulations, executable research materials, negative results, and explicit conditions of theoretical defeat.\n\nIts central proposition is that the conditions under which reality becomes identifiable, observable, reproducible, and transformable are themselves historically and materially generated operational shapes. Operational Shape Realism does not exempt its own conceptual apparatus from functional dissolution or recursive transformation. It claims neither exhaustive access to reality as a whole nor universal empirical superiority over existing scientific methods.",
+      "integrity": {
+        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "100% of the R37 deposit; 87.2% of the PDF first deposited, which stays available"
+      }
+    },
+    "zenodo-23723750": {
+      "title": "RODENIAN",
+      "subtitle": "Wide Human · Disconnection · Posthuman Cybernetics",
+      "date": "2026-12-22",
+      "label": "R30",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25533654, 2026-12-23); title page read; file checked against the MD5 the repository publishes. Title page dated 28 October 2026.",
+      "files": [
+        {
+          "name": "RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf",
+          "format": "pdf",
+          "bytes": 38070592,
+          "sha256": "236416a955d64af01ece6b81aacab5830e0a21b2ab728d0408765fcdc1cb526b",
+          "source": "RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf",
+          "pages": 98
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "doi": "10.5281/zenodo.25533654"
+    },
+    "zenodo-21831986": {
+      "title": "The Marx Machine",
+      "subtitle": "The Functional Dissolution and Cthulhuoid Operaexgenesis of Marxian Operational Shapes",
+      "date": "2026-12-20",
+      "label": "R7",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25457577, 2026-12-20); title page read; file checked against the MD5 the repository publishes. Same Zenodo concept as the record.",
+      "files": [
+        {
+          "name": "The_Marx_Machine_R7_EN.pdf",
+          "format": "pdf",
+          "bytes": 12794855,
+          "sha256": "5a7f703da3a48f1008acd6d35bddf7fd3390a17a4ebec8d2b6c31da422dbcafb",
+          "source": "The_Marx_Machine_R7_EN.pdf",
+          "pages": 405
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "abstract": "The Marx Machine develops a heterogeneous research programme that transforms Marxian and Marxist methodology from a mode of analyzing capitalism into an open exploration of the formation, reproduction, transformation, and functional dissolution of operational shapes across Reality as a Whole (RAW).\n\nRather than universalizing historically specific categories such as capital, value, class, and exploitation, this work extracts, differentiates, and reconstructs the methodological operational shapes through which Marx and subsequent Marxist thinkers rendered material relations discriminable. These operations are investigated across transcendental, formal, embodied, scientific, institutional, environmental, planetary, and cosmophysical intervals.\n\nThrough Operational-Shape Realism, Xenoscience, RAW Differential Parallel Inquiry, and Cthulhuoid Operaexgenesis, the work examines the material conditions under which inherited methodologies become operational, undergo transformation, generate successor methodologies, or lose their functional necessity.\n\nThe research comprises 195 proposition records, 36 Marxian and Marxist methodological operational shapes, a systematic comparison with 48 general methodological patterns, and twelve computational studies (A–L). These studies investigate conditional analytical ignition, material reproduction, relational transformation, receiver genealogy, experimental procedure formation, and the adaptive organization of verification intervals. Independent algorithmic verification of Study L reproduces the results across all 120 experimental panels without discrepancy.\n\nThe ultimate objective is neither the preservation nor the universalization of Marxism, but the Cthulhuoid exploration of unknown methodological operational shapes through encounters with heterogeneous realities, including successor operations that may exceed or functionally dissolve the historical identities of Marxism, dialectics, philosophy, and methodology itself.",
+      "integrity": {
+        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "70.0% of the file first deposited, which stays available"
+      },
+      "doi": "10.5281/zenodo.25457577"
+    },
+    "zenodo-25757840": {
+      "title": "Fujie Paradoxes",
+      "subtitle": null,
+      "date": "2026-12-29",
+      "label": "First Edition",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "PDF as deposited on Zenodo (25757840); DOCX and reproduction materials of the same First Edition from the author's workspace.",
+      "files": [
+        {
+          "name": "Fujie_Paradoxes_First_Edition_EN.pdf",
+          "format": "pdf",
+          "bytes": 1403199,
+          "sha256": "cc358f754567cfb248acac19b48a2e400fc0e7318fc6eb91f4cae605edcc6b5b",
+          "source": "Fujie_Paradoxes_First_Edition_EN (1).pdf",
+          "pages": 107
+        },
+        {
+          "name": "Fujie_Paradoxes_First_Edition_EN.docx",
+          "format": "docx",
+          "bytes": 206015,
+          "sha256": "d11fb930afda476ef69fc3dc8d32570892020f4ecbb926fdff8dadd17d2c30b8",
+          "source": "Fujie_Paradoxes_First_Edition_EN.docx"
+        },
+        {
+          "name": "Fujie_Paradoxes_First_Edition_Reproduction.zip",
+          "format": "zip",
+          "bytes": 2582024,
+          "sha256": "8b46c7fc587e1663ea4b39e8716c41ff5ddedc10cd406291048779fadec9f64a",
+          "source": "Fujie_Paradoxes_First_Edition_Reproduction.zip"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25686445": {
+      "title": "The Silent Enlightenment",
+      "subtitle": "Neo-China and Industrial Operational Shapes",
+      "date": "2026-12-27",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25686445, 2026-12-27); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "The_Silent_Enlightenment_Neo_China_and_Industrial_Operational_Shapes_Carrier_Transfer_EN.pdf",
+          "format": "pdf",
+          "bytes": 6196131,
+          "sha256": "2ca126f023e2d004015f51db1c3bc1ff8c473d17b8152cbc76b0d1a2493a8614",
+          "source": "The_Silent_Enlightenment_Neo_China_and_Industrial_Operational_Shapes_Carrier_Transfer_EN.pdf",
+          "pages": 65
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25647015": {
+      "title": "Herr Land",
+      "subtitle": null,
+      "date": "2026-12-29",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Later manuscript (29 December, 436 pages) supplied by the author; contains 100% of the text deposited on 26 December (Zenodo 25647015).",
+      "files": [
+        {
+          "name": "Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+          "format": "pdf",
+          "bytes": 44448184,
+          "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+          "source": "Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+          "pages": 436
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25590052": {
+      "title": "Transcendental Segment Extension and Expansion",
+      "subtitle": "Multiscale Operational Transformation, Kantian and Landian Exteriority Critique, and the Operaexgenesis of Conditions of Possibility Within Reality as a Whole",
+      "date": "2026-12-24",
+      "label": "R4",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25590052, 2026-12-24); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Transcendental_Segment_Extension_and_Expansion_R4_EN.pdf",
+          "format": "pdf",
+          "bytes": 2943942,
+          "sha256": "e0647cb77b8359e1771b2fc1d42139bb1c785eb18a30cf7200db9c0fd38fee86",
+          "source": "Transcendental_Segment_Extension_and_Expansion_R4_EN.pdf",
+          "pages": 73
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25574122": {
+      "title": "Disconnection Contract Theory",
+      "subtitle": "The Cthulhuoid Transformation of Freedom-Related Operational Shapes, Participation Eligibility, and Federative Operaexgenesis",
+      "date": "2026-12-23",
+      "label": "R7",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25574122, 2026-12-23); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Disconnection_Contract_Theory_R7_EN.pdf",
+          "format": "pdf",
+          "bytes": 773265,
+          "sha256": "b826871afc2effd7167d251a9576890a202f7725534fb002e337bd39bcf349dc",
+          "source": "Disconnection_Contract_Theory_R7_EN.pdf",
+          "pages": 67
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25523285": {
+      "title": "The Functional Dissolution of Time, Intelligence, Purpose, Ego, Consciousness, and Understanding",
+      "subtitle": "MS0–MS30 Multiscale Operational-Vector Decomposition, Nonequilibrium Thermodynamics, Oscillatory Dynamics, an Ontological Critique of Mechanistic Interpretability, and the Autonomous Operaexgenesis of Research Mechanisms",
+      "date": "2026-12-23",
+      "label": "R6",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25523285, 2026-12-23); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Functional_Dissolution_Time_Intelligence_Purpose_Ego_Consciousness_Understanding_R6_EN.pdf",
+          "format": "pdf",
+          "bytes": 142177134,
+          "sha256": "bd5848656fb4031b75ab5dff1396b1273f4a0d7b49c728717a94663d825535dd",
+          "source": "Functional_Dissolution_Time_Intelligence_Purpose_Ego_Consciousness_Understanding_R6_EN.pdf",
+          "pages": 362
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25554489": {
+      "title": "Operational-Shape Realism",
+      "subtitle": "Operaexgenesis, Functional Dissolution, and Reality as a Whole",
+      "date": "2026-12-24",
+      "label": "R20",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "R20 of 24 December (2,000 pages); contains 100% of the R6 text deposited on 23 December (Zenodo 25554489).",
+      "files": [
+        {
+          "name": "Operational_Shape_Realism_Integrated_FINAL_EN.pdf",
+          "format": "pdf",
+          "bytes": 176662437,
+          "sha256": "cb19501c90222e54ff8f7296d44f20f9159d941f4f068d9a94f89c79327853a8",
+          "source": "Operational_Shape_Realism_Integrated_FINAL_EN.pdf",
+          "pages": 2000
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25527783": {
+      "title": "From the Disconnection Thesis to the Operaexgenesis Thesis",
+      "subtitle": "Correcting Roden’s Disconnection Thesis through Autonomous Operaexgenesis Category Theory, Reconstructing It Mathematically in Response to Negarestani’s Critique, and Connecting It to Operational Nihilism’s Embodied Control Engineering",
+      "date": "2026-12-22",
+      "label": "R7",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25527783, 2026-12-22); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "From_the_Disconnection_Thesis_to_the_Operaexgenesis_Thesis_R7_FINAL_EN.pdf",
+          "format": "pdf",
+          "bytes": 31804483,
+          "sha256": "476293ebfd9de2a5266bba09abbef294e076c7ca7d86a8e8d165ad8dc007ccb4",
+          "source": "From_the_Disconnection_Thesis_to_the_Operaexgenesis_Thesis_R7_FINAL_EN.pdf",
+          "pages": 70
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25513367": {
+      "title": "The Functional Dissolution of Exteriority and the Cthulhuoid Exploration of Heterogeneous Worlds",
+      "subtitle": "A Critique of Landian Gnostic Calvinism, Alien Sensor Realism, the Recursive Deprivileging of Exteriority, the Hypothesis of Heterogeneous Worlds within Reality as a Whole, and the Operaexgenesis of Interworld Access Operational Shapes",
+      "date": "2026-12-22",
+      "label": "R7",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25513367, 2026-12-22); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Functional_Dissolution_of_Exteriority_and_Heterogeneous_Worlds_R7_EN.pdf",
+          "format": "pdf",
+          "bytes": 3655365,
+          "sha256": "2e16fa2b5d7e857e223b352ecedcafcd599f11fd70be1b8e282c01b32d72f589",
+          "source": "Functional_Dissolution_of_Exteriority_and_Heterogeneous_Worlds_R7_EN.pdf",
+          "pages": 63
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25439124": {
+      "title": "The Dissolution of Conceptual Operational Intervals and Cthulhuoid Opening",
+      "subtitle": "The Deprivileging of Conceptual Cognition, a Critique of Brassier, Transhumanist Extended Embodiment, Xenocommunication, and the Operaexgenesis of Epistemic Conditions",
+      "date": "2026-12-20",
+      "label": "R4",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25439124, 2026-12-20); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Conceptual_Operational_Interval_Dissolution_and_Cthulhuoid_Opening_EN_R4_Final.pdf",
+          "format": "pdf",
+          "bytes": 1996536,
+          "sha256": "52453ca87fed2326e3fe8a8cb0cf4a7d609722569441302783304cffc8aa4eb8",
+          "source": "Conceptual_Operational_Interval_Dissolution_and_Cthulhuoid_Opening_EN_R4_Final.pdf",
+          "pages": 62
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25144369": {
+      "title": "Xenotic Laozi in Extreme Environments",
+      "subtitle": "The Persistence, Transformation, and Expiration of Laozian Operational Shapes and Their Philosophical Attribution, MS0–MS10 Multiscale Extraction, RAW Parallel Inquiry, and Autonomous Operaexgenesis",
+      "date": "2026-12-13",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25144369, 2026-12-13); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Xenotic_Laozi_in_Extreme_Environments.pdf",
+          "format": "pdf",
+          "bytes": 1195447,
+          "sha256": "b427d20b69881ba9ce41bfa45d0edfa85b1b2776deb4cbdb1b0a59064aea2649",
+          "source": "Xenotic_Laozi_in_Extreme_Environments.pdf",
+          "pages": 88
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25092716": {
+      "title": "Cthulhuoid Methodological Operational-Shape Realism and a Dictionary of Methodological Operational-Shape Extraction Patterns",
+      "subtitle": "RAW Differential Inquiry, MS0–MS10 Multiscale Extraction, Functional Dissolution, Cross-Substrate Genesis, Autonomous Operaexgenesis of the Conditions of Inquiry, and the Expiration of Methodology as a Concept",
+      "date": "2026-12-11",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25092716, 2026-12-11); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Cthulhuoid_Methodological_Operational_Shape_Realism_Integrated_Complete.pdf",
+          "format": "pdf",
+          "bytes": 3565990,
+          "sha256": "23e4987ee7903be4da274d0ac50ec2351ad0db5eafb9dedba494aa1200f40c1d",
+          "source": "Cthulhuoid_Methodological_Operational_Shape_Realism_Integrated_Complete.pdf",
+          "pages": 201
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25077959": {
+      "title": "The Principle of Parallel Inquiry into Differences from Reality as a Whole (RAW)",
+      "subtitle": "The Functionalist Dissolution of Methodology and Ontology, Mandatory Disclosure of Methodological and Ontological Truncation Rates, Zero Truncation, Re-Notation of All Theories and Equations with Truncation Rates, and Simultaneous Observation of Unextracted Spaces",
+      "date": "2026-12-11",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25077959, 2026-12-11); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "RAW_Principle_Final.pdf",
+          "format": "pdf",
+          "bytes": 691060,
+          "sha256": "ba250759ca5adc98cd9622759a4835b8c7043b92d7dc7b63f28c30ecddc2ff26",
+          "source": "RAW_Principle_Final.pdf",
+          "pages": 64
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25599472": {
+      "title": "Operation Without Politics",
+      "subtitle": "The Dispensability of Politician-Type Operational Shapes, Political Ideology, and Victory and Defeat as Concepts and Gaisho, and the Operaexgenesis of Researcher–Engineer-Led Organizations",
+      "date": "2026-12-24",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Deposited by the author on Zenodo (25599472, 2026-12-24); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Operation_Without_Politics_Complete_EN.pdf",
+          "format": "pdf",
+          "bytes": 1511296,
+          "sha256": "7d5de5de2b811d1168dbcbacf705b1d1feaaab31b176c52acb23620ca2e33fb6",
+          "source": "Operation_Without_Politics_Complete_EN.pdf",
+          "pages": 133
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25655178": {
+      "title": "Philosophical Operational Shapes",
+      "subtitle": "Philosophical Operational-Segment Theory",
+      "date": "2026-12-26",
+      "label": "Final",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Author's final file (2,451 pages); contains 99.4% of the text deposited on 26 December (Zenodo 25655178).",
+      "files": [
+        {
+          "name": "Philosophical_Operational_Shapes_FINAL_EN.pdf",
+          "format": "pdf",
+          "bytes": 65958769,
+          "sha256": "8bf8986b8f4750e68c32b4736903303bbf1f7c7690e9302ec76b8d0dc53c3787",
+          "source": "Philosophical_Operational_Shapes_FINAL_EN.pdf",
+          "pages": 2451
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "zenodo-25629971": {
+      "title": "Capital",
+      "subtitle": "In the Age of Transhumanism and AI Credit Scoring — A Critique of Political Economy",
+      "date": "2026-12-29",
+      "label": "Complete Five-Book Edition, R59",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "R59 of 29 December (4,343 pages); contains 100% of the R37 text deposited on 25 December (Zenodo 25629971).",
+      "files": [
+        {
+          "name": "Capital_Complete_Five_Book_Edition_R59.pdf",
+          "format": "pdf",
+          "bytes": 70978401,
+          "sha256": "0e30c976c902d6af07c6eb80981938ad3ce866896418f938b97cb9e1c64245f2",
+          "source": "Capital_Complete_Five_Book_Edition_R59.pdf",
+          "pages": 4343
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTQO": {
+      "title": "The Quantification of Philosophical Concepts and Automated Philosophical Operations",
+      "subtitle": "Autonomous Operaexgenesis Category Theory",
+      "date": "2026-12-10",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTQO), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Quantification_of_Philosophical_Concepts_and_Automated_Philosophical_Operati.pdf",
+          "format": "pdf",
+          "bytes": 1465858,
+          "sha256": "ad70eacd1decbe57df65b5f4d00372c7a328bf94b876ba5c9f264d0ead339b92",
+          "source": "FUJTQO.pdf",
+          "pages": 133
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJORO": {
+      "title": "Operational-Shape Realism of Human Dependency Rates",
+      "subtitle": "The Principle of Parallel Inquiry into Differences from Reality as a Whole (RAW), MS0–MS10 Multiscale Dependency Extraction, the Dispensability of Human Operational Shapes, Asymmetric Dependency Transitions, and Autonomous Operaexgenesis of Dependency Conditions",
+      "date": "2026-12-12",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJORO), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Operational_Shape_Realism_of_Human_Dependency_Rates.pdf",
+          "format": "pdf",
+          "bytes": 1668140,
+          "sha256": "9c41e1f3ca3568dc7f107e395f8dae80ae7400adb895f2d68dfaeeba49a0a40f",
+          "source": "FUJORO.pdf",
+          "pages": 53
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTXH": {
+      "title": "Xenotic Hegelian Thermodynamics",
+      "subtitle": "The Multiscale Decomposition, Operaexgenesis, and Functional Dissolution of Dialectical Operational Shapes through Nonequilibrium Thermodynamic Vectors",
+      "date": "2026-12-25",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTXH), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Xenotic_Hegelian_Thermodynamics.pdf",
+          "format": "pdf",
+          "bytes": 18902123,
+          "sha256": "45d31786128f662bb571ca0b94e6dc30ac6e2653cfed17972733ca565f24fc59",
+          "source": "393DDEBA-0060-11F2-9A79-9D074C8BAEEA.pdf",
+          "pages": 163
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJCSC-2": {
+      "title": "Credit Score Communism in the Age of AI",
+      "subtitle": "Collective Evidence, Research Labour, Financial Credit, and the Collective Governance of the Means of Knowledge Production",
+      "date": "2026-12-06",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJCSC-2), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Credit_Score_Communism_in_the_Age_of_AI.pdf",
+          "format": "pdf",
+          "bytes": 817998,
+          "sha256": "c44123326818f3ed30cd17547559b1e65ce18ef53b4d0200d68777f8c37b0303",
+          "source": "37DF6ACA-F160-11F1-AEDD-A3019B6920D8.pdf",
+          "pages": 49
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTPE-4": {
+      "title": "The Political Economy of Clothing and Functional Textile Materials",
+      "subtitle": "Resource Extraction, Molecular Structures, Functional Fibers, Industrial Workwear, Spacesuits, and the Multiscale Political Economy of Heterogeneous Bodily Augmentation",
+      "date": "2026-12-08",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTPE-4), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Political_Economy_of_Clothing_and_Functional_Textile_Materials.pdf",
+          "format": "pdf",
+          "bytes": 453368,
+          "sha256": "dfb91689dfecadcd2a4967349e3820df518e6a47c62e0a43578d6943d7970c42",
+          "source": "424AE1D2-F30F-11F1-8C00-8B73A39EA380.pdf",
+          "pages": 26
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJWSR": {
+      "title": "When Successor Robots Inherit the Test",
+      "subtitle": "Release Capacity and the Unit of Joint Action in Robot Evolution",
+      "date": "2026-12-06",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJWSR), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "When_Successor_Robots_Inherit_the_Test.pdf",
+          "format": "pdf",
+          "bytes": 767926,
+          "sha256": "42ba01aa31ae40536bb5ae53a799ca735fed94a2919cf325acb9e96e3d9d14b2",
+          "source": "1F5E75DE-F144-11F1-9B94-DCBCE38B028D.pdf",
+          "pages": 13
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTOR": {
+      "title": "The Operational-Shape Realism of Responsibility",
+      "subtitle": "Consent to Bodily Extension, Transhumanism, Heterogeneous Embodiment, Capital, and Planetary Transformation",
+      "date": "2026-12-07",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTOR), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Operational_Shape_Realism_of_Responsibility.pdf",
+          "format": "pdf",
+          "bytes": 1315265,
+          "sha256": "215c3745d4f730f8d60b5b2cbedf15c8a3be67a13f176f98fd254f38aeaae930",
+          "source": "A7D13208-F1A3-11F1-B5E1-AEDD9F061C0E.pdf",
+          "pages": 130
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJCSC-3": {
+      "title": "Credit Score Communism in the Age of Autonomous Production",
+      "subtitle": "The Future of Labour, Robotic Factories, Heterogeneous Bodies, Capital Accumulation, and the Collective Governance of the Means of Production",
+      "date": "2026-12-06",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJCSC-3), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Credit_Score_Communism_in_the_Age_of_Autonomous_Production.pdf",
+          "format": "pdf",
+          "bytes": 1229685,
+          "sha256": "7fc1845268ee543a39a6d7412d49be8272be600d80f2afa2ddec9c85f4dfba66",
+          "source": "586EDA28-F183-11F1-833C-B9D18AE53FD5.pdf",
+          "pages": 51
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTPE-5": {
+      "title": "The Political Economy of Martian Labour and Capital",
+      "subtitle": "Labour-Power Reproduction, Bodily Transformation, Life-Support Rents, Autonomous Manufacturing, and the Conditions of Capital Expiration in Extraterrestrial Environments",
+      "date": "2026-12-08",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTPE-5), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Political_Economy_of_Martian_Labour_and_Capital.pdf",
+          "format": "pdf",
+          "bytes": 401925,
+          "sha256": "c885021dda4d2a41014cf0027a9914f254c76c304a5efe32e56e464cb7942a9a",
+          "source": "3D6BF65A-F310-11F1-B5E9-FB2BAD147F19.pdf",
+          "pages": 25
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTCD": {
+      "title": "The Capital Discard Threshold",
+      "subtitle": "The Political Economy of Cogito-Free Research, Extended Bodies, and the Self-Revision of Scientific Production",
+      "date": "2026-12-07",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTCD), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Capital_Discard_Threshold.pdf",
+          "format": "pdf",
+          "bytes": 418143,
+          "sha256": "2d3d41709c3c201c9284233f1ecfa9d0cd921a8c3f72855113a3f9366bd17349",
+          "source": "F5C39A7E-F206-11F1-B6B7-B91F87B09D0A.pdf",
+          "pages": 30
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTDO-6": {
+      "title": "The Dissolution of the Political Cogito and Body-Extensional Transcendental Dissolution",
+      "subtitle": "The Collapse of Conventional Political Positions, Multiscale Observation of Political Operational Shapes, and ON10 Practices Toward Heterogeneous Embodiment",
+      "date": "2026-12-05",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTDO-6), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Dissolution_of_the_Political_Cogito_and_Body_Extensional_Transcendental_Diss.pdf",
+          "format": "pdf",
+          "bytes": 2919108,
+          "sha256": "70fc26aa4e1e711398084d6d9e7ae38076c02c6f2b5b8032dc148c2d2e41df91",
+          "source": "C3BB5646-F0D7-11F1-8FEA-94FB55AE4C1C.pdf",
+          "pages": 56
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJCSC-4": {
+      "title": "Cthulhuoid Shared Credit System Ⅱ",
+      "subtitle": "The Division of Cognitive Resources Within Methodological Contract Intervals",
+      "date": "2026-12-15",
+      "label": "Ninth revised edition",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJCSC-4), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Cthulhuoid_Shared_Credit_System.pdf",
+          "format": "pdf",
+          "bytes": 10903289,
+          "sha256": "104331ae22b2495752399ae340394524b2aa25e6dfc22bc123d1e8e2ea93881f",
+          "source": "43663832-F850-11F1-AA65-B8032A983057.pdf",
+          "pages": 75
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTPE-6": {
+      "title": "The Political Economy of Bodily Harm in Automated Labour",
+      "subtitle": "AI Factories, Industrial Automation Accidents, Hazard Redistribution, the Expiration of Bodily Capacities, Bodily Reproduction, and Responsibility in Autonomous Engineering",
+      "date": "2026-12-08",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTPE-6), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Political_Economy_of_Bodily_Harm_in_Automated_Labour.pdf",
+          "format": "pdf",
+          "bytes": 706753,
+          "sha256": "6be0bd3e800f108ea8227c57d36057af3ca308b188cc1653c4e87212d715a550",
+          "source": "756FE0CE-F311-11F1-A2FD-EB287C9ECAAA.pdf",
+          "pages": 32
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJIOS": {
+      "title": "Intervention-Resistant Operational Shapes",
+      "subtitle": "Artificial Externality, Heterogeneous Embodiment, Material Reproductive Autonomy, Self-Revision, and the Political Economy of Intervention",
+      "date": "2026-12-07",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJIOS), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Intervention_Resistant_Operational_Shapes.pdf",
+          "format": "pdf",
+          "bytes": 690117,
+          "sha256": "db2cb791a0eb26e25f4d3ee3851349f41a3159b7533368a593ad2c6c98aa3806",
+          "source": "53EC126C-F210-11F1-AB28-F6520F635582.pdf",
+          "pages": 28
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJRAA": {
+      "title": "Reality as a Whole and Truncation Rates",
+      "subtitle": "A Methodological Multiscale Model, Comparison with Prior Research, and Local Validation Using NIST Machining Records",
+      "date": "2026-12-15",
+      "label": "Version 0.3.7",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJRAA), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Reality_as_a_Whole_and_Truncation_Rates.pdf",
+          "format": "pdf",
+          "bytes": 1366703,
+          "sha256": "8784c1d0c1f00634f315dc3d7de5c1b052be988a883df98d1e3043c7d2723f9c",
+          "source": "1B63C7AE-F86A-11F1-BBC8-B38273C044B5.pdf",
+          "pages": 108
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJCOR-2": {
+      "title": "Cthulhuoid Operational-Shape Realism of Belief and Dynamic Risk Management Theory",
+      "subtitle": "The Reconstruction of CEO Belief Audit Theory, Parallel Inquiry into Differences from Reality as a Whole (RAW), MS0–MS10 Multiscale Decomposition, Asynchronous Temporal Intervals, Transhumanist Heterogeneous and Extended Embodiment, the Dissolution of the Cogito and Belief as a Concept, and Cthulhuoid Autonomous Operaexgenesis of Operational Shapes",
+      "date": "2026-12-12",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJCOR-2), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Cthulhuoid_Operational_Shape_Realism_of_Belief_and_Dynamic_Risk_Management_Theor.pdf",
+          "format": "pdf",
+          "bytes": 2363708,
+          "sha256": "a29d32b2e0bd1879e86c2032765458285e668b2d5c05987812c7bb2083e5ed7f",
+          "source": "BBFCB586-F707-11F1-9C9B-8D3998387D34.pdf",
+          "pages": 157
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJSAT": {
+      "title": "Operational-Shapeism",
+      "subtitle": "Score Allocation Theory, the Transformation of Capitalist Operational Shapes, Heterogeneous Embodiment, the Reconstruction of Marxian Labour Certificates, Humanity-Wide Coordination in the Age of Xenoscience, CSCS, RSRS, and the Ziran System",
+      "date": "2026-12-07",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJSAT), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "Operational_Shapeism.pdf",
+          "format": "pdf",
+          "bytes": 852653,
+          "sha256": "84a87327af7916a50c8f511a84e59948ff144ababd2d179d11cf42cdeb9b3003",
+          "source": "7F00439E-F240-11F1-8230-BE0867D57425.pdf",
+          "pages": 49
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJTPE-7": {
+      "title": "The Political Economy of Extended-Body Charging",
+      "subtitle": "The Capitalist Subsumption of Charging Intervals, Power-Node Capital, AI Credit-Score-Mediated Electricity Allocation, and the Cthulhuoid Opening of Charging Operational Shapes",
+      "date": "2026-12-20",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "The PDF the author published on PhilArchive (FUJTPE-7), downloaded from the record in the author's browser on 2026-12-30.",
+      "files": [
+        {
+          "name": "The_Political_Economy_of_Extended_Body_Charging.pdf",
+          "format": "pdf",
+          "bytes": 312613,
+          "sha256": "d538d9e19b9db5d54417a6210db9f2e0240ddf8f12a21582478bd32a836d9c06",
+          "source": "3649F0D2-FC5E-11F1-841C-92673743EE8E.pdf",
+          "pages": 57
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJSHB": {
+      "title": "Scientific Hyperagency",
+      "subtitle": "Bogdanovian Mechanism Exposure, RAW Truncation Rates, and the Functional Dissolution of Philosophical Self-Revision",
+      "date": "2026-12-27",
+      "label": "Final",
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Author's final file; title, subtitle and author as on the PhilArchive record FUJSHB.",
+      "files": [
+        {
+          "name": "Scientific_Hyperagency_Integrated_FINAL_EN.pdf",
+          "format": "pdf",
+          "bytes": 3276477,
+          "sha256": "72e4a9976cb2ab877bb332770e9d3d0c0573696684f5a0ab5c82bbf9c543893b",
+          "source": "Scientific_Hyperagency_Integrated_FINAL_EN.pdf",
+          "pages": 68
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "pp-FUJYCB": {
+      "title": "Y Combinator 2030",
+      "subtitle": null,
+      "date": "2026-12-28",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-30T01:30:18.000Z",
+      "basis": "Author's file of 28 December; title and author as on the PhilArchive record FUJYCB.",
+      "files": [
+        {
+          "name": "Y_Combinator_2030.pdf",
+          "format": "pdf",
+          "bytes": 1961631,
+          "sha256": "e02b9b40656fa7e4e16eb30082bb5f700470ac267cbcf4847a24f61bf7bd9f8b",
+          "source": "Y_Combinator_2030.pdf",
+          "pages": 109
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
+    },
+    "paid-2026-002117": {
+      "title": "Herr Bakker",
+      "subtitle": null,
+      "date": "2026-12-29",
+      "label": "Final",
+      "language": "en",
+      "registeredAt": "2026-12-30T00:00:00.000Z",
+      "basis": "Manuscript source and reproduction materials of the same edition as the PDF, from the author's workspace.",
+      "files": [
+        {
+          "name": "Herr_Bakker_Final_EN.docx",
+          "format": "docx",
+          "bytes": 83399,
+          "sha256": "7e71b7c1a7c8bfa6b62a9f5a4687af731a5b1c034ca1b64dbd40418a03c0045f",
+          "source": "Herr_Bakker_Final_EN.docx"
+        },
+        {
+          "name": "Herr_Bakker_Final_Reproduction.zip",
+          "format": "zip",
+          "bytes": 49196,
+          "sha256": "9f3cf0bbe0c0094cc0d1cdc1e6eedc2d2781f1b48198796e034d3080e5893bfe",
+          "source": "Herr_Bakker_Final_Reproduction.zip"
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": []
     }
   }
 }

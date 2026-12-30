@@ -190,7 +190,7 @@ const plates: Plate[] = [
   },
 ];
 
-const related = ["zenodo-24437719", "zenodo-23471742", "zenodo-24672400", "zenodo-24709462", "zenodo-22544462", "zenodo-22718341", "zenodo-21555332", "zenodo-22070318"];
+const related = ["zenodo-25629971", "zenodo-21831986", "zenodo-24437719", "zenodo-23471742", "zenodo-24672400", "zenodo-24709462", "zenodo-22544462", "zenodo-22718341", "zenodo-21555332", "zenodo-22070318"];
 
 export default async function CapitalPage({ params }: { params: Promise<{ locale: string }> }) {
   const locale = (await params).locale as Locale;

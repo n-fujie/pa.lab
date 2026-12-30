@@ -52,7 +52,7 @@ const defs: TheoryDef[] = [
   { id: "project-federa", title: "Project Federa", pattern: "project federa", series: "project-federa" },
 ];
 
-const textOf = (r: CatalogRecord) => `${fullTitle(r)} ${(r.sitePaper?.keywords ?? r.keywords ?? []).join(" ")}`;
+const textOf = (r: CatalogRecord) => `${fullTitle(r)} ${r.firstTitle ?? ""} ${(r.sitePaper?.keywords ?? r.keywords ?? []).join(" ")}`;
 const boilerplate = /^New paper published\. This paper is part of my ongoing research/;
 
 function firstSentence(t: string) {

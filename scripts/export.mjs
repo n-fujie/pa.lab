@@ -19,7 +19,7 @@
  *   MANIFEST.sha256   SHA-256 of every file in the bundle
  */
 import { createHash } from "node:crypto";
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { constants, copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { catalogFiles } from "./press-store.mjs";
 import { dirname, join, relative, resolve } from "node:path";
@@ -134,7 +134,9 @@ if (cmd === "export") {
   for (const w of ws.filter((x) => x.hostedHere))
     for (const v of w.versions) {
       mkdirSync(join(dir, dirname(v.file)), { recursive: true });
-      copyFileSync(join(ROOT, "public", v.pdf), join(dir, v.file));
+      // A version over 25 MiB is not in public/ (web host limit) but in the P/A Press store.
+      const pub = join(ROOT, "public", v.pdf);
+      copyFileSync(existsSync(pub) ? pub : join(PRESS_STORE, "pa-lab", v.pdf), join(dir, v.file), constants.COPYFILE_FICLONE);
     }
   // Deposit PDFs and original files: from the P/A Press store (or a mirror), every byte checked. No network.
   const mirror = resolve(arg("mirror") ?? join(ROOT, "..", "pa-backups", "pdf-mirror"));
@@ -147,7 +149,7 @@ if (cmd === "export") {
       const m = local(f.blobPath, f.sha256);
       if (!m) { missing.push({ id: w.id, file: f.file, blobPath: f.blobPath, sha256: f.sha256 }); continue; }
       mkdirSync(join(dir, dirname(f.file)), { recursive: true });
-      copyFileSync(m, join(dir, f.file));
+      copyFileSync(m, join(dir, f.file), constants.COPYFILE_FICLONE);
     }
   for (const f of json(join(ROOT, "src/data/catalog/original-files.json")).files) {
     if (replaced.has(f.blobPath)) continue;
@@ -155,14 +157,14 @@ if (cmd === "export") {
     const to = `originals/${f.id}/${f.name}`;
     if (!m) { missing.push({ id: f.id, file: to, blobPath: f.blobPath, sha256: f.sha256 }); continue; }
     mkdirSync(join(dir, dirname(to)), { recursive: true });
-    copyFileSync(m, join(dir, to));
+    copyFileSync(m, join(dir, to), constants.COPYFILE_FICLONE);
   }
   // Every other stored file the catalogue lists (homepage copies, reading renderings): kept under store/<blobPath>.
   for (const f of catalogFiles().filter((x) => (x.kind === "homepage-pdf" || x.kind === "rendering" || x.kind === "edition") && !x.replaced)) {
     const m = local(f.path, f.sha256);
     if (!m) { missing.push({ id: f.id, kind: f.kind, blobPath: f.path, sha256: f.sha256 }); continue; }
     mkdirSync(join(dir, "store", dirname(f.path)), { recursive: true });
-    copyFileSync(m, join(dir, "store", f.path));
+    copyFileSync(m, join(dir, "store", f.path), constants.COPYFILE_FICLONE);
   }
   for (const w of ws) for (const f of w.pdfs ?? []) f.missing = missing.some((x) => x.file === f.file) || replaced.has(f.blobPath) || undefined;
   writeFileSync(join(dir, "MISSING.json"), JSON.stringify({ note: "Files listed in the catalogue for which no checksum-verified local copy exists. Their records are kept.", files: missing }, null, 1) + "\n");
@@ -204,7 +206,7 @@ if (cmd === "export") {
   for (const w of json(join(dir, "works.json")).works.filter((x) => x.hostedHere))
     for (const v of w.versions) {
       mkdirSync(join(into, "public", dirname(v.pdf)), { recursive: true });
-      copyFileSync(join(dir, v.file), join(into, "public", v.pdf));
+      copyFileSync(join(dir, v.file), join(into, "public", v.pdf), constants.COPYFILE_FICLONE);
       pdfs++;
     }
   if (existsSync(join(dir, "data/original-files.json"))) copyFileSync(join(dir, "data/original-files.json"), join(into, "src/data/catalog/original-files.json"));

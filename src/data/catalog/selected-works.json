@@ -17,18 +17,18 @@
   },
   {
    "system": "Operational Nihilism",
-   "title": "Operational Nihilism. The Non-Guaranteed Life: Mechanical Neo-Rationalist Body Engineering, Posthuman Enlightenment, and High-Velocity AI-Scored Sociality",
+   "title": "Operational Nihilism",
    "refs": [
     {
      "kind": "pub",
-     "id": "zenodo-24734157"
+     "id": "zenodo-25001133"
     },
     {
      "kind": "book",
      "id": "operational-nihilism"
     }
    ],
-   "matchBasis": "Latest deposit (2026-12-02) with the book of the same title"
+   "matchBasis": "Current edition (26 December 2026) with the book of the same title"
   },
   {
    "system": "Alien Sensor Realism",
@@ -88,6 +88,94 @@
     }
    ],
    "matchBasis": "Latest study of the series; PhilArchive record FUJTCI-3, full text checked 2026-12-05"
+  },
+  {
+   "system": "Operational-Shape Realism",
+   "title": "Operational-Shape Realism",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-25554489"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
+  },
+  {
+   "system": "GAISHO — Operational Shape Realism",
+   "title": "GAISHO — Operational Shape Realism",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24518674"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
+  },
+  {
+   "system": "Autonomous Operaexgenesis Category Theory",
+   "title": "Autonomous Operaexgenesis Category Theory",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-25032089"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
+  },
+  {
+   "system": "PLANETARY ZIRAN SYSTEM",
+   "title": "PLANETARY ZIRAN SYSTEM",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-24549661"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
+  },
+  {
+   "system": "Operagear",
+   "title": "Operagear",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "pp-FUJOAI"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
+  },
+  {
+   "system": "CAPITAL — In the Age of Transhumanism and AI Credit Scoring",
+   "title": "CAPITAL — In the Age of Transhumanism and AI Credit Scoring",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "zenodo-25629971"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
+  },
+  {
+   "system": "Project Federa",
+   "title": "Project Federa",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "pp-FUJPFO-2"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
+  },
+  {
+   "system": "The Death of the Sun",
+   "title": "The Death of the Sun",
+   "refs": [
+    {
+     "kind": "pub",
+     "id": "paid-2026-002057"
+    }
+   ],
+   "matchBasis": "Representative work of the institute (representative-works.json)"
   }
  ],
  "researchInProgress": [

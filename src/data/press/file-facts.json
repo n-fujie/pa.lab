@@ -1,0 +1,3873 @@
+{
+ "schema": "pa-press-file-facts/1",
+ "note": "Page count and language read from each published file; covers are page 1 of the current PDF.",
+ "files": {
+  "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
+   "sha256": "5c5cf89e996c195462c7ced4f3bd2158e898750e00a935fd601ccd50cd9355a6",
+   "pages": 13,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-20993806/TESA_practical_engineering_model_EN_REVISED.pdf": {
+   "sha256": "9de89ba7d27171ba2195eb948b41cdcc9ddd98526ae59d70d263b7d330ee7346",
+   "pages": 9,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21064305/DDAT_2_0_DCE_GEM_Implementation.pdf": {
+   "sha256": "044a462fcb76f9be6820e68f21663fec4272aebae7ab2aca7eeaf2865c1c4076",
+   "pages": 12,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21122571/Hui_Directional_Audit_Public_Research_Paper.pdf": {
+   "sha256": "fca45983f8d8d04794f1fa7919106282b47d3adef15c7887bb4d48eeb8b4c005",
+   "pages": 17,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21307297/When_Metaphysics_Becomes_AI_Infrastructure_Three_Case_Methodological_Study_V7.pdf": {
+   "sha256": "d68b74ec5f03951f72eeb0e81d1eb45d959224a23e14f93c6dacfbf50c361221",
+   "pages": 22,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21316206/Libidinal_Score_Society_Full_Manuscript.pdf": {
+   "sha256": "96d2809d2f78976b2327dd91cd6aad1203cc3826f2feb18f0a041a1fa054b87a",
+   "pages": 223,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21317002/Laozi_After_AI.pdf": {
+   "sha256": "eac3814b880efbb2f8eb6a98a77375d93e5a30be5b2ba560ff2f5302893820ee",
+   "pages": 72,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21319950/AI_Feigned.pdf": {
+   "sha256": "4c5bfb96c4b77e4b9b021f77e016be6a6992b3e129cb86212aa26830daa4efcb",
+   "pages": 204,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21327149/Three_Architectures_AI.pdf": {
+   "sha256": "ab47e1082c9893166dda158a637a7cc8e192b9f2b48770a21bbd835d3261cab4",
+   "pages": 16,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21329749/BKWA_Volume_I_Chapters_1_7_Peer_Review_Revision_EN.pdf": {
+   "sha256": "0e141e24f01e589ae7b1cb14e48922d25703e0071448878e280eb641ec59c55b",
+   "pages": 98,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21330114/Myth_Audit_Theory_Integrated.pdf": {
+   "sha256": "42aa889fc6a8a4410c954f4dd73d2a462083c5669e27664024cd9e657ec60e47",
+   "pages": 74,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21330218/Representation_Transition.pdf": {
+   "sha256": "466e2aa25e18cb183a3533b4036d15cca134f17646a8ac39cc6022cff77203b5",
+   "pages": 26,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21331751/The_Ecological_Dialectic_of_Machine_Intelligence_Dialectically_Reconstructed.pdf": {
+   "sha256": "37973402ced87698b4421c2503c291e7f0016245594d898444c5b7fcfec4f650",
+   "pages": 105,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21332009/When_Biologically_Exceeds_Biology_BVI_Audit_Theory_Master.pdf": {
+   "sha256": "a3a335cbef2332ec8ef71d0582dc760363348db35574ba27ebe7d1f83af40ea1",
+   "pages": 39,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21333808/Hermeneutic_Dialectical_Metaphysics.pdf": {
+   "sha256": "ecda4a8c443dcb5bff3d406149d9f3b336eabc20cd5aae9fdd139aab66d49b41",
+   "pages": 31,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21334160/AI_Ontology_Audit_Theory_Crawfordian_Dialectic_Final.pdf": {
+   "sha256": "2184d49e4ff6aa8d7c745e34a5d09d59ea5385da9fd8532578fe064ddb728857",
+   "pages": 44,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21338404/The_Total_Redundancy_of_Quantum_Vocabulary_Case_Audited.pdf": {
+   "sha256": "fa1ab657fa65ca88cd5ae59786c608f256b64e6ce5439d7b067f22f68c9c130f",
+   "pages": 35,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21340544/Dialectical_AI_Score_Fetishism_Submission_Expanded_Manuscript.pdf": {
+   "sha256": "01e09b3168163784ef92fb41d7e2c8c9249fe3204f4fe0c0acfa57415e44912f",
+   "pages": 31,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21348979/Audit_Theory_of_Quantum_Information_Complete_Manuscript.pdf": {
+   "sha256": "09795057612ab032a2ce93d8e6dbfb3f37ccbaabda545ff0429948c24eb1eba9",
+   "pages": 22,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21351369/The_Spectres_of_Marx_and_Hegel.pdf": {
+   "sha256": "dc442dcbd4be357a20217e210afc4752caf74c7f2a0cc6a0cda99ba7b50ab40e",
+   "pages": 93,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21358920/AI_Scored_Society_Collapse.pdf": {
+   "sha256": "4cb0cb757de76e5b71193b65a66d2b017a1d20c9f0e9bc95358068d335d6b3fd",
+   "pages": 86,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-21557175/The_Transcendental_Remainder_General_Theory_of_Finite_Cognition_FINAL.pdf": {
+   "sha256": "9017b1febb830a57eb4baa78c15789e90399829f8b88e4ceac186659fcd84342",
+   "pages": 182,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24112763/tsp_gh.pdf": {
+   "sha256": "6d0c33d7d0e139ebf935bf9594a7011263a65c5664195f2e853da2d2d2d6894e",
+   "pages": 16,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24156205/am_r5_pub.pdf": {
+   "sha256": "57bba4d5a3327fcb14cbb27342d6d552405880098db2d6653ebb8beee06e6aa5",
+   "pages": 27,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24238484/ic_r16.pdf": {
+   "sha256": "f9608af690717de4070f3cf8bb9b81c59660d3f291bb8191e39bf13d69ff702a",
+   "pages": 52,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24246110/mos_to_r7.pdf": {
+   "sha256": "dd2dd93ce64358e331ef6dbef45c885144ff7c28c70dde741d6c01f96e33e329",
+   "pages": 34,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24246617/lawlessness.pdf": {
+   "sha256": "b8005a679a284bc657dac6835bf74f04669ec8604576d52b4019cc3eb266d781",
+   "pages": 22,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24249872/pwg_r12.pdf": {
+   "sha256": "8f848b854191e58a7bb23058f58cd3eae746cd7f462f4a22464f9da5cdad2d9e",
+   "pages": 195,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24270665/sos_r8.pdf": {
+   "sha256": "6568a4aabf2658a69ed8d95dacc59002d474276924030e2cabf5b5e68459b49c",
+   "pages": 36,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24305609/phos_r11_final.pdf": {
+   "sha256": "5b2ab00198659500421d3e6bf0b23b766a608a297d9abad4860067b419806c9f",
+   "pages": 40,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24310001/uvp_r10.pdf": {
+   "sha256": "ae839384dbe8e07c2133c8e62a8e077b8691cbc06504eb1080f8cdb694e417f6",
+   "pages": 27,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24329789/cybernetic_revision_publication.pdf": {
+   "sha256": "a34b71ba15b147a9dffe2ec02aec4b8c3ee458828932ab98bebe997bed6046df",
+   "pages": 20,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24332400/Reorientation_under_Acceleration%281%29.pdf": {
+   "sha256": "86ab71bff41a86cd5afa02899ee6bc39188fe205ac47a74a18476291e9fe1805",
+   "pages": 19,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24338544/Volitional_Operational_Shapes_Reconstructed.pdf": {
+   "sha256": "17853e1393be43d4aa8215ba4790e7b8211726e2be6753bf23a75675039c07dd",
+   "pages": 17,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24369692/AUTISTIC_OPERATIONAL_SHAPES_BEYOND_THE_INDIVIDUAL_R8.pdf": {
+   "sha256": "a2667ae7044d8dc66b9330a9de3c539f9ff42c379f004ef0a7bfc5059811613c",
+   "pages": 62,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24397982/MARX_AGAINST_BRASSIER_R45_FINAL_2026-11-20.pdf": {
+   "sha256": "d4ceff834cba349ded18c7b650e20d88977e64afd245f269a5cc49dfc9f46cba",
+   "pages": 284,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24410253/THE_CHILD_WHO_NEVER_ENTERED_THE_GAME_R5.pdf": {
+   "sha256": "be487aff429c971320ebd1bdf6f0ec9d494b2c834d4fe91e454ad533e1061f4f",
+   "pages": 116,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24413536/VIRTUAL_WORLDS_OF_POSTHUMAN_DISCONNECTION_R4.pdf": {
+   "sha256": "9a29a043fe264211f7839cbd31f395cd96a10a0a81785b102084e06f5e092654",
+   "pages": 37,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24413765/THE_EXTINCTION_CONTROL_PROBLEM_Naoto_Fujie_2026_R6_FINAL.pdf": {
+   "sha256": "21e1dc8800a6bad1554973a60d8dabb56a5dc263823a63c875754bc3fad44c05",
+   "pages": 56,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24422076/ASIAN_TRANSHUMANISM_NAOTO_FUJIE_R8_FINAL_EN.pdf": {
+   "sha256": "112b88f321bee7f85111dcd4d9ec19efcad93ab46e83d25c1d0ccfe526ffbf9d",
+   "pages": 65,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24432023/XENOMORPHIC_IMAGE_PRACTICE_R4_NAOTO_FUJIE_EN.pdf": {
+   "sha256": "080db68391f57f7d48436ccad589aa79edfa43a08c55f479902f9935dccc0c4c",
+   "pages": 18,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24434046/HERR_CATREN_Naoto_Fujie_R12_FINAL_EN.pdf": {
+   "sha256": "8fdde9fb28f964614d256d1c40f59f6000c1253f54ff901876a7a6f7bdd61d80",
+   "pages": 111,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24437719/MARXS_OPERATIONAL_PROPOSITIONS_NAOTO_FUJIE_R11_PUBLICATION_EN.pdf": {
+   "sha256": "08ab650967f614f0443422a51dfdabf8af83ffd486e3c447d55462b57c05e507",
+   "pages": 133,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24441370/The_Operational_Shapes_of_Reasons_in_Reality_R3_FINAL.pdf": {
+   "sha256": "9196571f483498f8ea1374c9ef50221984433626ba7dc4eca079a82f53551eda",
+   "pages": 32,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24453907/Scientific_and_Conspiratorial_Operational_Shapes_Publication_Corrected_Naoto_Fujie.pdf": {
+   "sha256": "9c43247e1c2e83266f4852c5410fdfba747924e5fadd020aa5fff399823f6b10",
+   "pages": 44,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24454617/Critique_of_Cybernetics_Naoto_Fujie_R3.pdf": {
+   "sha256": "2870b0671be17315761c99c244bbdba1ddf02c4a32e32f4423711758a0dc3a29",
+   "pages": 18,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24457270/Whole_Body_Photon_Observation_Embodied_SNN_ON14_FINAL_2026-11-23.pdf": {
+   "sha256": "9ca53e926e963c7dee02d835e0771c0249cd83d55ed87d4fd3b63c12a308d408",
+   "pages": 16,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24459455/Xeno_Buddhism_Publication_Final_2026-11-23.pdf": {
+   "sha256": "d838e33564723629be9f7d4893abcd8d0ebf549b5b0336f1c07ab6bb8ebd9dc4",
+   "pages": 50,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24502386/Nick_Lands_Children_Marxs_Children_and_the_Children_of_Operational_Nihilism.pdf": {
+   "sha256": "9aee30e9ae77e2e865c4ecbee4a4af1e189b061bad1dad1dbc6f1886b9090ae1",
+   "pages": 21,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24517957/Critique_of_Ontological_Proliferation%281%29.pdf": {
+   "sha256": "3b4502b00f38783af23b8031f4a27407a23ab57f1977ef6468c47791533bc275",
+   "pages": 13,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24518674/GAISHO_PDF.pdf": {
+   "sha256": "532c53b7fcb5729666289a0c1d8551d5501dbdca4d0e6a9fee79a6ecec296c0d",
+   "pages": 297,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24521698/The_Operational_Shapes_of_Art_Final.pdf": {
+   "sha256": "3c8a76532f84baa9303711b2dccbece608d1d56e698427c32701fe6dfff52750",
+   "pages": 135,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24523280/The_Archaeology_of_Disconnection_FINAL.pdf": {
+   "sha256": "3b700a634f64dd637738219192e5e65fed51643411906ee6aeb3a6a247522b4a",
+   "pages": 19,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24526266/The_Reversed_Chinese_Room_Final.pdf": {
+   "sha256": "716c3598e346083c86a1e22f12cd97d6de83a1ee0fc81c7c2ffff2bc41ce7c90",
+   "pages": 31,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24526458/The_Operational_Shapes_of_Japanese_Snobbery_Publication.pdf": {
+   "sha256": "af4cc2302a0cc51f81d220c306d25c718fbec654f1fbbf6a55c4375e0ebe7130",
+   "pages": 42,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24528140/The_Butler_Renaissance.pdf": {
+   "sha256": "e7abd6be6b588829efc3a78d0152c8c100a0a9e7e3d12fe88512916c06e0f9ca",
+   "pages": 47,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24531000/Operisma.pdf": {
+   "sha256": "c07ae59e4f003de34ffdd471a5ce318765f8ba6a0be0841657186ac38b7ad90d",
+   "pages": 39,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24531000/Operatima.pdf": {
+   "sha256": "77868f65b59fee43dcf1f0cbd69bf2e581404066b72c24e82b7a0e43da8a13bb",
+   "pages": 606,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24547271/Comparative_Operational_Morphology.pdf": {
+   "sha256": "f0f74554988cd12d9835a15deaf5b6c56833cc8eb06d4d0a5eb678f459c9628e",
+   "pages": 43,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24548986/Literature_Without_Practice.pdf": {
+   "sha256": "e3867501cb8958201428fd8dd5486ddaa13cb49fcfb377d156a77d9bbfadb6fb",
+   "pages": 74,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24549094/Children_of_the_Spirit-Seer.pdf": {
+   "sha256": "bca5aa65faddde2bf0efdd4cbd3d9176ba74a3f74d97ae1b7a8f23db65c686d8",
+   "pages": 26,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24549661/Planetary_Ziran_System.pdf": {
+   "sha256": "017640a5e8bdebe51e9561f726b351a3ff19e9a3469139e991c3db0ebe4e4e70",
+   "pages": 397,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24550162/Xeno_Protocol_and_Xeno_Contestation_Final.pdf": {
+   "sha256": "e5cd2dc5bd0a4f89e7150b69d0bf87dbad2ad277024861cb1f01a785eb589c92",
+   "pages": 50,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24562364/Fujie_Denko_Subtractive_Neural_Development_Integrated.pdf": {
+   "sha256": "24195722c7074d300bbd1265f07c069ea72b88f0273da12ba66d69af1404d9d7",
+   "pages": 24,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24574875/Human_Vulnerabilities_PhilArchive.pdf": {
+   "sha256": "b5375a1be82dd09ee16416a61304631bdffa2bdef351ea8d54550469b6add65a",
+   "pages": 37,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24576602/P7_Tensegrity_Engineering_Comparison.pdf": {
+   "sha256": "b408ed5f2a8fb85e84981dd2f3e979ddd041693e3ba6c4afd80f811cdd8e378b",
+   "pages": 7,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24576875/Complete_Animism_Corrected.pdf": {
+   "sha256": "e5e4b68e7f9a3b22ca5aa9192b789f0db678adf158635b0a341ee833b00c5768",
+   "pages": 200,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24578082/Turing_Operational_Shapes_100000_Final.pdf": {
+   "sha256": "e824baf97bd8f9fd4e570a7c2fc8a13e2dc3a6a79090dc6a8ab3a38e7a699c87",
+   "pages": 39,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24588579/Multiscale_Operational_Shape_Index_Publication.pdf": {
+   "sha256": "cdf6f3b9a73b1953596002363af2f447fa1df77675fa79dc0b33d0af87bda2f8",
+   "pages": 48,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24619788/V5_Critical_Strengthening_Publication.pdf": {
+   "sha256": "e8ea922e50d0f0fd96945ae326025529e7e288cec606e114662ea0277c21446d",
+   "pages": 112,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24620364/V10_Beyond_Computational_Spiking_Neural_Networks_Final.pdf": {
+   "sha256": "c42bdfcc5d5f969272b78b4a979cb21e757b14427f195f8676a3b25070451afb",
+   "pages": 60,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24621962/V5_Embodied_Spiking_Intelligence_ON9_Complete.pdf": {
+   "sha256": "afa3f4c0b14ba322bde7061ac6159a23630f923fbc04e2418bf82bac981ed796",
+   "pages": 31,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24622250/Knowledge_Free_Mystical_Experience_Final.pdf": {
+   "sha256": "f259a049f6d94701c4fbf702ea6b1e8066b4dfd1b0bc513540aca9cc8c4a59d0",
+   "pages": 22,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24625306/Transcendental_Clues_Publication.pdf": {
+   "sha256": "c91ac727c0a999e223d81c3e42f84b419460723b2e46acef06638269b155465d",
+   "pages": 235,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24640250/Xenophysics_Final_Publication.pdf": {
+   "sha256": "e91e356578b92c45e9c77b3fb6b13b9769096748f80deb4786fcc41471c1e3d1",
+   "pages": 215,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24642542/What_Does_It_Mean_to_Surpass_Marx_Classification_Audit.pdf": {
+   "sha256": "885e5885a0aea1feccac447e18a5681451ec761e36cc1a733843ff2b559987d0",
+   "pages": 106,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24644737/The_Absence_of_Laws_Final.pdf": {
+   "sha256": "d1bf03e2532800081763581551d9667cc5e45fe30de47ce35f5909074b7ec79f",
+   "pages": 71,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24652503/The_Operational_Shapes_of_Intelligence_and_Subordination_Final_EN.pdf": {
+   "sha256": "e089079119c398b3f6fd99b04c7435488c06a53790c972cf45a92c994690a4ff",
+   "pages": 43,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24654871/Bodily_Masquerade_and_World_Simulation.pdf": {
+   "sha256": "596b42a677ee76f562da7e1884fd366519ce295de1bc292bd75859eb979330af",
+   "pages": 15,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24657838/The_Disenchantment_of_Philosophy_Final_Integrated.pdf": {
+   "sha256": "2e4b435498e701e48a78f93ae92c061b7ba25b7798c4382b6d83e6c70b810c44",
+   "pages": 59,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24658072/Herr_Hui_Final_EN.pdf": {
+   "sha256": "3174d8cd1f6a79e2ac70688f3547f92065505c5c1dad0b92181c909f65fd943a",
+   "pages": 32,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24672400/Young_Marx_II_Definitive_English_Paperback_Interior.pdf": {
+   "sha256": "836ed5c72a04747e45282df4fe0600beeaa8ab06cf477c4ded6b332c46422799",
+   "pages": 182,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24679525/The_Institutional_Limits_of_Posthuman_Transformation_FINAL.pdf": {
+   "sha256": "c528f2f8d5b48cec2166f8f1c27dac66772995b8876af34e1971c6b094d9d2f6",
+   "pages": 24,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24682933/The_Price_of_Reversible_and_Irreversible_Transhumanism.pdf": {
+   "sha256": "2ef2e728f919c7dcb330807a095070542f7309317e3d5b57c393802b4261a98b",
+   "pages": 18,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24687030/Zero_Truncation_FINAL.pdf": {
+   "sha256": "6420c4c4e09b7817d5d48b82c2e591d82619301875ba129e274733317571b2f0",
+   "pages": 29,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24691713/Victory-and-Defeat.pdf": {
+   "sha256": "420eddf78ea429f280c8b06c9523720b22daeea1b4e4c76b05732143daaf2a3b",
+   "pages": 19,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24706506/Young_Marx_III_Who_Can_Change_the_AI_Research_Agenda_Expanded.pdf": {
+   "sha256": "de23ee0f55b37f9155ec3d69b7dc8572f2827c329fb3d2d6dd37d612318ee50f",
+   "pages": 159,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24709462/Young_Marx_IV_The_Political_Economy_of_Bodies_in_Space.pdf": {
+   "sha256": "f95b966b9d68acc44cd4f4c6f93bfff33768b122ff473bdc6a96ebd7cd9bee6d",
+   "pages": 32,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24718056/The_Illusion_of_Boundaries_Publication.pdf": {
+   "sha256": "32addc5d48de50a37db6abe64820dc7c54bf97ce93717f282832a2d6a7353151",
+   "pages": 22,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24718726/Alien_Sensor_Realism_Final.pdf": {
+   "sha256": "841898bac16b7cb83df84ec1b0f14b4b7a7df0912d85ce55dad0891d95e4f777",
+   "pages": 27,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24734157/Operational_Nihilism_ON10_Complete_High_Resolution.pdf": {
+   "sha256": "00ffbd3fdb42e343d95c6951ac2b8af0db77e51a9c70b4ee0046a81ab61195c1",
+   "pages": 981,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24737831/From_Operational_Shape_Realist_Abstraction_to_Historical_Concreteness_Publication.pdf": {
+   "sha256": "f4212d89923ed8be89ab67272c652aa2f647f740af937a5f7d114182c788f6b4",
+   "pages": 101,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24739081/The_Non_Equivalence_of_Structure_and_Operation_Final.pdf": {
+   "sha256": "0e5f658b42f36d4bc20ea395be86eaab3caea08501d5a6194107fb5a3f5cab11",
+   "pages": 21,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24740773/The_Political_Economy_of_Ethical_Operational_Shapes_in_Future_Bodies_Final.pdf": {
+   "sha256": "d9cdc3b7faa41e290ba0e34741cc7876c67ecc01f9aca3f579f7a999d1a05e57",
+   "pages": 38,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24743167/Institutional_Thresholds_Publication_EN.pdf": {
+   "sha256": "73c09476eabc2b399fbfe4532bb9832e143f8dae8b2613331cc89b43eb6d1ae5",
+   "pages": 108,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24745210/Methodological_Differences_Between_Structural_Extraction_and_Operational_Shape_Extraction_Final.pdf": {
+   "sha256": "d47e503e7f10530fc2d555d567b3d082a31b3733b1d061b58b0b7ef36a96dc6e",
+   "pages": 38,
+   "language": "en"
+  },
+  "pa-lab/publications/zenodo-24652503/fujtab_homepage.pdf": {
+   "sha256": "34208d9053af06a7d3b367cab1f19ca997bb85eaef338f05ff70ff4e0559b557",
+   "pages": 54,
+   "language": "en"
+  },
+  "pa-lab/publications/pp-FUJOOS/fujoos_homepage.pdf": {
+   "sha256": "90c6e4afbd280fb79f01961be83d06fb8d34babc47e55c0c8284e4a991215f3b",
+   "pages": 614,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20119914/Intra-Body_Social_Information_Philosophy_On_the_Process_by_Which_Information_Becomes_Society_Within_the_Body.txt": {
+   "sha256": "e02b29bc46b3aaf56d726293df71c645b4aaa456d26d279fa71f1757069d8a5b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20180164/Theory_of_Sense_Lifespan_and_Naturalness_A_Laozian_Information_Generation_Theory_of_Taste_and_Return.txt": {
+   "sha256": "8bef24703e8699f5657a9e2c96f469d725c8abd20a46caef7e59fba096c3d8d5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20200384/Laozian_Body_Return_Generativity_Conditions_for_Sustainable_Creative_Activity_through_Suspension_Softness_and_Integration.txt": {
+   "sha256": "7506c5ac6b9beaacc7882df0ccd7630d795851cc4e72eb0f03ef8ddf1b6a7911",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20232815/Artistic_Generative_Rate_Output_Reaction_and_Embodied_Return_in_the_Age_of_AI.txt": {
+   "sha256": "22dddc75a80a3548d49be8a2ddea00f281ee8cc14231e8efcc358e73aaa90553",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20248445/Civilization_Body_Social_Body_and_Human_Body_Integrative_Collapse_and_Generative_Rate_Theory.txt": {
+   "sha256": "3e8a465c8df342c7852b7b9aec7a318c9f4a81e5068793aaad3c1877acc9b27e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20248915/Body_Experimental_Philosophy_of_Return_Testing_Philosophy_Through_Body_Space_Attention_Judgment_and_Action.txt": {
+   "sha256": "163425990c38d5a141a6a0a16928aa58e89cc114c79acb670a43690d4175273d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20252829/Time_Generation_Theory_TGT_Information_Generation_Rate_and_Temporal_Existence_in_High-Information_Environments_A_Biophysical_and_Philosophical_Framework_of_Body-Time_Generation.txt": {
+   "sha256": "50a01b220cd29de784137424ff88f04680ccbc7ac95ee8ad44167f36f77ffbea",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20258486/Post-AI_Neurocapitalism_Civilizational_Nervous_System_Theory_and_the_Study_of_Sustainable_Generative_Processes_Toward_Embodied_Federation_and_Return_Civilization_in_the_Age_of_AI.txt": {
+   "sha256": "74095d81a0f20a9e2b36d7c1ecdca3a0820913f00ff93deaeae0d4e50dd9b324",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20266380/Ecological_Freedom_Body_Space_Return_After_AI_Reconstructing_Freedom_Beyond_Reaction_Acceleration_and_Collapse.txt": {
+   "sha256": "5d4a23b57dd62548696b8b88f6eca2a58a008658328471c239b48c148af289cd",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20266410/Ecological_Freedom_Body_Space_Return_After_AI_Reconstructing_Freedom_Beyond_Reaction_Acceleration_and_Collapse.txt": {
+   "sha256": "5d4a23b57dd62548696b8b88f6eca2a58a008658328471c239b48c148af289cd",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20284096/CEPGR_Civilizational_Ecological_Perception_Generation_and_Regulation_Perceptual_Sustainability_Temporality_and_Embodied_Participation_in_AI_Civilization.txt": {
+   "sha256": "cb79134cc7301a101bb4d7a1b1b471aab91922eb8166a7f9e1411f8a037b3bdb",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20308151/Enlightenment_as_Embodied_Reality_Acceptance_Theory_An_Observational_Framework_for_Reality_Synchronization_Embodied_Regulation_and_Human_Continuity_in_the_AI_Civilizational_Age.txt": {
+   "sha256": "7d12050749186a5b2e0605b710f09af78614aa38beafbfac66cc1d27170feee4",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20342340/Personal_Space_Generation_Theory_in_the_AI_Era_Levinas_Yi-Fu_Tuan_Laozi_and_Neuroecological_Society.txt": {
+   "sha256": "a5ce61a94e8d534b167c5b0abeb345e7b91e69b42c251a87c460977d07a371de",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20363763/Hegelian_Absolute_Spirit_and_the_Phases_of_Trans-Techno-Humanism_True_Animism_and_the_Language_Game_of_Human_Purpose.txt": {
+   "sha256": "7bfdf2375ae30be70953dacc48bca23a3f1629f09e726019c66359350cedf735",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20363909/Body_Ethics_After_Algorithmic_Castration_Toward_a_Theory_of_Sustainable_Generative_Rate.txt": {
+   "sha256": "2a15ef2c2d4910e3b4a2ad7a6dd77ea0eb80a931ea5e67e6de4da9943ce797a9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20365189/Neuroecological_Wu-Wei_Theory_Ancient_Embodied_Practices_and_the_Regulation_of_Human_Generative_Systems.txt": {
+   "sha256": "bc4ff152c2f8bd7a7b34f1b391242bff0bb2166b5de0e66418b6fa275c8b73f5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20372937/Completed_Animism_and_the_Omega_Point_Toward_a_Multi-Layer_Synchronization_Theory_of_Civilization_in_Accelerated_AI_Society.txt": {
+   "sha256": "7b0023a81801eb46954c1de7757cb371a1bba550ec9e9d6408917442f29db33b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20391527/Complete_Animism_and_the_Theory_of_the_Cosmic_Creator_s_Nature_Toward_the_Recognition_of_the_Universe_as_a_Technologically-Mediated_Sentient_Relational_Structure.txt": {
+   "sha256": "e7cc57fe775a8098949ed7c789d4b3a1268b82f29e46e81ca0c1ed6a451cf147",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20410996/Truth_Experience_Generative_Rate_Systems_A_Meteorological_Observation_Model_of_Experiential_Generative_Dynamics.txt": {
+   "sha256": "a6f9e7f898d16d39f6a5c6eacc7cd2566345bea1b9703bfa25e168b4f08f9aaa",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20438154/Duration_Repetition_and_Micro-Difference_Observation_Toward_a_Theory_of_Closed-Loop_Routines_and_Relational_Generative_Change.txt": {
+   "sha256": "d8ead453efe3593245bf02b62829cfddb7c693b0de84060e752a347580e25314",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20438504/MECHANISTIC_RECOGNITION_AND_REALITY_RETURN_FAILURE_Simulation_Hypothesis_Derealization_and_Suicidal_Ideation_under_High-IGR_Civilization.txt": {
+   "sha256": "9c8155933482e8ae9ca4d515f24c0338282bc2130b61b1a90c21a328e9131c45",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20481470/Dao_Theory_as_Dynamic_Biology_A_Practical_Essay_on_the_Genesis_of_Freedom_Beyond_Language_Games.txt": {
+   "sha256": "82937164206b4efcfc5145ec40ca79f5127224c3be7c83c540f5c6313c0153fd",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20481824/Generative_Rate_of_Freedom_and_the_Historical_Body_A_Bio-Social_Theory_of_Freedom_Before_and_After_the_Omega_Point.txt": {
+   "sha256": "269701eeb344fb439a78526c915e48f6560765f11e4cdf269b943143cff8102a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20482290/Community_Generative_Design_as_Multi-Layer_Return_Ecology_A_Bio-Social_Design_Theory_of_Body_Space_Biological_Recovery_Conditions_and_Community_Formation_in_AI_Civilization.txt": {
+   "sha256": "792805813588eea5f0e38066f43915dfaf3d9951bcb163051aaa3d859b62e8e7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20504970/Data_Immortalism_and_Return_Generation_Rate_Output_Compulsion_Intra-Bodily_Society_and_Embodied_Ascetic_Regulation_in_the_Age_of_Generative_AI.txt": {
+   "sha256": "3b0669d25b2288cb03dcb00a0a5d1e52ff7d8deb06d916572a82cbcd672f1b80",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20508865/The_Essential_Problem_of_AI-Governed_Society_New_Horizons_of_Creativity_and_Ethics_On_Civilizational_Response_Capacity_from_a_Toynbee-Hegelian_Perspective.txt": {
+   "sha256": "0caf75ce88ad5f0c7a45b326da64073c69cbb73105c1c0b9fb238a25c513f8a3",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20519068/Belief_Observation_Theory_and_Belief_Generation_Rate_A_Practical_Ontology_of_Truth-Feeling_Reality_Contact_Generation_Responsibility_and_Return_in_AI_Civilization.txt": {
+   "sha256": "3284434a5c4f253c48c58d47a1f0fcca562af21bee26bc5854f2889e2775ce51",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20526534/Embodied_Bio-Dialectics_and_Eastern_Awakening_as_Castrative_Return_Optimizing_Hegelian_Dialectic_through_the_Seven_Systems_of_Generative_Rate_and_a_Measurable_Model_of_Returnable_Freedom.txt": {
+   "sha256": "dfd0c1fa4c82294b83e042dd21e12d9939c76398cf36e6b0400e843370e3183b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20527937/Scientific_Vocabulary_and_the_Return_of_Metaphysics_A_Kantian_Critique_of_Quantum_Mechanics_Simulation_Hypotheses_and_AI_Mythology.txt": {
+   "sha256": "f06f0f4a0212e5c597a08180168471b406fb0f723d751b2e14bbb6fd5040cc40",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20535356/A_Kantian_Essay_on_Physicalist_Ontology_and_Experiences_Beyond_the_Language_Games_of_Modern_Mystical_Experience.txt": {
+   "sha256": "b0cf198bb825121f57f6513ffe749b67ddb84838b7851d26a3301542c854df22",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20535869/Adaptive_Generative_Rate_and_Freedom_Generative_Rate_A_Theoretical_Framework_for_AI_Sociometric_Scoring_Society_Dialectics_Political_Biology_and_Civilizational_Sustainability.txt": {
+   "sha256": "e62c453130604f58ed3e1b6c30aefcb57ea939a403916014b9467ad8d0982509",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20536646/Theory_of_Everyday_Life_An_Essay_Addressed_to_Philosophy_That_Has_Forgotten_the_Lifeworld_Prosaic_Life_the_Seven_Generative_Systems_and_Ecological-Biological_Division_of_Labor_in_the_Age_of_AI_Information-Generation_Overload.txt": {
+   "sha256": "e308c83796d69c35ef63b4708d3901c40fabf0145d4d0f8619f23d43b9871e08",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20541101/Mathematized_Transcendental_Illusion_Mathematical_Cosmology_Mystical_Experience_and_the_Seven_Generative_Rates_of_Reason_s_Transgression.txt": {
+   "sha256": "f061823917aa980f259177ce1620f1bbdb48c9b976e7e84952429055dbd8f5f9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20541203/From_Selection_to_Fulfillment_An_Essay_on_Ecological_Division_of_Labor_and_the_Generative_Rate_of_Divisional_Relations_toward_the_Evolution_of_Freedom.txt": {
+   "sha256": "eef69412ba564bf2d918e0f892ee9819ee2f528960a323cfedad7cf36a94de94",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20543404/Evaluable_Biological_Capital_and_Returnable_Freedom_A_Theoretical_Critique_of_AI-Score_Society_through_Hegel_Social_Darwinism_and_the_Seven_Systems_of_Generativity.txt": {
+   "sha256": "8143bb1b5aa891afbdf5df90a24215bc616ad5c3107a5c6196b43b12604b33a5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20554758/Post-Functional_Concept_Theory_and_the_Layer-Specific_Repositioning_of_Physical_Ontology_A_Kantian_Critique_of_Conceptual_Inflation_in_Physics_AI_and_Contemporary_Theory.txt": {
+   "sha256": "0ebbe72055400cb8d85f280ae514a5e22379fdb04f9ef1027521a87d6ecdd33e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20566971/The_Dialectic_of_World-Capacitation_and_AI_Score_Capitalism_An_Essay_on_Necessity_Management_Engineering_the_Loss_of_True_Dialectic_and_Return-Based_Creativity.txt": {
+   "sha256": "cf15ffdb7a185780587f919815aa71af3ddf645ae077671c70df471474437020",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20569071/The_Dialectical_Evolution_of_Freedom-Order_AI_Credit-Scoring_Society_the_Biopolitical_Body_the_Biosocial_Body_and_the_Ecological-Biological_Division_of_Labor.txt": {
+   "sha256": "61ee409fdb34749d2bb00977827b61fc41e561efdd23767d9ff4b6144fcc1020",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20578379/Transcendental_Metaphysics_as_Audit_A_Kantian_Critique_of_Contemporary_Cosmological_Language_Games.txt": {
+   "sha256": "4a64e967b710693b10f38828081dd4172cb1bf636279f643c328c9ba0ca2c552",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20578872/Kantian_Limit-Audit_and_Wittgensteinian_Use-Audit_On_the_Point_Where_Scientific_Vocabulary_Turns_into_Metaphysics.txt": {
+   "sha256": "87dbf9b35ee6693cdfcfbced40ea87df45fa06150b565a0521bc0b7fda5b6aee",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20580433/The_Socio-Biophysical_Dialectical_Observation_Model_An_Audit_Theory_of_Contradiction_Processing_Regeneration_and_Closure_in_Bodies_Institutions_AI_Credit_Societies_Cities_and_Ecosystems.txt": {
+   "sha256": "7985d53ad9776339752635de924aa4b15db981ac5a0d7a99ae410beefcd48df3",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20585642/The_Audit_Theory_of_Completed_Animism_Kantian_Reflective_Teleology_and_the_Philosophy_of_Responsiveness.txt": {
+   "sha256": "53945b21d9d67a755191f593e3a6b6268684bb3946d443bf95b67ec9b963280e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20590545/Dialectical_Justification_Generation_Rate_Theory_An_Audit_of_Belief_Models_Market_Theology_Victimhood_Theology_Social_Darwinism_and_AI_Score_Society.txt": {
+   "sha256": "5887494c31ba5e8b88f09a24cd234e36b67fc384a835714a02d8ec308fd963e1",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20593607/Practical_Audit_Philosophy_Beyond_Kantian_Agnosticism_and_Wittgensteinian_Quietism_From_Limit-Critique_and_Use-Critique_to_the_Audit_of_Layer-Overreach_Institutions_Bodies_and_Belief_Generation.txt": {
+   "sha256": "3c6f7af250f098ead6d7ad9b8e9849f392d6a89921a47dcc98ba6468ef03d1f2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20593974/An_Audit-Philosophical_Essay_on_the_Ontologization_of_Theoretical-Physics_Vocabulary_Ontological_Prejudice_the_Transcendental_Ego_the_Transcendental_Object_and_Noumena_as_Critical_Coordinates.txt": {
+   "sha256": "32ec94dd367908c10a804cf3b1f8ad7301723830cb7cde5faa065909f0332339",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20594367/An_Essay_on_the_Dialectical_Generative_Correctness_Rate_in_Hyper-Folklore_Society_The_Moralization_of_Life_Divisional_Responsibility_and_Audit_Philosophy_in_the_Information_Society.txt": {
+   "sha256": "27e844c8596b11253c85b74b49066b9c115c0edf44e3c3ca2f3ef385421c4eef",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20603612/Is_It_Impossible_to_Measure_the_Dialectical_Justification-Generation_Rate_of_Freedom_s_Progress_A_Trial_Theory_of_Auditing_Freedom-Progress_Claims_in_Generative-Rate_Audit_Philosophy.txt": {
+   "sha256": "aa6e47e147882530bc0911cbfa2fcad83024b300de960fbdafc3819642bdc93c",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20604025/A_Trial_Theory_of_Dialectical_Generative_Accuracy_for_Auditing_the_Legitimacy_and_Danger_of_Connecting_Sartrean_Self-Responsibility_with_Hegelian_Historicism_Abstract.txt": {
+   "sha256": "859e8c7165710a4954fc83f0cad56d110b09a0c593305e047737f659a7fe56be",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20604554/Kierkegaardian_Paradox_Audit_A_Practical_Belief-Generation-Rate_Audit_Protocol_With_Applications_to_Biblical_Absolutism_Anti-Biblical_Naturalism_Theoretical_Physics_AI_Theology_and_Data_Immortalism.txt": {
+   "sha256": "dc43ff1e068d9651bb67ef86346fc09b0fc5d97175b2a53041804d086958b347",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20608114/Auditing_Environmental_Victimhood_in_Anti-AI_Environmental_Ethics_A_Trial_Protocol_for_Distinguishing_Real_Ecological_Burden_from_Moralized_Technological_Refusal.txt": {
+   "sha256": "10a531851d69a717e60b7413bcaa25b18ed2c8b6a37af59f99e8a863c0da53d8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20610425/An_Audit_Theory_of_Instrumental_Reason_Post-Hegelian_Philosophy_of_History_Critical_Theory_and_the_Correctness-Rate_Audit_of_Freedom_in_AI_Surveillance_Society.txt": {
+   "sha256": "6e0c10dcfdbbf35e1ce9660bfd338e0d4fa7e0acc2f5d12506f1b45f5eb3422b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20618529/A_Transcendental_Audit_of_the_Black_Hole_Concept_A_Kantian_Critique_of_Thought_Experiment_Mathematical_Modeling_Observational_Reconstruction_and_Ontologization.txt": {
+   "sha256": "5a9118b78d12a143e5f377eee201999828a5bf1d919c65c6c44197a599add54f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20620245/DDAT_White_Paper_1.0_Dialectical_Direction_Audit_Theory_Freedom_Dialectic_Justification-Generation_Rate_System_A_Second-Order_Audit_Framework_for_AI_Scoring_and_Institutional_Evaluation_Systems.txt": {
+   "sha256": "99690dea2abef05f4348843e10b20f6a9b9689e5ece0336e297d9713e2be0cba",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20621041/Toward_a_Dialectical_Audit_Theory_of_Freedom-Correctness_Generation_Rate_A_Genealogy_of_the_Dialectic_of_Dialectics_from_Hegel_to_AI_Scoring_Society.txt": {
+   "sha256": "305d37bf2db13169eb0f96da6b978b16375fd86fd18f279b5b4f29cdb7d33cd2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20621225/Dialectical_Direction_Audit_Theory_of_Ecological_Freedom-Evolution_Toward_an_Audit_of_External_Dialectics_and_Self-Enclosed_Dialectics_Connection_to_the_Correctness-Rate_Model.txt": {
+   "sha256": "bdf46599d479e1102e30c4598b50bfb11268b87b6d8e5cc5922b121b12e02ae8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20624550/The_Dark_Enlightenment_Neoreaction_and_the_Correctness-Rate_Audit_of_Dialectical_Freedom_Evolution_A_DDAT-Based_Trial_for_Auditing_Anti-Democratic_Acceleration_Elite_Governance_and_Justification-Generating_Closure_Abstract.txt": {
+   "sha256": "907c876b3d99ad61fb2e50c04ae2ee3044084964e59b85c555f6a0073ab20688",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20635239/Laoist_Audit_of_Contemporary_Data_Immortalism_Preserved_Names_Drive-Based_Effort_and_the_Return_from_Datafied_Selfhood.txt": {
+   "sha256": "34ed8621edb6ca4c53a7fd6c4eaace3d80af25fdef201c24fffc62e6303c2fc8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20639411/Philosophy-Rate_Audit_Theory_A_Meta-Philosophical_Audit_of_the_Transition_from_Preparatory_Philosophy_to_Justificatory_and_Meaning-Producing_Philosophy_in_an_Age_When_AI_Mediates_Conceptual_Unification_and_Identity.txt": {
+   "sha256": "65d35811e7ddbd5e47bf8f548097acf08901d46e42e71c74952b3e5421cc8ca4",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20642201/An_Audit_Theory_of_Schizo_Systemic_States_under_Dialectical_Absolute_Spirit_Operation.txt": {
+   "sha256": "e8e35e21353ffd7cee32ddc6a75a8a3589a80d9b47b5fd10878a4d05625cc2b1",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20656321/The_Pre-Differential_Field_and_Pre-Token_Condition_Theory_of_Language_A_Layered_Theory_of_Latent_Activation_the_Seven_Generative_Rates_and_AI_Language_Operation_Audit.txt": {
+   "sha256": "b5390f0953a7d6fdfaaf16db5c6e8238ec2110d90591f475474add2cfd26569a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20664906/Generative-Rate_Audit_Theory_of_Myth_and_Folklore_Human_Operating_Apparatuses_Dialectical_Operation_Rate_Eco-Biological_Division-of-Labor_Justification_Rate_and_Planetary_Narrative_Ecology.txt": {
+   "sha256": "215343f5edd8d37e23c70614b41b2193567a3c94aa73746ee82a21034ebdfc73",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20674494/From_the_End_of_Freedom_to_the_Audit_of_Freedom_s_Direction_A_Dialectical_Justification-Generation_Rate_Analysis_of_Anarchism_Liberalism_and_Efficiency-Financialism_in_AI_Credit-Scoring_Society.txt": {
+   "sha256": "f70915c331bbf675fa2cde2ae9cdcdc5584b438b39d8bfc319511e1eb699ee51",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20678145/Individualized_Capability-Generative_Education_Audit_in_the_Age_of_AI.txt": {
+   "sha256": "5ab821f005d055283580b58ce7dc2b41bd4708c93f225ab9899298287bdad4a9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20679582/A_Study_of_the_Social_Adoption_of_Belief_Models_in_Periods_of_Civilizational_and_Social_Transition_From_the_History_of_Philosophy_to_Belief-Generation-Rate_Audit_Theory_Dialectical_Correctness_Rate_and_the_Seven_Generative_Systems.txt": {
+   "sha256": "fccb5c76d90cecefc3d5bfd71fa8e9117389b27759ec5ce32ab538c0d9ece9b8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20694020/A_Preliminary_Study_on_Correctness_Rate_Variables_in_the_Audit_Theory_of_Dialectical_Directional_Correctness_for_Ecological_Freedom_Evolution.txt": {
+   "sha256": "a8e9c32ff1ee377d3c938e970b22c1c6e002e5be317cd2d37b445814f49fb71d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20694178/A_Directional_Audit_Theory_of_Cultural_Rate_Correctness-Rate_Analysis_of_Community-Driving_Apparatuses_and_Dialectical_Freedom-Generation_in_the_Pan-Cultural_Phase.txt": {
+   "sha256": "85f00151f1ceaf8a27fe4d40517bd97d996e00bbe4dee45a15f778ea7cdb51be",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20700564/The_Non-Justificatory_Hegelian_Audit_Manifesto_for_Freedom-Generation_Toward_a_Challenging_and_Creative_Redesign_of_AI_Credit-Scoring_Society.txt": {
+   "sha256": "2084bc66e3b37fa36310fb34a47dab39e36f828112c4ca48370b01348fc38271",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20701633/Audit_Ethics_of_Dialectical_Freedom_Toward_a_Layered_Temporal_Theory_of_Kantian_Good_Will_Goal-Driven_Agency_Ethical_Distance_Epistemic_Injustice_the_Seven_Generative_Rates_and_Dialectical_Direction_Correctness.txt": {
+   "sha256": "b60019c23236f208f12ebc6d86a14cc9cb4bbc388fe19c4b1c541a4dbe80c4ed",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20704239/A_Critical_Audit_Theory_of_the_Mathematical-Conceptual_Metaphysics_of_Grammatical_Operators_Auditing_Ontological_Overreach_in_AI_Scoring_Society_Foundations_of_Mathematics_Informational_Realism_and_Cosmological_Mathematicalism.txt": {
+   "sha256": "65f733c9662978294b524d57c245f5e73116b67fd17da942ee170299b582b441",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20711037/An_Ecological-Generative-Rate_Re-Audit_of_Logical_Atomism_The_Basic_Structure_of_Dialectical_Efficacy_across_5E_Cognition_Enactivism_and_Cultural_Institutions.txt": {
+   "sha256": "3dc30f679da3d427c9dc70e0202d27c0de8d19a10c67f0deb899b467c35a6247",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20712726/AI_Credit-Scoring_Society_Is_Not_the_End_of_Freedom_The_Basic_Structure_of_the_Problem_Toward_a_Dialectical_Direction_Audit_Theory_of_Freedom-Generation.txt": {
+   "sha256": "5dc41da09c44476ec1407f934fddbb3c5a727c2c12da8978ce0271c6bea957ab",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20715215/Hermeneutic_and_Social-Theoretical_Audit_of_Contemporary_Social_Systems_An_Analysis_of_Horizons_Capital_Habitus_and_Classification_Loops_through_Gadamer_Bourdieu_Hacking_and_DDAT.txt": {
+   "sha256": "8547fa68cadc38a2e9f7447ffa6066bd3ba9293e1f09bd6a8cfeb0e0f580da8c",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20716017/Narrative_Self-Interpretation_against_Institutional_Classification_Paul_Ricoeur_on_Narrative_Identity_Memory_Responsibility_and_the_Dialectical_Direction_Audit_of_AI_Scoring_Society.txt": {
+   "sha256": "7a35b264df441141549ac1f2a1f76a1185ee52aa9bd1a155600e01235281df51",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20723965/A_Preliminary_Essay_on_AI_Ecological_Division-of-Labor_System_Economics_Dialectical_Directional_Correctness-Rate_and_Economic_Participation_Conditions_in_Freedom-Evolution.txt": {
+   "sha256": "46cd63e4072abc7d40edbe1a2855e5ed48fd2afaff72bb9c3a03d63617424c1b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20725277/Dialectical_Direction_Audit_Theory_of_Position-Generation_in_AI-Scored_Bureaucracy_An_Essay_on_Daoist_Thought_Effort_Ethics_Slave_Morality_and_the_Lifeworld_Audit_Subject.txt": {
+   "sha256": "31e62a1705bfb1ef2cfddd3cca6839b06ac390ebab74b44b5fc19a3a67908afa",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20728935/Is_Natural_Selection_a_Naked_Sign_The_Language-Game_of_Scientific_Vocabulary_Social_Darwinism_as_a_Libidinal_Belief-Drive_Apparatus_and_the_Audit_of_Freedom-Generation.txt": {
+   "sha256": "6016ec02294b4228df6e74b34450736139f2dcaa1ef5c4d4f220cda99cd45bf8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20741622/Can_Equations_Prove_the_World_A_Generative-Rate_Audit_of_Scientific_Progress_and_the_Metaphysical_Transformation_of_Modern_Science_On_Cosmological_Myth_Information_Ontology_and_AI_Science.txt": {
+   "sha256": "1d6eea9492cd9bc12e2c1699afa2a3c7cc13c14ec466e0fa1e7522350cc39341",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20741780/Whole-System_Network_Dialectical_Evolution_Theory_Everything_Is_Not_Connected_Everything_Is_Acting.txt": {
+   "sha256": "560ca0b2e5a0e5c230548810321f70e2812d3ead3d10d5c2d08e54ad1485bccd",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20743447/From_a_Dialectical_History_of_the_Philosophy_of_Action_toward_a_Philosophy_of_Practical_Audit_Auditing_the_Return-Structure_of_Freedom-Generation_through_Blondel_Paliard_Hegel_Marx_Sartre_Merleau-Ponty_and_Ricoeur.txt": {
+   "sha256": "30838e989dc8738cc6a723bc42d62a5a1fc3f2918d388cbb35ad04f3d9dad8cb",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20754109/Music_Audit_Theory.txt": {
+   "sha256": "54b7b347fd06b70d5ac47d72c8bafe6ee45ab014f904ef6b19e6d8715c003112",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20756569/Practical_Audit_Philosophy_of_the_Correctness-Rate_of_Human_Freedom-Evolution_Whole-System_Network_Dialectical_Evolution_Multilayered_Efficacy-Generation_Rate_and_the_Audit_of_Freedom-Generating_Direction.txt": {
+   "sha256": "b04289cbfb6ed75b9a7d730d7bbda767831072ab46678716c905d79bf502c048",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20756792/An_Attempt_to_Conceptualize_Operator-Language_Power_Toward_the_Completion_of_an_Audit_Theory_of_Dialectical_Directional_Correctness-Rate_in_the_Evolution_of_Freedom.txt": {
+   "sha256": "0ae5aa5e1ac6cc3fd21656ef7d90791fa8c2a889250d522bc0a57e33434a2f43",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20758330/A_Critique_of_Simulation-Hypothesis-Based_Metaphysical_Belief-Generating_Existentialism.txt": {
+   "sha256": "d3326a0072b154d034a740d00a85436b8b500875a602869b45f211e28d610c8f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20759113/A_Theory_of_Freedom_as_a_Generative_Condition.txt": {
+   "sha256": "a9d65c9fa255157c2145a9fe0e09577a546aab3d2fc24a7675ca7c844aca4f7c",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20760223/When_Does_Physics_Become_Metaphysics_A_Dialectical_Audit_Theory_of_Physical_Metaphysics_From_Duhem_to_the_Simulation_Hypothesis_the_Many-Worlds_Interpretation_Mathematical_Cosmology_and_the_Sevenfold_System_of_Bodily_Generativity.txt": {
+   "sha256": "711f83e3bfa003e5beb7c36e3cd2af84cdb4d880d9cfdb5378ef381353a33446",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20760485/A_Practical_Audit_Philosophy_of_Good_Metaphysics_and_Bad_Metaphysics_Institutional_Design_and_Applied_Systems_Based_on_Ontological_Belief_Models_the_Sevenfold_System_of_Generativity_and_Dialectical_Directional_Correctness.txt": {
+   "sha256": "3e797e43770b8c404821b7ea82a0ff7374c727543f09c33c96a32a9729e35ff7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20768164/Free_Will_as_a_Language_Game.txt": {
+   "sha256": "53aea1f76737f98a0407f6d24b3a1acbb99c77f8d208fdf4efb93ccd1c159bc5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20774235/Free_Will_as_a_Language_Game_A_Critique_of_the_Science_of_Free_Will.txt": {
+   "sha256": "805a785579424106d622cdfbae3c5c02e7458a0da7948ab9ac41b35af5d32802",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20778923/A_Theory_of_Philosophy.txt": {
+   "sha256": "4dd6874a0a3d4a7dbbc6565c4c05c2ac19017a0b047376ac7e920cc7bac8f84b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20779114/Ecological_Division-of-Labor_Efficacy_Audit_of_Score_Reason_Network_Social_Space.txt": {
+   "sha256": "f42e559e4d3f1556f01f9e7332caf95b90418229f5a3cf07dd870da06a370ab5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20783806/Audit_Theory_of_Human-Ecological_Freedom-Evolution_Correctness.txt": {
+   "sha256": "c0eb9068a669161470ca9ce58cf057ddf92d8aa2bc55a158abd26cfb3042d096",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20784283/A_Preliminary_Essay_on_Dialectical_Direction-Correctness_Audited_Resultism.txt": {
+   "sha256": "bc182cc6d4f85931c4eb81c7b7ccfd5799927be934dafabf08ec99e18d9ba37c",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20790043/Division-of-Labor_Dialectical_Efficacy_as_a_Principle_of_Natural_Constitution.txt": {
+   "sha256": "189aa254a522d7c3e012b132ac9d7a3da868266114b20cd2a5702e6ab17b436b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20794978/Ecological_Division-of-Labor_Efficacy_Audit_Theory_for_Preventing_the_Hierarchization_of_Differentiated_Individuals.txt": {
+   "sha256": "5df8df19d762ba74853ee18a992f95ccf8bdf659b8619449c52550bb8f9636a7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20796933/An_Attempt_to_Layer_All_Ideological_Doctrines_and_Concepts_through_Ecological_Division-of-Labor_Network_Dynamics_and_Audit_Them_by_Connecting_Them_to_the_Dialectical_Correctness-Rate_of_Ecological_Freedom-Evolution.txt": {
+   "sha256": "b89cf3cca7e24437a1a6c5c6a87e058b244d2e1ffb9ac9c42db144966ba5c8c5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20805101/An_Audit_Philosophy_of_Physicalist_Subject_Formation_and_the_Simulation_Hypothesis.txt": {
+   "sha256": "74107d449646c7f24a7dddbcb64cb86d8fa08161a607714f6f8c9c1098c0c8e9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20810723/Does_Biological_Science_Lead_Toward_Freedom-Evolution_or_Classificatory_Domination.txt": {
+   "sha256": "9dc3a358865f5bbb71c650f656e1d71bd15f81300ce435a44e44403282554f64",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20815004/A_Theory_of_Intellectuals.txt": {
+   "sha256": "06e8f91ee25acad26c8d670692c97dc900aadc25aed5d701133502c19c0363d6",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20815653/Is_Dialectical_Natural_Efficacy_a_Natural_Principle_a_Proposition_to_Be_Passed_Over_in_Silence_or_Metaphysics.txt": {
+   "sha256": "dc62e2fe4754ad314973ca793c98b9597191513739a9ab2b72512dbab5bdfbd6",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20822698/Schizophrenia_Spectrum_as_Dysregulation_of_Dialectical_Action-Generativity_and_Correctness-Rate.txt": {
+   "sha256": "48359d299db0b1e1ca35feca9b1573189b40e950c0b33912457fb30c0f9c095e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20825237/Audit_Theory_of_Mathematical_Abstraction_and_Mathematical_Absolutization.txt": {
+   "sha256": "33048ac88e19521fe43f1d85c2698173816ca7e74c67e5e62f70afc068af05de",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20826880/A_Critique_of_Brandom.txt": {
+   "sha256": "3a8b2196f5c5c7446cfda0ba27dc4230724c45e693e51d6864b2384a0ec9d2c4",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20830339/Talent_Evaluation_Theory.txt": {
+   "sha256": "235d5cd2e9a1b0511dc40065d5066f3e2d8ecaa44d3f6d5b9573e6de15cc9265",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20839261/Can_Cosmotechnics_Audit_the_AI-Scored_Society.txt": {
+   "sha256": "0203ea46026911caa9361705ad8b439546c3fa7c9d7c18bf5a8fa4101f9c5140",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20839972/Freedom-Generation_and_Freedom-Closure_in_Contemporary_Cosmology_Engineering_Biosecurity_and_Engineering_Biology_Toward_a_Dialectical_Correctness-Rate_Audit_Theory.txt": {
+   "sha256": "fd01106c889e98ae082d0795f377c6f4b0ce460c063991cb896e19d3ca7a6f6d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20846119/Ecological_Division-of-Labor_Theory_and_Dialectical_Directional_Correctness-Rate_Audit.txt": {
+   "sha256": "a646465f9c4bd99049ea9976dfaeb4a5e8b6e425c47bd3e90d2ebfa57d400694",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20921145/Self-Dialectic_and_Critique_of_My_Own_Papers.txt": {
+   "sha256": "7b01287e22e359699dc1725da3c414d6d7770970f0ecca97522ade2a96f1a9c0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20926052/Against_the_Ontologization_of_Quantum_Observational_Description.txt": {
+   "sha256": "2269d33b33b99c1757ffd923fc59cf1f244b5f80f9181f66a8bc6f3d0ae3170f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20949647/Contemporary_Thanatological_Audit_Theory.txt": {
+   "sha256": "c20cb998325e94de87fbcc3bc4219d5dc6f25b5e65bc473e73decf3652348153",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20957681/Thirty-One_Core_Theses_of_Dialectical_Direction_Audit_Theory_of_Ecological_Freedom-Evolution.txt": {
+   "sha256": "75d77a1993d5750307f12d54b1a5ece2b5d1f2a0a73f4e2f15d1b55d29dad553",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20984641/Dialectics_of_Quantum_Engineering_Vocabulary.txt": {
+   "sha256": "1b6d596f50cdf7aff3676d0d7689c764fba0091e74a6413c82bf79ef190cd871",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20987208/The_Case_Against_Quantum_Vocabulary_An_Audit_of_Non-Commutative_Form_Physical_Measurement_Space_and_Quantum_Computing_Without_Quantum_as_a_First_Principle.txt": {
+   "sha256": "687922ea5d18e4fda147e0cd2fed5d6e3b81a462a275260f997fd260abaadaa5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20990229/The_Case_Against_Quantum_Vocabulary_as_First_Principle.txt": {
+   "sha256": "1310f625593131f664795555398122f5ddcfffbe15e89d8e5fc0e96253ccc266",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20991902/From_Algorithmic_Governmentality_to_Freedom-Evolution_Audit_A_Dialectical_Reconstruction_of_AI_Score_Society_Datafied_Personhood_and_Ecological_Division_of_Labor.txt": {
+   "sha256": "c3228027185b0ab174df2647b969582c08a232c30238cdc9acbb58432f3196b7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-20993806/An_Attempt_to_Construct_a_Quantum-Engineering_Operational_Prediction_Conceptual_Model_for_Quantum-Tomographic_Error-Structure_Estimation_and_Error-Rate_Reduction_without_Quantum_Vocabulary.txt": {
+   "sha256": "c1fdb7a65debded80c136761d058caec36b6addca4679d48502e918cf4bede80",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21003986/A_Truth_Theory_of_Finitude.txt": {
+   "sha256": "f3cb262be02ca2959c6d9db9d9a86e5a4e7437f22a14d671e60a933f19969a35",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21019099/Auditing_the_Difference-Generation_Rate_of_Philosophical_Re-Thinking_in_Contemporary_Vocabulary.txt": {
+   "sha256": "04e0e0a79d49c0ca5fcb369f5b1d19fdb250c6c74bc3a4e90010dc0ec6bd3ebe",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21019410/Auditing_Philosophical_Repetition_in_Contemporary_Vocabulary_Toward_an_Operational-Difference_Criterion_of_Theoretical_Contribution.txt": {
+   "sha256": "ff6fe3ee70dfb4638d8e28e8064407301ed99237c8a6ce65f6e0847137200f23",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21024827/AI_Score_Society_Is_Not_the_End_of_Freedom.txt": {
+   "sha256": "0eeecb65530971bc630b8dfcab8edf933b99681986a87598011669ca13b3f018",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21026245/AI_Score_Society_Main_Manuscript_Anonymous_AI_and_Society_FINALCHECK.docx": {
+   "sha256": "51b0f23af851c908b6e86d732027480a98d2f978b51eb2dd50836d621678d3bc",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21032166/AI_Score_Society_Is_Not_the_End_of_Freedom.txt": {
+   "sha256": "b9e73306ec623976e5a778f94d2283a934a78bbd204410c760603ed019332bcb",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21034211/Bio-AI_Audit_Theory_Digital_Biomarker_Discovery_Latent-Space_Medicine_and_the_Freedom_Division-of-Labor_Directional_Validity_Audit_of_Biological_Difference.txt": {
+   "sha256": "808df1215a0c82219d200d5d9154c56072d545911593d5275263290ac0ac6500",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21036886/The_Creative_Limits_of_Bureaucratic_Legibility_Artistic_Practice_Bodily_Askesis_and_the_Freedom-Evolution_Validity_Audit_of_Creative_Capability.txt": {
+   "sha256": "ac8bd1e80f6116511470643978d278ea870a3f7d9ca0c9c8584d1bac4b3c4aa8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21052142/.txt": {
+   "sha256": "bd17b40f7e5e0b88dd97d37f6c7acc4d2de9028b7610a68ec978d732f816b724",
+   "pages": null,
+   "language": "ja"
+  },
+  "pa-lab/originals/zenodo-21063088/The_Dialectics_of_DDAT.txt": {
+   "sha256": "7e09e7bc0b35947980990d6c051edbcca74dbb177ae71086a13b5528f4e54c72",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21069487/The_Reification_of_Recognition_in_AI_Score_Society_From_Honneth_s_Recognition_Theory_to_Freedom-Generative_Directional_Audit.txt": {
+   "sha256": "7c3df230424f4747a4eb5ddbb941805e8b45c014a6846cf64886f09797f6aa31",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21093399/The_Fallacy_of_Biological_Metaphysics_Canguilhem_AI_Ethics_and_the_Audit_of_Re-Entry_Possibility.txt": {
+   "sha256": "dc9e2a8bb1782762b8e0892fb9ccda3ae3609f5917591b37434d635bfdfca25a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21103831/The_Concept_of_Quantum_Is_Not_Indispensable_as_a_Physical_or_Engineering_Functional_Term.txt": {
+   "sha256": "70a7aba2be9bbc698185baab8b1b7684ae2dff47112e559a93eef610469e98a0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21105503/Auditing_Nishida_Kitar.txt": {
+   "sha256": "f15b766ec3187df22cb8dfa61cda4c95b2a570f779d68146f3e17c3f566d40d0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21120885/The_Dialectic_of_Techno-Pragmatism.txt": {
+   "sha256": "c2df5992e3130e8648c177adfbbf3db1e40822a493f460ac2aff194ad9c64e21",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21123953/The_Self-Audit_of_Audit_Philosophy.txt": {
+   "sha256": "301547834162b862549f7e15acfd8b1700b0595e4f58a19cb19f69ce3a8f8243",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21127846/The_Dialectic_of_Shannon_From_Information_Quantity_to_Information_Generation_Rate_and_Directional_Accuracy_Audit_Philosophy.txt": {
+   "sha256": "857bc0e40ea027be37b3797a611cf8634ccf54dbfab3f3819611c863fd2cdce7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21128207/Art_Audit_Theory_and_the_Ten_Systems_of_Bodily_Generation.txt": {
+   "sha256": "009e6648760c8d9c87682df762ea51e4acdaa9d77f2e1fb16c419294e48098bc",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21130560/The_Possibility_of_Creative_Buddhist_Dialectics_Rewiring_Buddhism_in_the_AI-Scored_Network_Society_through_Body_Generation_Rate_Theory.txt": {
+   "sha256": "b6ec50da92464cfe7a43d74a5841617debc5a69ec6663e7d950f3a7440c62018",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21132012/Completed_Animism.txt": {
+   "sha256": "ac8e421d1fb8b7082e70e21a7d9d74f81380cbc658bddc9c1813e00a3a0bc7c8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21150978/Cultural_Audit_Theory.txt": {
+   "sha256": "409d921a1afdf7b0d5ed69d7eeda33b146c536766bf29867f3c0d2938198fd69",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21153369/A_Double_Boundary_Audit_of_Biology_and_Philosophy.txt": {
+   "sha256": "48c876312175b47f27c20a7e8c96da6a7a314c7c575e94cc53a77140af805dca",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21156188/Ecological-Biological_Theory_of_Division_of_Labor_Niche_Construction_Sympoiesis_and_Multispecies_Dialectics_as_the_Biological_Foundation_of_DDAT.txt": {
+   "sha256": "862be9c40e768cfa411f531e71fd585a6d2b5d5ac504fd8dc963211c33bcb6ca",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21158432/A_Critique_of_Academic_Celebrity_and_the_Academic_Star_System.txt": {
+   "sha256": "a9e871e64d19d22fcf2f4594aa043da4caf2f8bcff9d7a40c507c8afc3f6d2d8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21159330/Re-entry_Possibility_as_a_Condition_of_Legitimacy_in_Algorithmic_Evaluation_Toward_a_Directional_Audit_Framework_for_AI-Scored_Institutions.txt": {
+   "sha256": "a0a161aa266fd6c0f34db5bd8c22b141ea01d2695d4a868e741b613d3636c596",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21167511/A_Society_That_Scores_the_Limits_of_the_Slave_From_Hegel_s_Master_Slave_Dialectic_to_Mutual_Audit_Theory_and_Free-Evolutionary_Directional_Accuracy_in_the_Age_of_AI_Evaluation_Capitalism.txt": {
+   "sha256": "529c6f1cd53b141376c791aec446593f80cda5adf2ec4f3cddfdf947ba6dccd5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21185452/From_the_Dao_Allegorical_Beings_Emerge_Laozian_Dao-Practitioners_and_the_Creation_of_Future_Thinkers.txt": {
+   "sha256": "d140aaedc9fff59dce3e5304b229f466065d5866e2f6cc91bf747518c1e6e6ed",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21187518/The_Age_of_Audit_Philosophy.txt": {
+   "sha256": "e449cf4e1c260e2dcae7222276a1bd4d591ad06152fdef5f4c32cb95d7a3e9aa",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21190406/The_Dialectic_of_the_Dao_Practitioner.txt": {
+   "sha256": "ed73f4938ae023be2476d389d73036bdf6a81f00f29a11447ac21ed3934cc033",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21192683/From_the_Cartesian_Machine-Subject_to_Techdom.txt": {
+   "sha256": "6040143bb405bf035d76217eba1f0058d0f82ee64699dd29c2a1b52f1f150131",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21193151/The_Dao-Practitioner_Rate_in_AI-Scored_Society.txt": {
+   "sha256": "3d90592c5019f9d351246c20677dda36eef46f9bc61aa308948b8d921fa1a744",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21193415/From_the_Cartesian_Machine-Subject_to_Techdom.txt": {
+   "sha256": "749f4f3300ab9f37b57286a1feeefff3dd6b62f26e5c2e8a22fee14cffcda47c",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21199160/Scored_Cartesianism_The_Separation_of_the_Lived_Body_and_the_Evaluated_Self_in_AI-Scored_Society.txt": {
+   "sha256": "2e9ee674af5ce596200b80b53e3baee5b169db1ca0b867b9fe50bde6dd6ca617",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21200350/Simulation_Metaphysics_and_Cyborg_Dialectical_Efficacy.txt": {
+   "sha256": "0070a1c66540ea55f740edc03c8e4ab9ed345a810477dca0b005ed61b0d6fdd6",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21201202/Auditing_the_Limits_of_Dialectical_Vocabulary_in_AI-Scored_Society.txt": {
+   "sha256": "d1652f4be46a45988be409865e4f1af397a3c907aac7c81192447877b3ad4bb8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21201635/Determining_the_Boundary_of_Biological_Language_Games.txt": {
+   "sha256": "6829f9dc4236c9c21ce9e73c75b380d0d74bd60b2b9eba40ecf1b28bc922ae48",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21203941/The_Dialectic_of_AI_and_the_Human.txt": {
+   "sha256": "8253f9cdccf832da58555f733c55a70dbe46ae5085ab88610c5510806e432a50",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21214646/Somatic_Ascetic_Practice_as_an_Audit_of_the_Inaccessibility_of_the_Thing-in-Itself.txt": {
+   "sha256": "a9442b23a2427f9b58c3d5360879252b7a7c86ef24aef90fa09f570e10fa8eef",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21220944/Freedom-Creation_Moment_Theory.txt": {
+   "sha256": "9d7d3e98dcae3224a3f70e967243ecff67e4d605975fd97cab0467898aff2447",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21230810/Laozi_after_Homo_Sacer.txt": {
+   "sha256": "3a75ab390bc6b1a9587c4500dd46f4d60c36fd31e5be1b5e9d8376d6843db789",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21232137/Ontological_Score_Inheritance_and_the_Political_Phenomenology_of_Appearability.txt": {
+   "sha256": "9c6fe73c767e2b2762344bd6bf2d7a0fdc78e8a7a44ceb31b50f494649decb00",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21232879/Ontological_Instability_in_AI-Scored_Society.txt": {
+   "sha256": "615a12f6fad7f1c972b6c17a843bcae8ca82a440ed0c0ad9c8b4922cd40b5788",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21236504/Audit_Theory_Against_the_Sovereignty_of_Form.txt": {
+   "sha256": "2d56fe9cb1fc6a4a769b52811817d35a4e145de29f5cb71457f4be92c6e37e06",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21236971/Score_Inheritance_and_International_Legal_Personhood_Pre-Action_Allocation_of_Legal_Status_in_AI-Scored_Society.txt": {
+   "sha256": "7adcd76afa477c399c7e583fde7601e8b923a831cfb9bbac65d5a1d0a7f5d250",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21241061/CEO_Belief_Audit_Theory_in_the_Age_of_AI.txt": {
+   "sha256": "363b54ec5c37188c94de7a4a925c2819e96d59f9119a24df077d175ab5bc91e3",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21242510/Prolegomena_to_Score_Ethics_Ontological_Evaluation_Score_Inheritance_and_the_Audit_of_Future_Possibility_in_AI-Scored_Society.txt": {
+   "sha256": "b92ba128fd4f823b68f679cfc16aebed8458572c3d28344d2ff5e512974330ad",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21253351/From_CEO_Self-Reporting_to_Institutional_Governance_Audit.txt": {
+   "sha256": "28eb4a81763602b7b86c58d3110b3f4d731430245339e84ad2db2623f16ccbcc",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21255832/Mutual_Audit_Theory_AI-Scored_Governance_Evaluative_Asymmetry_and_the_Contestability_of_Future_Possibility.txt": {
+   "sha256": "04a444f3fdc052d6d94d6d7b5654bcd08976062e953da888d6e8930cc97d463e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21271306/Body_Audit_Philosophy_and_Bio-Spatial_UX.txt": {
+   "sha256": "e7ef7dbe069855bf3a7f08022f6e630a6f1c13184d96d7bc0c041d6fd5fb1cce",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21274235/Pre-Differential_Signal-Consciousness_Linguistics.txt": {
+   "sha256": "0784671ca2e69b7ba4d9c062b8c376f1df09b35d454180bf3b7515b840229223",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21275040/A_Division-of-Labor_Dialectical_Audit_of_Religious_Experience_Magnitude_in_the_Age_of_the_Externalized_Scoring_of_Human_Essence.txt": {
+   "sha256": "7fc28101712a02dbb5d87f9ebed5a4ddeabb084f2a3d8f5983be8d6119ca3f59",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21280612/Pre-Differential_Signal-Consciousness_Linguistics.txt": {
+   "sha256": "0784671ca2e69b7ba4d9c062b8c376f1df09b35d454180bf3b7515b840229223",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21287548/The_Dialectics_of_Self-Truth_Theory.txt": {
+   "sha256": "e02856bd6b3bc974c34ed03bd058b0161c333f88293fa07472eb8309d9c47258",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21288429/Nick_Land_Audit_Theory.txt": {
+   "sha256": "df73d7326e837867ae1eaf1124de5a712fe647edc85360a2b854d84ebf3acdf0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21304242/The_Minimal_Axioms_of_Audit_Philosophy.txt": {
+   "sha256": "49da849e8c05980ee2a58ffee4d5b21e6f3c18f5573d59023574fafe5ca4e4ab",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21305181/PA_Public_Source_Method_Submission_Ready_Anonymous.docx": {
+   "sha256": "f675e695983e6801bf4044a79e43285b45e6c9b50fe4f1f60ebd0534b1473590",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21306499/From_Belief_to_Infrastructure_Five_Layer_Audit_Philosophy_Replication_Ready_Revision.docx": {
+   "sha256": "d7f273f6024a62384442f3a3b985102e9a25001f83a8a4e4a61649ac4196774b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21309049/Hypothetical_Apparatus_Audit_Theory_Full.docx": {
+   "sha256": "3555aa083292a961c922514a7e800c84fd7d19be1974ea8411b816e37ee67477",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21318185/AI_Scored_Society_Not_End_of_Freedom_Expanded_Representative_Edition.docx": {
+   "sha256": "5fa05bbacb22b8f5dd5f010fa386ba2dec255f4b4a89c06a080ac7442ef8e2be",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21366315/Whose_New_Age_Hassabis_AI_Labour_Credit_Audit_Philosophy_Public_Working_Paper.docx": {
+   "sha256": "2d71994c7dd53d4d603451c61dbdbf65d1cdb2fd1c61244cf9c3f3e05c236639",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21366460/Semiconductor_Capitalism_and_AI_Scored_Society_Naoto_Fujie.docx": {
+   "sha256": "3882b5970b48ca020fa578851e82c569481df79aee88ac7f345fda7824a57dec",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21366882/The_Return_of_Marx_s_Spectre_in_the_Age_of_AGI.txt": {
+   "sha256": "f0cb28ac1af70e7ee9502855f5169e4bb3775535ec430b5a0fc3685a88948591",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21370746/The_Usurpation_of_Partial_Rationality.txt": {
+   "sha256": "04b4dff637dd9d93499e19266b857bc96dffd3399c0382be7f858d7db3fa17c0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21372216/A_Total_Process_Political_Economy_of_the_AI_Ecosystem_Final.docx": {
+   "sha256": "9c1b4cc530d5f503c755d3e93c2e274f542075322922f6f55d2d96f872729acb",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21385713/The_Self-Dialectic_of_Cyber-Marxism.txt": {
+   "sha256": "eff57e11636e44a5c78aaed67ec17aa0283e34c56a4fe19f2ba9c7a8f353562d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21387116/The_Self-Dialectic_of_AI_Credit_Scoring_and_Digital_Socialism.txt": {
+   "sha256": "23068cecb075915e7ba7c4b31a1547d0ea19791f4b5e4885a9f2bd2bba4655e4",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21388133/Neural_Labour_Power_and_the_Biosecurity_of_Work_Submission_Expanded_Final.docx": {
+   "sha256": "304eff2ea07a9ac850e1db13304da0bd443cf5b26484500b6a635d979494ef7a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21389643/Post_AI_Cyber_Marxist_Audit.docx": {
+   "sha256": "ed31d9ed42ccda4af17889983884ccb84e328a74f15b03f5ff18670b0f1a76aa",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21394431/The_Architecture_of_AI_Labour_Research_Final_Standard_Coordinate_Monograph_Naoto_Fujie.docx": {
+   "sha256": "17631f9116f11c81ee572dd123feb83cdd0a30960a519b3653c2d82931a641d0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21397616/The_Dialectic_of_Bostrom_FED_DLR_Final_Public_Manuscript_Clean.docx": {
+   "sha256": "fd3b967e27c872858ce3395c04019ceae76be528b2a44881e9a51999efd7bc86",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21402435/Human_Capability_Information.docx": {
+   "sha256": "6e4eedae90c10c603cf29cdbc1ddf6380c1fb974f971d1a750d77913a18e1467",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21402544/Beyond_World_Models_Creative.docx": {
+   "sha256": "f2ba8c525c7d28848a14fb6cb69955dcfd7e799a71f4b84572e108e424a7bb59",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21402814/Ontological_Score.docx": {
+   "sha256": "497599d01ffee1be851f6c4e67b4655a52ba19f1f36a3f38f5582b5768634a90",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21420846/The_Dialectic_of_Organ_Transformation_Expanded_Systematic_Monograph.docx": {
+   "sha256": "e1f4cefb90639475b55dd04f7768275c92d59b1bc7a2134e7cb3fdc176c2a981",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21421076/The_System_of_Audit_Philosophy.docx": {
+   "sha256": "34fa3e8233b87bbcf5dbc092b8db2b960878ad73bd67ee0f9385e1265af8b19a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21421331/The_AI_Credit_Score_Struggle_Final_Publication_Manuscript.docx": {
+   "sha256": "8902f2c48aad5a869e6ef9d4dc78455d935357916f04b11a2d665a86d62b9740",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21423765/Self_Dialectic_Score_Feminism.docx": {
+   "sha256": "7e40e97804ae261b86e5bae7c54991e897168ebe9e9d1721541100aea95bcb63",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21429888/Audit_Philosophy_Volume_I.docx": {
+   "sha256": "9e52bd3589b43bcaabcfd6b1eaf934ee56fb9fdbbebd7ecb2056380894c16988",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21429888/Audit_Philosophy_Volume_II.docx": {
+   "sha256": "8791165dd14ee0daa3e3ba76a92d1ef9920865f60da3a220d84902c6a8360301",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21429888/Audit_Philosophy_Volume_III.docx": {
+   "sha256": "aa9c9a218a38ad34d96402e5bf1f05662bd94c4ad53188680627172898f5a975",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21430658/The_Dialectic_of_Brian_Cantwell_Smith_Definitive_English_Monograph_Reconstructed.docx": {
+   "sha256": "70588ae1fb6cd036bde580ae68f189368dc88904894e4aa3aeddbcaa4061e1e0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21435478/Audit_Philosophy_I.docx": {
+   "sha256": "9d6f71bddbb1de6dddf7591f2ce0fedfcabe616ad87562c2e97dfaa58275d93a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21435478/Audit_Philosophy_II.docx": {
+   "sha256": "b05dd69bac99bbeb84d5ff7c705568d32640a270c44fc157807ffa64b4437f92",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21435478/Audit_Philosophy_III.docx": {
+   "sha256": "756fff7584744548017d989b113a896fbefed4b78fa61ff232ff63a3de686abc",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21435478/Audit_Philosophy_IV.docx": {
+   "sha256": "616245367db2db2a11e50f19bf54d7932a441ef7813038675b803ee2c16ec2e8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21436700/The_Phenomenology_Evolutionary_Ecology_and_Audit_Philosophy_Complete_Unabridged_Edition.docx": {
+   "sha256": "e80548095afc94357907fb3f06443d64f08a1733a560c782796bc6e99e12794a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21439507/The_Language_Games_of_the_Speculative_Realists.txt": {
+   "sha256": "06cf32048e32660186b385f33cd5ae1b1634c7550967b966c0d0e9e313abd942",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21439733/The_Dialectic_of_Contingency_and_Extinction.docx": {
+   "sha256": "e40b7cbb66a987db8eae86722dc20a26b359f4016c771d74b11441c098ce4edf",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21452312/Symmetrical_Audit_and_Asymmetrical_Responsibility_Complete_Six_Volume_English_Public_Edition_Revised.docx": {
+   "sha256": "5df9c9d8ae07be172cfc0e3b644de7b78b0454846d40f541a704619c100d0894",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21458142/The_Institutional_Limits_of_the_Nonhuman_Turn_Definitive_Reconstructed_Edition_Naoto_Fujie.docx": {
+   "sha256": "ea3bea80859faa64f9339be9f88e6e32fe279bf8f7eda90107b0624381c0a4c7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_III_Audit_Protocols_and_AI_Civilization.docx": {
+   "sha256": "8bc9b4f74503ae7b3d859b51f30ad2840e09059a6867ac2ff0b97bae55352a2f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_II_Comparative_Audits.docx": {
+   "sha256": "ea70ff1bc84f712a7cfff7ec4256d139fe965f5afa467a6ee988b3627c9a5320",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_IV_Operational_Infrastructure.docx": {
+   "sha256": "f22d98740ebc2205a2ce5c2eda070a2d8436a211c7f038f89779465af99242f9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21473708/FED_DLR_Civilizational_Collapse_Volume_I_Foundations.docx": {
+   "sha256": "06c806cdcebcd0264d40cdbcc35c8b4878d6809b29297247592f88231acd1001",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21476657/The_System_of_Audit_Philosophy_2.docx": {
+   "sha256": "b484f779557be9426cd3f723cb89318fbe5bf282894476ba05571b5f84c3cc22",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21495186/The_Dialectic_of_Yuk_Hui_Revised_Expanded_Naoto_Fujie.docx": {
+   "sha256": "b4f24c26655d4d2cde595d26edd865f272d594830ae49ad303ab99b5724117d0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21496023/Negarestani_Cognitive_Consumerism_Audit_Philosophy_Naoto_Fujie.docx": {
+   "sha256": "5441c1988be6f97ed59dd7214d4e3377b7e64e84c216877b155ab2676599fdd3",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21502236/Audit_Philosophy_Volume_III_The_Dialectics_of_Civilization_Definitive_Expanded_Monograph_Naoto_Fujie.docx": {
+   "sha256": "2891fa99ddd01f1e8fadc79c0d24b22a7622fb4da5b22a725e79e70dc6238074",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21502236/Audit_Philosophy_Volume_II_The_Dialectical_Audit_of_Institutions_Final_Critical_Reconstruction_Naoto_Fujie.docx": {
+   "sha256": "0b62594a2e40375ab192f7d491ea00e2610996faddc5e530a123251c58b4e744",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21502236/Audit_Philosophy_Volume_IV_The_Constitution_of_AI_Civilization_Final_Integrated_Constitutional_Edition_Naoto_Fujie.docx": {
+   "sha256": "4b2fe08f2d4c2767d62aa544e687d7e5e731e3d8183807d737c6b466dbed2b7a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21502236/Audit_Philosophy_Volume_I_Contemporary_Thought_Dialectically_Reconstructed_Expanded_Scholarly_Edition_Naoto_Fujie.docx": {
+   "sha256": "e4f5c934282cb837bdcbe61836dc3ecf60a646e78c35f9a38826a46e017b3ee9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21502236/Audit_Philosophy_Volume_I_Final_Integrated_Scholarly_Edition_Naoto_Fujie.docx": {
+   "sha256": "3a6a91f5e9f3dcdd4bcec48ba9db2c09c6abe82c04d05ccda8d4ec0085695bfc",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21507448/The_Dialectic_of_Victory_Theory.docx": {
+   "sha256": "aba88bac6a502c19a8d53432de128bb467c99ae0fe560e7b2991162c494dfd35",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21508284/Bio-Score_Society_FED-DLR_Representative_Article.docx": {
+   "sha256": "500348b9496ada4984b7a862eafa4f26fd60e6f0ba00e762ad6e8addc2e39792",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21512529/AI_Creation_Geopolitics.docx": {
+   "sha256": "9986ebbea779755251356614206a49f510f8548b9b3119b821d54b6fba4a3ba7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21522278/AI_Creation_as_Institutional_Conversion_Evidence_Edition.docx": {
+   "sha256": "3d513fb9bfee2885883085d9fb44a09039b3fbd5c00921a3ab5f9eea62b6b941",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21522752/Theses_beyond_Pasquinelli_Naoto_Fujie.docx": {
+   "sha256": "9fdb33d8ea03a4f1935193290f03e32249a563cdd280e6d9e20fcb94eec3cf27",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21522939/Inherited_Ontological_Scores_Naoto_Fujie.docx": {
+   "sha256": "ef0bdb90df5d43eb8c7499100f7d31b7640d5c2c6857062e04a62ff5989b76bb",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21523036/The_Neural_Division_of_Labor_Revision_2.docx": {
+   "sha256": "92308fe2bf194f05220e4ca41613979877715cd00eceafd9bcbc3d1a2db88a21",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21523322/The_Internal_Panopticon_FED_DLR_Directional_Legitimacy_Audit_Theory.docx": {
+   "sha256": "2f76215935608e59a9c209fc885faa40dcf42f13de24853723c8321ac9a1f819",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21526602/Socio_Technical_Organ_Transformation_Directional_Legitimacy_Audit_Naoto_Fujie.docx": {
+   "sha256": "e85fc4f20aaf7ad2d6e20b9003314277e19174d46a515aabd090e43b3fedf713",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21545103/Wolfendale_Artificial_Rationality_Audit_Philosophy_Revised_Manuscript.docx": {
+   "sha256": "a1e0be1238d5c92780d4545af603812b898bfe057990c02ce5bb85240ef64c79",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final_Evidence_Audited_Naoto_Fujie.docx": {
+   "sha256": "8951bb5e2dcef5bb9764d7f0859e3e8a7c51173f853d4b7a46f21b506266a031",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21559301/Artificial_World_Constitution_Transcendental_Remainder_Reconstructed_Final.docx": {
+   "sha256": "32a64a6d4cabec65697a6296e0e7d54d2b189e2d9298b11214f8893aff2ad3ac",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21579434/From_Model_Inference_to_Institutional_Decision_COMPLETE_MANUSCRIPT.docx": {
+   "sha256": "9cd5f43b0429ba93fdb5cd930e39542e82155ba780533e18397a91b6e5b015c8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21591051/New_Score_Pragmatism_Ontological_Score_Legal_Logic_PT_ANONYMOUS_FINAL.docx": {
+   "sha256": "cc8ada0e32d38027e135ad7b54dd5da5a530e24247a7ceb6bf30a09e54da9a1e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21605337/Ontological_Score_Legal_Logic.docx": {
+   "sha256": "d146b07d02735d5fd1fa568e76c546dc03662264bbaf5d057544f8c2403a8654",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21608995/Post_Anthropocentrism_Human_Protective_Ethics.docx": {
+   "sha256": "5101db4faddeb85362e57993e6634550366a4250082dbe421f632bb4719d6c63",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21615375/Noumenal_Finitude_GENERAL_THEORY_COMPLETE_MONOGRAPH.docx": {
+   "sha256": "862cf20d0f638609c42ee0841d1117c97824b3d0c27997f047645117e79e4454",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21635948/The_Transcendental_Remainder_Reaudited_Final.docx": {
+   "sha256": "bc070f2c789957211136f0bf31b0ee73570779c7d8d0c55dbd46baad56ed21e9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21637187/Planetary_Scored_Subjects_and_Distributed_Ontological_Apparatuses.txt": {
+   "sha256": "e1a5acbfad47da9d4c537daeb717a1ae7566294ba1b774afe9a7795edfe38030",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21638502/The_Minimum_Guarantees.docx": {
+   "sha256": "afb59d1a0c3b28854f14113f843645539e07a2e466949d22de4b67da0a22bf99",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21638784/The_Planetary_Formation.docx": {
+   "sha256": "cd0cf49b7c761f890e983d15a376ba2aee721beb6315a0f7b2a9cb26f41e4230",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21641498/Hobbes_AI_Legal.docx": {
+   "sha256": "0a621ab128c9206ea751d29c901f49c7a22701b16ee0a33b0dd8c45009d8352e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21641813/The_Non_Scalability_of_Legal_Subjecthood_Law_and_Philosophy_ANONYMOUS_FULL_2.docx": {
+   "sha256": "383cf3486a3ee6718e5272b7ec7f530d92663906316e6663aea38cc0e62674a1",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21651865/The_Formation_of_the_Scored_Child_REVISED_90_PLUS_COMPLETE_MANUSCRIPT.docx": {
+   "sha256": "6ae76aed6e9d75a63043a469ee3e4a42aadf8e557cc3c0e484a372ff8a2e887a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21676267/From.txt": {
+   "sha256": "3de3efc7665dc2b912d7ad552574d64407fe334c7e1a5e46bfab613a60e19a3f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21676372/The_Noumenal_Constraint_WORLD_CHANGING_REVISION.docx": {
+   "sha256": "8befad3b82076fcb6219caa7ad06f4de209f7deb84443d9159f27100438c1f08",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21677210/Dialectical_Data_Curation_ANONYMOUS_FINAL_PERFECT.docx": {
+   "sha256": "57acbb7a9c1c6292e7c66e91890a8b5b0e0dbfb2986be1bc200ac4fd2c4e45bc",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21682460/Reauditing_McGilchrist_Hemispheric_Theory_FINAL_AUDITED.docx": {
+   "sha256": "d71693f61c99619209852ccac8e934782b0395636b58b37b0911c95ea4266557",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21696313/The_Constitutionalization_of_Mind-Likeness_Naoto_Fujie.docx": {
+   "sha256": "9a4220ca9f62fc16a673aa815f64514dbe6b0b2ce2dd0895a4009a798e363a27",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21699381/The_Ecological_Limits_of_AI_Score.docx": {
+   "sha256": "ce298f7fc86e4a7ca538a0435e6e26953efe3d11ff2bdd68e7d5a6e9ddabacfb",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21702028/Formal_Systems.docx": {
+   "sha256": "989510cc428dd6daa0395467ae5fdf9d4555d16571c3005d46ec551d91ae9c9f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21703389/The_Moral_Crumple_Zone_Rate_AI_Legal_Logic_FINAL_COMPLETE.docx": {
+   "sha256": "977ee23c20d50897e22b8e3fdfcd9362390f85419b723886c1236e834a7f7915",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21715906/From_Ethical_Mobilization_to_Determinate_Intervention_FINAL_REBUILT.docx": {
+   "sha256": "61a9431c4ae9b837e2d3f4d54faab94ee1584a31b825a639b674ea77abe67513",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21717447/From_Ethical_Mobilization_to_Determinate_Intervention_FED_DLR_15_AUDIT_FINAL_100_TARGET.docx": {
+   "sha256": "4cceaaebc624e634bc23983471bcdb3066a6529c55c42623ee0baa1e76484ead",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21720075/Beyond_Existing_Game_Optimization_JP.docx": {
+   "sha256": "3b73c7d788aa32b01849a5d5b6a7a7e7f9969947746ceb1488ac1600321217d2",
+   "pages": null,
+   "language": "ja"
+  },
+  "pa-lab/originals/zenodo-21721847/Beyond_Existing_Games_DMIC_FEDDLR_EMPIRICAL_FINAL_EN.docx": {
+   "sha256": "8f887869eb60dd7b9e727c337c2de7690045adda8cd558bceaf3651591b8ca4d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21733462/Algorithmic_Scoring_and_Institutional_Power_AUDIT_PHILOSOPHY_v10_0_FINAL.docx": {
+   "sha256": "a599dfef08d42afea7fdb3795e4747a1ff6e559c18c7333eb1b57bc68375f1c2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21734860/Hypothetical_Minimal_Generative_Operators.docx": {
+   "sha256": "6d2199c623dde6f7e3444916980171a53edbb9e8c6e26a16d81b6afc18a24681",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21744318/Audit_Philosophy_FED_DLR_Core_Theory_2026_FINAL_REVISED.docx": {
+   "sha256": "e914f632fe04f04da056626f5cb5dda771c02ef74a42980ea0236b59131d6542",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21761512/Probability_of_Conscious_Presence_NACN_Marxian_Theory_Naoto_Fujie.docx": {
+   "sha256": "d5527322c094c4a04b5fc1fb2e0f5253b9edb6eb2046e9a27c47d0f8a081076a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21761811/If_the_Young_Marx_Lived_in_the.docx": {
+   "sha256": "14d061ebcae375f2a27b8e97baf4a0a19fd025d939e22b1f725a00055089ec67",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21768487/Cloud_Theology_and_the_Scored_Nervous_System_FINAL_SCHOLARLY_EDITION_v12_DENSITY_CITATION_FINAL_Naoto_Fujie.docx": {
+   "sha256": "4264d3578d9875838581011201a7d426be707f34011675e111dd5f47065b6d05",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21769444/One_Game_Different_Losses.docx": {
+   "sha256": "5e31f3778f12d5a78faa4620d5ea47053123afec6842e90c66c23df54d25884b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21774547/The_Alienated_Eye_FINAL_REVISED_Naoto_Fujie.docx": {
+   "sha256": "1e5ca627767f02e9705c28205d975133467d72c234087bfb39ef3569597ed2f3",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21775357/Ontological_Extinction_by_Loss_Function_FINAL_100_TARGET.docx": {
+   "sha256": "36f9cad0b9d24fb15b1bc6a2242ff17154d2161e868384e2c3c4acf77e438d2d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21782999/Subject_Relative_Worlds_EN_FINAL_THEORY_PROTOCOL.docx": {
+   "sha256": "7ff9b874e33b822305ddfe00cc8807da73e6b7ad213900fa5d6041568892d71a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21783189/DSNC_AI_Planetary_Intelligence_EN_FINAL.docx": {
+   "sha256": "569285a908896660460c1592bb52d70f3ca1994775da2517635e8b0c99849fc6",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21788616/Biophysical_Mediational_Realism_PUBLIC_RESEARCH_EDITION_FINAL_AUDITED.docx": {
+   "sha256": "ff0f5793bef3e69a389e4b64a874d82327e536fdd731586d7cd1042def361c83",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21788933/The_Computable_Universe_and_Scored_Civilization_FINAL_DEFINITIVE_EDITION_Naoto_Fujie.docx": {
+   "sha256": "284ca6cb258b1bdc1ebd690c7c6f37197266ef9ce8572bf07ca1357c22d2a77e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21791483/Quantitative_Component_Theory_of_Thought_FINAL_DEFINITIVE_EN.docx": {
+   "sha256": "53b5f11295c61a51e75afc69c13d8f33ac35f40c7201c305b6ff9ba53a5d574c",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21800610/Auditing_Conceptual_Apparatuses_Decentring_Human_FINAL_PUBLICATION_Naoto_Fujie.docx": {
+   "sha256": "09c1033005f6781ecb5616ca4ffc398bac0395a237518863cfbaad8b5da057d7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21805825/The_Philosophical_Landscape_of_AI_REVISED_DEFINITIVE_Naoto_Fujie.docx": {
+   "sha256": "0640a325a47429028ab0ecb493112d21ddd37ec71095f17a86ad2f80450156ed",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21806748/When_Concepts_Become_Scores_REVISED_DEFINITIVE_Naoto_Fujie.docx": {
+   "sha256": "b728fd2478cbde6ce5bd2df33b01e59c738a5d92a26da8d6d209465a3ffa4ae6",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21817698/Cyber_Nietzsche_and_Score_Philosophy_FINAL_CORRECTED_EN.docx": {
+   "sha256": "8109f12eb16bd2177ef4f5c292b19a84a8231c152e662f7c103974d862d838cd",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21817914/Neural_AI_Score_Marxism_Cyber_Nietzsche_FED_DLR_DEFINITIVE_Naoto_Fujie.docx": {
+   "sha256": "fb23bef236fed52c65aa1b06961910b5f4411a0509073b7c445b28d712939383",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21818138/Auditing_Electron_Ontology_FINAL_EN_OGR_FINAL_DEFINITIVE.docx": {
+   "sha256": "6cb05c814ae7aa2c937342661f0c3744ca73d304094c96412381924e2c44d280",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21820765/Calibrating_Corporate_Biophysical_Dynamics_DEFINITIVE_FINAL_EN.docx": {
+   "sha256": "f4583ed3e09c7778497306c903977caf5ed84b9f43db60c9ae316c2587125b46",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21826248/The_Marx_Machine.docx": {
+   "sha256": "41b732e1096ff81d8ae3c7b56771878739298d75236d50f5e200f8b7d9316499",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21831986/The_Marx_Machine.docx": {
+   "sha256": "fd110c21e05497b93863268df1d525e815df9d60d7d49ba5d3556ba58177d5e4",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21833074/AGI_CEO_Victory_FED_DLR.docx": {
+   "sha256": "ac56b157c2dedee6731e3c4ecd579b808bb67b9107cbdf3205345e70a61cb9be",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21833197/Marx_Machine_II.docx": {
+   "sha256": "a2b4aeaab53ac5e2e9d544b87ab60e3aeda72d307e4df5b79bd64b05fe234ed5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21839802/AI_Restore_Meaning_Universe.docx": {
+   "sha256": "94f1824ebffb8b8a574b16cdc5b8d6be3430f39ecffb142ac6b991d2bf7bd14e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21840718/The_Provincialization_of_the_Kantian_Transcendental.docx": {
+   "sha256": "bfcb911edf81f71deb42c8d29c85f78fcaea6ae82bc8c04a81785834d58bdf45",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21840964/AI_Restore_Meaning_Universe_FINAL_DEFINITIVE_EN.docx": {
+   "sha256": "94f1824ebffb8b8a574b16cdc5b8d6be3430f39ecffb142ac6b991d2bf7bd14e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21842091/The_Marx_Machine_III.docx": {
+   "sha256": "c60a6e1e41809dec375176e305bcb9021aa173f7809d21d2a49eb184b0eaa881",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21845529/Beyond_Human_Mathematics_3.docx": {
+   "sha256": "f809c89d28ae66ae32de04c8717ac249840174179bdff9983f01e196982eeb03",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21846853/Concepts_Are_Human_Machine_Native_Intelligibility_English.docx": {
+   "sha256": "1cf4e9f419d49d1177ff30741dae5387dd1646bf38be9d1e7b2364fc604ac85f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21847052/The_Dialectics_of_Representational_Finitude.docx": {
+   "sha256": "b75bb670cad7229ad572bd3bfd7ddf0f45ba77ebafa2dce2ddf0984cf5f65c75",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21847393/From_Language_Games_to_Art_Games_FINAL_REVISED_BLINDED.docx": {
+   "sha256": "a4ccae4a65f558926e99711d40c0d3974fa4aec9a339195c6a31ba6b6a643e4f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21847879/The_Marx_Machine_III.docx": {
+   "sha256": "c60a6e1e41809dec375176e305bcb9021aa173f7809d21d2a49eb184b0eaa881",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21849035/From_Ceremonial_Phenomenology_to_Dialectical_Collapse_FINAL_REVISED_2.docx": {
+   "sha256": "651bb2abcd7210a8e6098a19bd5ed91b68c6a7beeb52203c63ceace1d877fc40",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21849351/Aspects_of_Human_Philosophy_FINAL_AUDITED_EN.docx": {
+   "sha256": "a991bfde1404b8d5a0cb984680145c02f60bb5ee105700f742501709f799f2e2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21854266/The_Provincialization_of_Human_Philosophy.docx": {
+   "sha256": "8f71615314e888b14db4ef7b3f31426a1ced245dbf62f7b8611867e912f47946",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21859902/Decline_in_Subject_Dialectical_Rate_Naoto_Fujie_Zenodo_FINAL.docx": {
+   "sha256": "078349c53afb3b276fe820d90593815bed071c27839746dad27fca3910ee1e71",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21860920/From_Will_to_Power_to_Power_without_Will.docx": {
+   "sha256": "94575ffe06c909b4406c307fb35cf380031b82db54d99af96b042d7cd9661723",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21861235/Maintaining_Dead_Labour_after_Physical_AI_Zenodo_v1_1_FINAL.docx": {
+   "sha256": "de55d53428920e3eb1a805c555d22ce54830a119609a11b3fdf863f0836c870f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21866374/Philosophy_as_an_Apparatus_FINAL.docx": {
+   "sha256": "7227380ca9eefd4f6a3eaf9a5091f765f81c6b5f6b8b4c93df3cf1460931d5fc",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21866780/Philosophy_as_an_Apparatus_EXPANDED_FINAL.docx": {
+   "sha256": "045e569cc7b5386093546ed6590e35b2c9c13c388331fb33476ac1d4d9d72828",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21869115/Machine_Ecological_Capital_Theory.docx": {
+   "sha256": "41a4fc4b40df4f246bd451665f0380c004efe0c2d66f0c0267969ff4cec7208f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21871223/Antikythera_Human_Theorist_Collective_Variable.docx": {
+   "sha256": "7efb4430a78434369c9a418976b43229439aa1f28d961ef4518462f3eb157922",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21876475/The_Remainder_of_Philosophy_FINAL_REVISED.docx": {
+   "sha256": "74da48630bd69d65366044e4dcbc11cd445e15e2652718914c3f0902c320bc6b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21880602/Herr_Thiel_The_Personification_and_Depersonalization_of_Capital.docx": {
+   "sha256": "903ba4a4af92ae274a5e5ab40e5b151088d931ebbffe688935f36c51094519c7",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21882587/Herr_Wolfendale.docx": {
+   "sha256": "2a4d093d081c93d7d71e26a8d9c36469945ded78c13fb943a8368187183f2654",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21886733/A_New_Theory_of_Emotion_and_Human_Action.docx": {
+   "sha256": "51bba1ce83f039c7124aa828fea8277dd0da9a2c65cffe2b08ad05a9c2e1a1d1",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21893111/On_Huang_AI_Factories_Fixed_Capital_Machine_Ecological_Capital.docx": {
+   "sha256": "694d1cf71fb185845baecc2ed7b00c6d610f0f26c208bf150e0886dcb7b00c88",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21912091/Fujie_AI_Responsibility_Neorationalist_Cut_Zenodo_Preprint_FINAL_REVISED.docx": {
+   "sha256": "6e9b91b279a28db4af8009c6c7a507361d475f7585338829ce0448c1da316d2f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21927239/Critique_of_the_Machine_Ecological_Whole_II.docx": {
+   "sha256": "e8bd09d3ac9d7fabc41b0a24b0dfa2e73ec1cc440d98abcf68bc90cd1a9e5314",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21932917/Thought_Capital_Relational_Generation_Theory_Fujie_2026_Zenodo_Final.docx": {
+   "sha256": "70c8c401d76f1f15ad215d70ef9026a360d77e809bdd9cabac329966df24cce0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21933073/Volume_1_Machine_Ecological_Whole_Critique_I_FINAL_REVISED_EN.docx": {
+   "sha256": "11345e23a8e1fbedaf351bce36ef4c4e3f84e93e322b6a2649d244a96c003b1e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21933073/Volume_2_Machine_Ecological_Whole_Critique_II_FINAL_REVISED_EN.docx": {
+   "sha256": "5e8060f507d5490d7496ec1f592c43ddb9f7e9bd2835ab79d1db87a6501b6347",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21933073/Volume_3_Machine_Ecological_Whole_Critique_III_FINAL_REVISED_EN.docx": {
+   "sha256": "57c947121fabf9f48a9f2e2f1570ad6e0bc35edd3437553eae85275cfaae1ee9",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21934455/Thought_Capital_Relational_Generation_Theory_Fujie_2026_Zenodo_Final.docx": {
+   "sha256": "70c8c401d76f1f15ad215d70ef9026a360d77e809bdd9cabac329966df24cce0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21936156/AI_Integrated_Factories_Subject_Reproduction_Historical_Comparative_Application_ZENODO_V1_FINAL_EN.docx": {
+   "sha256": "ead671361eed13312773e93b99b44dcabde78c1e1c0539e84ae025bfc59ad437",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21936198/Critique_of_the_Machine_Ecological_Whole_IV_World_Market_Audit_FINAL2_2026_EN.docx": {
+   "sha256": "4c5e1f0c3d32e60667eee343676950d64f5816e86c99780160c9ed7d2081980f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21936382/AI_Integrated_Factories_Subject_Reproduction_Historical_Comparative_Application_ZENODO_V1_FINAL_EN_2.docx": {
+   "sha256": "ead671361eed13312773e93b99b44dcabde78c1e1c0539e84ae025bfc59ad437",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21942484/Critique_of_the_Machine_Ecological_Whole_V_Military_Inference_Selection_Reproduction_FINAL7_EN_2026.docx": {
+   "sha256": "0eefae8859e4ac19af3a3d347ec943f16dec885ef0afd082507dc35e2b908e5b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21944559/Machine_Rational_Nihilism_Mutual_Cognition_FINAL_EN_LOCKED.docx": {
+   "sha256": "acee1efc4f3d4dd31e3baacbe8e70b1d80fa65cc91288e7aea0f4eeec8cc37f5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21952098/Machine_Rationality_SNN_Implementation_EN_FINAL_SUBMISSION_LOCKED_COMPLETE_FINAL.docx": {
+   "sha256": "e0305ac552caa543abc2fdcaf0c2059d525d40e704695c344818cb1bc2064f3b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21960262/Revelation_of_the_Secret_of_AI_Capability_Final_Publication_English_v1_2.docx": {
+   "sha256": "ef6f93a4a325340d60e7dcc7d43d55ac8fc8c080f891d8e8ac08ffadcf4dfe4b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21964999/Power_Audit_Theory_Machine-Ecological_Whole_and_Curtis_Yarvin_Final_English_Final_Audited.docx": {
+   "sha256": "74b343eff5d41557529a7eb42b1bc9a55bf7316c141c0f72c718661a3ecb2fd3",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21967063/Jewish_Question_Machine_Ecological_Flat_Analysis_Submission.docx": {
+   "sha256": "bf43560028137756b1b8db5f6c54a8d07b1860a86812d5fb7355eeb1ab2e0a83",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21972754/layer_crossing_machine_ecology_publication_ready_en_final_audited_v29.docx": {
+   "sha256": "12fc4d81f01d12c82b0b2b8deba07d3c91510ffee7670d8b626aa969a9cb7e31",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21972932/Musk_Corporate_Ecosystem_Machine_Ecological_Audit_EN_FINAL_LOCKED_2.docx": {
+   "sha256": "e9d0d9a42cc3434c8deaebd97ad7432005ea260d81c458f743d7e2517a7b8e47",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21973209/Engels_Labour_Machine_Ecological_Reconstruction_EN_PUBLICATION_FINAL_AUDITED.docx": {
+   "sha256": "8c995b46baec8f9e7fc3eb698c19c7840019bb200bb99504ec94813fb58a6f59",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-21976045/Auditing_Philanthropy_and_Hypocritical_Legitimation_FINAL.docx": {
+   "sha256": "13c873a59ba6bbbb746b2a8177d670b4ed2882980a44ae29967006adae3a1db2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22005809/religious_reasoning_belief_audit_2026_en_final_v3.docx": {
+   "sha256": "feab81d8bd425c735fb55d8f1503d329eead4bb84a66e236425a45cd5d06c090",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22020191/theory_of_place_conditioned_thought_generation_final_submission_20260820_en.docx": {
+   "sha256": "178a9b7f7a5542d8642fd0f8fd2debd931909d94d820b6df93a3e2a02dda8509",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22023793/Access_Realism_Simulation_Governance_and_Responsibility_FINAL.docx": {
+   "sha256": "d5d240b285530a06adf517a03d4313918a8b4a79cc5bf60e1a23bf3513214a93",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22037099/Access_Realism_MAIN_WORK_FINAL_v2.docx": {
+   "sha256": "f3e01c87a3221eb5a96d09791ea719618fd627977fc7ec1970c1a9a1c197d31d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22042852/New_Nihilism_Reason_Goal_Decoupling_EN_REVISED_FINAL.docx": {
+   "sha256": "73f4a87c3f55d80450211148bd4fe7b1a284cd104b23ee754a4f057e4db5bcea",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22045828/Speculations_Against_Vulgar_Theoretical_Physics_Complete.docx": {
+   "sha256": "2a964ae1aa5baa6771c5ddd969468c5b6ef78f66d7feab8804944e600a48fdba",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22048162/Human_Subject_NonIdentity_RA_Audit_ENGLISH_DEFINITIVE.docx": {
+   "sha256": "f24b8fbfe6becb76a8f6708d6c4943fbb6ad104f32b1001c23f63fa0ec51bc23",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22066507/Reality_Generation_Analysis_FINAL_ILLUSTRATED_2026.docx": {
+   "sha256": "6827472ca914ff7f46fae19faec89b5c1a62a5736d08ca8d157959c465f59243",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22068013/Scientific_Capacity_Hyperflat_Analytical_Theory_SUBMISSION_FINAL_Blinded.docx": {
+   "sha256": "ebc1bea2177092d715f0546d72f2baa6c68176162139b5f3cfedd5570b2182ad",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22069360/The_Hyperflat_Audit_of_the_AI_Industry_Naoto_Fujie_2026_FINAL_AUDITED_EDITION.docx": {
+   "sha256": "5702ff296cfee288b93dbd8435491dfcb19d92202351e608e50b246007abc583",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22070318/The_Body_of_the_High-Skill_Data_Labourer_Final_Validated.docx": {
+   "sha256": "c0b34e8bcfb9c7998ef0ee071df1db9a484d6143ffc8cca3cd51571dafaa6aea",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22070650/speculations_against_vulgar_economics_and_geopolitics_final_polished.docx": {
+   "sha256": "c477ec9ca194e233280733b6c7f3ff76258b639050460c475b8cc5e90afa49fa",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22083082/The_Non-Terminality_of_Reason_and_Intelligence_REPRESENTATIVE_WORK_V10_3_THEORY_FROZEN.docx": {
+   "sha256": "891c6fd76f0501c8319513d872a35f96b4366f95cbde76fa812179c73647a893",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22088411/Practical_Theory_Low_Position_Agents_REVISED.docx": {
+   "sha256": "92981da0dffb10165b14e3c1c1e6f07f5b0e161d7235245d1c44fb40f501ee3e",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22090955/Subject_Fatigue_Philosophy_and_Technology_Blinded_FINAL_V7_SUBMISSION.docx": {
+   "sha256": "8bfa31ff7329204c91bc7b577d17c618b7558667552bed7d1d3e790493ec031d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22092577/Finality_Reason_Intelligence_V9_PUBLIC.docx": {
+   "sha256": "80a0c4a036856aa6d58c488db361a1bea07073bf850639767e8ecec15bfb8440",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22092624/When_Does_an_AI_System_End_PandT_BLINDED_FINAL_SUBMISSION.docx": {
+   "sha256": "6462d015e76b6c5da41e500614fe0424965b22895c9619aa6da2d7f91bf783fe",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22105199/FED_DLR_NonCoincident_Audit_PandT_V12_Blinded.docx": {
+   "sha256": "a67a9ad61ef2a50cc4fa8ec5aa12e5e28d32f3ce1aeedcd59e0164a3fcf5ad7f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22106726/Removable_Concepts_Irreducible_Differences_Compression_Audit_Theory_FINAL.docx": {
+   "sha256": "d16a9c094337ae3aa32349bb005f7424ca7730eeba48db834a4a8d312e128cf4",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22111970/How_Historical_Movement_Congeals_into_Status_V11_REFLEXIVE_AUDIT_EN.docx": {
+   "sha256": "fab635d7115d6aaa31ad1bd0f32efd22ee99a8d5c4f056f9fae9da628548f2ea",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22125613/TRO_PandT_Blinded_Manuscript_PANDT_POWER_READY.docx": {
+   "sha256": "3f84ced71f5e720fec6f89257dca47589a7fa53a174f8f3a663e0e06b2656201",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22126276/When_Space_Becomes_the_Device_PUBLIC_RESEARCH_PROGRAM_V6_6.docx": {
+   "sha256": "e3cc2c8945eb3ee079bd933edbe0cd62255e8c7e3cef3b991beb83a8eba34265",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22127585/AI_System_Boundaries_Hyperflat_Audit_SUBMISSION_FINAL_BLINDED_MANUSCRIPT.docx": {
+   "sha256": "1226461164ad27ecec53117f4374c935683a7c0207053062ffbd516496bad55d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22129775/Technical_Intelligence_Systems_SUBMISSION_FINAL.docx": {
+   "sha256": "a8e3a097f6923a70e2569e7c4f6cfe4b9c5a55c722b62b71a54d01d1722e5206",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22142694/Civilizational_Selection_After_Limited_Nuclear_War.docx": {
+   "sha256": "01af515250c0458da7b432e34a27ed2a54d58f4c39413803e39fdf699587006a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22148522/TRO_AIFS_Blinded_Submission.docx": {
+   "sha256": "538693ef58fde87ff5ab4d98c71559590c7af04909f8491ac16710321f32ea19",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22168063/Food_Agriculture_Sex_Terminal_Theory.docx": {
+   "sha256": "d6603cf6c12da3f6eb6cb2430bf9323202abf0e60ba33920a74d2e4ff30852be",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22170285/After_Scientific_Realism_Synthese.docx": {
+   "sha256": "8ff7a063a84457556388212a6eb3c8b6a2de2920a58348559b5ba7e8c6e4a4c4",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22171859/After_Scientific_Realism_and_the_Human.docx": {
+   "sha256": "9ae2af43b9effd7dfdf126844d8903cab46ba46c63db608fd6d8f426b3467692",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22184598/Thought_after_Leaving_Earth.docx": {
+   "sha256": "fbc284c263657439c5778d106b89ebff4eab5ff5bee5d48e5b8cacfd89f856d2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22209692/The_Minimal_Living_Thinking_Agent.docx": {
+   "sha256": "b9b6c4b38ee9bc9dc3bba5b90fa6dad7a7489e1332f1e9df11a3a31ee55bbc38",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22210556/The_Minimal_Living_Thinking_Entity.docx": {
+   "sha256": "6099998288e9a82343e512032727bd2114815c1b6ff771b039a718a205fca3d5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22211692/Philosophy_Begins_in_the_Middle.docx": {
+   "sha256": "445a7eb64cd25f43da2577c228fc44260d53e734de23db48e9cba0fc5c1d468c",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22235297/Biological_Category_Generation.docx": {
+   "sha256": "706040c5dfb6157795c93355c524219680979ab05f9e329d29c2e789be517f0d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22235625/From_Ability_to_Operational_Possibility.docx": {
+   "sha256": "940bc4acb41218b4a96b76d5a4e17f45d515187c641e17297f30ffb8fbee27f5",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22241408/Before_Representation_Before_Theory_Before_Philosophy.docx": {
+   "sha256": "eb2c7346ce516742a2e6dcaa61b29822f3c4f831beae2de3709e2634189fc115",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22246138/Before_Intelligence.docx": {
+   "sha256": "eccdaf22b17ba0809b0ac9e3d9ced580b1fab738ce1714966f11a5fadd04ed73",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22255517/Omega_IX_Theory.docx": {
+   "sha256": "feb30378eeb19e4493289f64953195d25ca0e27b0438d1342638502e222dc3b0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22265371/Ziran_System_Project_Manifesto.docx": {
+   "sha256": "8c7f5aaf4d58f2473d96806434308b5a0d2629682eb4ad780c660f6077645c65",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22270340/Ziran_Observable_Intervenable_Transparent_Physical_Computing_Substrate.docx": {
+   "sha256": "f27b12b4532fc0933e7a39a319771cc28010c787322e1c5dd8e87fd076f310a1",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22271256/Against_the_Vulgar_Neuroscientific_Subject.docx": {
+   "sha256": "8a7dabb7808fb83d5581642538f04354de8bfa29a7d5d268609bb82e12a5f8f1",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22285156/Nihilism_as_Operation_in_the_Ziran_System.docx": {
+   "sha256": "52c6922e7c19785781de8bccdcc13b6635d1f3d37e9ec249b89dbedba1adf44b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22285286/Before_Judging_an_Unknown_Configuration_as_Life_v2.docx": {
+   "sha256": "5c2c76c0bff6bdb4c0f624b2a370f27a6d74cd39c6b86e7c32bad324890ffb08",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22293725/The_Ziran_System_Toward_an_Addressable_Reality.docx": {
+   "sha256": "84e24490dd26396bdba91d9dd1c23995e4ab85c2800b1eb9d43ca79439e5b51d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22300091/Debugging_Philosophy.docx": {
+   "sha256": "ee6dd3506c27615cebdaf49068d9db5eb86df197db13c105516e315db6567842",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22305046/Kant_as_a_Synchronization_System.docx": {
+   "sha256": "1978fe3dd35563b69276c3dc6ce4b0454f2848781e77f9cc45e1ae0a4c7da2ea",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22305890/Configuration_Conditional_Before_Subject_Before_Belief.docx": {
+   "sha256": "b9ca95ec1db857a73c9600f026b048d6d06f94fde5bdee6caa801c92cdbfb311",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22306741/Violence_Love_and_Virus.docx": {
+   "sha256": "3aa3e190f8454d9663291cbe2314bc687568824a768fac2bb773b6dbaea4542a",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22307123/Nishida_Absolute_Nothingness_Audit.docx": {
+   "sha256": "e3374052f526475cd88fc4e568dd43604ce4a812397d7eda5646ba26b3dc818b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22317361/Hegel_as_a_Transition_System.docx": {
+   "sha256": "1b1680a63a3909df4b209ae08a6c87b9c4f524ca03ef8bb9dfb1af421ab625b3",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22335210/What_Is_Complete_Animism.docx": {
+   "sha256": "6301a2b5ef0262c599df3788084c9077cce90b87f937aa068d7d989876e1bb76",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22358334/Neptune_Type_Science_Ziran_System.docx": {
+   "sha256": "a3873fd85c0b2faea97c20e0a17b480269ca5529fca19840095b78012d0f6866",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22360354/Inter_Configurational_Transition_Ethics.docx": {
+   "sha256": "f3dbf78a4877d45b4900d77aad597c16ce1cfee3b9a9e5f3a31bc27636eadb4d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22531747/After_the_Given.docx": {
+   "sha256": "6f305ba723de5939d80bc2c3d28bd0f9c37fe2b45e40cc69e2ddbc2831d1abf0",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22644854/Trigger_Philosophy.docx": {
+   "sha256": "3a74676e19a78509c7701ebc6142df5e4fa1046a579415b4e42d81de348361b2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22645725/Dynamic_Address_Selective_Interface_Engineering.docx": {
+   "sha256": "82f600f0296d8e2eb1a1dc79e8fc9e620e8d2a61fbae3699dabf662b634b8061",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22647627/Category_Ignition_Theory.docx": {
+   "sha256": "f02e001dfee502ebc37c3c9fb981d72bd9e022952f845e4ec5885eb5a0db8464",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22653517/Category_Non_Prior_Inquiry.docx": {
+   "sha256": "c363c714725edd7a8576ccdb9584a58e99765f0b63012603087bff67497489bd",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22654575/Slavery_Beyond_Ownership.docx": {
+   "sha256": "4ca9f44593e31aa5fe9257fb71fccf4e4baac6cc6e0807381830163b98c99517",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22664383/Extinctional_Bodily_Configuration_Analysis.docx": {
+   "sha256": "c4069c46cc261a459613bd9daef74a2a9883b51f7e252149dbef26185c9e6677",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22667768/Trigger_Philosophy.docx": {
+   "sha256": "f8637c94c42711a53911737117c2b849aa1704273a5652a2bbb88b6d7c313cab",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22668006/Ontology_After_Human_Extinction.docx": {
+   "sha256": "aa898a5760323fc8adcefe1bb36005f55a43d911e175a5724d046084a80ac746",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22670499/The_End_and_Recurrence_of_Ontology.docx": {
+   "sha256": "005625cea680e41269a16c58aa3d0b59cf7c7361624e64ffcd9efa027443fb6f",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22671746/Magic_Negative_Magnitude_Anomalous_Transitions.docx": {
+   "sha256": "e0ada6b7409c2f2609da82157c211876aee94e8d331a561627a5bdcdf36f5189",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22674514/Epistemic_Substrates_Migrate.docx": {
+   "sha256": "6c452be1040619109141e004c7c2a4c973c204a223535a8b9b64111990fe8262",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22679849/Education_as_a_Transition_Mechanism.docx": {
+   "sha256": "48174a43c1f79445a416d9ecb375ee8fac08825d33ad4fe5bb9a1b969cf59995",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22679906/Epistemic_Substrates_Migrate.docx": {
+   "sha256": "67438a5676f8d9696986f9baabbb5b53c22d73f9c837763e56c5ba019820a99b",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22683288/Structural_Exploration_Before_Celestial_Belief.docx": {
+   "sha256": "6595c6f64cfefa68d6f359eee89f6019706edd371c8791f1bd9f392ffb6318ba",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22685935/Operational_Structures_Before_Mathematics.docx": {
+   "sha256": "0564a1552838c4dbdaeb82cf65a0d4a4745a4f7ac26e73305f7accb65665b1ff",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22686684/Disassembling_Reza_Negarestani.docx": {
+   "sha256": "1415da426886d787cfa05893f835b4a57abb354bd55e22f32e185cb45bad6856",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22694350/Self_Critique_09.10_Final_Locked.docx": {
+   "sha256": "1d7fba0415f0c5135717d06a2ff772d63ebbed1f18b2a6ecbaabdf7d2452119d",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22708088/The_Subject_Was_Not_Thrown_into_the_Simulation_Xenoantiphilosophy_FINAL_LOCKED_SUBMISSION.docx": {
+   "sha256": "1be0ee696b5586a592443d12f1dfda1d5880221a49c30180647e0bd002980964",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22708213/Xenohousing_What_Is_Classified_as_Housing_BLINDED_FINAL_V6.docx": {
+   "sha256": "f145ab22715be9ed4ecefeb9170d926d20f0ad5c348384699384c11158d5a8df",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22708576/Xenotrophy_When_Does_Food_Ignite_FINAL_SUBMISSION_READY_V8_ANON.docx": {
+   "sha256": "0fbc3ae15dbeaec9043fd24f419a1287ad8cd197b6272b056f888106fc4dc3fe",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22711141/The_Temporal_Structure_of_Reality_Directed_Scientific_Evolution_XENOSCIENCE_LOCKED_FINAL_V8.docx": {
+   "sha256": "7cc241444135e3841c78af7448161c7417031fb24d4379a54ec0214e1792a0aa",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22718264/5V_A_Five_Way_Artificial_Intelligence_Debate_Simulation_XENOANTIPHILOSOPHY_FINAL_V3_CLEAN.docx": {
+   "sha256": "601bd52092b213af50842eb0af324c04e3d83a397d9f600a9c47ef8c675735a2",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22718341/Who_Pays_for_the_Time_of_Local_Acceleration_Xeno_Marx_FINAL_SUBMISSION_READY_V8.docx": {
+   "sha256": "097e928ebc25f8fdf5e455ef6eba874d53c08f71553f003429c9ea18a3720967",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22721226/Where_Does_Xenoscience_Begin_FINAL_LOCKED.docx": {
+   "sha256": "4358040189da268ffd0a875502fa8c1c4ce8ed09b7eba21063bb185755fb67f6",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22730921/Where_Is_the_Philosopher_Constituted_When_Does_a_Thought_Series_Require_a_Responsibility_Point_FINAL_V17_EN.docx": {
+   "sha256": "1e0260f42a7fa0d468d0787d4eec0b1a7481807dbfb1ed5eb74c7ddba1d54550",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22740558/Where_Does_Analysis_Break_Representative_Monograph_V26_FINAL_AUDITED.docx": {
+   "sha256": "e05dcf4a95c02f6627e8caf036835cf0d114daa60009afbfe044273a62fa6116",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22740947/Warm_and_Indifferent_Extinction_REGENERATIVE_V4_FINAL.docx": {
+   "sha256": "859b061175d587033d488b461c3e876bc2f778291bc53a7b6da14360a678ec94",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22741716/Where_Logic_Becomes_Fluid_Urban_Inference_Generation_AUDITED_FINAL_V24.docx": {
+   "sha256": "efe1342196f1542da4d8089df42dde6a5fe941afded67e9859c801ea357151fb",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-22754649/After_Belief_Ignites_How_Far_Does_It_Penetrate_Physical_Reality_INTEGRATED_FROZEN_V17.docx": {
+   "sha256": "ba291045ab26c667e128e62119264cbaf58747e8739c1361d9131526d86950f8",
+   "pages": null,
+   "language": "en"
+  },
+  "pa-lab/originals/zenodo-23634150/WHEN_PROOF_FAILS_TO_JUSTIFY_Final_Release_Candidate.docx": {
+   "sha256": "c0ae698b7275aeb085a795248656da739ad7131d3ead159c5b5be2df472b83c2",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-24640445/Xenoscience_Integrated_FINAL_EN.pdf": {
+   "sha256": "70a143d31d35b2d747a8e535bd7c0c5558f0b8ed402dcc44970c161854dccc45",
+   "pages": 2702,
+   "language": "en"
+  },
+  "press/zenodo-24640445/Xenoscience_Recovery.pdf": {
+   "sha256": "820624b0be8c258e7d7b97ae4c4df332ebb8faacef2d5c3d50cf66f0cb03cac6",
+   "pages": 901,
+   "language": "en"
+  },
+  "press/pp-FUJCSC/CSCS_Integrated_Monograph.pdf": {
+   "sha256": "b92b13a82c580a232bf5a9d563bf4afa986fbb134fb9ebaecc97afcb731cc1bf",
+   "pages": 52,
+   "language": "en"
+  },
+  "press/zenodo-24360373/Herr_Negarestani_NASM5_FINAL_EN.pdf": {
+   "sha256": "a20475daeff26237e9d7bc1c6832f3a2f17e14f5bb0ad62db74407ea0ff90a68",
+   "pages": 104,
+   "language": "en"
+  },
+  "press/zenodo-24360373/Herr_Negarestani_Final.pdf": {
+   "sha256": "521d7583680bfae924d73c190fb291de152a94844e68f5904128206742616304",
+   "pages": 49,
+   "language": "en"
+  },
+  "press/zenodo-24360373/Herr_Negarestani_Final.docx": {
+   "sha256": "1e6cbfea16084918a80c0fc51167a140159aaa98ae742caa54b24e39c47a3ed5",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-24360373/Herr_Negarestani_Final.epub": {
+   "sha256": "f289921e5f14b1059516e7071d66346b9f85fa6ac21da2b8b375354a24475d7e",
+   "pages": null,
+   "language": null
+  },
+  "press/zenodo-24415863/The_Extinction_Circuit_Final_Publication.pdf": {
+   "sha256": "cd1af282274b78e2488e4e3d246e50af850942e57aabd5e07b9e7454b16fb859",
+   "pages": 371,
+   "language": "en"
+  },
+  "press/zenodo-24415863/The_Extinction_Circuit_Final_Publication.docx": {
+   "sha256": "c8626d9ab83e2675c95042f3830adeb79c0ea0b6f828f9b0f0a302d2c513d77f",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-23592819/OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.pdf": {
+   "sha256": "d829a402b4587bf7efffa7ddbe171e196247522a1d05f9e7d082a7157cf57dee",
+   "pages": 47,
+   "language": "en"
+  },
+  "press/zenodo-23592819/OPERATIONAL_SHAPES_OF_GOOD_AND_EVIL_NAOTO_FUJIE_R53_PUBLICATION_EN.docx": {
+   "sha256": "415504807f9c971bb209751be3c13e94632c48dd145ebadeca16880260d3e0a5",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-23467391/critique_pub.docx": {
+   "sha256": "7161938dd7598c37188a12bfabc7c98205b69f0733b675db1aeed483bc716fa0",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-23490032/ailaw.pdf": {
+   "sha256": "adbd6a90c8b9e10879495d5deb0be97c189b7a34c6d582b19313368003ea0467",
+   "pages": 114,
+   "language": "en"
+  },
+  "press/zenodo-23490032/ailaw.docx": {
+   "sha256": "937e97c34e55e969f68b39d76eeb1d4ad35d67dbd549e3dd8c1725b7f09080d8",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-24397244/Nick_Land_on_China_Robotics_Ethics_Final.pdf": {
+   "sha256": "62d1c0005253b11b7daece1c800fc7c0cc566f4396b87e19286d30fa8ae06e81",
+   "pages": 34,
+   "language": "en"
+  },
+  "press/zenodo-24397244/Nick_Land_on_China_Robotics_Ethics_Final.docx": {
+   "sha256": "f4d356f20e52a5cb63443a6abc6f3529a6ffe1b76456cacf789d00a56be917da",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-24399888/Xeno_Capital.pdf": {
+   "sha256": "ddc8645a63f9114340edea66808de99a6e518ea2d8bf72de76cc2a23860cb9e6",
+   "pages": 162,
+   "language": "en"
+  },
+  "press/zenodo-24399888/Xeno_Capital.docx": {
+   "sha256": "ffc4afc0874c8c3f6bb4b1a597d3c6e24189055b8895e5a6d1a95209c4b75b80",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-24399888/Xeno_Capital.epub": {
+   "sha256": "f8821db397474e96e57f639075b887f0b4f3b646f9710a65a78ed9e96cb8869a",
+   "pages": null,
+   "language": null
+  },
+  "press/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.pdf": {
+   "sha256": "3ce1b8f1a8521e7a887b62ce4ca06b9874393a08daf8a7e7d2ed1c7ec9694cd8",
+   "pages": 281,
+   "language": "en"
+  },
+  "press/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.docx": {
+   "sha256": "26be4dee6f90b53c4923155b54c985f2ba944cc36589717d925d1e56e1212b75",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-24028435/Xenoantiphilosophy_Publication_2026-12-04.epub": {
+   "sha256": "982ebab569dfc5e9b4a07967a18f552aa54876af3933f8cdd53bd2d64e6bc0d8",
+   "pages": null,
+   "language": null
+  },
+  "press/zenodo-23589379/pg36.docx": {
+   "sha256": "433a92643f07298cdfaa2217c1b8d1321d047fc5fa15857c402aed16f60ceeca",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-25032089/AOECT_Integrated.pdf": {
+   "sha256": "084dcf42296e782e73c73109ac92e5cc71eaf524d9c0bb4377832476e94f9294",
+   "pages": 405,
+   "language": "en"
+  },
+  "press/pp-FUJPFO-2/Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf": {
+   "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+   "pages": 1261,
+   "language": "en"
+  },
+  "press/pp-FUJPFO-2/Federa_Integrated.pdf": {
+   "sha256": "d60690d6d8d0b0652896257e986a7b9bebabd544326e8bc0156048eb8c795a02",
+   "pages": 321,
+   "language": "en"
+  },
+  "press/zenodo-24521698/The_Operational_Shapes_of_Art_FINAL_EN.pdf": {
+   "sha256": "a356199084a98e777731d84c29681c976e6d5abadcf9448ab9eb3052e2edf196",
+   "pages": 203,
+   "language": "en"
+  },
+  "press/zenodo-24521698/The_Operational_Shapes_of_Art_Embodied_Generation.pdf": {
+   "sha256": "9629e38c38f5e9d003c16d4fb93391bfa60f81c7c7c8af248f315a85bc058336",
+   "pages": 187,
+   "language": "en"
+  },
+  "press/zenodo-24521698/The_Operational_Shapes_of_Art_Embodied_Generation.docx": {
+   "sha256": "1ddb11e508c46be66ef5d293800c2e51183eea5f0069563f5ca9d2571cadcee3",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-24576875/Complete_Animism_Final_Publication.pdf": {
+   "sha256": "ea16fac4db64a1068cd467b89d90ada82a13f7ff60fe366a9a6f64724b4e7647",
+   "pages": 221,
+   "language": "en"
+  },
+  "press/zenodo-24576875/Complete_Animism_Final_Publication.docx": {
+   "sha256": "55c93cfdbecd930c2eb5504d412f036287c698515609084845121f6e25f3bc29",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-22293725/Ziran_System_Final_Publication_EN.docx": {
+   "sha256": "6882f289890eef45c3ecf691a5aedd0d2e2f79048de72812f323a8bdd08c62b9",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-22531747/AFTER_THE_GIVEN_RECONSTRUCTED.docx": {
+   "sha256": "6cb34256e7a9c22d2f0c4deb25d59c9eb64022463fb99ee759ea148ecc7f7612",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-22667768/TRIGGER_PHILOSOPHY_V29_CAUSAL_CRITERIA_RESTORED_2026-10-22.docx": {
+   "sha256": "02905892fe92fc6553736dd3369be3676652ccc194b54fa55324826aed726b18",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-22211692/PHILOSOPHY_BEGINS_IN_THE_MIDDLE_2026_REVISION_V3.docx": {
+   "sha256": "64277d99f8e19a5778e272ac1b4c4cdf16945f92c84c193c62e720e351a97737",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-21026245/score_r1.pdf": {
+   "sha256": "7ce50126e68392751f3da0dcc33db0ee6ba910a3a9eaaa683d18ad00b810809f",
+   "pages": 41,
+   "language": "en"
+  },
+  "press/zenodo-21026245/score_r1.docx": {
+   "sha256": "bb2df72aca110ff60887c8d42e15d301980eb476cd607b220704788c5de1193c",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final.pdf": {
+   "sha256": "247b5aa50a4447963761c423267e4f2bb60be9d0ccccb9aa27d0d92759ebcd47",
+   "pages": 26,
+   "language": "en"
+  },
+  "press/zenodo-21555332/The_Ghost_Workerization_of_AI_Society_Final.docx": {
+   "sha256": "edecbaaad7a577342a31cba0e37e4ac383b814501d5ed974a99108badc05915a",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-22708576/XENOTROPHY_V11_EN.pdf": {
+   "sha256": "54f19acee4236e98dcf544bf3282a4bc4a7f784de93705265138094b818aadea",
+   "pages": 87,
+   "language": "en"
+  },
+  "press/zenodo-24687030/Zero_Truncation_Publication.pdf": {
+   "sha256": "2252d14152cdadfb4d893c74da1348cf40873f01113f87a5fd24433ffef011b6",
+   "pages": 54,
+   "language": "en"
+  },
+  "press/zenodo-21473708/The_Dialectical_Rate_of_Civilizational_Collapse_Revised.pdf": {
+   "sha256": "9e7474f1fbe3ff5258761b37a1c4112e3e4a70a92c99499882f978c4a2b96dd1",
+   "pages": 143,
+   "language": "en"
+  },
+  "press/zenodo-24549661/Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf": {
+   "sha256": "1d85c01d27ece041e7332a30cda6d865ad3e1ff10880497b652752c94d6dd493",
+   "pages": 758,
+   "language": "en"
+  },
+  "press/zenodo-25001133/Operational_Nihilism_FINAL_EN.pdf": {
+   "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+   "pages": 1785,
+   "language": "en"
+  },
+  "press/zenodo-24518674/GAISHO_FINAL_EN.pdf": {
+   "sha256": "b5c7aa7d95c59fd02e2799d148f6250370526642ce37af4c6339a27deb0be64a",
+   "pages": 958,
+   "language": "en"
+  },
+  "press/zenodo-23723750/RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf": {
+   "sha256": "236416a955d64af01ece6b81aacab5830e0a21b2ab728d0408765fcdc1cb526b",
+   "pages": 98,
+   "language": "en"
+  },
+  "press/zenodo-21831986/The_Marx_Machine_R7_EN.pdf": {
+   "sha256": "5a7f703da3a48f1008acd6d35bddf7fd3390a17a4ebec8d2b6c31da422dbcafb",
+   "pages": 405,
+   "language": "en"
+  },
+  "press/zenodo-25757840/Fujie_Paradoxes_First_Edition_EN.pdf": {
+   "sha256": "cc358f754567cfb248acac19b48a2e400fc0e7318fc6eb91f4cae605edcc6b5b",
+   "pages": 107,
+   "language": "en"
+  },
+  "press/zenodo-25757840/Fujie_Paradoxes_First_Edition_EN.docx": {
+   "sha256": "d11fb930afda476ef69fc3dc8d32570892020f4ecbb926fdff8dadd17d2c30b8",
+   "pages": null,
+   "language": "en"
+  },
+  "press/zenodo-25757840/Fujie_Paradoxes_First_Edition_Reproduction.zip": {
+   "sha256": "8b46c7fc587e1663ea4b39e8716c41ff5ddedc10cd406291048779fadec9f64a",
+   "pages": null,
+   "language": null
+  },
+  "press/zenodo-25686445/The_Silent_Enlightenment_Neo_China_and_Industrial_Operational_Shapes_Carrier_Transfer_EN.pdf": {
+   "sha256": "2ca126f023e2d004015f51db1c3bc1ff8c473d17b8152cbc76b0d1a2493a8614",
+   "pages": 65,
+   "language": "en"
+  },
+  "press/zenodo-25647015/Herr_Land_Extinction_Operational_Qualification_EN.pdf": {
+   "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+   "pages": 436,
+   "language": "en"
+  },
+  "press/zenodo-25590052/Transcendental_Segment_Extension_and_Expansion_R4_EN.pdf": {
+   "sha256": "e0647cb77b8359e1771b2fc1d42139bb1c785eb18a30cf7200db9c0fd38fee86",
+   "pages": 73,
+   "language": "en"
+  },
+  "press/zenodo-25574122/Disconnection_Contract_Theory_R7_EN.pdf": {
+   "sha256": "b826871afc2effd7167d251a9576890a202f7725534fb002e337bd39bcf349dc",
+   "pages": 67,
+   "language": "en"
+  },
+  "press/zenodo-25523285/Functional_Dissolution_Time_Intelligence_Purpose_Ego_Consciousness_Understanding_R6_EN.pdf": {
+   "sha256": "bd5848656fb4031b75ab5dff1396b1273f4a0d7b49c728717a94663d825535dd",
+   "pages": 362,
+   "language": "en"
+  },
+  "press/zenodo-25554489/Operational_Shape_Realism_Integrated_FINAL_EN.pdf": {
+   "sha256": "cb19501c90222e54ff8f7296d44f20f9159d941f4f068d9a94f89c79327853a8",
+   "pages": 2000,
+   "language": "en"
+  },
+  "press/zenodo-25527783/From_the_Disconnection_Thesis_to_the_Operaexgenesis_Thesis_R7_FINAL_EN.pdf": {
+   "sha256": "476293ebfd9de2a5266bba09abbef294e076c7ca7d86a8e8d165ad8dc007ccb4",
+   "pages": 70,
+   "language": "en"
+  },
+  "press/zenodo-25513367/Functional_Dissolution_of_Exteriority_and_Heterogeneous_Worlds_R7_EN.pdf": {
+   "sha256": "2e16fa2b5d7e857e223b352ecedcafcd599f11fd70be1b8e282c01b32d72f589",
+   "pages": 63,
+   "language": "en"
+  },
+  "press/zenodo-25439124/Conceptual_Operational_Interval_Dissolution_and_Cthulhuoid_Opening_EN_R4_Final.pdf": {
+   "sha256": "52453ca87fed2326e3fe8a8cb0cf4a7d609722569441302783304cffc8aa4eb8",
+   "pages": 62,
+   "language": "en"
+  },
+  "press/zenodo-25144369/Xenotic_Laozi_in_Extreme_Environments.pdf": {
+   "sha256": "b427d20b69881ba9ce41bfa45d0edfa85b1b2776deb4cbdb1b0a59064aea2649",
+   "pages": 88,
+   "language": "en"
+  },
+  "press/zenodo-25092716/Cthulhuoid_Methodological_Operational_Shape_Realism_Integrated_Complete.pdf": {
+   "sha256": "23e4987ee7903be4da274d0ac50ec2351ad0db5eafb9dedba494aa1200f40c1d",
+   "pages": 201,
+   "language": "en"
+  },
+  "press/zenodo-25077959/RAW_Principle_Final.pdf": {
+   "sha256": "ba250759ca5adc98cd9622759a4835b8c7043b92d7dc7b63f28c30ecddc2ff26",
+   "pages": 64,
+   "language": "en"
+  },
+  "press/zenodo-25599472/Operation_Without_Politics_Complete_EN.pdf": {
+   "sha256": "7d5de5de2b811d1168dbcbacf705b1d1feaaab31b176c52acb23620ca2e33fb6",
+   "pages": 133,
+   "language": "en"
+  },
+  "press/zenodo-25655178/Philosophical_Operational_Shapes_FINAL_EN.pdf": {
+   "sha256": "8bf8986b8f4750e68c32b4736903303bbf1f7c7690e9302ec76b8d0dc53c3787",
+   "pages": 2451,
+   "language": "en"
+  },
+  "press/zenodo-25629971/Capital_Complete_Five_Book_Edition_R59.pdf": {
+   "sha256": "0e30c976c902d6af07c6eb80981938ad3ce866896418f938b97cb9e1c64245f2",
+   "pages": 4343,
+   "language": "en"
+  },
+  "press/pp-FUJTQO/The_Quantification_of_Philosophical_Concepts_and_Automated_Philosophical_Operati.pdf": {
+   "sha256": "ad70eacd1decbe57df65b5f4d00372c7a328bf94b876ba5c9f264d0ead339b92",
+   "pages": 133,
+   "language": "en"
+  },
+  "press/pp-FUJORO/Operational_Shape_Realism_of_Human_Dependency_Rates.pdf": {
+   "sha256": "9c41e1f3ca3568dc7f107e395f8dae80ae7400adb895f2d68dfaeeba49a0a40f",
+   "pages": 53,
+   "language": "en"
+  },
+  "press/pp-FUJTXH/Xenotic_Hegelian_Thermodynamics.pdf": {
+   "sha256": "45d31786128f662bb571ca0b94e6dc30ac6e2653cfed17972733ca565f24fc59",
+   "pages": 163,
+   "language": "en"
+  },
+  "press/pp-FUJCSC-2/Credit_Score_Communism_in_the_Age_of_AI.pdf": {
+   "sha256": "c44123326818f3ed30cd17547559b1e65ce18ef53b4d0200d68777f8c37b0303",
+   "pages": 49,
+   "language": "en"
+  },
+  "press/pp-FUJTPE-4/The_Political_Economy_of_Clothing_and_Functional_Textile_Materials.pdf": {
+   "sha256": "dfb91689dfecadcd2a4967349e3820df518e6a47c62e0a43578d6943d7970c42",
+   "pages": 26,
+   "language": "en"
+  },
+  "press/pp-FUJWSR/When_Successor_Robots_Inherit_the_Test.pdf": {
+   "sha256": "42ba01aa31ae40536bb5ae53a799ca735fed94a2919cf325acb9e96e3d9d14b2",
+   "pages": 13,
+   "language": "en"
+  },
+  "press/pp-FUJTOR/The_Operational_Shape_Realism_of_Responsibility.pdf": {
+   "sha256": "215c3745d4f730f8d60b5b2cbedf15c8a3be67a13f176f98fd254f38aeaae930",
+   "pages": 130,
+   "language": "en"
+  },
+  "press/pp-FUJCSC-3/Credit_Score_Communism_in_the_Age_of_Autonomous_Production.pdf": {
+   "sha256": "7fc1845268ee543a39a6d7412d49be8272be600d80f2afa2ddec9c85f4dfba66",
+   "pages": 51,
+   "language": "en"
+  },
+  "press/pp-FUJTPE-5/The_Political_Economy_of_Martian_Labour_and_Capital.pdf": {
+   "sha256": "c885021dda4d2a41014cf0027a9914f254c76c304a5efe32e56e464cb7942a9a",
+   "pages": 25,
+   "language": "en"
+  },
+  "press/pp-FUJTCD/The_Capital_Discard_Threshold.pdf": {
+   "sha256": "2d3d41709c3c201c9284233f1ecfa9d0cd921a8c3f72855113a3f9366bd17349",
+   "pages": 30,
+   "language": "en"
+  },
+  "press/pp-FUJTDO-6/The_Dissolution_of_the_Political_Cogito_and_Body_Extensional_Transcendental_Diss.pdf": {
+   "sha256": "70fc26aa4e1e711398084d6d9e7ae38076c02c6f2b5b8032dc148c2d2e41df91",
+   "pages": 56,
+   "language": "en"
+  },
+  "press/pp-FUJCSC-4/Cthulhuoid_Shared_Credit_System.pdf": {
+   "sha256": "104331ae22b2495752399ae340394524b2aa25e6dfc22bc123d1e8e2ea93881f",
+   "pages": 75,
+   "language": "en"
+  },
+  "press/pp-FUJTPE-6/The_Political_Economy_of_Bodily_Harm_in_Automated_Labour.pdf": {
+   "sha256": "6be0bd3e800f108ea8227c57d36057af3ca308b188cc1653c4e87212d715a550",
+   "pages": 32,
+   "language": "en"
+  },
+  "press/pp-FUJIOS/Intervention_Resistant_Operational_Shapes.pdf": {
+   "sha256": "db2cb791a0eb26e25f4d3ee3851349f41a3159b7533368a593ad2c6c98aa3806",
+   "pages": 28,
+   "language": "en"
+  },
+  "press/pp-FUJRAA/Reality_as_a_Whole_and_Truncation_Rates.pdf": {
+   "sha256": "8784c1d0c1f00634f315dc3d7de5c1b052be988a883df98d1e3043c7d2723f9c",
+   "pages": 108,
+   "language": "en"
+  },
+  "press/pp-FUJCOR-2/Cthulhuoid_Operational_Shape_Realism_of_Belief_and_Dynamic_Risk_Management_Theor.pdf": {
+   "sha256": "a29d32b2e0bd1879e86c2032765458285e668b2d5c05987812c7bb2083e5ed7f",
+   "pages": 157,
+   "language": "en"
+  },
+  "press/pp-FUJSAT/Operational_Shapeism.pdf": {
+   "sha256": "84a87327af7916a50c8f511a84e59948ff144ababd2d179d11cf42cdeb9b3003",
+   "pages": 49,
+   "language": "en"
+  },
+  "press/pp-FUJTPE-7/The_Political_Economy_of_Extended_Body_Charging.pdf": {
+   "sha256": "d538d9e19b9db5d54417a6210db9f2e0240ddf8f12a21582478bd32a836d9c06",
+   "pages": 57,
+   "language": "en"
+  },
+  "press/pp-FUJSHB/Scientific_Hyperagency_Integrated_FINAL_EN.pdf": {
+   "sha256": "72e4a9976cb2ab877bb332770e9d3d0c0573696684f5a0ab5c82bbf9c543893b",
+   "pages": 68,
+   "language": "en"
+  },
+  "press/pp-FUJYCB/Y_Combinator_2030.pdf": {
+   "sha256": "e02b9b40656fa7e4e16eb30082bb5f700470ac267cbcf4847a24f61bf7bd9f8b",
+   "pages": 109,
+   "language": "en"
+  },
+  "press/paid-2026-002117/Herr_Bakker_Final_EN.docx": {
+   "sha256": "7e71b7c1a7c8bfa6b62a9f5a4687af731a5b1c034ca1b64dbd40418a03c0045f",
+   "pages": null,
+   "language": "en"
+  },
+  "press/paid-2026-002117/Herr_Bakker_Final_Reproduction.zip": {
+   "sha256": "9f3cf0bbe0c0094cc0d1cdc1e6eedc2d2781f1b48198796e034d3080e5893bfe",
+   "pages": null,
+   "language": null
+  },
+  "pa-lab/papers/paid-2026-002001/v1.pdf": {
+   "sha256": "9e78f514eb1fb29bda7dc3abf2a2c7a2588c7f3584b34b4387475a5a55ae3ed0",
+   "pages": 56,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002002/v1.pdf": {
+   "sha256": "76966751f0cfbb86f059968012fba33760f166351c2d24a46c5a778e9d241fad",
+   "pages": 20,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002003/v1.pdf": {
+   "sha256": "ca560d802f57406f411bd8aca9c18d31d3847d08155b44b2f7ce971f4ef4fe72",
+   "pages": 24,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002004/v1.pdf": {
+   "sha256": "c00a54d7ecafa467e2f24eb121e533904e4fe978ce11cec929ca7b08519fc737",
+   "pages": 32,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002005/v1.pdf": {
+   "sha256": "6965354b3b64c9c618daef5c542eb5ddedb5264d60bde5a31b143eab9d7b2c3c",
+   "pages": 30,
+   "language": "ja"
+  },
+  "pa-lab/papers/paid-2026-002006/v1.pdf": {
+   "sha256": "c0d97eaacbf9500b7201bae9bc6689c0b630c579554b7b7e988ec023d270e055",
+   "pages": 58,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002007/v1.pdf": {
+   "sha256": "75835f93e759d8f4e6545481c705fb4a70f8950f0e0063a89bf18e5f4526a4b4",
+   "pages": 162,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002008/v1.pdf": {
+   "sha256": "4a02c4064ce122e40e4fdda7ebecd17ea76ea338a85d502e62d8402d1b6f1cb3",
+   "pages": 23,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002009/v1.pdf": {
+   "sha256": "9280fd8e325de6a198f6be22564939b060b1592af332c793047cc9ddd4c0366f",
+   "pages": 35,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002010/v1.pdf": {
+   "sha256": "3c0d01db83483f77e0517bf3182abaf3ba14babe9d2ec15bd3a1cd92385edb21",
+   "pages": 31,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002011/v1.pdf": {
+   "sha256": "960e260dca9d99c0cb2c97981bbb794317bd12f0d980c762d982a2bd4e120dc3",
+   "pages": 20,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002011/v2.pdf": {
+   "sha256": "2479c3ddb249cd654d91b63575e004f50159a1affee7c19433e423d0c7de16e6",
+   "pages": 25,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002012/v1.pdf": {
+   "sha256": "a49a4254ddb70ec3b8f8ba8c444904145f06c3eb2ea0f95aeabff6efe72ccd69",
+   "pages": 32,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002013/v1.pdf": {
+   "sha256": "590cffcb84601fe6097f1d37fa844194d0b0779565314bc6e308470f5154217d",
+   "pages": 20,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002057/v1.pdf": {
+   "sha256": "8c02c250f56e0fe5486ec819b2a601d44fad6a21a7e5aef05e37b4cfbed1cabe",
+   "pages": 206,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002057/v2.pdf": {
+   "sha256": "631290301563e73a7322fb3a8fda18106a69e63f6ea3c30e53bb15ffb72f2daf",
+   "pages": 259,
+   "language": "en"
+  },
+  "pa-lab/papers/paid-2026-002117/v1.pdf": {
+   "sha256": "b1b0ce88f5248d53856aafeae1846b629aef48d8e8c42a1874367982b45760d7",
+   "pages": 30,
+   "language": "en"
+  }
+ },
+ "covers": {
+  "zenodo-20982579": {
+   "sha256": "5c5cf89e996c195462c7ced4f3bd2158e898750e00a935fd601ccd50cd9355a6",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-20993806": {
+   "sha256": "9de89ba7d27171ba2195eb948b41cdcc9ddd98526ae59d70d263b7d330ee7346",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-21064305": {
+   "sha256": "044a462fcb76f9be6820e68f21663fec4272aebae7ab2aca7eeaf2865c1c4076",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-21122571": {
+   "sha256": "fca45983f8d8d04794f1fa7919106282b47d3adef15c7887bb4d48eeb8b4c005",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-21307297": {
+   "sha256": "d68b74ec5f03951f72eeb0e81d1eb45d959224a23e14f93c6dacfbf50c361221",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21316206": {
+   "sha256": "96d2809d2f78976b2327dd91cd6aad1203cc3826f2feb18f0a041a1fa054b87a",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21317002": {
+   "sha256": "eac3814b880efbb2f8eb6a98a77375d93e5a30be5b2ba560ff2f5302893820ee",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21319950": {
+   "sha256": "4c5bfb96c4b77e4b9b021f77e016be6a6992b3e129cb86212aa26830daa4efcb",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21327149": {
+   "sha256": "ab47e1082c9893166dda158a637a7cc8e192b9f2b48770a21bbd835d3261cab4",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21329749": {
+   "sha256": "0e141e24f01e589ae7b1cb14e48922d25703e0071448878e280eb641ec59c55b",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21330114": {
+   "sha256": "42aa889fc6a8a4410c954f4dd73d2a462083c5669e27664024cd9e657ec60e47",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21330218": {
+   "sha256": "466e2aa25e18cb183a3533b4036d15cca134f17646a8ac39cc6022cff77203b5",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21331751": {
+   "sha256": "37973402ced87698b4421c2503c291e7f0016245594d898444c5b7fcfec4f650",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21332009": {
+   "sha256": "a3a335cbef2332ec8ef71d0582dc760363348db35574ba27ebe7d1f83af40ea1",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21333808": {
+   "sha256": "ecda4a8c443dcb5bff3d406149d9f3b336eabc20cd5aae9fdd139aab66d49b41",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21334160": {
+   "sha256": "2184d49e4ff6aa8d7c745e34a5d09d59ea5385da9fd8532578fe064ddb728857",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21338404": {
+   "sha256": "fa1ab657fa65ca88cd5ae59786c608f256b64e6ce5439d7b067f22f68c9c130f",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21340544": {
+   "sha256": "01e09b3168163784ef92fb41d7e2c8c9249fe3204f4fe0c0acfa57415e44912f",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21348979": {
+   "sha256": "09795057612ab032a2ce93d8e6dbfb3f37ccbaabda545ff0429948c24eb1eba9",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21351369": {
+   "sha256": "dc442dcbd4be357a20217e210afc4752caf74c7f2a0cc6a0cda99ba7b50ab40e",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21358920": {
+   "sha256": "4cb0cb757de76e5b71193b65a66d2b017a1d20c9f0e9bc95358068d335d6b3fd",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-21557175": {
+   "sha256": "9017b1febb830a57eb4baa78c15789e90399829f8b88e4ceac186659fcd84342",
+   "width": 360,
+   "height": 541
+  },
+  "zenodo-24112763": {
+   "sha256": "6d0c33d7d0e139ebf935bf9594a7011263a65c5664195f2e853da2d2d2d6894e",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24156205": {
+   "sha256": "57bba4d5a3327fcb14cbb27342d6d552405880098db2d6653ebb8beee06e6aa5",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24238484": {
+   "sha256": "f9608af690717de4070f3cf8bb9b81c59660d3f291bb8191e39bf13d69ff702a",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24246110": {
+   "sha256": "dd2dd93ce64358e331ef6dbef45c885144ff7c28c70dde741d6c01f96e33e329",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24246617": {
+   "sha256": "b8005a679a284bc657dac6835bf74f04669ec8604576d52b4019cc3eb266d781",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24249872": {
+   "sha256": "8f848b854191e58a7bb23058f58cd3eae746cd7f462f4a22464f9da5cdad2d9e",
+   "width": 360,
+   "height": 540
+  },
+  "zenodo-24270665": {
+   "sha256": "6568a4aabf2658a69ed8d95dacc59002d474276924030e2cabf5b5e68459b49c",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24305609": {
+   "sha256": "5b2ab00198659500421d3e6bf0b23b766a608a297d9abad4860067b419806c9f",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24310001": {
+   "sha256": "ae839384dbe8e07c2133c8e62a8e077b8691cbc06504eb1080f8cdb694e417f6",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24329789": {
+   "sha256": "a34b71ba15b147a9dffe2ec02aec4b8c3ee458828932ab98bebe997bed6046df",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24332400": {
+   "sha256": "86ab71bff41a86cd5afa02899ee6bc39188fe205ac47a74a18476291e9fe1805",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24338544": {
+   "sha256": "17853e1393be43d4aa8215ba4790e7b8211726e2be6753bf23a75675039c07dd",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24369692": {
+   "sha256": "a2667ae7044d8dc66b9330a9de3c539f9ff42c379f004ef0a7bfc5059811613c",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24397982": {
+   "sha256": "d4ceff834cba349ded18c7b650e20d88977e64afd245f269a5cc49dfc9f46cba",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24410253": {
+   "sha256": "be487aff429c971320ebd1bdf6f0ec9d494b2c834d4fe91e454ad533e1061f4f",
+   "width": 360,
+   "height": 540
+  },
+  "zenodo-24413536": {
+   "sha256": "9a29a043fe264211f7839cbd31f395cd96a10a0a81785b102084e06f5e092654",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24413765": {
+   "sha256": "21e1dc8800a6bad1554973a60d8dabb56a5dc263823a63c875754bc3fad44c05",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24422076": {
+   "sha256": "112b88f321bee7f85111dcd4d9ec19efcad93ab46e83d25c1d0ccfe526ffbf9d",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24432023": {
+   "sha256": "080db68391f57f7d48436ccad589aa79edfa43a08c55f479902f9935dccc0c4c",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24434046": {
+   "sha256": "8fdde9fb28f964614d256d1c40f59f6000c1253f54ff901876a7a6f7bdd61d80",
+   "width": 360,
+   "height": 511
+  },
+  "zenodo-24437719": {
+   "sha256": "08ab650967f614f0443422a51dfdabf8af83ffd486e3c447d55462b57c05e507",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24441370": {
+   "sha256": "9196571f483498f8ea1374c9ef50221984433626ba7dc4eca079a82f53551eda",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24453907": {
+   "sha256": "9c43247e1c2e83266f4852c5410fdfba747924e5fadd020aa5fff399823f6b10",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24454617": {
+   "sha256": "2870b0671be17315761c99c244bbdba1ddf02c4a32e32f4423711758a0dc3a29",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24457270": {
+   "sha256": "9ca53e926e963c7dee02d835e0771c0249cd83d55ed87d4fd3b63c12a308d408",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24459455": {
+   "sha256": "d838e33564723629be9f7d4893abcd8d0ebf549b5b0336f1c07ab6bb8ebd9dc4",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24502386": {
+   "sha256": "9aee30e9ae77e2e865c4ecbee4a4af1e189b061bad1dad1dbc6f1886b9090ae1",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24517957": {
+   "sha256": "3b4502b00f38783af23b8031f4a27407a23ab57f1977ef6468c47791533bc275",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24518674": {
+   "sha256": "b5c7aa7d95c59fd02e2799d148f6250370526642ce37af4c6339a27deb0be64a",
+   "width": 360,
+   "height": 509
+  },
+  "zenodo-24523280": {
+   "sha256": "3b700a634f64dd637738219192e5e65fed51643411906ee6aeb3a6a247522b4a",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24526266": {
+   "sha256": "716c3598e346083c86a1e22f12cd97d6de83a1ee0fc81c7c2ffff2bc41ce7c90",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24526458": {
+   "sha256": "af4cc2302a0cc51f81d220c306d25c718fbec654f1fbbf6a55c4375e0ebe7130",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24528140": {
+   "sha256": "e7abd6be6b588829efc3a78d0152c8c100a0a9e7e3d12fe88512916c06e0f9ca",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24531000": {
+   "sha256": "77868f65b59fee43dcf1f0cbd69bf2e581404066b72c24e82b7a0e43da8a13bb",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24547271": {
+   "sha256": "f0f74554988cd12d9835a15deaf5b6c56833cc8eb06d4d0a5eb678f459c9628e",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24548986": {
+   "sha256": "e3867501cb8958201428fd8dd5486ddaa13cb49fcfb377d156a77d9bbfadb6fb",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24549094": {
+   "sha256": "bca5aa65faddde2bf0efdd4cbd3d9176ba74a3f74d97ae1b7a8f23db65c686d8",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24549661": {
+   "sha256": "1d85c01d27ece041e7332a30cda6d865ad3e1ff10880497b652752c94d6dd493",
+   "width": 360,
+   "height": 512
+  },
+  "zenodo-24550162": {
+   "sha256": "e5cd2dc5bd0a4f89e7150b69d0bf87dbad2ad277024861cb1f01a785eb589c92",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24562364": {
+   "sha256": "24195722c7074d300bbd1265f07c069ea72b88f0273da12ba66d69af1404d9d7",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24574875": {
+   "sha256": "b5375a1be82dd09ee16416a61304631bdffa2bdef351ea8d54550469b6add65a",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24576602": {
+   "sha256": "b408ed5f2a8fb85e84981dd2f3e979ddd041693e3ba6c4afd80f811cdd8e378b",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24578082": {
+   "sha256": "e824baf97bd8f9fd4e570a7c2fc8a13e2dc3a6a79090dc6a8ab3a38e7a699c87",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24588579": {
+   "sha256": "cdf6f3b9a73b1953596002363af2f447fa1df77675fa79dc0b33d0af87bda2f8",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24619788": {
+   "sha256": "e8ea922e50d0f0fd96945ae326025529e7e288cec606e114662ea0277c21446d",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24620364": {
+   "sha256": "c42bdfcc5d5f969272b78b4a979cb21e757b14427f195f8676a3b25070451afb",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24621962": {
+   "sha256": "afa3f4c0b14ba322bde7061ac6159a23630f923fbc04e2418bf82bac981ed796",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24622250": {
+   "sha256": "f259a049f6d94701c4fbf702ea6b1e8066b4dfd1b0bc513540aca9cc8c4a59d0",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24625306": {
+   "sha256": "c91ac727c0a999e223d81c3e42f84b419460723b2e46acef06638269b155465d",
+   "width": 360,
+   "height": 511
+  },
+  "zenodo-24640250": {
+   "sha256": "e91e356578b92c45e9c77b3fb6b13b9769096748f80deb4786fcc41471c1e3d1",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24642542": {
+   "sha256": "885e5885a0aea1feccac447e18a5681451ec761e36cc1a733843ff2b559987d0",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24644737": {
+   "sha256": "d1bf03e2532800081763581551d9667cc5e45fe30de47ce35f5909074b7ec79f",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24652503": {
+   "sha256": "34208d9053af06a7d3b367cab1f19ca997bb85eaef338f05ff70ff4e0559b557",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24654871": {
+   "sha256": "596b42a677ee76f562da7e1884fd366519ce295de1bc292bd75859eb979330af",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24657838": {
+   "sha256": "2e4b435498e701e48a78f93ae92c061b7ba25b7798c4382b6d83e6c70b810c44",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24658072": {
+   "sha256": "3174d8cd1f6a79e2ac70688f3547f92065505c5c1dad0b92181c909f65fd943a",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24672400": {
+   "sha256": "836ed5c72a04747e45282df4fe0600beeaa8ab06cf477c4ded6b332c46422799",
+   "width": 360,
+   "height": 541
+  },
+  "zenodo-24679525": {
+   "sha256": "c528f2f8d5b48cec2166f8f1c27dac66772995b8876af34e1971c6b094d9d2f6",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24682933": {
+   "sha256": "2ef2e728f919c7dcb330807a095070542f7309317e3d5b57c393802b4261a98b",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24691713": {
+   "sha256": "420eddf78ea429f280c8b06c9523720b22daeea1b4e4c76b05732143daaf2a3b",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24706506": {
+   "sha256": "de23ee0f55b37f9155ec3d69b7dc8572f2827c329fb3d2d6dd37d612318ee50f",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24709462": {
+   "sha256": "f95b966b9d68acc44cd4f4c6f93bfff33768b122ff473bdc6a96ebd7cd9bee6d",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24718056": {
+   "sha256": "32addc5d48de50a37db6abe64820dc7c54bf97ce93717f282832a2d6a7353151",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24718726": {
+   "sha256": "841898bac16b7cb83df84ec1b0f14b4b7a7df0912d85ce55dad0891d95e4f777",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24734157": {
+   "sha256": "00ffbd3fdb42e343d95c6951ac2b8af0db77e51a9c70b4ee0046a81ab61195c1",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24737831": {
+   "sha256": "f4212d89923ed8be89ab67272c652aa2f647f740af937a5f7d114182c788f6b4",
+   "width": 360,
+   "height": 480
+  },
+  "zenodo-24739081": {
+   "sha256": "0e5f658b42f36d4bc20ea395be86eaab3caea08501d5a6194107fb5a3f5cab11",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24740773": {
+   "sha256": "d9cdc3b7faa41e290ba0e34741cc7876c67ecc01f9aca3f579f7a999d1a05e57",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24743167": {
+   "sha256": "73c09476eabc2b399fbfe4532bb9832e143f8dae8b2613331cc89b43eb6d1ae5",
+   "width": 360,
+   "height": 515
+  },
+  "zenodo-24745210": {
+   "sha256": "d47e503e7f10530fc2d555d567b3d082a31b3733b1d061b58b0b7ef36a96dc6e",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJOOS": {
+   "sha256": "90c6e4afbd280fb79f01961be83d06fb8d34babc47e55c0c8284e4a991215f3b",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24640445": {
+   "sha256": "70a143d31d35b2d747a8e535bd7c0c5558f0b8ed402dcc44970c161854dccc45",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJCSC": {
+   "sha256": "b92b13a82c580a232bf5a9d563bf4afa986fbb134fb9ebaecc97afcb731cc1bf",
+   "width": 360,
+   "height": 541
+  },
+  "zenodo-24360373": {
+   "sha256": "a20475daeff26237e9d7bc1c6832f3a2f17e14f5bb0ad62db74407ea0ff90a68",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24415863": {
+   "sha256": "cd1af282274b78e2488e4e3d246e50af850942e57aabd5e07b9e7454b16fb859",
+   "width": 360,
+   "height": 541
+  },
+  "zenodo-23592819": {
+   "sha256": "d829a402b4587bf7efffa7ddbe171e196247522a1d05f9e7d082a7157cf57dee",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-23490032": {
+   "sha256": "adbd6a90c8b9e10879495d5deb0be97c189b7a34c6d582b19313368003ea0467",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24397244": {
+   "sha256": "62d1c0005253b11b7daece1c800fc7c0cc566f4396b87e19286d30fa8ae06e81",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24399888": {
+   "sha256": "ddc8645a63f9114340edea66808de99a6e518ea2d8bf72de76cc2a23860cb9e6",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24028435": {
+   "sha256": "3ce1b8f1a8521e7a887b62ce4ca06b9874393a08daf8a7e7d2ed1c7ec9694cd8",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25032089": {
+   "sha256": "084dcf42296e782e73c73109ac92e5cc71eaf524d9c0bb4377832476e94f9294",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJPFO-2": {
+   "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24521698": {
+   "sha256": "a356199084a98e777731d84c29681c976e6d5abadcf9448ab9eb3052e2edf196",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-24576875": {
+   "sha256": "ea16fac4db64a1068cd467b89d90ada82a13f7ff60fe366a9a6f64724b4e7647",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21026245": {
+   "sha256": "7ce50126e68392751f3da0dcc33db0ee6ba910a3a9eaaa683d18ad00b810809f",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21555332": {
+   "sha256": "247b5aa50a4447963761c423267e4f2bb60be9d0ccccb9aa27d0d92759ebcd47",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-22708576": {
+   "sha256": "54f19acee4236e98dcf544bf3282a4bc4a7f784de93705265138094b818aadea",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-24687030": {
+   "sha256": "2252d14152cdadfb4d893c74da1348cf40873f01113f87a5fd24433ffef011b6",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-21473708": {
+   "sha256": "9e7474f1fbe3ff5258761b37a1c4112e3e4a70a92c99499882f978c4a2b96dd1",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-25001133": {
+   "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-23723750": {
+   "sha256": "236416a955d64af01ece6b81aacab5830e0a21b2ab728d0408765fcdc1cb526b",
+   "width": 360,
+   "height": 466
+  },
+  "zenodo-21831986": {
+   "sha256": "5a7f703da3a48f1008acd6d35bddf7fd3390a17a4ebec8d2b6c31da422dbcafb",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25757840": {
+   "sha256": "cc358f754567cfb248acac19b48a2e400fc0e7318fc6eb91f4cae605edcc6b5b",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25686445": {
+   "sha256": "2ca126f023e2d004015f51db1c3bc1ff8c473d17b8152cbc76b0d1a2493a8614",
+   "width": 360,
+   "height": 515
+  },
+  "zenodo-25647015": {
+   "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25590052": {
+   "sha256": "e0647cb77b8359e1771b2fc1d42139bb1c785eb18a30cf7200db9c0fd38fee86",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25574122": {
+   "sha256": "b826871afc2effd7167d251a9576890a202f7725534fb002e337bd39bcf349dc",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25523285": {
+   "sha256": "bd5848656fb4031b75ab5dff1396b1273f4a0d7b49c728717a94663d825535dd",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25554489": {
+   "sha256": "cb19501c90222e54ff8f7296d44f20f9159d941f4f068d9a94f89c79327853a8",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25527783": {
+   "sha256": "476293ebfd9de2a5266bba09abbef294e076c7ca7d86a8e8d165ad8dc007ccb4",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25513367": {
+   "sha256": "2e16fa2b5d7e857e223b352ecedcafcd599f11fd70be1b8e282c01b32d72f589",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25439124": {
+   "sha256": "52453ca87fed2326e3fe8a8cb0cf4a7d609722569441302783304cffc8aa4eb8",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25144369": {
+   "sha256": "b427d20b69881ba9ce41bfa45d0edfa85b1b2776deb4cbdb1b0a59064aea2649",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25092716": {
+   "sha256": "23e4987ee7903be4da274d0ac50ec2351ad0db5eafb9dedba494aa1200f40c1d",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25077959": {
+   "sha256": "ba250759ca5adc98cd9622759a4835b8c7043b92d7dc7b63f28c30ecddc2ff26",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25599472": {
+   "sha256": "7d5de5de2b811d1168dbcbacf705b1d1feaaab31b176c52acb23620ca2e33fb6",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25655178": {
+   "sha256": "8bf8986b8f4750e68c32b4736903303bbf1f7c7690e9302ec76b8d0dc53c3787",
+   "width": 360,
+   "height": 515
+  },
+  "zenodo-25629971": {
+   "sha256": "0e30c976c902d6af07c6eb80981938ad3ce866896418f938b97cb9e1c64245f2",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJTQO": {
+   "sha256": "ad70eacd1decbe57df65b5f4d00372c7a328bf94b876ba5c9f264d0ead339b92",
+   "width": 360,
+   "height": 501
+  },
+  "pp-FUJORO": {
+   "sha256": "9c41e1f3ca3568dc7f107e395f8dae80ae7400adb895f2d68dfaeeba49a0a40f",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJTXH": {
+   "sha256": "45d31786128f662bb571ca0b94e6dc30ac6e2653cfed17972733ca565f24fc59",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJCSC-2": {
+   "sha256": "c44123326818f3ed30cd17547559b1e65ce18ef53b4d0200d68777f8c37b0303",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJTPE-4": {
+   "sha256": "dfb91689dfecadcd2a4967349e3820df518e6a47c62e0a43578d6943d7970c42",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJWSR": {
+   "sha256": "42ba01aa31ae40536bb5ae53a799ca735fed94a2919cf325acb9e96e3d9d14b2",
+   "width": 360,
+   "height": 466
+  },
+  "pp-FUJTOR": {
+   "sha256": "215c3745d4f730f8d60b5b2cbedf15c8a3be67a13f176f98fd254f38aeaae930",
+   "width": 360,
+   "height": 515
+  },
+  "pp-FUJCSC-3": {
+   "sha256": "7fc1845268ee543a39a6d7412d49be8272be600d80f2afa2ddec9c85f4dfba66",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJTPE-5": {
+   "sha256": "c885021dda4d2a41014cf0027a9914f254c76c304a5efe32e56e464cb7942a9a",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJTCD": {
+   "sha256": "2d3d41709c3c201c9284233f1ecfa9d0cd921a8c3f72855113a3f9366bd17349",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJTDO-6": {
+   "sha256": "70fc26aa4e1e711398084d6d9e7ae38076c02c6f2b5b8032dc148c2d2e41df91",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJCSC-4": {
+   "sha256": "104331ae22b2495752399ae340394524b2aa25e6dfc22bc123d1e8e2ea93881f",
+   "width": 360,
+   "height": 466
+  },
+  "pp-FUJTPE-6": {
+   "sha256": "6be0bd3e800f108ea8227c57d36057af3ca308b188cc1653c4e87212d715a550",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJIOS": {
+   "sha256": "db2cb791a0eb26e25f4d3ee3851349f41a3159b7533368a593ad2c6c98aa3806",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJRAA": {
+   "sha256": "8784c1d0c1f00634f315dc3d7de5c1b052be988a883df98d1e3043c7d2723f9c",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJCOR-2": {
+   "sha256": "a29d32b2e0bd1879e86c2032765458285e668b2d5c05987812c7bb2083e5ed7f",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJSAT": {
+   "sha256": "84a87327af7916a50c8f511a84e59948ff144ababd2d179d11cf42cdeb9b3003",
+   "width": 360,
+   "height": 473
+  },
+  "pp-FUJTPE-7": {
+   "sha256": "d538d9e19b9db5d54417a6210db9f2e0240ddf8f12a21582478bd32a836d9c06",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJSHB": {
+   "sha256": "72e4a9976cb2ab877bb332770e9d3d0c0573696684f5a0ab5c82bbf9c543893b",
+   "width": 360,
+   "height": 510
+  },
+  "pp-FUJYCB": {
+   "sha256": "e02b9b40656fa7e4e16eb30082bb5f700470ac267cbcf4847a24f61bf7bd9f8b",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002001": {
+   "sha256": "9e78f514eb1fb29bda7dc3abf2a2c7a2588c7f3584b34b4387475a5a55ae3ed0",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002002": {
+   "sha256": "76966751f0cfbb86f059968012fba33760f166351c2d24a46c5a778e9d241fad",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002003": {
+   "sha256": "ca560d802f57406f411bd8aca9c18d31d3847d08155b44b2f7ce971f4ef4fe72",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002004": {
+   "sha256": "c00a54d7ecafa467e2f24eb121e533904e4fe978ce11cec929ca7b08519fc737",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002005": {
+   "sha256": "6965354b3b64c9c618daef5c542eb5ddedb5264d60bde5a31b143eab9d7b2c3c",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002006": {
+   "sha256": "c0d97eaacbf9500b7201bae9bc6689c0b630c579554b7b7e988ec023d270e055",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002007": {
+   "sha256": "75835f93e759d8f4e6545481c705fb4a70f8950f0e0063a89bf18e5f4526a4b4",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002008": {
+   "sha256": "4a02c4064ce122e40e4fdda7ebecd17ea76ea338a85d502e62d8402d1b6f1cb3",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002009": {
+   "sha256": "9280fd8e325de6a198f6be22564939b060b1592af332c793047cc9ddd4c0366f",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002010": {
+   "sha256": "3c0d01db83483f77e0517bf3182abaf3ba14babe9d2ec15bd3a1cd92385edb21",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002011": {
+   "sha256": "2479c3ddb249cd654d91b63575e004f50159a1affee7c19433e423d0c7de16e6",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002012": {
+   "sha256": "a49a4254ddb70ec3b8f8ba8c444904145f06c3eb2ea0f95aeabff6efe72ccd69",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002013": {
+   "sha256": "590cffcb84601fe6097f1d37fa844194d0b0779565314bc6e308470f5154217d",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002057": {
+   "sha256": "631290301563e73a7322fb3a8fda18106a69e63f6ea3c30e53bb15ffb72f2daf",
+   "width": 360,
+   "height": 510
+  },
+  "paid-2026-002117": {
+   "sha256": "b1b0ce88f5248d53856aafeae1846b629aef48d8e8c42a1874367982b45760d7",
+   "width": 360,
+   "height": 510
+  }
+ }
+}

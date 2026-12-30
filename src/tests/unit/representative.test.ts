@@ -27,9 +27,11 @@ describe("representative works", () => {
     for (const w of representativeWorks) if (!w.read && !w.philarchive) expect(w.edition, w.id).toBeNull();
     expect(JSON.stringify(representativeWorks)).not.toMatch(/zenodo\.org/);
   });
-  it("states a public text outside the catalogue without linking its repository DOI", () => {
+  it("links Operagear through its catalogue record; a text outside the catalogue is one URL or one DOI", () => {
     const og = representativeWorks.find((w) => w.id === "operagear")!;
-    expect(og.elsewhere?.url).toBe("https://philarchive.org/rec/FUJOAI");
+    expect(og.elsewhere).toBeNull();
+    expect(og.record).toBe("pp-FUJOAI");
+    expect(og.philarchive?.url).toMatch(/\/rec\/FUJOAI$/);
     for (const w of representativeWorks) {
       if (!w.elsewhere) continue;
       expect(w.edition, w.id).toBeNull();

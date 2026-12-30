@@ -5,7 +5,7 @@
 // Workers Free plan (10 ms CPU per request) rendering pages in the Worker failed with error 1102 once the
 // isolate had rendered a few hundred pages (2026-12-18). Requests without a matching file (redirects,
 // 404s, PDFs from object storage, OG images, /en/... and /ja/... redirects) still go to the Worker.
-import { appendFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { appendFileSync, constants, copyFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 
 const from = ".next/server/app/en";
@@ -54,10 +54,10 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
   const sitePapers = JSON.parse(readFileSync("src/data/catalog/site-papers.json", "utf8")).papers;
   const targets = [
     ...catalog.filter((f) => f.source !== "site-paper").map((f) => ({ path: f.blobPath, sha256: f.sha256, to: [`en/publications/${f.id}/${f.name}`] })),
-    ...sitePapers.flatMap((p) => p.versions.map((v) => ({ path: `pa-lab/papers/${p.id}/v${v.version}.pdf`, sha256: v.sha256, to: [`en/publications/${p.id}/v${v.version}.pdf`, `publications/${p.id}/v${v.version}.pdf`] }))),
+    ...sitePapers.flatMap((p) => p.versions.map((v) => ({ path: `pa-lab/papers/${p.id}/v${v.version}.pdf`, sha256: v.sha256, to: [`en/publications/${p.id}/v${v.version}.pdf`, `publications/${p.id}/v${v.version}.pdf`, ...(v.bytes > 25 * 1024 * 1024 ? [`papers/${p.id}/v${v.version}.pdf`] : [])] }))),
   ];
   const editions = existsSync("src/data/press/editions.json") ? JSON.parse(readFileSync("src/data/press/editions.json", "utf8")).works : {};
-  for (const [id, e] of Object.entries(editions)) for (const f of e.files) targets.push({ path: `press/${id}/${f.name}`, sha256: f.sha256, to: [`en/publications/${id}/${f.name}`] });
+  for (const [id, e] of Object.entries(editions)) for (const f of [...e.files, ...(e.earlier ?? []).flatMap((x) => x.files)]) targets.push({ path: `press/${id}/${f.name}`, sha256: f.sha256, to: [`en/publications/${id}/${f.name}`] });
   // A replaced file's old URL leads to the current edition's file of the same format (links and citations keep working).
   const redirects = [];
   for (const [id, e] of Object.entries(editions))
@@ -68,12 +68,15 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
       const now = e.files.find((f) => f.name.toLowerCase().endsWith(`.${ext}`)) ?? e.files.find((f) => /\.pdf$/i.test(f.name));
       if (o && now && o.name !== now.name) redirects.push(`/en/publications/${id}/${encodeURI(o.name)} /en/publications/${id}/${encodeURI(now.name)} 301`);
     }
+  // Files over the 25 MiB asset limit keep their URL on the record; it leads to /files/<id>/<name> (workers/press-files).
+  const large = JSON.parse(readFileSync("src/data/press/bucket-objects.json", "utf8")).objects;
+  for (const t of targets) if (avail[t.path]?.served && avail[t.path].delivery && large[t.path]) for (const rel of t.to) redirects.push(`/${encodeURI(rel)} ${encodeURI(large[t.path].url)} 302`);
   writeFileSync(join(to, "_redirects"), redirects.join("\n") + (redirects.length ? "\n" : ""));
   if (moved.length) appendFileSync(join(to, "_redirects"), moved.join("\n") + "\n");
   let files = 0, missing = 0, bucketed = 0;
   for (const t of targets) {
     if (!avail[t.path]?.served) continue;
-    if (avail[t.path].delivery === "object-storage") { bucketed++; continue; } // over 25 MiB: served from R2 (app/press-files)
+    if (avail[t.path].delivery === "object-storage") { bucketed++; continue; } // over 25 MiB: served by workers/press-files
     const src = join(store, t.path);
     if (!existsSync(src) || createHash("sha256").update(readFileSync(src)).digest("hex") !== t.sha256) {
       console.error(`static-pages: ✗ ${t.path} is listed as served but missing or changed in the store — run press-store.mjs verify`);
@@ -82,7 +85,7 @@ for (const f of ["export/site-feed.json", "export/works.json", "research-data.js
     }
     for (const rel of t.to) {
       mkdirSync(dirname(join(to, rel)), { recursive: true });
-      cpSync(src, join(to, rel));
+      copyFileSync(src, join(to, rel), constants.COPYFILE_FICLONE); // a clone where the disk supports it: no extra space
     }
     files++;
   }

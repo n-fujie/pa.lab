@@ -8,10 +8,15 @@
    "order": 1,
    "title": "Operational-Shape Realism",
    "subtitle": null,
-   "record": null,
+   "record": "zenodo-25554489",
    "book": "operational-shape-realism",
-   "edition": null,
-   "elsewhere": {"date": "2026-12-23", "doi": "10.5281/zenodo.25554489", "url": null, "label": null}
+   "edition": {
+    "file": "Operational_Shape_Realism_Integrated_FINAL_EN.pdf",
+    "date": "2026-12-24",
+    "label": "R20",
+    "pages": 2000,
+    "embeddedFiles": 128
+   }
   },
   {
    "id": "gaisho",
@@ -21,8 +26,13 @@
    "subtitle": null,
    "record": "zenodo-24518674",
    "book": "gaisho-operational-shape-realism",
-   "edition": null,
-   "elsewhere": {"date": "2026-12-22", "doi": "10.5281/zenodo.25513472", "url": null, "label": null}
+   "edition": {
+    "file": "GAISHO_FINAL_EN.pdf",
+    "date": "2026-12-22",
+    "label": "R37",
+    "pages": 958,
+    "embeddedFiles": 136
+   }
   },
   {
    "id": "xenoscience",
@@ -33,11 +43,11 @@
    "record": "zenodo-24640445",
    "book": "xenoscience-research-monograph-cumulative-representative-rev",
    "edition": {
-    "file": "Xenoscience_Recovery.pdf",
-    "date": "2026-12-18",
-    "label": null,
-    "pages": 901,
-    "embeddedFiles": 50
+    "file": "Xenoscience_Integrated_FINAL_EN.pdf",
+    "date": "2026-12-25",
+    "label": "Research edition",
+    "pages": 2702,
+    "embeddedFiles": 243
    }
   },
   {
@@ -75,11 +85,11 @@
    "record": "zenodo-24549661",
    "book": null,
    "edition": {
-    "file": "Planetary_Ziran_System.pdf",
-    "date": "2026-11-26",
-    "label": null,
-    "pages": 397,
-    "embeddedFiles": 4
+    "file": "Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf",
+    "date": "2026-12-26",
+    "label": "R9",
+    "pages": 758,
+    "embeddedFiles": 35
    }
   },
   {
@@ -88,10 +98,9 @@
    "order": 7,
    "title": "Operagear",
    "subtitle": null,
-   "record": null,
+   "record": "pp-FUJOAI",
    "book": null,
-   "edition": null,
-   "elsewhere": {"date": null, "doi": null, "url": "https://philarchive.org/rec/FUJOAI", "label": "PhilArchive"}
+   "edition": null
   },
   {
    "id": "operational-nihilism",
@@ -101,8 +110,13 @@
    "subtitle": "The Non-Guaranteed Life",
    "record": "zenodo-25001133",
    "book": "operational-nihilism",
-   "edition": null,
-   "elsewhere": {"date": "2026-12-26", "doi": "10.5281/zenodo.25653390", "url": null, "label": null}
+   "edition": {
+    "file": "Operational_Nihilism_FINAL_EN.pdf",
+    "date": "2026-12-26",
+    "label": "Integrated Research Edition",
+    "pages": 1785,
+    "embeddedFiles": 157
+   }
   },
   {
    "id": "capital",
@@ -110,25 +124,30 @@
    "order": 9,
    "title": "CAPITAL — In the Age of Transhumanism and AI Credit Scoring",
    "subtitle": null,
-   "record": null,
+   "record": "zenodo-25629971",
    "book": null,
-   "edition": null,
-   "elsewhere": {"date": "2026-12-25", "doi": "10.5281/zenodo.25629971", "url": null, "label": null}
+   "edition": {
+    "file": "Capital_Complete_Five_Book_Edition_R59.pdf",
+    "date": "2026-12-29",
+    "label": "Complete Five-Book Edition, R59",
+    "pages": 4343,
+    "embeddedFiles": 0
+   }
   },
   {
    "id": "federa",
    "tier": "representative",
    "order": 10,
-   "title": "Project Federa Operaexgenesis",
-   "subtitle": "The Operaexgenesis of Freedom-Generative Operational Shapes and the Methodological Audit of Directional Legitimacy Rates",
+   "title": "Project Federa",
+   "subtitle": "Operaexgenesis of Freedom-Generative Operational Shapes",
    "record": "pp-FUJPFO-2",
    "book": "project-federa-operaexgenesis",
    "edition": {
-    "file": "Federa_Integrated.pdf",
-    "date": "2026-12-18",
-    "label": "R14",
-    "pages": 321,
-    "embeddedFiles": 18
+    "file": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+    "date": "2026-12-27",
+    "label": null,
+    "pages": 1261,
+    "embeddedFiles": 125
    }
   },
   {
@@ -140,11 +159,11 @@
    "record": "paid-2026-002057",
    "book": null,
    "edition": {
-    "file": "v1.pdf",
-    "date": "2026-12-24",
-    "label": "v1",
-    "pages": 206,
-    "embeddedFiles": 116
+    "file": "v2.pdf",
+    "date": "2026-12-25",
+    "label": "Final Engineering Edition",
+    "pages": 259,
+    "embeddedFiles": 196
    }
   },
   {
@@ -204,11 +223,11 @@
    "record": "zenodo-23723750",
    "book": null,
    "edition": {
-    "file": null,
-    "date": "2026-10-28",
-    "label": null,
-    "pages": null,
-    "embeddedFiles": 0
+    "file": "RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf",
+    "date": "2026-12-22",
+    "label": "R30",
+    "pages": 98,
+    "embeddedFiles": 33
    }
   },
   {
@@ -216,10 +235,16 @@
    "tier": "independent",
    "order": 5,
    "title": "CSCS 2",
-   "subtitle": null,
-   "record": null,
+   "subtitle": "Cthulhuoid Shared Credit System 2: The Division of Cognitive Resources Within Methodological Contract Intervals",
+   "record": "pp-FUJCSC-4",
    "book": null,
-   "edition": null
+   "edition": {
+    "file": "Cthulhuoid_Shared_Credit_System.pdf",
+    "date": "2026-12-15",
+    "label": "Ninth revised edition",
+    "pages": 75,
+    "embeddedFiles": 49
+   }
   },
   {
    "id": "complete-animism",

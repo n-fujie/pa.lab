@@ -13,9 +13,9 @@ import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import validation from "@/data/catalog/validation.json";
 import linkCheck from "@/data/catalog/link-verification.json";
-import { CARD_HEIGHT, CARD_WIDTH, cardPath, reviewText } from "@/lib/social/card-meta";
+import { CARD_HEIGHT, CARD_WIDTH, cardPath } from "@/lib/social/card-meta";
 import { DOI_STATUS_LABEL, versionPdfPath } from "@/lib/site-papers";
-import { editions, servedPdfPath } from "@/lib/pdf-store";
+import { coverOf, editions, fileFacts, servedPdfPath } from "@/lib/pdf-store";
 import { DIVISION_BASIS_LABEL, DIVISION_LABEL, editionsOf, pressById, relatedWorks, seriesById } from "@/lib/press";
 import { Dl } from "@/components/press";
 import { areaById, areasOf, BASIS_LABEL, classificationOf, RESEARCH_TYPE, typeOf } from "@/data/areas";
@@ -85,6 +85,34 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
   const book = r.relatedBook ? bookById.get(r.relatedBook) : undefined;
   const en = locale === "ja" ? "en" : undefined;
 
+  const sp = r.sitePaper;
+  const ja = locale === "ja";
+  const edition = editions.get(r.id);
+  const editionRights = edition?.rights ?? null;
+  const mainPdf = sp
+    ? { url: versionPdfPath(r.id, sp.versions.at(-1)!.version), bytes: sp.versions.at(-1)!.bytes, sha256: sp.versions.at(-1)!.sha256 }
+    : r.hostedPdfs?.length ? { url: servedPdfPath(r.id, r.hostedPdfs[0].name), bytes: r.hostedPdfs[0].bytes, sha256: r.hostedPdfs[0].sha256 }
+    : r.renderedPdfs?.length ? { url: servedPdfPath(r.id, r.renderedPdfs[0].name), bytes: r.renderedPdfs[0].bytes, sha256: r.renderedPdfs[0].sha256 } : null;
+  const mainFacts = fileFacts(mainPdf?.sha256) ?? fileFacts(r.originalFiles?.[0]?.sha256);
+  const cover = coverOf(r.id);
+  const shownDoi = edition?.doi ?? r.doi;
+  const doiUrl = shownDoi && !isLegacyZenodoDoi(shownDoi) ? `https://doi.org/${shownDoi}` : null;
+  // Only what exists: each button opens a file served by this site or a record checked for this work.
+  // The current edition's own file comes first; a file of an earlier edition says so.
+  const file = (re: RegExp) => r.originalFiles?.find((f) => re.test(f.format));
+  const old = (f: { source?: string }) => (f.source === "earlier-edition" || (edition && f.source !== "press-edition") ? (ja ? "・旧版" : ", earlier edition") : "");
+  const epub = file(/^epub$/i), manuscript = file(/^(docx?|tex|odt|rtf|md|txt|pages)$/i), zip = file(/^zip$/i);
+  const size = (n: number) => `${(n / 1048576).toFixed(n < 1048576 ? 2 : 1)} MB`;
+  const actions: { label: string; url: string; primary?: boolean; download?: boolean; external?: boolean }[] = [
+    ...(mainPdf ? [{ label: ja ? "PDFを読む" : "Read PDF", url: mainPdf.url, primary: true }, { label: `${ja ? "PDFをダウンロード" : "Download PDF"} (${size(mainPdf.bytes)})`, url: `${mainPdf.url}?download=1`, download: true }]
+      : fullTextLink(r) ? [{ label: `${ja ? "本文を読む" : "Read the paper"} (${fullTextLink(r)!.label})`, url: fullTextLink(r)!.url, primary: true }] : []),
+    ...(epub ? [{ label: `${ja ? "EPUBをダウンロード" : "Download EPUB"} (${size(epub.bytes)}${old(epub)})`, url: servedPdfPath(r.id, epub.name), download: true }] : []),
+    ...(manuscript ? [{ label: `${ja ? "原稿をダウンロード" : "Download Original Manuscript"} (${manuscript.format.toUpperCase()}, ${size(manuscript.bytes)}${old(manuscript)})`, url: servedPdfPath(r.id, manuscript.name), download: true }] : []),
+    ...(zip ? [{ label: `${ja ? "研究資料・再現用ファイル" : "Research Materials and Reproduction Files"} (ZIP, ${size(zip.bytes)}${old(zip)})`, url: servedPdfPath(r.id, zip.name), download: true }] : []),
+    ...publicationLinks(r).filter((x) => x.label !== "DOI" && x.url !== fullTextLink(r)?.url).map((x) => ({ label: x.label.replace(" (bibliographic record)", ""), url: x.url, external: true })),
+    ...(book ? [{ label: "Amazon", url: book.amazonUrl, external: true }] : []),
+    ...(doiUrl ? [{ label: "DOI", url: doiUrl, external: true }] : []),
+  ];
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
@@ -93,29 +121,36 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
     alternativeHeadline: r.subtitle ?? undefined,
     author: [{ "@type": "Person", name: "Naoto Fujie", identifier: "https://orcid.org/0009-0003-0435-181X" }],
     datePublished: r.publicationDate ?? undefined,
+    dateModified: latestRevision(r) ?? undefined,
+    version: edition?.label ?? undefined,
+    numberOfPages: mainFacts?.pages ?? undefined,
+    inLanguage: mainFacts?.language ?? undefined,
+    image: cover ? `${site.url}${cover.src}` : undefined,
     abstract: r.abstract ?? undefined,
     identifier: [
       r.paid ? { "@type": "PropertyValue", propertyID: "PAID", value: r.paid } : null,
       r.doi ? { "@type": "PropertyValue", propertyID: "DOI", value: r.doi } : null,
     ].filter(Boolean),
-    sameAs: [r.doi && !isLegacyZenodoDoi(r.doi) ? `https://doi.org/${r.doi}` : null, verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
+    sameAs: [doiUrl, book?.amazonUrl, verifiedExternal(r.id, "philpapers"), verifiedExternal(r.id, "philarchive")].filter(Boolean),
     publisher: r.sitePaper ? { "@type": "Organization", name: "P/A Institute", url: site.url } : undefined,
     keywords: recordKeywords(r).length ? recordKeywords(r).join(", ") : undefined,
     license: r.license ?? undefined,
     isAccessibleForFree: true,
-    encoding: r.files.filter((f) => f.url.startsWith(site.url)).map((f) => ({ "@type": "MediaObject", contentUrl: f.url, encodingFormat: "application/pdf", contentSize: f.size ?? undefined })),
+    encoding: r.files.filter((f) => f.url.startsWith(site.url)).map((f) => ({ "@type": "MediaObject", contentUrl: f.url, encodingFormat: /\.pdf$/i.test(f.url) ? "application/pdf" : /\.zip$/i.test(f.url) ? "application/zip" : /\.epub$/i.test(f.url) ? "application/epub+zip" : undefined, contentSize: f.size ?? undefined })),
     url: `${site.url}/publications/${r.id}`,
   };
 
-  const sp = r.sitePaper;
-  const editionRights = editions.get(r.id)?.rights ?? null;
-  const ja = locale === "ja";
   const rows: [string, React.ReactNode][] = [
     ...(r.paid ? ([["PAID", <span key="paid" className="mono">{r.paid} <a href={`/paid/${r.paid.slice(5).replace(":", "-")}`} className="text-muted">(permanent link)</a></span>]] as [string, React.ReactNode][]) : []),
     ["Permanent URL", <span key="url" className="mono break-all">{`${site.url}/publications/${r.id}`}</span>],
     ["Author", [...new Set(r.authors.map(authorName))].join("; ")],
+    ["Affiliation", "P/A Institute"],
+    ...(r.firstTitle ? ([["First published as", r.firstTitle]] as [string, React.ReactNode][]) : []),
     ["First publication date", sp ? sp.versions[0].publishedAt.slice(0, 10) : r.publicationDate ?? "Not recorded"],
-    ["Latest revision", latestRevision(r) ?? "None recorded (first edition)"],
+    ["Current edition date", (sp ? sp.versions.at(-1)!.publicationDate : edition?.date ?? latestRevision(r) ?? r.publicationDate) ?? "Not recorded"],
+    ["Edition / revision", edition?.label ?? (sp ? `Version ${sp.versions.at(-1)!.version}` : latestRevision(r) ? "Revised edition" : "First edition")],
+    ...(mainFacts?.pages ? ([["Pages", String(mainFacts.pages)]] as [string, React.ReactNode][]) : []),
+    ...(mainFacts?.language ? ([["Language", mainFacts.language === "ja" ? "Japanese" : "English"]] as [string, React.ReactNode][]) : []),
     [
       "Research area",
       <span key="area">
@@ -133,9 +168,9 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
       "DOI",
       // The number is kept as a bibliographic record only; it is never a link (the deposit it resolved to was removed).
       sp && !r.doi ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "None" : !isLegacyZenodoDoi(r.doi) ? (
-        <a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>
+        <span><a href={`https://doi.org/${r.doi}`} rel="noopener noreferrer">{r.doi}</a>{edition?.doi && edition.doi !== r.doi ? <span className="block">Current edition: <a href={`https://doi.org/${edition.doi}`} rel="noopener noreferrer">{edition.doi}</a></span> : null}</span>
       ) : (
-        <span>{r.doi} <span className="text-muted">{ja ? "— 旧登録時の番号（書誌履歴。リンクしていません）" : "— number from the original deposit (bibliographic record; not linked)"}</span></span>
+        <span>{edition?.doi && !isLegacyZenodoDoi(edition.doi) ? <span className="block">Current edition: <a href={`https://doi.org/${edition.doi}`} rel="noopener noreferrer">{edition.doi}</a></span> : null}{r.doi} <span className="text-muted">{ja ? "— 旧登録時の番号（書誌履歴。リンクしていません）" : "— number from the original deposit (bibliographic record; not linked)"}</span></span>
       ),
     ],
     ["DOI registration", sp ? DOI_STATUS_LABEL[sp.doiStatus][ja ? "ja" : "en"] : !r.doi ? "Not registered" : validation.doiUnresolved.includes(r.doi) ? "Registered elsewhere, not resolving" : linkCheck.doi.depositRemoved.includes(r.id) ? `Registered (DataCite, at the original repository deposit). The repository has since removed the deposit (checked ${linkCheck.checkedAt}). The work, its record and the DOI number are kept here.` : `Registered (DataCite, at the original repository deposit); resolves to the deposit (checked ${linkCheck.checkedAt})`],
@@ -149,13 +184,13 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
         <span key="pdf">
           {r.hostedPdfs.map((f) => (
             <span key={f.name} className="block">
-              <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} target="_blank" rel="noopener">{f.originalName}</a> <span className="text-muted">· {(f.bytes / 1048576).toFixed(1)} MB{f.source === "homepage" ? (ja ? " · 著者の個人ホームページで公開された版" : " · as published on the author's homepage") : f.source === "press-edition" ? " · current edition" : f.source === "philarchive" ? (ja ? " · PhilArchiveで公開された版" : " · as published on PhilArchive") : ""}</span>
+              <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} target="_blank" rel="noopener">{f.originalName}</a> <span className="text-muted">· {(f.bytes / 1048576).toFixed(1)} MB{f.source === "homepage" ? (ja ? " · 著者の個人ホームページで公開された版" : " · as published on the author's homepage") : f.source === "press-edition" ? " · current edition" : f.source === "earlier-edition" ? " · earlier edition, kept" : f.source === "philarchive" ? (ja ? " · PhilArchiveで公開された版" : " · as published on PhilArchive") : ""}</span>
               <span className="mono block break-all text-xs text-muted">SHA-256 {f.sha256}</span>
             </span>
           ))}
           {editions.get(r.id) ? (
             <span className="block text-xs text-muted">
-              Current edition: {editions.get(r.id)!.title}{editions.get(r.id)!.subtitle ? `: ${editions.get(r.id)!.subtitle}` : ""}{editions.get(r.id)!.date ? ` (${editions.get(r.id)!.date})` : ""}. {editions.get(r.id)!.replaces.length ? "It replaces the file first published with this record" : "The file first deposited with this record remains in the repository"}{r.doi ? `; the DOI ${r.doi} identifies the version deposited on ${r.publicationDate ?? "the record date"}` : ""}.
+              Current edition: {editions.get(r.id)!.title}{editions.get(r.id)!.subtitle ? `: ${editions.get(r.id)!.subtitle}` : ""}{editions.get(r.id)!.date ? ` (${editions.get(r.id)!.date})` : ""}. {editions.get(r.id)!.replaces.length ? "It replaces the file first published with this record" : "Files published earlier with this record are kept at their own addresses"}{r.doi ? `; the DOI ${r.doi} identifies the version deposited on ${r.publicationDate ?? "the record date"}` : ""}.
             </span>
           ) : (
             <span className="block text-xs text-muted">{r.hostedPdfs.every((f) => f.source === "philarchive") ? (ja ? "著者がPhilArchiveで公開しているPDFと同じファイルです。" : "The same PDF file the author published on PhilArchive.") : ja ? "原リポジトリ登録時のPDF（チェックサム照合済み）を本サイトで公開しています。" : "The PDF as originally deposited, checked against the repository checksum, published on this site."}</span>
@@ -211,11 +246,11 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
               <span key={f.name} className="block">
                 {hasReadingPage(f) && <><a href={readingPath(r.id, i)}>{ja ? "オンラインで読む" : "Read online"}</a> · </>}
                 <a href={servedPdfPath(r.id, f.name, ja ? "ja" : "en")} {...(f.format === "txt" ? { target: "_blank", rel: "noopener" } : { download: f.originalName })}>{f.originalName}</a>{" "}
-                <span className="text-muted">· {f.format.toUpperCase()} · {(f.bytes / 1048576).toFixed(2)} MB</span>
+                <span className="text-muted">· {f.format.toUpperCase()} · {(f.bytes / 1048576).toFixed(2)} MB{f.source === "earlier-edition" ? " · earlier edition, kept" : ""}</span>
                 <span className="mono block break-all text-xs text-muted">SHA-256 {f.sha256}</span>
               </span>
             ))}
-            <span className="block text-xs text-muted">{r.originalFiles.every((f) => f.source === "philarchive") ? (ja ? "著者がPhilArchiveで公開しているファイルそのもの（無変換）です。" : "The same file the author published on PhilArchive, not converted.") : ja ? "原リポジトリに登録されたファイルそのもの（チェックサム照合済み・無変換）です。" : "The file exactly as deposited in the original repository, checked against its checksum and not converted."}</span>
+            <span className="block text-xs text-muted">{r.originalFiles.every((f) => f.source === "press-edition") ? (ja ? "現行版の原稿と研究資料です。" : "Manuscript source and research materials of the current edition.") : r.originalFiles.every((f) => f.source === "philarchive") ? (ja ? "著者がPhilArchiveで公開しているファイルそのもの（無変換）です。" : "The same file the author published on PhilArchive, not converted.") : ja ? "原リポジトリに登録されたファイルそのもの（チェックサム照合済み・無変換）です。" : "The file exactly as deposited in the original repository, checked against its checksum and not converted."}</span>
           </span>,
         ]] as [string, React.ReactNode][])
       : []),
@@ -237,9 +272,7 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
           {[...new Set(r.authors.map(authorName))].join("; ")} · {r.publicationDate ?? "Date not recorded"}
           {latestRevision(r) ? ` · revised ${latestRevision(r)}` : ""} · {RESEARCH_TYPE[typeOf(r.id)].en}
         </p>
-        {fullTextLink(r) ? (
-          <p className="mt-6"><a href={fullTextLink(r)!.url} rel="noopener" className="inline-flex min-h-11 items-center border border-blue px-5 text-base">{ja ? "本文を読む" : "Read the paper"} ({fullTextLink(r)!.label}) →</a></p>
-        ) : (
+        {!fullTextLink(r) && (
           <p className="mt-6 max-w-[68ch] border border-border bg-surface px-4 py-3 text-sm">
             {ja ? "この著作の本文は現在公開されていません。このページは書誌情報のみです。" : "The full text of this work is not currently published. This page is its record."}
             {editionsOf(r.id).filter((e) => recordById.get(e.id) && fullTextLink(recordById.get(e.id)!)).map((e) => (
@@ -247,12 +280,18 @@ export default async function PublicationPage({ params }: { params: Promise<{ lo
             ))}
           </p>
         )}
-        {publicationLinks(r).length > 0 && (
-          <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
-            <span className="eyebrow self-center">{ja ? "外部の記録" : "External records"}</span>
-            {publicationLinks(r).map((x) => <a key={x.label} href={x.url} rel="noopener noreferrer">{x.label} ↗</a>)}
-          </p>
-        )}
+        <div className="mt-6 flex flex-wrap items-start gap-6">
+          {cover && <Image src={cover.src} alt={`${ja ? "表紙" : "Cover"}: ${r.title}`} width={cover.width} height={cover.height} unoptimized className="block h-auto w-[132px] border border-border" />}
+          {actions.length > 0 && (
+            <ul className="flex min-w-0 max-w-[720px] flex-1 basis-[260px] flex-wrap gap-2" aria-label={ja ? "本文と関連資料" : "Text and materials"}>
+              {actions.map((a) => (
+                <li key={a.label}>
+                  <a href={a.url} rel={a.external ? "noopener noreferrer" : "noopener"} {...(a.download ? { download: "" } : {})} className={`inline-flex min-h-11 items-center border px-4 text-sm ${a.primary ? "border-blue font-medium" : "border-border"}`}>{a.label}{a.external ? " ↗" : a.primary ? " →" : ""}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
         <p className="mt-4 flex flex-wrap gap-x-4 text-sm">
           {r.programmes.map((p) => <Link key={p} href={`${localePrefix(locale)}/research/programmes/${p}`}>{programmeById.get(p)?.title}</Link>)}
         </p>

@@ -59,7 +59,7 @@ export const hyperagency = {
     { title: "RODENIAN", record: "zenodo-23723750" },
     { title: "Operational Nihilism", record: "zenodo-25001133" },
     { title: "Xenoscience", record: "zenodo-24640445" },
-    { title: "Operagear", record: null, url: "https://philarchive.org/rec/FUJOAI", where: "PhilArchive" },
+    { title: "Operagear", record: "pp-FUJOAI" },
     { title: "Haupt Operation", record: null, url: HAUPT_URL, where: "Substack, for free subscribers" },
     { title: "Project Federa", record: "pp-FUJPFO-2" },
   ] as { title: string; record: string | null; url?: string; where?: string }[],

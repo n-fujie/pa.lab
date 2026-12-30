@@ -554,6 +554,76 @@
           "sha256": "8c02c250f56e0fe5486ec819b2a601d44fad6a21a7e5aef05e37b4cfbed1cabe",
           "bytes": 25035736,
           "note": null
+        },
+        {
+          "version": 2,
+          "publishedAt": "2026-12-30T01:30:18.000Z",
+          "title": "The Death of the Sun",
+          "subtitle": "Bodily Transformation and Reality as a Whole",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "Georges Bataille traced terrestrial abundance to an influx of solar energy. Nick Land took up this account in his libidinal materialism. Does the history of how terrestrial bodies arose establish what every successor body must continue to depend on? This paper examines that inference by distinguishing the Sun’s roles in biological timing, endocrine regulation, and crop production. Four circadian models continued to oscillate through 28 days of darkness while drifting from the phase of their illuminated controls. In a model of an extended body, the same 32 of 64 parameter settings sustained a downstream function with and without the original secretory pathway. A stricter tolerance revealed a residual dependence on that pathway. Under constant artificial light, selection sustained seed renewal in all 128 crop settings, compared with 32 when lineage proportions were held fixed. Neither strategy sustained renewal in darkness. A crop can thus lose its dependence on a day-length signal while retaining its need for photons. The political question is who can maintain, verify, and revise the apparatus that supplies them. These findings establish conditions under which a particular solar dependency can end. Long-term maintenance of human endocrine function under comparable withdrawal remains unverified.",
+          "keywords": [
+            "stellar dependence",
+            "non-solar operational intervals",
+            "heat engines",
+            "industrial reproduction",
+            "endocrine reconfiguration",
+            "Operaexgenesis",
+            "autonomous science",
+            "extended bodies"
+          ],
+          "license": "CC BY 4.0",
+          "publicationDate": "2026-12-25",
+          "pdf": "/papers/paid-2026-002057/v2.pdf",
+          "sha256": "631290301563e73a7322fb3a8fda18106a69e63f6ea3c30e53bb15ffb72f2daf",
+          "bytes": 29995136,
+          "note": "Final Engineering Edition, 259 pages (25 December 2026), as deposited by the author on Zenodo (25629494). Contains the whole text of version 1."
+        }
+      ]
+    },
+    {
+      "id": "paid-2026-002117",
+      "paid": "PAID:2026:002117",
+      "doi": {
+        "status": "none",
+        "value": null,
+        "verifiedAt": null
+      },
+      "versions": [
+        {
+          "version": 1,
+          "publishedAt": "2026-12-30T01:30:18.000Z",
+          "title": "Herr Bakker",
+          "subtitle": "The Limits of Heuristic Neglect Theory: The Operational Conditions of Scientific Correction and Philosophical Withdrawal",
+          "authors": [
+            "Naoto Fujie"
+          ],
+          "abstract": "R. Scott Bakker explains the persistence of traditional intentional philosophy through the ecological specialization and informational neglect of human metacognition. His thought experiment of cognitively convergent extraterrestrials is explicitly conditional; his later work recognizes that artificial systems can be engineered with different neglect structures. This article accepts these insights while distinguishing four claims that must not be collapsed: information is unavailable, a heuristic fails, an explanation identifies the failure, and a replacement can maintain or reconstruct the relevant operation. Neglect alone entails none of the latter three without additional conditions. Scientific correction is not thereby demoted to speculation; its superiority in a specified inquiry depends on independently qualified observation, intervention, and correction routes. Two exact binary examples separate actual task failure from a corrupted evaluation route. Across 256 context-history and reference-mask cells, calibrated reference transcripts distinguish the stipulated mechanisms in 175 cells, compared with 110 under an unknown fixed calibration polarity and zero without a reference or with unconstrained per-record polarity. A second comparison over 512 world-cells and 2,048 decisions per policy separates diagnostic access from timely operational correction. These are formal examples, not empirical studies of minds or alien life. The argument connects Philosophical Operational-Segment Theory, Operational-Shape Realism, and the Fujie Paradox, treating philosophical discourse, scientific apparatus, and artificial monitoring as revisable operations within Reality as a Whole (RAW). An extraterrestrial case separates signal registration, technological provenance, agency attribution, and extinction without abandoning causal discrimination. A further lifecycle analysis separates extinction of a specified operation from total annihilation and from the persistence of material traces. Study C compares 672 constructed historyobservation cells; Study D isolates common observation failure in 36 probability conditions; Study E compares 36 idealized thermal emitters over three infrared wavelengths. Documentary cases constrain the interpretation without providing extraterrestrial population estimates. The contribution is a conditional qualification of evidence, not a new astronomical law. Further qualification uses published radio-search calibration and candidate aggregates. Study F derives sharp overlap bounds for 571 admissible paired recovery tables; Study G recomputes seven cohort endpoints in 126 sensitivity cells; Study H separates five reported candidate matches from three unattempted cases; Study I exhibits formation–survival–visibility ambiguity in 1,210 rational-grid triples. The observational comparison is a reanalysis of published summaries, not a raw-data replication. Further source-qualified studies separate selectiondependent calibration (Study J), task performance from domain-specific metacognitive efficiency in a published lesion study (Study K), and the transfer of extinction selectivity across geological crises (Study L). A documentary sediment-core comparison separates multiple reported proxy change addresses. These calculations use reported summary data; no participant-level, fossil-level or telescope-voltage reprocessing is claimed. Study M narrows the published cross-event discrimination comparison using the full rounded AUC multiset and bounds unresolved plot addresses; it does not reprocess the original fossil data. The completed theoretical argument further distinguishes Bakker’s five-step ecological challenge from the separate warrant for functional withdrawal, and treats technological disruption of cue ecologies as a local, testable operational loss. A source-qualified transcription of the nine published AUC addresses and standard errors refines Study M without claiming fossil-data replication.",
+          "keywords": [
+            "Heuristic Neglect Theory",
+            "Blind Brain Theory",
+            "Crash Space",
+            "Operational Shapes",
+            "Scientific Correction",
+            "Identifiability",
+            "Artificial Philosophy",
+            "Fujie Paradox",
+            "Extinction",
+            "Technosignatures",
+            "Operational Locality",
+            "RAW Truncation",
+            "Metacognitive Efficiency",
+            "Functional Diversity",
+            "Domain Transfer"
+          ],
+          "license": "No licence stated in the manuscript",
+          "publicationDate": "2026-12-29",
+          "pdf": "/papers/paid-2026-002117/v1.pdf",
+          "sha256": "b1b0ce88f5248d53856aafeae1846b629aef48d8e8c42a1874367982b45760d7",
+          "bytes": 326545,
+          "note": null
         }
       ]
     }

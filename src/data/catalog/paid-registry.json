@@ -3042,6 +3042,242 @@
   "pp-FUJPFO-2": {
    "paid": "PAID:2026:002056",
    "source": "assigned-2026-12-15"
+  },
+  "zenodo-25757840": {
+   "paid": "PAID:2026:002058",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25686445": {
+   "paid": "PAID:2026:002059",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25647015": {
+   "paid": "PAID:2026:002060",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25590052": {
+   "paid": "PAID:2026:002061",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25574122": {
+   "paid": "PAID:2026:002062",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25523285": {
+   "paid": "PAID:2026:002063",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25554489": {
+   "paid": "PAID:2026:002064",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25527783": {
+   "paid": "PAID:2026:002065",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25513367": {
+   "paid": "PAID:2026:002066",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25439124": {
+   "paid": "PAID:2026:002067",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25144369": {
+   "paid": "PAID:2026:002068",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25092716": {
+   "paid": "PAID:2026:002069",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25077959": {
+   "paid": "PAID:2026:002070",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25599472": {
+   "paid": "PAID:2026:002071",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25655178": {
+   "paid": "PAID:2026:002072",
+   "source": "assigned-2026-12-30"
+  },
+  "zenodo-25629971": {
+   "paid": "PAID:2026:002073",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTQO": {
+   "paid": "PAID:2026:002074",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJORO": {
+   "paid": "PAID:2026:002075",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTXH": {
+   "paid": "PAID:2026:002076",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJCSC-2": {
+   "paid": "PAID:2026:002077",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTPE-4": {
+   "paid": "PAID:2026:002078",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJWSR": {
+   "paid": "PAID:2026:002079",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTOR": {
+   "paid": "PAID:2026:002080",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJCSC-3": {
+   "paid": "PAID:2026:002081",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTPE-5": {
+   "paid": "PAID:2026:002082",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTCD": {
+   "paid": "PAID:2026:002083",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTDO-6": {
+   "paid": "PAID:2026:002084",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJCSC-4": {
+   "paid": "PAID:2026:002085",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTPE-6": {
+   "paid": "PAID:2026:002086",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJIOS": {
+   "paid": "PAID:2026:002087",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJRAA": {
+   "paid": "PAID:2026:002088",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJCOR-2": {
+   "paid": "PAID:2026:002089",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJSAT": {
+   "paid": "PAID:2026:002090",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTPE-7": {
+   "paid": "PAID:2026:002091",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJOSE": {
+   "paid": "PAID:2026:002092",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJPEO-3": {
+   "paid": "PAID:2026:002093",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTED": {
+   "paid": "PAID:2026:002094",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJAOP": {
+   "paid": "PAID:2026:002095",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJACA-2": {
+   "paid": "PAID:2026:002096",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJOTO-2": {
+   "paid": "PAID:2026:002097",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTAT-2": {
+   "paid": "PAID:2026:002098",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTIO-4": {
+   "paid": "PAID:2026:002099",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJCCS": {
+   "paid": "PAID:2026:002100",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTCO-3": {
+   "paid": "PAID:2026:002101",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJVTC": {
+   "paid": "PAID:2026:002102",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTAT-3": {
+   "paid": "PAID:2026:002103",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTMC": {
+   "paid": "PAID:2026:002104",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJADO": {
+   "paid": "PAID:2026:002105",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJCPO-5": {
+   "paid": "PAID:2026:002106",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTMM": {
+   "paid": "PAID:2026:002107",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJOAI": {
+   "paid": "PAID:2026:002108",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJATO": {
+   "paid": "PAID:2026:002109",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTPO-7": {
+   "paid": "PAID:2026:002110",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTPE-3": {
+   "paid": "PAID:2026:002111",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJVWC": {
+   "paid": "PAID:2026:002112",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJTFD-2": {
+   "paid": "PAID:2026:002113",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJSHB": {
+   "paid": "PAID:2026:002114",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJYCB": {
+   "paid": "PAID:2026:002115",
+   "source": "assigned-2026-12-30"
+  },
+  "pp-FUJGII": {
+   "paid": "PAID:2026:002116",
+   "source": "assigned-2026-12-30"
   }
  }
 }

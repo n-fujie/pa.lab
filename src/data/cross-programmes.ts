@@ -137,8 +137,8 @@ const tpehe: CrossProgramme = {
       description: "A practical methodology for the formation, retention, subtraction, stopping, unlearning and reconstruction of bodily operational capacities.",
       areas: ["operational-nihilism"],
       nodes: ["nihilistic-operationalism"],
-      records: ["pp-FUJWBD"],
-      manuscripts: ["factory-that-optimizes-the-body", "comparative-operational-economics-on"],
+      records: ["pp-FUJWBD", "pp-FUJTCO-3"],
+      manuscripts: ["factory-that-optimizes-the-body"],
       basis: directive,
     },
     {
@@ -178,8 +178,7 @@ const tpehe: CrossProgramme = {
       type: "theoretical-connection",
       description: "Scientific production carried out by autonomous agents, and what it does to the place of human researchers.",
       areas: ["xenoscience"],
-      records: ["zenodo-22069360"],
-      manuscripts: ["political-economy-of-xenoscience"],
+      records: ["zenodo-22069360", "pp-FUJTPE-3"],
       basis: directive,
     },
     {
@@ -188,7 +187,8 @@ const tpehe: CrossProgramme = {
       titleJa: "工場労働圏論",
       type: "mathematical-formalization",
       description: "A compositional mathematical description of bodies, machines, resources, environments, production processes and institutional evaluation (a factory-process symmetric monoidal category). Mathematical research in development.",
-      manuscripts: ["factory-that-optimizes-the-body", "comparative-operational-economics-on"],
+      manuscripts: ["factory-that-optimizes-the-body"],
+      records: ["pp-FUJTCO-3"],
       basis: directive,
     },
     {
@@ -197,7 +197,7 @@ const tpehe: CrossProgramme = {
       titleJa: "研究者身体資本",
       type: "political-economic-application",
       description: "How the bodily and intellectual capacities of researchers are built into scientific production and capital accumulation.",
-      manuscripts: ["political-economy-of-xenoscience", "capital-discard-threshold"],
+      records: ["pp-FUJTPE-3", "pp-FUJTCD"],
       basis: directive,
     },
     {
@@ -207,7 +207,8 @@ const tpehe: CrossProgramme = {
       titleJa: "研究者切り捨て臨界点",
       type: "political-economic-application",
       description: "Distinguishes the technical replaceability of researchers, the economic rationality of discarding them, and their institutional exclusion.",
-      manuscripts: ["researcher-discard-threshold", "political-economy-of-xenoscience"],
+      manuscripts: ["researcher-discard-threshold"],
+      records: ["pp-FUJTPE-3"],
       basis: directive,
     },
     {
@@ -217,7 +218,7 @@ const tpehe: CrossProgramme = {
       titleJa: "資本切り捨て臨界点",
       type: "political-economic-application",
       description: "Concerns whether the capital relation itself becomes unnecessary. RDT and CDT judge different objects and are kept apart.",
-      manuscripts: ["capital-discard-threshold", "invariance-of-capitalist-operational-shapes"],
+      records: ["pp-FUJTCD", "pp-FUJTIO-4"],
       basis: directive,
     },
     {
@@ -280,7 +281,7 @@ const tpehe: CrossProgramme = {
     "Bodily extension is not presented as unconditional progress: an increase in capacity is distinguished from an increase in institutional freedom.",
     "Theoretical connections between the programmes listed here are not demonstrated causal relations.",
   ],
-  records: ["pp-FUJCSC", "pp-FUJWBD", "zenodo-24740773", "pp-FUJXES", "zenodo-22069360", "zenodo-23471742", "zenodo-21555332", "zenodo-24521698"],
+  records: ["pp-FUJCSC", "pp-FUJWBD", "zenodo-24740773", "pp-FUJXES", "zenodo-22069360", "zenodo-23471742", "zenodo-21555332", "zenodo-24521698", "pp-FUJTCO-3", "pp-FUJTPE-3", "pp-FUJTIO-4", "pp-FUJTCD"],
   books: ["transhumanist-political-economy-of-heterogeneous-embodiment", "heterogeneous-factory-self-proliferation", "the-anti-human-threshold-of-self-proliferating-xeno-taylorist-factory-systems", "operational-nihilism", "the-body-without-commands-xeno-embodied-askesis-and-fourteen", "xenoscience-research-monograph-cumulative-representative-rev"],
   manuscripts: [
     {
@@ -292,37 +293,9 @@ const tpehe: CrossProgramme = {
       note: "Includes a factory-process symmetric monoidal category and a comparison of twelve configurations over 972 synthetic parameter configurations. The numerical comparisons are assumption-based mathematical analysis; productivity effects of ON are not demonstrated.",
     },
     {
-      id: "comparative-operational-economics-on",
-      publicAt: { url: "https://philarchive.org/rec/FUJTCO-3", label: "PhilArchive" },
-      title: "The Comparative Operational Economics of the ON Bodily Operating System",
-      subtitle: "Bodily Formation, Operational Subtraction, Research Utilization, Labour Productivity, and Heterogeneous Embodied Possibilities Across Twelve Body–Environment–Technology–Capital Configurations",
-      completed: "2026-12-08",
-    },
-    {
-      id: "political-economy-of-xenoscience",
-      publicAt: { url: "https://philarchive.org/rec/FUJTPE-3", label: "PhilArchive" },
-      title: "The Political Economy of Xenoscience",
-      subtitle: "Researcher-Body Capital, Autonomous Scientific Production, Human Labour, the Researcher Discard Threshold, and the Self-Revision of Non-Anthropocentrism",
-      completed: "2026-12-08",
-    },
-    {
-      id: "invariance-of-capitalist-operational-shapes",
-      publicAt: { url: "https://philarchive.org/rec/FUJTIO-4", label: "PhilArchive" },
-      title: "The Invariance of Capitalist Operational Shapes in the Quantum Age",
-      subtitle: "MS0–MS10 Feature-Pattern Extraction, Cross-Substrate Transplantation, Cogito-Free Accumulation, and the Conditions of Capital Expiration",
-      completed: "2026-12-07",
-    },
-    {
       id: "rsrs",
       title: "Research Operational-Shape Redistribution System",
       subtitle: "Autonomous Science, Heterogeneous Embodiment, and a Practical Methodology for Unified Human Cooperation and Creation in the Xenoscience Era",
-      completed: "2026-12-07",
-    },
-    {
-      id: "capital-discard-threshold",
-      publicAt: { url: "https://philarchive.org/rec/FUJTCD", label: "PhilArchive" },
-      title: "The Capital Discard Threshold",
-      subtitle: "The Political Economy of Cogito-Free Research, Extended Bodies, and the Self-Revision of Scientific Production",
       completed: "2026-12-07",
     },
     {

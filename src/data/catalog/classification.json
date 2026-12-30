@@ -166,12 +166,12 @@
    "type": "theoretical-paper",
    "basis": "abstract",
    "scores": {
-    "ai-autonomous-science": 20.7,
+    "ai-autonomous-science": 16.7,
     "technology-engineering": 0,
     "neurotechnology-embodied-control": 0,
-    "philosophy-scientific-method": 116.5,
+    "philosophy-scientific-method": 106.6,
     "consciousness-intelligence": 0,
-    "political-economy-society": 21.7
+    "political-economy-society": 24.6
    }
   },
   "paid-2026-002012": {
@@ -205,6 +205,39 @@
     "political-economy-society": 6
    }
   },
+  "paid-2026-002057": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "ai-autonomous-science"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 42.7,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 44.5,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 22.7
+   }
+  },
+  "paid-2026-002117": {
+   "areas": [
+    "consciousness-intelligence",
+    "philosophy-scientific-method",
+    "neurotechnology-embodied-control"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0.2,
+    "technology-engineering": 1.2,
+    "neurotechnology-embodied-control": 16.7,
+    "philosophy-scientific-method": 35.5,
+    "consciousness-intelligence": 29.1,
+    "political-economy-society": 6.8
+   }
+  },
   "zenodo-25032089": {
    "areas": [
     "political-economy-society",
@@ -228,14 +261,14 @@
     "political-economy-society"
    ],
    "type": "theoretical-paper",
-   "basis": "abstract",
+   "basis": "full-text",
    "scores": {
-    "ai-autonomous-science": 96.9,
-    "technology-engineering": 88.5,
-    "neurotechnology-embodied-control": 191.3,
-    "philosophy-scientific-method": 104.3,
-    "consciousness-intelligence": 17.4,
-    "political-economy-society": 122.1
+    "ai-autonomous-science": 107,
+    "technology-engineering": 120.5,
+    "neurotechnology-embodied-control": 259.3,
+    "philosophy-scientific-method": 155.2,
+    "consciousness-intelligence": 54.2,
+    "political-economy-society": 166.6
    }
   },
   "zenodo-24737831": {
@@ -2070,16 +2103,16 @@
    "areas": [
     "philosophy-scientific-method"
    ],
-   "type": "theoretical-paper",
-   "basis": "title",
+   "type": "simulation-study",
+   "basis": "full-text",
    "reviewed": "David Roden and posthumanism.",
    "scores": {
-    "ai-autonomous-science": 0,
-    "technology-engineering": 0,
-    "neurotechnology-embodied-control": 0,
-    "philosophy-scientific-method": 0,
-    "consciousness-intelligence": 0,
-    "political-economy-society": 0
+    "ai-autonomous-science": 31.2,
+    "technology-engineering": 46.7,
+    "neurotechnology-embodied-control": 21.5,
+    "philosophy-scientific-method": 40,
+    "consciousness-intelligence": 0.1,
+    "political-economy-society": 4.8
    }
   },
   "zenodo-23689939": {
@@ -12238,6 +12271,918 @@
     "philosophy-scientific-method": 103.3,
     "consciousness-intelligence": 7.5,
     "political-economy-society": 174.4
+   }
+  },
+  "zenodo-25757840": {
+   "areas": [
+    "technology-engineering",
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0.3,
+    "technology-engineering": 70.2,
+    "neurotechnology-embodied-control": 0.1,
+    "philosophy-scientific-method": 29.5,
+    "consciousness-intelligence": 28.7,
+    "political-economy-society": 50.5
+   }
+  },
+  "zenodo-25686445": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 5.2,
+    "technology-engineering": 34.7,
+    "neurotechnology-embodied-control": 0.5,
+    "philosophy-scientific-method": 1.6,
+    "consciousness-intelligence": 0.9,
+    "political-economy-society": 117
+   }
+  },
+  "zenodo-25647015": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 50.1,
+    "technology-engineering": 15.3,
+    "neurotechnology-embodied-control": 50,
+    "philosophy-scientific-method": 21.8,
+    "consciousness-intelligence": 1.8,
+    "political-economy-society": 192.9
+   }
+  },
+  "zenodo-25590052": {
+   "areas": [
+    "ai-autonomous-science",
+    "neurotechnology-embodied-control"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 40.3,
+    "technology-engineering": 17,
+    "neurotechnology-embodied-control": 39.5,
+    "philosophy-scientific-method": 28.6,
+    "consciousness-intelligence": 0.9,
+    "political-economy-society": 15.4
+   }
+  },
+  "zenodo-25574122": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0.1,
+    "technology-engineering": 32.8,
+    "neurotechnology-embodied-control": 38.5,
+    "philosophy-scientific-method": 29.5,
+    "consciousness-intelligence": 0.2,
+    "political-economy-society": 72.9
+   }
+  },
+  "zenodo-25523285": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 61.6,
+    "technology-engineering": 46.9,
+    "neurotechnology-embodied-control": 20.4,
+    "philosophy-scientific-method": 6.7,
+    "consciousness-intelligence": 158.4,
+    "political-economy-society": 21.6
+   }
+  },
+  "zenodo-25554489": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 1,
+    "technology-engineering": 48.9,
+    "neurotechnology-embodied-control": 27.6,
+    "philosophy-scientific-method": 69.5,
+    "consciousness-intelligence": 0.5,
+    "political-economy-society": 145
+   }
+  },
+  "zenodo-25527783": {
+   "areas": [
+    "philosophy-scientific-method",
+    "technology-engineering"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0.3,
+    "technology-engineering": 28.8,
+    "neurotechnology-embodied-control": 19.1,
+    "philosophy-scientific-method": 47.3,
+    "consciousness-intelligence": 6.4,
+    "political-economy-society": 1.9
+   }
+  },
+  "zenodo-25513367": {
+   "areas": [
+    "philosophy-scientific-method",
+    "technology-engineering"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 2.2,
+    "technology-engineering": 40.3,
+    "neurotechnology-embodied-control": 0.4,
+    "philosophy-scientific-method": 66.6,
+    "consciousness-intelligence": 7.9,
+    "political-economy-society": 7.8
+   }
+  },
+  "zenodo-25439124": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 1.7,
+    "technology-engineering": 5.8,
+    "neurotechnology-embodied-control": 80,
+    "philosophy-scientific-method": 24.6,
+    "consciousness-intelligence": 28.9,
+    "political-economy-society": 11.2
+   }
+  },
+  "zenodo-25144369": {
+   "areas": [
+    "philosophy-scientific-method",
+    "neurotechnology-embodied-control"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 10.9,
+    "technology-engineering": 10.8,
+    "neurotechnology-embodied-control": 26.4,
+    "philosophy-scientific-method": 43.3,
+    "consciousness-intelligence": 0.6,
+    "political-economy-society": 16.5
+   }
+  },
+  "zenodo-25092716": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 40.4,
+    "technology-engineering": 33.9,
+    "neurotechnology-embodied-control": 24.7,
+    "philosophy-scientific-method": 232.2,
+    "consciousness-intelligence": 1.1,
+    "political-economy-society": 12.9
+   }
+  },
+  "zenodo-25077959": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 60.7,
+    "technology-engineering": 28.2,
+    "neurotechnology-embodied-control": 0.4,
+    "philosophy-scientific-method": 321.8,
+    "consciousness-intelligence": 1.3,
+    "political-economy-society": 35.4
+   }
+  },
+  "zenodo-25599472": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 40.1,
+    "technology-engineering": 52.4,
+    "neurotechnology-embodied-control": 46.3,
+    "philosophy-scientific-method": 1.6,
+    "consciousness-intelligence": 1.3,
+    "political-economy-society": 307.3
+   }
+  },
+  "zenodo-25655178": {
+   "areas": [
+    "ai-autonomous-science"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 74.4,
+    "technology-engineering": 25.9,
+    "neurotechnology-embodied-control": 1.2,
+    "philosophy-scientific-method": 29.2,
+    "consciousness-intelligence": 0.2,
+    "political-economy-society": 6.6
+   }
+  },
+  "zenodo-25629971": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 59.3,
+    "technology-engineering": 18.9,
+    "neurotechnology-embodied-control": 88.5,
+    "philosophy-scientific-method": 7.9,
+    "consciousness-intelligence": 46.2,
+    "political-economy-society": 774.8
+   }
+  },
+  "pp-FUJTQO": {
+   "areas": [
+    "political-economy-society",
+    "ai-autonomous-science"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 72.2,
+    "technology-engineering": 38.5,
+    "neurotechnology-embodied-control": 8.2,
+    "philosophy-scientific-method": 66.5,
+    "consciousness-intelligence": 31.3,
+    "political-economy-society": 123.1
+   }
+  },
+  "pp-FUJORO": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 48.3,
+    "technology-engineering": 22,
+    "neurotechnology-embodied-control": 0.8,
+    "philosophy-scientific-method": 24.5,
+    "consciousness-intelligence": 0.5,
+    "political-economy-society": 108.5
+   }
+  },
+  "pp-FUJTXH": {
+   "areas": [
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 80.9,
+    "technology-engineering": 36.3,
+    "neurotechnology-embodied-control": 44.3,
+    "philosophy-scientific-method": 86.3,
+    "consciousness-intelligence": 25.2,
+    "political-economy-society": 12.7
+   }
+  },
+  "pp-FUJCSC-2": {
+   "areas": [
+    "political-economy-society",
+    "technology-engineering"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 40.3,
+    "technology-engineering": 96.9,
+    "neurotechnology-embodied-control": 5.6,
+    "philosophy-scientific-method": 0.9,
+    "consciousness-intelligence": 0.7,
+    "political-economy-society": 140.7
+   }
+  },
+  "pp-FUJTPE-4": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 17,
+    "neurotechnology-embodied-control": 45.9,
+    "philosophy-scientific-method": 4.4,
+    "consciousness-intelligence": 0.3,
+    "political-economy-society": 376.7
+   }
+  },
+  "pp-FUJWSR": {
+   "areas": [
+    "technology-engineering"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0.1,
+    "technology-engineering": 119.7,
+    "neurotechnology-embodied-control": 38,
+    "philosophy-scientific-method": 3.2,
+    "consciousness-intelligence": 3.8,
+    "political-economy-society": 1.5
+   }
+  },
+  "pp-FUJTOR": {
+   "areas": [
+    "political-economy-society",
+    "neurotechnology-embodied-control"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 67.5,
+    "technology-engineering": 1.5,
+    "neurotechnology-embodied-control": 80.5,
+    "philosophy-scientific-method": 52.3,
+    "consciousness-intelligence": 2.7,
+    "political-economy-society": 132.9
+   }
+  },
+  "pp-FUJCSC-3": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0.7,
+    "technology-engineering": 34.9,
+    "neurotechnology-embodied-control": 27.7,
+    "philosophy-scientific-method": 0.4,
+    "consciousness-intelligence": 38.1,
+    "political-economy-society": 485.5
+   }
+  },
+  "pp-FUJTPE-5": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 26.4,
+    "neurotechnology-embodied-control": 51.1,
+    "philosophy-scientific-method": 0.3,
+    "consciousness-intelligence": 0.4,
+    "political-economy-society": 465.3
+   }
+  },
+  "pp-FUJTCD": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 46.3,
+    "technology-engineering": 46.6,
+    "neurotechnology-embodied-control": 27.7,
+    "philosophy-scientific-method": 10.4,
+    "consciousness-intelligence": 2.5,
+    "political-economy-society": 237.8
+   }
+  },
+  "pp-FUJTDO-6": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 0.5,
+    "technology-engineering": 53.7,
+    "neurotechnology-embodied-control": 61,
+    "philosophy-scientific-method": 39.7,
+    "consciousness-intelligence": 4.2,
+    "political-economy-society": 178.3
+   }
+  },
+  "pp-FUJCSC-4": {
+   "areas": [
+    "political-economy-society",
+    "neurotechnology-embodied-control",
+    "consciousness-intelligence"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 1.9,
+    "technology-engineering": 11.7,
+    "neurotechnology-embodied-control": 116.7,
+    "philosophy-scientific-method": 58.3,
+    "consciousness-intelligence": 77.4,
+    "political-economy-society": 135.9
+   }
+  },
+  "pp-FUJTPE-6": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 36.3,
+    "technology-engineering": 156.8,
+    "neurotechnology-embodied-control": 74.1,
+    "philosophy-scientific-method": 4.6,
+    "consciousness-intelligence": 0.4,
+    "political-economy-society": 285.3
+   }
+  },
+  "pp-FUJIOS": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 55.3,
+    "technology-engineering": 57.6,
+    "neurotechnology-embodied-control": 71.3,
+    "philosophy-scientific-method": 56.6,
+    "consciousness-intelligence": 42.5,
+    "political-economy-society": 223.6
+   }
+  },
+  "pp-FUJRAA": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 13.4,
+    "technology-engineering": 11.2,
+    "neurotechnology-embodied-control": 0.3,
+    "philosophy-scientific-method": 79.6,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 10.8
+   }
+  },
+  "pp-FUJCOR-2": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 1,
+    "technology-engineering": 11.3,
+    "neurotechnology-embodied-control": 26.8,
+    "philosophy-scientific-method": 22.7,
+    "consciousness-intelligence": 3.9,
+    "political-economy-society": 84.8
+   }
+  },
+  "pp-FUJSAT": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 14.6,
+    "technology-engineering": 38.1,
+    "neurotechnology-embodied-control": 25.2,
+    "philosophy-scientific-method": 69.5,
+    "consciousness-intelligence": 0.4,
+    "political-economy-society": 379.4
+   }
+  },
+  "pp-FUJTPE-7": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 6.9,
+    "technology-engineering": 37.6,
+    "neurotechnology-embodied-control": 67.3,
+    "philosophy-scientific-method": 22.3,
+    "consciousness-intelligence": 0.5,
+    "political-economy-society": 412
+   }
+  },
+  "pp-FUJOSE": {
+   "areas": [
+    "consciousness-intelligence",
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 84.7,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 11.9,
+    "philosophy-scientific-method": 98.3,
+    "consciousness-intelligence": 86.3,
+    "political-economy-society": 13.6
+   }
+  },
+  "pp-FUJPEO-3": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 10.3,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 185.6
+   }
+  },
+  "pp-FUJTED": {
+   "areas": [
+    "neurotechnology-embodied-control"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 38,
+    "neurotechnology-embodied-control": 77.5,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 16.8
+   }
+  },
+  "pp-FUJAOP": {
+   "areas": [
+    "philosophy-scientific-method",
+    "ai-autonomous-science"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 37.6,
+    "technology-engineering": 8.5,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 55.9,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 0
+   }
+  },
+  "pp-FUJACA-2": {
+   "areas": [
+    "philosophy-scientific-method",
+    "neurotechnology-embodied-control",
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 42.2,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 44.6,
+    "philosophy-scientific-method": 69.9,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 42.6
+   }
+  },
+  "pp-FUJOTO-2": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 5.2,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 4.5,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 15.7
+   }
+  },
+  "pp-FUJTAT-2": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 8.5,
+    "technology-engineering": 29.1,
+    "neurotechnology-embodied-control": 26.5,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 162.8
+   }
+  },
+  "pp-FUJTIO-4": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 22.7,
+    "neurotechnology-embodied-control": 5.3,
+    "philosophy-scientific-method": 11.3,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 74.4
+   }
+  },
+  "pp-FUJCCS": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 53.5,
+    "technology-engineering": 13.7,
+    "neurotechnology-embodied-control": 11,
+    "philosophy-scientific-method": 23.7,
+    "consciousness-intelligence": 26.7,
+    "political-economy-society": 263.5
+   }
+  },
+  "pp-FUJTCO-3": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 4.6,
+    "technology-engineering": 23.1,
+    "neurotechnology-embodied-control": 48.2,
+    "philosophy-scientific-method": 11.5,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 182.4
+   }
+  },
+  "pp-FUJVTC": {
+   "areas": [
+    "ai-autonomous-science"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 106.1,
+    "technology-engineering": 45.6,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 15.2,
+    "consciousness-intelligence": 5.1,
+    "political-economy-society": 9.1
+   }
+  },
+  "pp-FUJTAT-3": {
+   "areas": [
+    "neurotechnology-embodied-control",
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 27.1,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 61.6,
+    "philosophy-scientific-method": 62.4,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 0
+   }
+  },
+  "pp-FUJTMC": {
+   "areas": [
+    "consciousness-intelligence",
+    "ai-autonomous-science",
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 73.5,
+    "technology-engineering": 6.8,
+    "neurotechnology-embodied-control": 24.9,
+    "philosophy-scientific-method": 96.5,
+    "consciousness-intelligence": 115.8,
+    "political-economy-society": 53.6
+   }
+  },
+  "pp-FUJADO": {
+   "areas": [
+    "philosophy-scientific-method"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 55.3,
+    "consciousness-intelligence": 13.5,
+    "political-economy-society": 11.5
+   }
+  },
+  "pp-FUJCPO-5": {
+   "areas": [
+    "technology-engineering"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 25.4,
+    "neurotechnology-embodied-control": 12.7,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 11.5
+   }
+  },
+  "pp-FUJTMM": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 11.2,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 434.3
+   }
+  },
+  "pp-FUJOAI": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 20.2,
+    "technology-engineering": 20.2,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 0
+   }
+  },
+  "pp-FUJATO": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 68.3
+   }
+  },
+  "pp-FUJTPO-7": {
+   "areas": [
+    "political-economy-society",
+    "consciousness-intelligence"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 4,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 11.6,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 16.6,
+    "political-economy-society": 27.8
+   }
+  },
+  "pp-FUJTPE-3": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 102.6,
+    "technology-engineering": 11.8,
+    "neurotechnology-embodied-control": 46,
+    "philosophy-scientific-method": 11.8,
+    "consciousness-intelligence": 14.2,
+    "political-economy-society": 326.6
+   }
+  },
+  "pp-FUJVWC": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 6.7,
+    "consciousness-intelligence": 0,
+    "political-economy-society": 13.3
+   }
+  },
+  "pp-FUJTFD-2": {
+   "areas": [
+    "ai-autonomous-science",
+    "technology-engineering"
+   ],
+   "type": "theoretical-paper",
+   "basis": "abstract",
+   "scores": {
+    "ai-autonomous-science": 11.9,
+    "technology-engineering": 8.9,
+    "neurotechnology-embodied-control": 0,
+    "philosophy-scientific-method": 5.9,
+    "consciousness-intelligence": 4.2,
+    "political-economy-society": 0
+   }
+  },
+  "pp-FUJSHB": {
+   "areas": [
+    "ai-autonomous-science"
+   ],
+   "type": "theoretical-paper",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 60.8,
+    "technology-engineering": 26.9,
+    "neurotechnology-embodied-control": 1.3,
+    "philosophy-scientific-method": 22.7,
+    "consciousness-intelligence": 25.3,
+    "political-economy-society": 1.1
+   }
+  },
+  "pp-FUJYCB": {
+   "areas": [
+    "political-economy-society"
+   ],
+   "type": "simulation-study",
+   "basis": "full-text",
+   "scores": {
+    "ai-autonomous-science": 1.4,
+    "technology-engineering": 75.4,
+    "neurotechnology-embodied-control": 1.3,
+    "philosophy-scientific-method": 94.9,
+    "consciousness-intelligence": 0.3,
+    "political-economy-society": 378
+   },
+   "typeEvidence": [
+    "\\b\\d[\\d,]* (runs|seeds|episodes|trials)\\b ×1",
+    "\\bbaseline\\b ×1",
+    "\\bablation\\b ×1"
+   ]
+  },
+  "pp-FUJGII": {
+   "areas": [
+    "consciousness-intelligence"
+   ],
+   "type": "theoretical-paper",
+   "basis": "title",
+   "scores": {
+    "ai-autonomous-science": 0,
+    "technology-engineering": 0,
+    "neurotechnology-embodied-control": 18.7,
+    "philosophy-scientific-method": 0,
+    "consciousness-intelligence": 133.3,
+    "political-economy-society": 40
    }
   }
  }

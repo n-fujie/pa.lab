@@ -5,6 +5,7 @@ import validationJson from "@/data/catalog/validation.json";
 import paidRegistryJson from "@/data/catalog/paid-registry.json";
 import externalLinksJson from "@/data/catalog/external-links.json";
 import philarchiveFullTextJson from "@/data/catalog/philarchive-fulltext.json";
+import liveDoisJson from "@/data/catalog/live-dois.json";
 import { currentVersion, publicDoi, sitePapers, versionPdfPath, type DoiStatus, type SitePaper } from "@/lib/site-papers";
 import { site } from "@/lib/site";
 import { depositedPdfs, editions, homepageCopies, OBJECT_STORE_ONLINE, originalFiles, renderedPdfs, servedPdfPath } from "@/lib/pdf-store";
@@ -33,6 +34,8 @@ export type CatalogRecord = {
   programmeBasis: "title-keywords" | "author-assigned";
   /** Keywords as given on the work's PhilArchive record (only for records registered from PhilArchive). */
   keywords?: string[];
+  /** Title of the first deposit, where the current edition carries another. */
+  firstTitle?: string;
   abstract: string | null;
   publicationType: "repository-deposit" | "philpapers-record" | "site-preprint";
   repositoryResourceType: string | null;
@@ -61,7 +64,7 @@ export type CatalogRecord = {
   /** PDFs published on this site for a work first deposited elsewhere (see lib/pdf-store.ts). */
   hostedPdfs?: { name: string; originalName: string; bytes: number; sha256: string; source: string }[];
   /** Files of the original deposit that are not PDFs (DOCX, TXT), recovered and served unchanged. */
-  originalFiles?: { name: string; originalName: string; format: string; bytes: number; sha256: string; source?: "philarchive" }[];
+  originalFiles?: { name: string; originalName: string; format: string; bytes: number; sha256: string; source?: "philarchive" | "press-edition" | "earlier-edition" }[];
   /** Reading PDFs laid out from those originals (content unchanged), labelled as renderings. */
   renderedPdfs?: { name: string; source: string; bytes: number; sha256: string }[];
   /** The same PDF as served by the author's homepage, linked while object storage is offline. */
@@ -114,7 +117,7 @@ export function sitePaperRecord(p: SitePaper): CatalogRecord {
     doi: publicDoi(p),
     conceptDoi: null,
     zenodoRecord: null,
-    philpapersRecord: null,
+    philpapersRecord: (externalLinksJson as unknown as { links: Record<string, { url: string }> }).links[`${p.id}|philpapers`]?.url ?? null,
     philarchiveRecord: null,
     pdf: `${site.url}${versionPdfPath(p.id, v.version)}`,
     files: p.versions.map((x) => ({ name: `Version ${x.version} (${x.publishedAt.slice(0, 10)}).pdf`, size: x.bytes, url: `${site.url}${versionPdfPath(p.id, x.version)}` })),
@@ -126,6 +129,7 @@ export function sitePaperRecord(p: SitePaper): CatalogRecord {
     authorship: "author-site",
     sources: ["site-papers"],
     paid: p.paid,
+    ...(originalFiles.get(p.id)?.length ? { originalFiles: originalFiles.get(p.id)!.map(({ name, originalName, format, bytes, sha256, source }) => ({ name, originalName, format, bytes, sha256, ...(source ? { source } : {}) })) } : {}),
     sitePaper: { paid: p.paid, keywords: v.keywords, doiStatus: p.doi.status, versions: p.versions },
   };
 }
@@ -139,6 +143,7 @@ export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
   // The deposited PDF, recovered and checksum-verified, is published here instead (largest file first).
   // Files held only in object storage are linked only while it serves them (OBJECT_STORE_ONLINE).
   // Only files served from this site (verified in the P/A Press store; see lib/pdf-store.ts).
+  const ed = editions.get(r.id);
   const hosted = OBJECT_STORE_ONLINE ? (depositedPdfs.get(r.id) ?? []) : [];
   const originals = OBJECT_STORE_ONLINE ? (originalFiles.get(r.id) ?? []) : [];
   const rendered = OBJECT_STORE_ONLINE ? (renderedPdfs.get(r.id) ?? []) : [];
@@ -147,6 +152,8 @@ export function withoutZenodoLinks(r: CatalogRecord): CatalogRecord {
   const pdfUrl = (name: string) => `${site.url}${servedPdfPath(r.id, name)}`;
   return {
     ...r,
+    // The title is that of the edition opened here; the title of the first deposit is kept beside it.
+    ...(ed && (ed.title !== r.title || ed.subtitle !== r.subtitle) ? { title: ed.title, subtitle: ed.subtitle, firstTitle: r.subtitle ? `${r.title}: ${r.subtitle}` : r.title } : {}),
     zenodoRecord: null,
     pdf: hosted.length ? pdfUrl(hosted[0].name) : onHomepage.length ? onHomepage[0].url : isZenodoUrl(r.pdf) ? null : r.pdf,
     files: [
@@ -304,7 +311,8 @@ export const philarchiveFullTextUrl = (id: string) => fullTextElsewhere(id)?.url
  * A DOI registered for a paper of this site (Crossref) is linked.
  */
 /** DOIs of the removed Zenodo deposits: shown as numbers, never as links. */
-export const isLegacyZenodoDoi = (doi: string | null | undefined) => Boolean(doi && /^10\.5281\/zenodo\./i.test(doi));
+const liveDois = new Set<string>(liveDoisJson.dois);
+export const isLegacyZenodoDoi = (doi: string | null | undefined) => Boolean(doi && /^10\.5281\/zenodo\./i.test(doi) && !liveDois.has(doi.toLowerCase()));
 
 export function publicationLinks(r: Pick<CatalogRecord, "id" | "philpapersRecord" | "philarchiveRecord" | "zenodoRecord" | "doi">): PubLink[] {
   const links: PubLink[] = [];
@@ -353,11 +361,12 @@ export function citationText(r: CatalogRecord): string {
   const year = r.publicationDate?.slice(0, 4) ?? "n.d.";
   const version = r.sitePaper && r.sitePaper.versions.length > 1 ? `, version ${r.sitePaper.versions.length}` : "";
   const kind = r.sitePaper ? `[Preprint${version}]` : r.publicationType === "repository-deposit" ? "[Preprint]" : "";
-  const doiOk = r.doi && !unresolvedDois.has(r.doi);
+  const doi = editions.get(r.id)?.doi ?? r.doi;
+  const doiOk = doi && !unresolvedDois.has(doi);
   const where = " P/A Institute.";
   // The work is cited at its permanent page here; a registered DOI is given as an identifier.
   const title = fullTitle(r).replace(/[.?!]$/, "");
-  return `${joinAuthors(r.authors.map(apaName))} (${year}). ${title}${kind ? ` ${kind}` : ""}.${where}${r.paid ? ` ${r.paid}.` : ""}${doiOk ? ` DOI: ${r.doi}.` : ""} ${recordUrl(r)}`;
+  return `${joinAuthors(r.authors.map(apaName))} (${year}). ${title}${kind ? ` ${kind}` : ""}.${where}${r.paid ? ` ${r.paid}.` : ""}${doiOk ? ` DOI: ${doi}.` : ""} ${recordUrl(r)}`;
 }
 
 /** CSL JSON (citation-style language), one item. */

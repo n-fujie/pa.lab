@@ -1,3 +1,4 @@
+import { editions } from "@/lib/pdf-store";
 import { describe, expect, it } from "vitest";
 import ppSourceJson from "@/data/catalog/philpapers-source.json";
 import validationJson from "@/data/catalog/validation.json";
@@ -151,12 +152,16 @@ describe("publication links (P/A Institute, 2 December 2026)", () => {
 
   it("attaches a PhilPapers link only where the listed title matches the record title", () => {
     const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const raw = new Map(catalog.records.map((r) => [r.id, r.title]));
     for (const r of records) {
       for (const url of [r.philpapersRecord, r.philarchiveRecord]) {
         if (!url) continue;
         const listed = norm(ppSource[url]);
-        const full = norm(`${r.title} ${r.subtitle ?? ""}`);
-        expect(full.startsWith(listed) || norm(r.title) === listed).toBe(true);
+        const full = norm(r.firstTitle ?? `${r.title} ${r.subtitle ?? ""}`);
+        // Or the title of the current edition, where the author retitled the work.
+        const ed = editions.get(r.id);
+        const edTitle = ed ? norm(`${ed.title} ${ed.subtitle ?? ""}`) : "";
+        expect(full.startsWith(listed) || norm(r.title) === listed || norm(raw.get(r.id) ?? "") === listed || edTitle.startsWith(listed) || (ed !== undefined && listed.startsWith(norm(ed.title))), `${r.id}: ${listed}`).toBe(true);
       }
     }
   });

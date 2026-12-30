@@ -1,5 +1,125 @@
 {
-  "schema": "pa-press-bucket/1",
-  "bucket": "pa-press",
-  "objects": {}
+ "schema": "pa-press-large-files/1",
+ "objects": {
+  "pa-lab/papers/paid-2026-002057/v2.pdf": {
+   "sha256": "631290301563e73a7322fb3a8fda18106a69e63f6ea3c30e53bb15ffb72f2daf",
+   "bytes": 29995136,
+   "type": "application/pdf",
+   "url": "/files/paid-2026-002057/v2.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/paid-2026-002057--v2.pdf",
+   "verifiedAt": "2026-12-30T01:32:05.046Z"
+  },
+  "press/zenodo-25527783/From_the_Disconnection_Thesis_to_the_Operaexgenesis_Thesis_R7_FINAL_EN.pdf": {
+   "sha256": "476293ebfd9de2a5266bba09abbef294e076c7ca7d86a8e8d165ad8dc007ccb4",
+   "bytes": 31804483,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25527783/From_the_Disconnection_Thesis_to_the_Operaexgenesis_Thesis_R7_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25527783--From_the_Disconnection_Thesis_to_the_Operaexgenesis_Thesis_R7_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-30T01:32:29.683Z"
+  },
+  "pa-lab/publications/zenodo-24518674/GAISHO_PDF.pdf": {
+   "sha256": "532c53b7fcb5729666289a0c1d8551d5501dbdca4d0e6a9fee79a6ecec296c0d",
+   "bytes": 36192377,
+   "type": "application/pdf",
+   "url": "/files/zenodo-24518674/GAISHO_PDF.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-24518674--GAISHO_PDF.pdf",
+   "verifiedAt": "2026-12-30T01:33:17.899Z"
+  },
+  "press/zenodo-23723750/RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf": {
+   "sha256": "236416a955d64af01ece6b81aacab5830e0a21b2ab728d0408765fcdc1cb526b",
+   "bytes": 38070592,
+   "type": "application/pdf",
+   "url": "/files/zenodo-23723750/RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-23723750--RODENIAN_R30_Operaexgenesis_Thesis_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-30T01:37:28.999Z"
+  },
+  "press/zenodo-25647015/Herr_Land_Extinction_Operational_Qualification_EN.pdf": {
+   "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+   "bytes": 44448184,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25647015/Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25647015--Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+   "verifiedAt": "2026-12-30T01:38:45.479Z"
+  },
+  "press/pp-FUJPFO-2/Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf": {
+   "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+   "bytes": 50768715,
+   "type": "application/pdf",
+   "url": "/files/pp-FUJPFO-2/Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/pp-FUJPFO-2--Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+   "verifiedAt": "2026-12-30T01:42:04.218Z"
+  },
+  "press/zenodo-25655178/Philosophical_Operational_Shapes_FINAL_EN.pdf": {
+   "sha256": "8bf8986b8f4750e68c32b4736903303bbf1f7c7690e9302ec76b8d0dc53c3787",
+   "bytes": 65958769,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25655178/Philosophical_Operational_Shapes_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25655178--Philosophical_Operational_Shapes_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-30T01:43:30.228Z"
+  },
+  "press/zenodo-25629971/Capital_Complete_Five_Book_Edition_R59.pdf": {
+   "sha256": "0e30c976c902d6af07c6eb80981938ad3ce866896418f938b97cb9e1c64245f2",
+   "bytes": 70978401,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25629971/Capital_Complete_Five_Book_Edition_R59.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25629971--Capital_Complete_Five_Book_Edition_R59.pdf",
+   "verifiedAt": "2026-12-30T01:44:37.175Z"
+  },
+  "pa-lab/publications/zenodo-24734157/Operational_Nihilism_ON10_Complete_High_Resolution.pdf": {
+   "sha256": "00ffbd3fdb42e343d95c6951ac2b8af0db77e51a9c70b4ee0046a81ab61195c1",
+   "bytes": 74340628,
+   "type": "application/pdf",
+   "url": "/files/zenodo-24734157/Operational_Nihilism_ON10_Complete_High_Resolution.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-24734157--Operational_Nihilism_ON10_Complete_High_Resolution.pdf",
+   "verifiedAt": "2026-12-30T01:45:36.147Z"
+  },
+  "press/zenodo-24518674/GAISHO_FINAL_EN.pdf": {
+   "sha256": "b5c7aa7d95c59fd02e2799d148f6250370526642ce37af4c6339a27deb0be64a",
+   "bytes": 88249570,
+   "type": "application/pdf",
+   "url": "/files/zenodo-24518674/GAISHO_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-24518674--GAISHO_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-30T01:46:43.760Z"
+  },
+  "press/zenodo-24549661/Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf": {
+   "sha256": "1d85c01d27ece041e7332a30cda6d865ad3e1ff10880497b652752c94d6dd493",
+   "bytes": 90140747,
+   "type": "application/pdf",
+   "url": "/files/zenodo-24549661/Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-24549661--Planetary_Ziran_System_R9_Planetary_Individuation_EN.pdf",
+   "verifiedAt": "2026-12-30T01:47:30.407Z"
+  },
+  "press/zenodo-25523285/Functional_Dissolution_Time_Intelligence_Purpose_Ego_Consciousness_Understanding_R6_EN.pdf": {
+   "sha256": "bd5848656fb4031b75ab5dff1396b1273f4a0d7b49c728717a94663d825535dd",
+   "bytes": 142177134,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25523285/Functional_Dissolution_Time_Intelligence_Purpose_Ego_Consciousness_Understanding_R6_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25523285--Functional_Dissolution_Time_Intelligence_Purpose_Ego_Consciousness_Understanding_R6_EN.pdf",
+   "verifiedAt": "2026-12-30T01:49:38.338Z"
+  },
+  "press/zenodo-25554489/Operational_Shape_Realism_Integrated_FINAL_EN.pdf": {
+   "sha256": "cb19501c90222e54ff8f7296d44f20f9159d941f4f068d9a94f89c79327853a8",
+   "bytes": 176662437,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25554489/Operational_Shape_Realism_Integrated_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25554489--Operational_Shape_Realism_Integrated_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-30T01:51:17.955Z"
+  },
+  "press/zenodo-25001133/Operational_Nihilism_FINAL_EN.pdf": {
+   "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+   "bytes": 180913351,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25001133/Operational_Nihilism_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25001133--Operational_Nihilism_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-30T01:52:55.209Z"
+  },
+  "press/zenodo-24640445/Xenoscience_Integrated_FINAL_EN.pdf": {
+   "sha256": "70a143d31d35b2d747a8e535bd7c0c5558f0b8ed402dcc44970c161854dccc45",
+   "bytes": 261820958,
+   "type": "application/pdf",
+   "url": "/files/zenodo-24640445/Xenoscience_Integrated_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-24640445--Xenoscience_Integrated_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-30T01:54:56.688Z"
+  }
+ }
 }

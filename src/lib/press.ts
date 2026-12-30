@@ -85,15 +85,15 @@ export function divisionOf(r: CatalogRecord): { division: Division; basis: Divis
   if (o) return { division: o, basis: "author-assigned" };
   if (r.relatedBook) return { division: "monograph", basis: "related-book" };
   if (representativeIds.has(r.id)) return { division: "monograph", basis: "representative-work" };
-  if (technicalRe.test(fullTitle(r)) || r.associatedSourceCode) return { division: "technical", basis: "title-keywords" };
+  if (technicalRe.test(r.firstTitle ?? fullTitle(r)) || r.associatedSourceCode) return { division: "technical", basis: "title-keywords" };
   return { division: "paper", basis: "default" };
 }
 
 // ---------------------------------------------------------------- series
 
 const seriesRes = series.map((s) => ({ s, re: new RegExp(s.pattern, "i") }));
-const textOf = (r: { title: string; subtitle: string | null; keywords?: string[]; sitePaper?: { keywords: string[] } }) =>
-  `${fullTitle(r)} ${(r.sitePaper?.keywords ?? r.keywords ?? []).join(" ")}`;
+const textOf = (r: { title: string; subtitle: string | null; keywords?: string[]; firstTitle?: string; sitePaper?: { keywords: string[] } }) =>
+  `${fullTitle(r)} ${r.firstTitle ?? ""} ${(r.sitePaper?.keywords ?? r.keywords ?? []).join(" ")}`;
 export const seriesOfText = (t: string) => seriesRes.filter(({ re }) => re.test(t)).map(({ s }) => s.id);
 export const seriesOf = (r: CatalogRecord) => seriesOfText(textOf(r));
 export const seriesOfBook = (b: Book) => seriesOfText(`${b.title} ${b.subtitle ?? ""} ${b.titleVariants.join(" ")}`);
@@ -105,7 +105,7 @@ const norm = (s: string) => s.toLowerCase().normalize("NFKC").replace(/[^\p{L}\p
 const editionGroups = new Map<string, string[]>();
 {
   const byTitle = new Map<string, string[]>();
-  for (const r of records) byTitle.set(norm(fullTitle(r)), [...(byTitle.get(norm(fullTitle(r))) ?? []), r.id]);
+  for (const r of records) byTitle.set(norm(r.firstTitle ?? fullTitle(r)), [...(byTitle.get(norm(r.firstTitle ?? fullTitle(r))) ?? []), r.id]);
   const union = (ids: string[]) => {
     const all = new Set(ids.flatMap((id) => editionGroups.get(id) ?? [id]));
     const g = [...all];

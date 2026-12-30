@@ -29,7 +29,7 @@ const AVAIL = join(ROOT, "src/data/press/file-availability.json");
 const HOMEPAGE = "https://nfujie.painstitute.io/papers";
 /** Cloudflare Workers static assets: largest file it will serve. */
 export const MAX_ASSET_BYTES = 25 * 1024 * 1024;
-const BUCKET = join(ROOT, "src/data/press/bucket-objects.json");
+const BUCKET = join(ROOT, "src/data/press/bucket-objects.json"); // files over the limit: scripts/large-files.mjs
 
 const json = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const sha256 = (buf) => createHash("sha256").update(buf).digest("hex");
@@ -47,8 +47,9 @@ export function catalogFiles() {
   const eds = existsSync(join(ROOT, "src/data/press/editions.json")) ? json("src/data/press/editions.json").works : {};
   const replaced = new Set(Object.values(eds).flatMap((e) => e.replaces ?? []));
   for (const f of out) if (replaced.has(f.path)) f.replaced = true;
+  // Editions replaced since 30 December 2026 stay published under "earlier" (their URLs are cited).
   for (const [id, e] of Object.entries(eds))
-    for (const f of e.files) out.push({ kind: "edition", id, name: f.name, path: `press/${id}/${f.name}`, bytes: f.bytes, sha256: f.sha256, served: `en/publications/${id}/${f.name}` });
+    for (const f of [...e.files, ...(e.earlier ?? []).flatMap((x) => x.files)]) out.push({ kind: "edition", id, name: f.name, path: `press/${id}/${f.name}`, bytes: f.bytes, sha256: f.sha256, served: `en/publications/${id}/${f.name}` });
   for (const p of json("src/data/catalog/site-papers.json").papers)
     for (const v of p.versions) out.push({ kind: "site-paper", id: p.id, name: `v${v.version}.pdf`, path: `pa-lab/papers/${p.id}/v${v.version}.pdf`, bytes: v.bytes, sha256: v.sha256, served: `papers/${p.id}/v${v.version}.pdf`, repoCopy: join(ROOT, "public", v.pdf) });
   return out;

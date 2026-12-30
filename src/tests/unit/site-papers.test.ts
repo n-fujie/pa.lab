@@ -1,3 +1,4 @@
+import large from "@/data/press/bucket-objects.json";
 import { execFileSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -131,6 +132,11 @@ describe("live site-papers data", () => {
       p.versions.forEach((v, i) => {
         expect(v.version).toBe(i + 1);
         const file = join(process.cwd(), "public", v.pdf);
+        if (v.bytes > 25 * 1024 * 1024) {
+          // Over the web host's asset limit: uploaded whole and recorded with its SHA-256 (scripts/large-files.mjs).
+          expect((large as { objects: Record<string, { sha256: string }> }).objects[`pa-lab${v.pdf}`]?.sha256).toBe(v.sha256);
+          return;
+        }
         expect(existsSync(file)).toBe(true);
         expect(createHash("sha256").update(readFileSync(file)).digest("hex")).toBe(v.sha256);
       });
