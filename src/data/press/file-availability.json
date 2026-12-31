@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-30T01:55:03.128Z",
+ "checkedAt": "2026-12-31T03:08:05.948Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -8058,6 +8058,14 @@
    "id": "paid-2026-002117",
    "sha256": "9f3cf0bbe0c0094cc0d1cdc1e6eedc2d2781f1b48198796e034d3080e5893bfe",
    "bytes": 49196,
+   "stored": true,
+   "served": true
+  },
+  "press/zenodo-25779086/Addressing_All_Matter_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25779086",
+   "sha256": "c471867db33c90c4332ee225eb9ef9cdd474b6445fdfd6dfd1036b4eb48f4bbb",
+   "bytes": 1125881,
    "stored": true,
    "served": true
   },

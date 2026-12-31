@@ -1,6 +1,6 @@
 {
  "schema": "pa-live-dois/1",
- "checkedAt": "2026-12-30",
+ "checkedAt": "2026-12-31",
  "note": "Repository DOIs that resolve to a public deposit of the author. Only these are shown as links; the others are numbers kept as bibliographic history.",
  "dois": [
   "10.5281/zenodo.21791483",
@@ -49,6 +49,7 @@
   "10.5281/zenodo.25686445",
   "10.5281/zenodo.25686718",
   "10.5281/zenodo.25689385",
-  "10.5281/zenodo.25757840"
+  "10.5281/zenodo.25757840",
+  "10.5281/zenodo.25779086"
  ]
 }

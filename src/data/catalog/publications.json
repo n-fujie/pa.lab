@@ -30982,6 +30982,45 @@
    ]
   },
   {
+   "id": "zenodo-25779086",
+   "title": "Addressing All Matter",
+   "subtitle": "The Ziran System and the Limits of Re-identification",
+   "authors": [
+    "Naoto Fujie"
+   ],
+   "publicationDate": "2026-12-30",
+   "programmes": [],
+   "programmeBasis": "title-keywords",
+   "abstract": "Can every operational shape within Reality as a Whole be addressed? This monograph develops a framework for investigating the conditions under which material entities, physical processes, relations, and transformations can be identified, distinguished, traced, and re-identified across changes in scale, composition, environment, and observation.\n\nDrawing on Ubiquitous ID, GS1 identification systems, EPCIS event histories, and the international object identifier architecture, the study develops a theory of conditional activation and variable domain geometry. An address is defined as a revisable specification of the conditions under which an operational difference can be recovered. The Ziran System provides a practical methodology for investigating the whole observation system, including instruments, observers, access conditions, interventions, and the possible destruction of evidence through observation itself.\n\nThe investigation extends from elementary particles, nuclei, atoms, and molecules to crystalline structures, polymers, mixtures, plasmas, chemical reactions, and phase transitions. Generation, transformation, mediation, and disappearance are treated as independently addressable operations.\n\nThe computational studies establish a catalogue of 26,869 addresses, enumerate 18,030 acyclic saturated carbon skeletons, examine 64 oxygen-exchange histories, compare 4,114 constructed thermodynamic states, and investigate 1,024 histories of apparent disappearance. The results demonstrate how identical descriptions can conceal distinct material structures, reaction pathways, and operational histories.\n\nThe central proposition is that the universal scope of addressing remains compatible with the local and conditional character of identification. Any operational shape within Reality as a Whole may become a target of investigation, while the recoverability of each distinction depends on physically available observations and interventions.",
+   "publicationType": "repository-deposit",
+   "repositoryResourceType": "dataset",
+   "publicationStatus": "Deposited on Zenodo — not peer reviewed",
+   "peerReviewed": false,
+   "doi": "10.5281/zenodo.25779086",
+   "conceptDoi": "10.5281/zenodo.25779085",
+   "zenodoRecord": "https://zenodo.org/records/25779086",
+   "philpapersRecord": "https://philpapers.org/rec/FUJAAM",
+   "philarchiveRecord": null,
+   "pdf": null,
+   "files": [
+    {
+     "name": "Addressing_All_Matter_EN.pdf",
+     "size": 1125881,
+     "url": "https://zenodo.org/records/25779086/files/Addressing_All_Matter_EN.pdf"
+    }
+   ],
+   "associatedDataset": null,
+   "associatedSourceCode": null,
+   "versionRelationship": "Version of concept record 10.5281/zenodo.25779085",
+   "relatedBook": null,
+   "license": "cc-by-4.0",
+   "authorship": "zenodo-creator-name",
+   "sources": [
+    "zenodo",
+    "author-site"
+   ]
+  },
+  {
    "id": "zenodo-25757840",
    "title": "Fujie Paradoxes",
    "subtitle": null,

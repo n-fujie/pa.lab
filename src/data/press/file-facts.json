@@ -2957,6 +2957,11 @@
    "pages": null,
    "language": null
   },
+  "press/zenodo-25779086/Addressing_All_Matter_EN.pdf": {
+   "sha256": "c471867db33c90c4332ee225eb9ef9cdd474b6445fdfd6dfd1036b4eb48f4bbb",
+   "pages": 120,
+   "language": "en"
+  },
   "pa-lab/papers/paid-2026-002001/v1.pdf": {
    "sha256": "9e78f514eb1fb29bda7dc3abf2a2c7a2588c7f3584b34b4387475a5a55ae3ed0",
    "pages": 56,
@@ -3791,6 +3796,11 @@
   },
   "pp-FUJYCB": {
    "sha256": "e02b9b40656fa7e4e16eb30082bb5f700470ac267cbcf4847a24f61bf7bd9f8b",
+   "width": 360,
+   "height": 510
+  },
+  "zenodo-25779086": {
+   "sha256": "c471867db33c90c4332ee225eb9ef9cdd474b6445fdfd6dfd1036b4eb48f4bbb",
    "width": 360,
    "height": 510
   },

@@ -1821,6 +1821,28 @@
       ],
       "replaces": [],
       "pendingRemoval": []
+    },
+    "zenodo-25779086": {
+      "title": "Addressing All Matter",
+      "subtitle": "The Ziran System and the Limits of Re-identification",
+      "date": "2026-12-30",
+      "label": null,
+      "language": "en",
+      "registeredAt": "2026-12-31T03:07:49.000Z",
+      "basis": "Deposited by the author on Zenodo (25779086, 2026-12-30); title page read; file checked against the MD5 the repository publishes.",
+      "files": [
+        {
+          "name": "Addressing_All_Matter_EN.pdf",
+          "format": "pdf",
+          "bytes": 1125881,
+          "sha256": "c471867db33c90c4332ee225eb9ef9cdd474b6445fdfd6dfd1036b4eb48f4bbb",
+          "source": "Addressing_All_Matter_EN.pdf",
+          "pages": 120
+        }
+      ],
+      "replaces": [],
+      "pendingRemoval": [],
+      "rights": "No licence stated in the edition"
     }
   }
 }

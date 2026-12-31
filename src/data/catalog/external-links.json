@@ -4499,6 +4499,17 @@
    "remoteTitle": "XXENOTROPHY: The Functional Dissolution and Cthulhuoid Openi",
    "checkedAt": "2026-12-30",
    "source": "author's PhilPapers works page, opened in the author's browser 2026-12-30"
+  },
+  "zenodo-25779086|philpapers": {
+   "workId": "zenodo-25779086",
+   "service": "philpapers",
+   "url": "https://philpapers.org/rec/FUJAAM",
+   "originalUrl": "https://philpapers.org/rec/FUJAAM",
+   "remoteId": "FUJAAM",
+   "status": "exact",
+   "remoteTitle": "Addressing All Matter",
+   "checkedAt": "2026-12-31",
+   "source": "author's PhilPapers works page, opened in the author's browser 2026-12-31"
   }
  },
  "rules": "PhilPapers/PhilArchive links of each work. Shown on the site only when status is exact, partial or corrected. Updated by scripts/verify-links.mjs; never edited by guess.",
