@@ -1,6 +1,6 @@
 {
  "schema": "pa-press-file-availability/1",
- "checkedAt": "2026-12-31T03:08:05.948Z",
+ "checkedAt": "2026-12-31T03:54:20.803Z",
  "maxAssetBytes": 26214400,
  "files": {
   "pa-lab/publications/zenodo-20982579/hegelian_dialectical_efficacy_audit_english.pdf": {
@@ -7546,6 +7546,15 @@
    "stored": true,
    "served": true
   },
+  "press/pp-FUJPFO-2/Project_Federa_FINAL_EN.pdf": {
+   "kind": "edition",
+   "id": "pp-FUJPFO-2",
+   "sha256": "d52f68e158b81e47f6c7508765d39b2f3c49a0677fbdac678601894d13a64000",
+   "bytes": 53927734,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
   "press/pp-FUJPFO-2/Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf": {
    "kind": "edition",
    "id": "pp-FUJPFO-2",
@@ -7700,6 +7709,15 @@
    "served": true,
    "delivery": "object-storage"
   },
+  "press/zenodo-25001133/Operational_Nihilism_Final_EN_2026-12-30.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25001133",
+   "sha256": "dd47e78e557e783cb7d9a199106b96c31e15d7e79495bbf2c1fbdf477c66e7b5",
+   "bytes": 226129757,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
+  },
   "press/zenodo-25001133/Operational_Nihilism_FINAL_EN.pdf": {
    "kind": "edition",
    "id": "zenodo-25001133",
@@ -7766,6 +7784,15 @@
    "bytes": 6196131,
    "stored": true,
    "served": true
+  },
+  "press/zenodo-25647015/Herr_Land_Final_EN.pdf": {
+   "kind": "edition",
+   "id": "zenodo-25647015",
+   "sha256": "a4d3db1eeeb5c5770870609befe63522b36d5a47ddb9dd9d57869cadec02d0c6",
+   "bytes": 44720531,
+   "stored": true,
+   "served": true,
+   "delivery": "object-storage"
   },
   "press/zenodo-25647015/Herr_Land_Extinction_Operational_Qualification_EN.pdf": {
    "kind": "edition",

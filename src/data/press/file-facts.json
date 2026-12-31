@@ -2642,6 +2642,11 @@
    "pages": 405,
    "language": "en"
   },
+  "press/pp-FUJPFO-2/Project_Federa_FINAL_EN.pdf": {
+   "sha256": "d52f68e158b81e47f6c7508765d39b2f3c49a0677fbdac678601894d13a64000",
+   "pages": 1351,
+   "language": "en"
+  },
   "press/pp-FUJPFO-2/Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf": {
    "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
    "pages": 1261,
@@ -2737,6 +2742,11 @@
    "pages": 758,
    "language": "en"
   },
+  "press/zenodo-25001133/Operational_Nihilism_Final_EN_2026-12-30.pdf": {
+   "sha256": "dd47e78e557e783cb7d9a199106b96c31e15d7e79495bbf2c1fbdf477c66e7b5",
+   "pages": 2366,
+   "language": "en"
+  },
   "press/zenodo-25001133/Operational_Nihilism_FINAL_EN.pdf": {
    "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
    "pages": 1785,
@@ -2775,6 +2785,11 @@
   "press/zenodo-25686445/The_Silent_Enlightenment_Neo_China_and_Industrial_Operational_Shapes_Carrier_Transfer_EN.pdf": {
    "sha256": "2ca126f023e2d004015f51db1c3bc1ff8c473d17b8152cbc76b0d1a2493a8614",
    "pages": 65,
+   "language": "en"
+  },
+  "press/zenodo-25647015/Herr_Land_Final_EN.pdf": {
+   "sha256": "a4d3db1eeeb5c5770870609befe63522b36d5a47ddb9dd9d57869cadec02d0c6",
+   "pages": 441,
    "language": "en"
   },
   "press/zenodo-25647015/Herr_Land_Extinction_Operational_Qualification_EN.pdf": {
@@ -3565,7 +3580,7 @@
    "height": 510
   },
   "pp-FUJPFO-2": {
-   "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+   "sha256": "d52f68e158b81e47f6c7508765d39b2f3c49a0677fbdac678601894d13a64000",
    "width": 360,
    "height": 510
   },
@@ -3605,7 +3620,7 @@
    "height": 466
   },
   "zenodo-25001133": {
-   "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+   "sha256": "dd47e78e557e783cb7d9a199106b96c31e15d7e79495bbf2c1fbdf477c66e7b5",
    "width": 360,
    "height": 510
   },
@@ -3630,7 +3645,7 @@
    "height": 515
   },
   "zenodo-25647015": {
-   "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+   "sha256": "a4d3db1eeeb5c5770870609befe63522b36d5a47ddb9dd9d57869cadec02d0c6",
    "width": 360,
    "height": 510
   },

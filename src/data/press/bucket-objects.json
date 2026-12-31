@@ -120,6 +120,30 @@
    "url": "/files/zenodo-24640445/Xenoscience_Integrated_FINAL_EN.pdf",
    "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-24640445--Xenoscience_Integrated_FINAL_EN.pdf",
    "verifiedAt": "2026-12-30T01:54:56.688Z"
+  },
+  "press/zenodo-25647015/Herr_Land_Final_EN.pdf": {
+   "sha256": "a4d3db1eeeb5c5770870609befe63522b36d5a47ddb9dd9d57869cadec02d0c6",
+   "bytes": 44720531,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25647015/Herr_Land_Final_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25647015--Herr_Land_Final_EN.pdf",
+   "verifiedAt": "2026-12-31T03:51:43.239Z"
+  },
+  "press/pp-FUJPFO-2/Project_Federa_FINAL_EN.pdf": {
+   "sha256": "d52f68e158b81e47f6c7508765d39b2f3c49a0677fbdac678601894d13a64000",
+   "bytes": 53927734,
+   "type": "application/pdf",
+   "url": "/files/pp-FUJPFO-2/Project_Federa_FINAL_EN.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/pp-FUJPFO-2--Project_Federa_FINAL_EN.pdf",
+   "verifiedAt": "2026-12-31T03:52:15.285Z"
+  },
+  "press/zenodo-25001133/Operational_Nihilism_Final_EN_2026-12-30.pdf": {
+   "sha256": "dd47e78e557e783cb7d9a199106b96c31e15d7e79495bbf2c1fbdf477c66e7b5",
+   "bytes": 226129757,
+   "type": "application/pdf",
+   "url": "/files/zenodo-25001133/Operational_Nihilism_Final_EN_2026-12-30.pdf",
+   "asset": "https://github.com/n-fujie/pa.lab/releases/download/press-files-2026-12/zenodo-25001133--Operational_Nihilism_Final_EN_2026-12-30.pdf",
+   "verifiedAt": "2026-12-31T03:54:12.534Z"
   }
  }
 }

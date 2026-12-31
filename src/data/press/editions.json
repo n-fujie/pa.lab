@@ -414,25 +414,41 @@
     "pp-FUJPFO-2": {
       "title": "Project Federa",
       "subtitle": "Operaexgenesis of Freedom-Generative Operational Shapes",
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "label": "Integrated Research Edition",
       "language": "en",
-      "registeredAt": "2026-12-30T01:30:18.000Z",
-      "basis": "Deposited by the author on Zenodo (25689385, 2026-12-27); title page read; file checked against the MD5 the repository publishes. Same concept record as the site record.",
+      "registeredAt": "2026-12-31T03:50:43.000Z",
+      "basis": "Deposited by the author on Zenodo (25690514, 2026-12-30); title page read; file checked against the MD5 the repository publishes. Same Zenodo concept as the edition it follows.",
       "files": [
         {
-          "name": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+          "name": "Project_Federa_FINAL_EN.pdf",
           "format": "pdf",
-          "bytes": 50768715,
-          "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
-          "source": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
-          "pages": 1261
+          "bytes": 53927734,
+          "sha256": "d52f68e158b81e47f6c7508765d39b2f3c49a0677fbdac678601894d13a64000",
+          "source": "Project_Federa_FINAL_EN(4).pdf",
+          "pages": 1351
         }
       ],
       "replaces": [],
       "pendingRemoval": [],
       "abstract": "Project Federa Operaexgenesis investigates the formation, transformation, transmission, and renewal of freedom-generative operational shapes: materially and institutionally supported configurations through which bodies, instruments, and collectives acquire effective powers to act, interrupt, refuse, correct, and restore. It distinguishes the formation of these configurations, the exercise and distribution of their powers, and the justification of their direction. Each requires its own evidence. Freedom remains a practical aim whose conditions and commitments can themselves be revised.\n\nGrounded in operational-shape realism, the framework retains ten distinct families of generative rates and requires parallel inquiry into extracted and unextracted differences from Reality as a Whole (RAW). Methodological and ontological truncation are separately recorded, alongside changes in discrimination criteria and reference relations. The research programme connects Xenoscience, the planetary Ziran System, Operational Nihilism and ON10 embodied control engineering, Operagear, the Xenotic Bogdanov System, and finite contractual arrangements for collective direction. These interfaces address bodily formation, observational conditions, multiscale transmission, organizational dependence, and the political economy of heterogeneous embodiment and technically released time.\n\nThe investigation combines formal propositions, exhaustive finite comparisons, and analyses of public observational and collective-performance records. Eight constructed studies examine 33,200 configurations across distinct panels. Results distinguish material change from revised evidence, organizational survival from independently exercisable powers, and preserved information from the means of using it. Further propositions specify conditions for retaining distinctions, determining task answers, and implementing actions within compatible resource, timing, and authorization constraints. Matched comparisons show how gains in discrimination can coexist with losses of protected accomplishments.\n\nEngagements with pragmatist epistemology, selective pluralism, and chemical organization clarify the relations among knowledge, selection, effective capacity, and authority. Acquiring data about a body does not by itself authorize control over that body. The framework develops conditional routes through which new capabilities can support justified transitions when their benefits, burdens, protections, and powers of contestation are independently established. Its contribution is a revisable programme for generating new possibilities while preserving effective refusal, correction, restoration, and renewed inquiry, including the capacity to transform the conditions of evaluation itself. Formal findings remain bounded by their declared models and contracts.",
       "earlier": [
+        {
+          "title": "Project Federa",
+          "subtitle": "Operaexgenesis of Freedom-Generative Operational Shapes",
+          "date": "2026-12-27",
+          "label": "Integrated Research Edition",
+          "files": [
+            {
+              "name": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+              "format": "pdf",
+              "bytes": 50768715,
+              "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+              "source": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+              "pages": 1261
+            }
+          ]
+        },
         {
           "title": "Project Federa Operaexgenesis",
           "subtitle": "The Operaexgenesis of Freedom-Generative Operational Shapes and the Methodological Audit of Directional Legitimacy Rates — Integration with the Ziran System, Xenoscience, and Operational Nihilism",
@@ -450,11 +466,11 @@
         }
       ],
       "integrity": {
-        "checkedAt": "2026-12-30T01:30:18.000Z",
+        "checkedAt": "2026-12-31T03:50:43.000Z",
         "method": "six-word sequences of the earlier text found in the new text",
-        "retained": "100% of the 18 December edition"
+        "retained": "99.9% of the 27 December edition"
       },
-      "doi": "10.5281/zenodo.25689385"
+      "doi": "10.5281/zenodo.25690514"
     },
     "zenodo-24521698": {
       "title": "The Operational Shapes of Art",
@@ -923,25 +939,48 @@
     "zenodo-25001133": {
       "title": "Operational Nihilism",
       "subtitle": "The Non-Guaranteed Life: Embodied Control Engineering and Extended Bodily Operations",
-      "date": "2026-12-26",
+      "date": "2026-12-30",
       "label": "Integrated Research Edition",
       "language": "en",
-      "registeredAt": "2026-12-30T01:30:18.000Z",
-      "basis": "Deposited by the author on Zenodo (25653390, 2026-12-26); title page read; file checked against the MD5 the repository publishes. Same Zenodo concept as the record.",
+      "registeredAt": "2026-12-31T03:50:43.000Z",
+      "basis": "Deposited by the author on Zenodo (25786697, 2026-12-30); title page read; file checked against the MD5 the repository publishes. Same Zenodo concept as the edition it follows. The title page still carries the date 26 December.",
       "files": [
         {
-          "name": "Operational_Nihilism_FINAL_EN.pdf",
+          "name": "Operational_Nihilism_Final_EN_2026-12-30.pdf",
           "format": "pdf",
-          "bytes": 180913351,
-          "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
-          "source": "Operational_Nihilism_FINAL_EN.pdf",
-          "pages": 1785
+          "bytes": 226129757,
+          "sha256": "dd47e78e557e783cb7d9a199106b96c31e15d7e79495bbf2c1fbdf477c66e7b5",
+          "source": "Operational_Nihilism_Final_EN(4).pdf",
+          "pages": 2366
         }
       ],
       "replaces": [],
       "pendingRemoval": [],
       "abstract": "Operational Nihilism develops a practical philosophy of the non-guaranteed life through the integration of methodological naturalism, pragmatism, multiscale operational functionalism, and mechanical neo-rationalist body engineering. Rejecting the presupposition of an ultimate purpose, privileged ontology, or definitive bodily form, it investigates the formation, preservation, transformation, subtraction, and expiration of operational shapes across Reality as a Whole.\n\nThe book establishes ten bodily practices (ON10) as a revisable methodology for sensory differentiation, bodily coordination, selective attention, operational subtraction, voluntary interruption, and capability formation. Drawing upon contemporary physics, neuroscience, neuromorphic engineering, heterogeneous phenomenology, practical category theory, and alien sensor realism, it extends these investigations toward heterogeneous embodiment and posthuman enlightenment.\n\nIts political-economic analysis examines autonomous scientific production, self-proliferating manufacturing systems, artificial intelligence, researcher-body capital, technological unemployment, AI credit-scoring societies, and extraterrestrial infrastructures. Particular attention is given to the distinction between bodily augmentation and freedom, operational efficiency and disposable time, technical replaceability and institutional exclusion, and autonomous production and the expiration of capital.\n\nThrough MS0–MS10 multiscale analysis, Rupture-and-Extension Category Theory, constructed computational models, and proposed empirical protocols, the book investigates the conditions under which novel bodily, cognitive, ethical, and institutional operations can emerge without subordinating their bearers to compulsory optimization. Formal results, empirical evidence, and prospective hypotheses remain explicitly differentiated.\n\nOperational Nihilism ultimately proposes neither human preservation nor posthuman transformation as an unconditional imperative. Non-anthropocentrism, rationality, philosophy, and Operational Nihilism itself must remain susceptible to observational correction, functional replacement, and methodological expiration. Its governing ambition is the continuous reconstruction of a scientifically accountable, practically executable, and self-revising way of life without metaphysical guarantees.",
-      "doi": "10.5281/zenodo.25653390"
+      "earlier": [
+        {
+          "title": "Operational Nihilism",
+          "subtitle": "The Non-Guaranteed Life: Embodied Control Engineering and Extended Bodily Operations",
+          "date": "2026-12-26",
+          "label": "Integrated Research Edition",
+          "files": [
+            {
+              "name": "Operational_Nihilism_FINAL_EN.pdf",
+              "format": "pdf",
+              "bytes": 180913351,
+              "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+              "source": "Operational_Nihilism_FINAL_EN.pdf",
+              "pages": 1785
+            }
+          ]
+        }
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-31T03:50:43.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "100% of the 26 December edition"
+      },
+      "doi": "10.5281/zenodo.25786697"
     },
     "zenodo-24518674": {
       "title": "Gaisho",
@@ -1080,23 +1119,48 @@
     "zenodo-25647015": {
       "title": "Herr Land",
       "subtitle": null,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "label": null,
       "language": "en",
-      "registeredAt": "2026-12-30T01:30:18.000Z",
-      "basis": "Later manuscript (29 December, 436 pages) supplied by the author; contains 100% of the text deposited on 26 December (Zenodo 25647015).",
+      "registeredAt": "2026-12-31T03:50:43.000Z",
+      "basis": "Deposited by the author on Zenodo (25794085, 2026-12-30); title page read; file checked against the MD5 the repository publishes. Same Zenodo concept as the edition it follows. The title page carries the date 29 December.",
       "files": [
         {
-          "name": "Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+          "name": "Herr_Land_Final_EN.pdf",
           "format": "pdf",
-          "bytes": 44448184,
-          "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
-          "source": "Herr_Land_Extinction_Operational_Qualification_EN.pdf",
-          "pages": 436
+          "bytes": 44720531,
+          "sha256": "a4d3db1eeeb5c5770870609befe63522b36d5a47ddb9dd9d57869cadec02d0c6",
+          "source": "Herr_Land_Final_EN(2).pdf",
+          "pages": 441
         }
       ],
       "replaces": [],
       "pendingRemoval": [],
+      "abstract": "This monograph develops a systematic critique and constructive reconstruction of Nick Land’s philosophy through Operational Shape Realism, Xenoscience, Operational Nihilism, Operagear, and Distributed General Political Economy.\n\nIts central proposition is that Landian inhumanism displaces humanity from the content of philosophy while preserving historically human operational shapes in its production of absolute exteriority. The investigation reconstructs base materialism, libidinal economy, machinic desire, meltdown, unilateral difference, extropy, templexity, teleoplexy, technocapital, numerical revelation, and accelerationism as conditionally constituted operational shapes within Reality as a Whole.\n\nThe constructive programme proceeds through the functional dissolution of exteriority, the Death of Libido, the Death of the Sun, and the transformation of capitalist operational shapes. Rather than presupposing the destruction of existing bodies, institutions, or productive systems, it investigates the conditions under which their previously indispensable operations become replaceable, independently reproducible, or dispensable. Particular attention is given to heterogeneous embodiment, endocrine transformation, creative-subject withdrawal, autonomous scientific inquiry, industrial regeneration, and the reproduction of the means of production.\n\nThe work integrates primary-text reconstruction, a critical register of 295 research propositions, 2,434 public-post identifiers and candidates, mathematical formalization, and executable computational studies. These studies distinguish acceleration from qualification, prediction from warranted anticipation, technological substitution from material independence, and operational continuation from capitalist appropriation.\n\nThe Philosophical Operational Shape Repetition and Subject Formation Program further investigates the formation, transplantation, repetition, and expiration of philosophical operations. Together with the Automatic Negarestani Machine, it provides an executable research architecture for examining successor formation, rule revision, independent validation, and renewal. The shared PSF-1 research comprises 64 formation histories and 73,728 policy-world evaluations.\n\nThe objective is not merely to criticize Landian philosophy but to investigate and construct operational configurations in which the historically privileged conditions of Landian generation cease to be indispensable. The computational findings establish conditional mechanisms and counterexamples rather than universal technological, biological, economic, or cosmological predictions.",
+      "earlier": [
+        {
+          "title": "Herr Land",
+          "subtitle": null,
+          "date": "2026-12-29",
+          "label": null,
+          "files": [
+            {
+              "name": "Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+              "format": "pdf",
+              "bytes": 44448184,
+              "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+              "source": "Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+              "pages": 436
+            }
+          ]
+        }
+      ],
+      "integrity": {
+        "checkedAt": "2026-12-31T03:50:43.000Z",
+        "method": "six-word sequences of the earlier text found in the new text",
+        "retained": "100% of the 29 December edition"
+      },
+      "doi": "10.5281/zenodo.25794085",
       "rights": "No licence stated in the edition"
     },
     "zenodo-25590052": {

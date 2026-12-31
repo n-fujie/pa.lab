@@ -1022,13 +1022,13 @@
    "homepage": [],
    "files": [
     {
-     "name": "Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+     "name": "Herr_Land_Final_EN.pdf",
      "format": "pdf",
-     "bytes": 44448184,
-     "sha256": "a1321109dd2d8ae99fd62fbc9c69d269dc3abbe26d5a4cba298c5da6c712544f",
+     "bytes": 44720531,
+     "sha256": "a4d3db1eeeb5c5770870609befe63522b36d5a47ddb9dd9d57869cadec02d0c6",
      "origin": "current edition registered by P/A Press",
      "state": "available",
-     "url": "https://www.painstitute.io/en/publications/zenodo-25647015/Herr_Land_Extinction_Operational_Qualification_EN.pdf",
+     "url": "https://www.painstitute.io/en/publications/zenodo-25647015/Herr_Land_Final_EN.pdf",
      "version": "zenodo-25647015"
     }
    ],
@@ -1106,13 +1106,13 @@
    "homepage": [],
    "files": [
     {
-     "name": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+     "name": "Project_Federa_FINAL_EN.pdf",
      "format": "pdf",
-     "bytes": 50768715,
-     "sha256": "961dec55521e999960e3a61beda71355a6fbc99c0417fb10633e81f9ee90fc92",
+     "bytes": 53927734,
+     "sha256": "d52f68e158b81e47f6c7508765d39b2f3c49a0677fbdac678601894d13a64000",
      "origin": "current edition registered by P/A Press",
      "state": "available",
-     "url": "https://www.painstitute.io/en/publications/pp-FUJPFO-2/Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
+     "url": "https://www.painstitute.io/en/publications/pp-FUJPFO-2/Project_Federa_FINAL_EN.pdf",
      "version": "pp-FUJPFO-2"
     }
    ],
@@ -1759,13 +1759,13 @@
      "version": null
     },
     {
-     "name": "Operational_Nihilism_FINAL_EN.pdf",
+     "name": "Operational_Nihilism_Final_EN_2026-12-30.pdf",
      "format": "pdf",
-     "bytes": 180913351,
-     "sha256": "91b08a190bf5c6ccc0aa3c228ac408a956ca5c65d46d7017252f99b97e38ec0e",
+     "bytes": 226129757,
+     "sha256": "dd47e78e557e783cb7d9a199106b96c31e15d7e79495bbf2c1fbdf477c66e7b5",
      "origin": "current edition registered by P/A Press",
      "state": "available",
-     "url": "https://www.painstitute.io/en/publications/zenodo-25001133/Operational_Nihilism_FINAL_EN.pdf",
+     "url": "https://www.painstitute.io/en/publications/zenodo-25001133/Operational_Nihilism_Final_EN_2026-12-30.pdf",
      "version": "zenodo-25001133"
     }
    ],

@@ -111,11 +111,11 @@
    "record": "zenodo-25001133",
    "book": "operational-nihilism",
    "edition": {
-    "file": "Operational_Nihilism_FINAL_EN.pdf",
-    "date": "2026-12-26",
+    "file": "Operational_Nihilism_Final_EN_2026-12-30.pdf",
+    "date": "2026-12-30",
     "label": null,
-    "pages": 1785,
-    "embeddedFiles": 157
+    "pages": 2366,
+    "embeddedFiles": 190
    }
   },
   {
@@ -143,11 +143,11 @@
    "record": "pp-FUJPFO-2",
    "book": "project-federa-operaexgenesis",
    "edition": {
-    "file": "Project_Federa_Operaexgenesis_Silent_Enlightenment_Integrated_EN.pdf",
-    "date": "2026-12-27",
+    "file": "Project_Federa_FINAL_EN.pdf",
+    "date": "2026-12-30",
     "label": null,
-    "pages": 1261,
-    "embeddedFiles": 125
+    "pages": 1351,
+    "embeddedFiles": 145
    }
   },
   {
